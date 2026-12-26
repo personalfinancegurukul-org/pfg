@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PFG | Get good with money</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--ink:#10211a;--soft:#4d5f56;--deep:#0e3b2b;--lime:#c9f456;--coral:#ff7a50;--lilac:#cdbdff;--sky:#aee0ff;--sun:#ffd23f;--paper:#f5f6f2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.5 Onest,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.04;letter-spacing:-.035em;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(50px,7.4vw,108px)}h2{font-size:clamp(38px,5vw,68px)}h3{font-size:clamp(25px,2.3vw,32px);line-height:1.12;letter-spacing:-.025em}
+a{color:inherit}
+.w{max-width:1280px;margin:auto;padding-inline:max(4vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:0 30px;border-radius:99px;background:var(--ink);color:#fff;font-weight:700;font-size:19px;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-3px)}
+.btn.s{min-height:48px;padding:0 22px;font-size:16px}
+:focus-visible{outline:3px solid #3a5bff;outline-offset:3px}
+/* hero */
+.hero{background:var(--lime);padding-bottom:clamp(44px,6vw,84px)}
+.nav{display:flex;align-items:center;gap:6px 26px;padding-block:18px}
+.nav b{font-size:22px;letter-spacing:-.03em;margin-right:auto}
+.nav a:not(.btn){text-decoration:none;font-weight:600;font-size:16px;padding:12px 0}
+.hg{display:grid;grid-template-columns:1.08fr 1fr;gap:clamp(28px,4vw,64px);align-items:center;padding-top:clamp(20px,3vw,44px)}
+.hero p.l{font-size:clamp(20px,1.7vw,24px);margin:24px 0 32px;max-width:27ch;line-height:1.4}
+.age{font-size:16px;font-weight:600;margin-left:18px}
+.demo{background:#fff;border-radius:36px;padding:clamp(22px,2.6vw,36px);box-shadow:0 26px 0 -10px #a5d02f}
+.demo h2{font-size:clamp(25px,2.4vw,33px);letter-spacing:-.025em}
+.piles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;align-items:end;height:252px;margin-top:14px;border-bottom:3px solid var(--ink)}
+.piles svg{display:block;width:100%;height:252px;overflow:visible}
+.piles g{transition:opacity .2s}
+.lab{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;text-align:center;font-size:15px;line-height:1.3;padding-top:12px}
+.lab b{display:block;font-size:clamp(16px,1.5vw,20px);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.demo label{display:block;font-weight:700;margin:24px 0 6px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:none;margin:0;cursor:grab}
+input[type=range]::-webkit-slider-runnable-track{height:14px;border-radius:9px;background:#e6eae3}
+input[type=range]::-moz-range-track{height:14px;border-radius:9px;background:#e6eae3}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:40px;height:40px;margin-top:-13px;border-radius:50%;background:var(--coral);border:5px solid var(--ink)}
+input[type=range]::-moz-range-thumb{width:32px;height:32px;border-radius:50%;background:var(--coral);border:5px solid var(--ink)}
+.say{font-size:17px;min-height:52px}
+/* sections */
+section{padding-block:clamp(64px,8vw,124px)}
+.sub{font-size:21px;color:var(--soft);margin-top:16px;max-width:42ch}
+.four{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-top:clamp(30px,4vw,54px)}
+.tile{border-radius:32px;padding:30px;min-height:350px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;overflow:hidden;transition:transform .18s}
+.tile:hover{transform:translateY(-6px)}
+.tile svg{width:100%;height:170px;display:block}
+.tile span{font-weight:700;font-size:17px;display:block;margin-top:14px}
+.a{grid-column:span 7}.b{grid-column:span 5}
+.how{background:var(--deep);color:#fff}
+.how .sub{color:#c3d9cd}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(22px,3vw,44px);margin-top:clamp(34px,4vw,60px)}
+.pic{border-radius:28px;height:290px;display:grid;place-items:center;margin-bottom:24px;color:var(--ink);padding:24px}
+.three p{color:#d6e6dd;margin-top:10px}
+.mini{background:#fff;border-radius:20px;padding:20px;width:min(100%,270px);font-size:16px;font-weight:600;line-height:1.35}
+.mini i{display:block;font-style:normal;border-radius:12px;padding:11px 14px;background:#eef1ec;margin-top:10px}
+.mini i.y{background:var(--lime)}
+.steps{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;align-items:end;margin-top:clamp(34px,4vw,60px)}
+.st{border-radius:26px 26px 0 0;padding:22px 18px;display:flex;flex-direction:column}
+.st b{font-size:clamp(20px,1.7vw,24px);line-height:1.12;letter-spacing:-.025em}
+.st span{font-size:16px;line-height:1.35;margin-top:10px}
+.st em{font-style:normal;font-weight:800;font-size:44px;line-height:1;margin-bottom:14px;letter-spacing:-.04em}
+.line{height:6px;background:var(--ink);border-radius:4px}
+.no{background:var(--lilac)}
+.nog{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(30px,5vw,80px);align-items:center}
+.nog ul{list-style:none;margin:0;padding:0}
+.nog li{font-size:clamp(23px,2.2vw,31px);font-weight:700;letter-spacing:-.025em;line-height:1.2;padding:24px 0;border-bottom:3px solid var(--ink);display:flex;gap:18px}
+.nog li svg{flex:none;width:34px;height:34px}
+.faq{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(24px,5vw,80px)}
+details{border-bottom:2px solid #dfe4dc}
+summary{cursor:pointer;list-style:none;font-weight:700;font-size:22px;letter-spacing:-.02em;padding:24px 0;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:30px;line-height:1;font-weight:500}
+details[open] summary::after{content:"–"}
+details p{padding:0 40px 26px 0;color:var(--soft)}
+.end{background:var(--sun);text-align:center}
+.end p{font-size:22px;margin:20px 0 32px}
+footer{background:var(--ink);color:#fff;padding-block:40px;font-size:16px}
+footer .w{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:center}
+footer b{font-size:20px;margin-right:auto}
+footer p{flex-basis:100%;color:#b9c7bf}
+@media(max-width:940px){.hg,.nog,.faq{grid-template-columns:minmax(0,1fr)}.a,.b{grid-column:span 6}.three{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr);gap:10px}.st{height:auto!important;border-radius:24px;display:grid;grid-template-columns:54px 1fr;column-gap:12px}.st em{grid-row:span 2;margin:0}.line{display:none}}
+@media(max-width:620px){.a,.b{grid-column:span 12}.nav a.o{display:none}.nav{gap:16px}.tile{min-height:310px;padding:24px}.age{display:block;margin:16px 0 0}.hero p.l{max-width:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="hero"><div class="w">
+  <nav class="nav" aria-label="Main"><b>PersonalFinanceGurukul</b><a class="o" href="#how">How it works</a><a class="o" href="#learn">What you’ll learn</a><a class="o" href="01-dashboard.html">Log in</a><a class="btn s" href="02-learning-path.html">Start</a></nav>
+  <main class="hg">
+    <div>
+      <h1>Get good with money.</h1>
+      <p class="l">Short lessons. Real-life practice. Simple words.</p>
+      <a class="btn" href="02-learning-path.html">Start learning</a><span class="age">For adults, 18+</span>
+    </div>
+    <div class="demo">
+      <h2>You earn ₹30,000. What’s left?</h2>
+      <div class="piles" id="piles" aria-hidden="true"></div>
+      <div class="lab"><span><b>₹12,000</b>Rent</span><span><b>₹7,000</b>Food</span><span><b id="fv"></b>Fun</span><span><b id="lv"></b>Left</span></div>
+      <label for="fun">Slide to change your fun money</label>
+      <input id="fun" type="range" min="1000" max="11000" step="1000" value="7000">
+      <p class="say" id="say" aria-live="polite"></p>
+    </div>
+  </main>
+</div></div>
+
+<section><div class="w">
+  <h2>Sound familiar?</h2>
+  <p class="sub">Pick what’s bothering you. Start there.</p>
+  <div class="four">
+    <a class="tile a" style="background:var(--coral)" href="03-module-detail.html"><svg viewBox="0 0 480 170" aria-hidden="true"><rect x="6" y="30" width="410" height="116" rx="30" fill="none" stroke="#10211a" stroke-width="10"/><rect x="426" y="66" width="22" height="44" rx="9" fill="#10211a"/><rect x="24" y="48" width="56" height="80" rx="14" fill="#10211a"/><g fill="#ffa98c"><rect x="92" y="48" width="56" height="80" rx="14"/><rect x="160" y="48" width="56" height="80" rx="14"/><rect x="228" y="48" width="56" height="80" rx="14"/><rect x="296" y="48" width="56" height="80" rx="14"/></g></svg><div><h3>“My salary is gone before the month ends.”</h3><span>See where it goes →</span></div></a>
+    <a class="tile b" style="background:var(--sun)" href="03-module-detail.html"><svg viewBox="0 0 340 170" aria-hidden="true"><path d="M100 34h140v18c22 10 30 26 30 46v34c0 20-14 32-34 32H104c-20 0-34-12-34-32V98c0-20 8-36 30-46z" fill="#fff6d2" stroke="#10211a" stroke-width="8"/><rect x="92" y="10" width="156" height="26" rx="10" fill="#10211a"/><g fill="#ff7a50" stroke="#10211a" stroke-width="6"><ellipse cx="136" cy="143" rx="34" ry="12"/><ellipse cx="204" cy="143" rx="34" ry="12"/><ellipse cx="168" cy="126" rx="34" ry="12"/></g></svg><div><h3>“I want to save, but where do I start?”</h3><span>Save your first ₹1,000 →</span></div></a>
+    <a class="tile b" style="background:var(--sky)" href="03-module-detail.html"><svg viewBox="0 0 340 170" aria-hidden="true"><path d="M40 150H300M170 150V34M72 58L268 28" stroke="#10211a" stroke-width="9" stroke-linecap="round"/><path d="M36 100h76a38 34 0 01-76 0zM72 60L38 100M72 60l38 40" fill="#10211a" stroke="#10211a" stroke-width="5"/><path d="M232 66h72a36 30 0 01-72 0zM268 30l-34 36M268 30l34 36" fill="#fff" stroke="#10211a" stroke-width="5"/><rect x="44" y="70" width="58" height="32" rx="7" fill="#ff7a50" stroke="#10211a" stroke-width="5"/></svg><div><h3>“Are my loan payments too high?”</h3><span>Check a loan →</span></div></a>
+    <a class="tile a" style="background:var(--lilac)" href="03-module-detail.html"><svg viewBox="0 0 480 170" aria-hidden="true"><path d="M36 18h274a24 24 0 0124 24v66a24 24 0 01-24 24H116l-44 32v-32H36a24 24 0 01-24-24V42a24 24 0 0124-24z" fill="#fff" stroke="#10211a" stroke-width="8"/><text x="40" y="70" font-size="25" font-weight="800" fill="#10211a">You won ₹25,00,000!</text><text x="40" y="104" font-size="20" font-weight="600" fill="#4d5f56">Pay ₹2,000 to claim it</text><path d="M412 24l52 94H360z" fill="#ff7a50" stroke="#10211a" stroke-width="8" stroke-linejoin="round"/><path d="M412 58v26M412 99v1" stroke="#10211a" stroke-width="9" stroke-linecap="round"/></svg><div><h3>“Is this message real, or a scam?”</h3><span>Learn to spot it →</span></div></a>
+  </div>
+</div></section>
+
+<section class="how" id="how"><div class="w">
+  <h2>Watch it. Try it. Get it.</h2>
+  <p class="sub">Every topic works the same way.</p>
+  <div class="three">
+    <div><div class="pic" style="background:var(--sky)"><svg viewBox="0 0 260 180" width="100%" height="100%" aria-hidden="true"><rect x="10" y="10" width="240" height="140" rx="22" fill="#fff" stroke="#10211a" stroke-width="8"/><circle cx="130" cy="80" r="36" fill="#ff7a50" stroke="#10211a" stroke-width="7"/><path d="M120 62l28 18-28 18z" fill="#10211a"/><path d="M14 171H246" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M14 171H92" stroke="#10211a" stroke-width="9" stroke-linecap="round"/></svg></div><h3>Watch a short video</h3><p>One idea at a time, with everyday examples.</p></div>
+    <div><div class="pic" style="background:var(--sun)"><div class="mini">Save ₹2,000 a month for 10 years. You put in:<i>₹24,000</i><i class="y">₹2,40,000 ✓</i></div></div><h3>Try it with pretend money</h3><p>Make choices and see what happens. Nothing real is at risk.</p></div>
+    <div><div class="pic" style="background:var(--lime)"><svg viewBox="0 0 260 180" width="100%" height="100%" aria-hidden="true"><path d="M20 160h50v-34h50V92h50V58h50" fill="none" stroke="#10211a" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/><path d="M220 58V10" stroke="#10211a" stroke-width="8" stroke-linecap="round"/><path d="M220 10l-52 18 52 18z" fill="#ff7a50" stroke="#10211a" stroke-width="7" stroke-linejoin="round"/></svg></div><h3>Check, then move on</h3><p>Got it wrong? We show you why. Try again as often as you like.</p></div>
+  </div>
+</div></section>
+
+<section id="learn"><div class="w">
+  <h2>Six steps. Start at the first one.</h2>
+  <p class="sub">Go at your own speed.</p>
+  <div class="steps" id="steps"></div><div class="line"></div>
+</div></section>
+
+<section class="no"><div class="w nog">
+  <h2>We teach. We don’t sell.</h2>
+  <ul id="nos"></ul>
+</div></section>
+
+<section><div class="w faq">
+  <h2>Quick questions</h2>
+  <div>
+    <details open><summary>I know nothing about money. Is that okay?</summary><p>Yes. The first step starts from zero, and we explain every new word.</p></details>
+    <details><summary>Do I need to invest real money?</summary><p>No. You can finish everything with pretend money.</p></details>
+    <details><summary>Do I have to share my salary or bank details?</summary><p>No. You can use our examples, and we never ask for bank logins.</p></details>
+    <details><summary>Will you tell me what to buy?</summary><p>No. We help you understand your choices. The decision stays yours.</p></details>
+  </div>
+</div></section>
+
+<section class="end"><div class="w"><h2>Your money. Finally clear.</h2><p>Start with one short lesson.</p><a class="btn" href="02-learning-path.html">Start learning</a></div></section>
+
+<footer><div class="w"><b>PersonalFinanceGurukul</b><a href="#how">How it works</a><a href="#learn">What you’ll learn</a><a href="01-dashboard.html">Log in</a><p>For adults aged 18 and over. For learning only, not personal financial advice. Figures on this page are examples.</p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i), rs=n=>'₹'+n.toLocaleString('en-IN');
+const pile=(n,c)=>`<svg viewBox="0 0 100 252" preserveAspectRatio="xMidYMax meet">${Array.from({length:n},(_,i)=>`<g transform="translate(0 ${234-i*17})"><path d="M8 0v6c0 6 19 11 42 11s42-5 42-11V0z" fill="${c}" stroke="#10211a" stroke-width="3.5"/><ellipse cx="50" cy="0" rx="42" ry="11" fill="${c}" stroke="#10211a" stroke-width="3.5"/></g>`).join('')}</svg>`;
+function draw(){
+  const f=+$('fun').value,l=11000-f;
+  $('piles').innerHTML=pile(12,'#aee0ff')+pile(7,'#ffd23f')+pile(f/1000,'#ff7a50')+pile(l/1000,'#c9f456');
+  $('fv').textContent=rs(f);$('lv').textContent=rs(l);
+  $('fun').setAttribute('aria-valuetext',rs(f)+' for fun, '+rs(l)+' left');
+  $('say').textContent=l==0?'Nothing left. One surprise bill and you’re stuck.':l<5000?`Keep ${rs(l)} a month and you’d have ${rs(l*12)} in a year.`:`Nice. That’s ${rs(l*12)} in a year.`;
+}
+$('fun').oninput=draw;draw();
+$('steps').innerHTML=[['Control it','Budget, save and handle loans','--coral'],['Understand it','Why prices rise and savings grow','--sun'],['Grow it','Shares, funds and gold, explained','--lime'],['Protect it','Insurance, and how to avoid scams','--sky'],['Plan it','Home, family, tax and retirement','--lilac'],['Decide well','Judge any money choice calmly','--deep']].map((s,i)=>`<div class="st" style="background:var(${s[2]});height:${230+i*44}px;${i==5?'color:#fff':''}"><em>${i+1}</em><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+$('nos').innerHTML=['No bank details needed','No “buy this” tips','No confusing words left unexplained'].map(t=>`<li><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#10211a"/><path d="M11 11l12 12M23 11L11 23" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>${t}</li>`).join('');
+}
+</script>
+</body>
+</html>

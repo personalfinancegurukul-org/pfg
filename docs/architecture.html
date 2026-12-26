@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-IN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PFG frontend structure</title>
+<meta name="claude:search" content="Folder structure for PersonalFinanceGurukul as a monorepo: three apps (website, webapp, backend) standing on three shared packages (brand, content, contracts). Shows what goes inside each, the reason for every choice, and how to add a feature without disturbing older ones. An architecture map in navy, teal and gold.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1826);--wash:light-dark(#E7FAF1,#12303a);--cream:light-dark(#FFF3D6,#3a3019);--card:light-dark(#fff,#0f2030);--ink:light-dark(#15263A,#e6eef4);--soft:light-dark(#4d6176,#a9bccb);--line:light-dark(#DCE5EB,#2a3d50);--teal:light-dark(#087F78,#75DDB8);--navy:#0B1B32}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3{font-weight:800;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,52px);line-height:1.05;color:#fff;max-width:20ch}
+h2{font-size:clamp(26px,3vw,36px);line-height:1.12}h3{font-size:23px;line-height:1.2}
+code{font:600 .88em ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.band{padding:clamp(34px,5vw,64px) max(5vw,16px)}.w{max-width:1180px;margin:auto}
+.lead{color:var(--soft);max-width:66ch;margin-top:10px}
+.hero{background:var(--navy);color:#dbe6ee}.hero .lead{color:#dbe6ee}.st{color:#75DDB8;font-weight:600;font-size:15px;margin-bottom:12px}
+.map{margin-top:32px;color:var(--ink)}
+.row{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.box{border-radius:18px;padding:20px;background:var(--card)}
+.box>p{color:var(--soft);font-size:15px;margin:4px 0 12px}
+.box li{padding:8px 0;border-top:1px solid var(--line);font-size:15px}.box li code{display:block;color:var(--teal)}
+.up{text-align:center;color:#75DDB8;font-weight:600;font-size:15px;padding:16px 0}
+.shelf .box{background:var(--cream)}.shelf li{border-color:light-dark(#ead9ae,#5a4a24)}.shelf li code{color:light-dark(#7a5200,#efc66c)}.shelf .box>p{color:light-dark(#5b5440,#d5c9a8)}
+.lab{color:#fff;font-weight:700;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;margin-top:22px;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:13px 18px 13px 0;border-top:1px solid var(--line)}thead th{border:0;color:var(--soft);font-size:15px;font-weight:600}td:first-child{font-weight:700;width:27%}td:nth-child(2){width:23%}
+.s td:nth-child(2) b{background:var(--cream);border-radius:7px;padding:2px 8px}.o td:nth-child(2) b{background:var(--wash);border-radius:7px;padding:2px 8px}
+.wash{background:var(--wash)}
+ol{padding-left:24px;margin-top:20px;max-width:74ch}ol li{padding:7px 0 7px 6px}ol li::marker{font-weight:800;color:var(--teal)}
+.two{display:grid;gap:36px 56px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+@media(max-width:640px){table thead{display:none}table tr{display:grid;padding:12px 0;border-top:1px solid var(--line)}table td{border:0;padding:3px 0;width:auto!important}td:last-child{color:var(--soft)}}
+</style></head><body>
+<header class="hero band"><div class="w">
+<p class="st">Agreed structure for pfg-app, 26 December 2026. The skeleton is built; the pages are placeholders.</p>
+<h1>Three separate apps, standing on three shared parts</h1>
+<p class="lead">Each app keeps its own pages and code. Something is shared only when two apps use it and a mismatch would confuse people.</p>
+<div class="map">
+<p class="lab">apps/: what we publish</p>
+<div class="row" id="apps"></div>
+<p class="up">↑ apps use the shared parts. Shared parts never use the apps, and apps never use each other’s code.</p>
+<p class="lab">packages/: what is shared</p>
+<div class="row shelf" id="packs"></div>
+</div></div></header>
+
+<section class="band"><div class="w">
+<h2>Why each thing sits where it does</h2>
+<p class="lead">Gold means shared. Green means it belongs to one app, or each app has its own.</p>
+<table><thead><tr><th>Thing</th><th>Where</th><th>Reason</th></tr></thead><tbody id="why"></tbody></table>
+</div></section>
+
+<section class="band wash"><div class="w two">
+<div><h2>Where does a new file go?</h2>
+<ol><li>Does it touch saved data? <b>Backend.</b></li><li>Does only one app use it? <b>Inside that app.</b></li><li>Do two apps use it, and must it match? <b>The matching shared part.</b></li><li>Do two apps use it, but it may differ? <b>A copy in each app.</b></li></ol></div>
+<div><h2>Adding something new, such as a leaderboard</h2>
+<ol><li>Write one line in <code>WHY.md</code>: why we need it.</li><li>Add the folder <code>backend/modules/leaderboard</code>.</li><li>Add its data format to <code>contracts</code>.</li><li>Add its screen in <code>webapp/features/leaderboard</code>.</li><li>Connect the module and the screen with one line each.</li></ol>
+<p class="lead">Login, lessons and tracking don’t change. To remove it, undo the same steps.</p></div>
+</div></section>
+
+<section class="band"><div class="w">
+<h2>What this costs</h2>
+<table><tbody class="o">
+<tr><td>Three apps to publish</td><td colspan="2">One command checks everything, and we publish only what changed.</td></tr>
+<tr><td>A change to a shared part can reach every app</td><td colspan="2">Shared parts stay small, and all checks run each time. No folder called <code>utils</code> or <code>common</code>, because everything ends up there.</td></tr>
+<tr><td>Three apps, one web address</td><td colspan="2">The website opens at <code>/</code>, the web app at <code>/learn</code> and the backend at <code>/api</code>. This needs some setup when we publish.</td></tr>
+<tr><td>Separate repos</td><td colspan="2">Not now. One change could need several repos updated in order. We split one out when another team or product needs it.</td></tr>
+</tbody></table>
+</div></section>
+
+<script>{
+const box=([n,p,l])=>`<div class="box"><h3>${n}</h3><p>${p}</p><ul>${l.map(([a,b])=>`<li><code>${a}</code>${b}</li>`).join('')}</ul></div>`;
+document.getElementById('apps').innerHTML=[
+['website','Brings new people in. No login.',[['routes/','Landing, road, our story, privacy'],['features/money-check/','Six questions, then a first lesson'],['features/health-check/','The questions and the report'],['components/','Its own menu, footer and buttons'],['styles/','Its own look']]],
+['webapp','Where people learn and come back.',[['routes/','Learn, lesson, quiz, progress'],['features/account/','Sign-up and login screens'],['features/lesson/, quiz/, progress/','One folder per feature'],['components/','Its own side panel and buttons'],['styles/','Its own look']]],
+['backend','The only part that touches saved data.',[['modules/auth/','Sign-up, login, sessions'],['modules/progress/','Lessons done, quiz scores'],['modules/tracking/','Visits and actions, never money amounts'],['database/','Tables and their changes'],['server.ts','Connects the modules, one line each']]]
+].map(box).join('');
+document.getElementById('packs').innerHTML=[
+['brand','How we look, everywhere.',[['colours, font','Navy, teal, mint, gold, Manrope'],['logo, characters','The approved drawings, unchanged'],['money format','Always ₹1,00,000']]],
+['content','What we teach.',[['road','6 levels, 48 modules, 397 topics'],['lessons, quizzes','One folder per lesson'],['rules','Health check sums, Money Check results']]],
+['contracts','How the parts talk to each other.',[['data formats','What the apps send and get back'],['tracking names','The fixed list of actions we record']]]
+].map(box).join('');
+document.getElementById('why').innerHTML=[
+['s','List of modules and topics','content','The website shows the list, the web app teaches it and the backend saves progress against it.'],
+['s','Quizzes','content','The web app asks the questions. The backend checks the score, so nobody can send a fake one.'],
+['s','Lesson text','content','Only the web app uses it today. We keep it beside its quiz and topic, so a lesson is one folder to write and check.'],
+['s','Health check sums','content','If an expert corrects a rule, everyone must get the same new answer.'],
+['s','Logo, characters, colours','brand','Arnav must look the same before and after sign-up.'],
+['s','Tracking names','contracts','One spelling, or the path from visitor to learner breaks in our reports.'],
+['o','Buttons, menus, cards','Each app has its own','They may differ. Sharing them would mean one change can break both.'],
+['o','Sign-up and login screens','webapp','The website only links to them.'],
+['o','Privacy page','website','Anyone can read it without an account. The web app links to it.'],
+['o','Database','backend','One place decides who may see what.'],
+['o','Code that sends tracking','Each app has its own','It’s a few lines. Only the names must match, and those are shared.']
+].map(([c,a,b,r])=>`<tr class="${c}"><td>${a}</td><td><b>${b}</b></td><td>${r}</td></tr>`).join('');
+}</script>
+</body></html>

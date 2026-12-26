@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PFG platform flow</title>
+<meta name="claude:search" content="Clickable mock-up of the PersonalFinanceGurukul learning platform. Walk through eight screens from welcome to progress passport, try the ten stages of Module 01.1, and see the full learner flow, the stage list and the open product decisions. Green and white wireframe, also called a product flow or prototype.">
+<style>
+:root{color-scheme:light;--ink:#14261d;--mute:#54675c;--deep:#173c2b;--green:#176b4b;--mint:#eaf4ee;--line:#d3dfd6;--gold:#f0b84b;--pale:#fff6df;--red:#a63d2a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0}h1,h2,h3{line-height:1.15;text-wrap:balance}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.dark{overflow:clip;background:var(--deep);color:#fff}
+.mint{background:var(--mint)}
+.top{padding-bottom:clamp(24px,3vw,40px)}
+h1{font-size:clamp(30px,4vw,46px);letter-spacing:-.02em}
+h2{font-size:clamp(25px,3vw,36px);letter-spacing:-.015em;margin-bottom:10px}
+.lede{max-width:66ch;margin-top:10px}
+.dark .lede{color:#cfe3d7}
+.bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:end;margin-bottom:22px}
+.seg{display:flex;gap:4px;background:#0f2b1e;padding:4px;border-radius:10px}
+.seg button{border:0;background:none;color:#fff;min-height:44px;padding:0 14px;border-radius:7px}
+.seg button[aria-pressed=true]{background:#fff;color:var(--deep);font-weight:650}
+
+/* prototype */
+.proto{display:grid;grid-template-columns:220px minmax(0,1fr);gap:22px;align-items:start}
+.rail{list-style:none;padding:0;display:grid;gap:2px}
+.rail button{width:100%;min-height:46px;text-align:left;border:0;background:none;color:#cfe3d7;padding:8px 12px;border-radius:8px}
+.rail button[aria-current]{background:var(--gold);color:#2b1f00;font-weight:650}
+.why{border-top:1px solid #3d6350;margin-top:14px;padding:14px 12px 0;font-size:15px;color:#e4f0e8}
+.frame{background:#fff;color:var(--ink);border-radius:14px;overflow:hidden;container-type:inline-size;width:100%;margin:auto;display:flex;flex-direction:column;height:760px;box-shadow:0 18px 50px #0005}
+.frame.phone{max-width:390px}
+.nav{display:flex;align-items:center;gap:4px;padding:8px 18px;border-bottom:1px solid var(--line);overflow-x:auto;flex:none}
+.nav b{flex:none;margin-right:14px;color:var(--green);font-size:18px}
+.nav button{flex:none;border:0;background:none;min-height:44px;padding:0 10px;font-size:15px;border-bottom:3px solid transparent}
+.nav button[aria-current]{border-color:var(--green);font-weight:650}
+#screen{overflow-y:auto;flex:1;padding:26px}
+#screen h2{font-size:28px}#screen h3{font-size:18px;margin-bottom:6px}
+.m{color:var(--mute)}.s{font-size:15px}
+.btn{border:1.5px solid var(--green);background:var(--green);color:#fff;border-radius:9px;min-height:46px;padding:8px 18px;font-weight:650}
+.btn.alt{background:#fff;color:var(--green)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;margin-top:20px}
+.panel{background:var(--mint);border-radius:12px;padding:20px}
+.stack>*+*{margin-top:14px}
+.prog{display:flex;gap:3px;margin:12px 0 6px}
+.prog i{flex:1;height:10px;border-radius:3px;background:#c9d8ce}.prog i.d{background:var(--green)}.prog i.c{background:var(--gold)}
+.choice{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:14px 16px;margin-top:10px;min-height:48px}
+.choice:hover{border-color:var(--green)}
+.choice[aria-pressed=true]{border-color:var(--green);background:var(--mint)}
+.choice b{display:block}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:15px 0;font-weight:650;font-size:18px}
+summary span{font-weight:400;font-size:15px;color:var(--mute);margin-left:8px}
+.mods{padding:0 0 16px;list-style:none}
+.mods li{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 12px;border-radius:8px}
+.mods li.now{background:var(--mint)}
+.st{font-size:14px;white-space:nowrap;color:var(--mute)}
+.st.ok{color:var(--green);font-weight:650}.st.go{color:#6b4a00;font-weight:650}
+.groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:20px}
+.grp h3{border-bottom:3px solid var(--green);padding-bottom:8px}
+.grp.o h3{border-bottom-style:dashed}
+.sg{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:11px 12px;margin-top:8px}
+.sg:hover{border-color:var(--green)}
+.sg.done{background:var(--mint);border-color:var(--mint)}
+.sg.cur{border-color:var(--gold);background:var(--pale)}
+.sg b{display:block}.sg small{font-size:14px;color:var(--mute)}
+.steps{display:flex;gap:6px;overflow-x:auto;padding:3px 3px 8px;margin:14px 0 18px}
+.steps button{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:22px;min-height:44px;padding:0 13px;font-size:14px}
+.steps button.done{background:var(--mint);border-color:var(--mint)}
+.steps button[aria-current]{border-color:var(--gold);background:var(--pale);font-weight:650}
+.vid{aspect-ratio:16/9;max-height:270px;width:100%;background:var(--deep);border-radius:12px;color:#fff;display:grid;place-content:center;text-align:center;padding:16px;gap:8px}
+.vid svg{width:54px;margin:auto}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{font-size:15px;display:block}
+input,select{width:100%;min-height:44px;border:1.5px solid #9db3a5;border-radius:8px;padding:6px 10px;background:#fff;font-size:16px}
+.big{font-size:32px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.note{background:var(--pale);border-radius:10px;padding:12px 14px;font-size:15px}
+.cls{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:8px 14px;align-items:center}
+.meter{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) 60px;gap:10px;align-items:center;margin-top:10px;font-size:15px}
+.meter div{height:12px;background:#d8e3db;border-radius:3px}.meter div i{display:block;height:100%;background:var(--green);border-radius:3px}
+.foot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;border-top:1px solid var(--line);margin-top:24px;padding-top:16px}
+@container(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}.groups{grid-template-columns:1fr 1fr}}
+@container(max-width:460px){#screen{padding:18px}.groups{grid-template-columns:minmax(0,1fr)}.mods li{grid-template-columns:44px minmax(0,1fr);padding-inline:8px}.mods .st{grid-column:2}.cls{grid-template-columns:minmax(0,1fr) 128px}.meter{grid-template-columns:110px minmax(0,1fr) 54px}}
+
+/* lower sections */
+.scroll{overflow-x:auto;margin-top:22px}
+.scroll svg{display:block;width:100%;min-width:980px}
+.nest{display:grid;gap:26px;margin-top:26px}
+.tier{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;align-items:center}
+.tier strong{font-size:22px;display:block}
+.cells{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:5px}
+.cells span{background:#cfe0d5;border-radius:6px;padding:12px 4px;text-align:center;font-size:14px}
+.cells .on{background:var(--green);color:#fff;font-weight:650}
+table{width:100%;border-collapse:collapse;margin-top:28px}
+th{text-align:left;font-size:14px;color:var(--mute);font-weight:600}
+th,td{padding:11px 12px 11px 0;border-bottom:1px solid #bfd1c5;vertical-align:top}
+.qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px;margin-top:26px}
+.qs h3{font-size:20px;margin-bottom:8px}
+.qs p+p{margin-top:8px}
+@media(max-width:900px){.proto{grid-template-columns:minmax(0,1fr)}.rail{display:flex;overflow-x:auto;padding:3px}.rail li{flex:none}.why{padding-inline:0;margin-top:8px}}
+@media(max-width:640px){.frame{height:auto;min-height:560px}.tier{grid-template-columns:minmax(0,1fr);gap:8px}.qs{grid-template-columns:minmax(0,1fr)}
+thead{display:none}tr{display:block;padding:12px 0;border-bottom:1px solid #bfd1c5}td{display:block;border:0;padding:2px 0}td:first-child{font-weight:650}td:nth-child(3)::before{content:"Done when: ";color:var(--mute)}td:nth-child(4)::before{content:"Counts: ";color:var(--mute)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<section class="band dark top"><div class="in">
+  <div class="bar">
+    <div><h1>How the PFG platform works</h1>
+    <p class="lede">Click through it as a learner would. Module 01.1 works from start to finish, including the simulator and the mastery check. Progress and figures shown are samples.</p></div>
+    <div class="seg" role="group" aria-label="Preview size"><button id="wide" aria-pressed="true">Desktop</button><button id="phone" aria-pressed="false">Phone</button><button id="reset">Restart</button></div>
+  </div>
+  <div class="proto">
+    <div><ol class="rail" id="rail"></ol><p class="why" id="why" aria-live="polite"></p></div>
+    <div class="frame" id="frame"><nav class="nav" id="nav" aria-label="Platform navigation"></nav><div id="screen" tabindex="-1"></div></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>A learner loops until they can do it, then moves on</h2>
+  <p class="lede">Only the mastery check opens the next module. A “not yet” sends the learner to the exact stage they were weak in, not back to the beginning.</p>
+  <div class="scroll" tabindex="0" role="region" aria-label="Learner flow diagram"><svg viewBox="0 0 1200 400" id="flow" role="img" aria-label="Flow: arrive, welcome, choose a start, home, learning path, module page, then learn, practise, apply and prove. A pass opens the next module; not yet returns to the weak stage."></svg></div>
+</div></section>
+
+<section class="band mint"><div class="in">
+  <h2>Stages are listed one layer at a time</h2>
+  <p class="lede">The learner never faces all 48 modules and their stages at once. Each click opens one layer, and every module reuses the same ten stages, so you design the module page once.</p>
+  <div class="nest" id="nest"></div>
+  <table><thead><tr><th>Stage</th><th>What the learner does in Module 01.1</th><th>Done when</th><th>Counts towards progress</th></tr></thead><tbody id="tb"></tbody></table>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Four decisions needed from you</h2>
+  <p class="lede">The mock-up already uses one answer for each, so you can try it before deciding.</p>
+  <div class="qs">
+    <div><h3>What is the pass mark?</h3><p>Your two documents differ. The Module 01.1 plan asks for 80%, plus 70% in calculation and classification and one correct interpretation answer. The roadmap gives a provisional pass from 70%.</p><p><b>In the mock-up:</b> the Module 01.1 rule.</p></div>
+    <div><h3>How strictly should stages lock?</h3><p>The roadmap says lessons unlock practice, but also that learners should not repeat what they already know. Strict order is simpler to follow; open order suits experienced learners.</p><p><b>In the mock-up:</b> stages 1–9 are open, the mastery check needs stages 3–6, and the next module needs a pass.</p></div>
+    <div><h3>When does a learner sign up?</h3><p>Asking first gives you more accounts. Asking later lets visitors from YouTube try a lesson before committing.</p><p><b>In the mock-up:</b> start without an account, and sign up only to save progress.</p></div>
+    <div><h3>Show ten stages, or four groups?</h3><p>Ten equal steps can look long for a beginner. Four groups are easier to take in, but hide some detail.</p><p><b>In the mock-up:</b> four groups (Learn, Practise, Apply, Prove) with the ten stages inside.</p></div>
+  </div>
+</div></section>
+
+<script>
+{
+const $=q=>document.querySelector(q), rs=n=>(n<0?'−':'')+'₹'+Math.abs(n).toLocaleString('en-IN');
+const S=[
+ ['Discover','Recognise the problem: “Where do I stand?”','Problem read','Yes'],
+ ['Understand','See the five parts of a financial snapshot','Overview read','Yes'],
+ ['Learn','Watch five short lessons','All five marked complete by the learner','Yes, needed for the mastery check'],
+ ['Test','Answer quick checks with instant explanations','All checks answered','Yes, needed for the mastery check'],
+ ['Simulate','Build a sample financial snapshot','A snapshot is calculated','Yes, needed for the mastery check'],
+ ['Practise','Classify items without help','Answers checked','Yes, needed for the mastery check'],
+ ['Observe','Compare a salaried and a self-employed person','Comparison read','Optional'],
+ ['Execute','Prepare a private snapshot, with real or sample figures','Learner says so; nothing is uploaded','Optional'],
+ ['Review','Go over mistakes from the checks and practice','Feedback read','Yes'],
+ ['Progress','Take the mastery check','Pass rule is met','Yes, opens Module 01.2']];
+const G=[['Learn',[1,2,3,4]],['Practise',[5,6]],['Apply (optional)',[7,8]],['Prove',[9,10]]];
+const L=[
+ ['Money Foundations','Control your money',['Understand your financial situation','Where does your salary go?','Learn to save your first ₹1,000','Build your emergency fund','Understand bank accounts and banking','Understand debt and borrowing','Understand credit scores and credit reports','Build financial discipline']],
+ ['Understanding Money','Understand your money',['Understand the value of money','Understand interest','Understand the power of compounding','Financial rules of thumb and formulas','Understand inflation deeply','Understand time value of money','Understand risk and return','Understand financial mathematics']],
+ ['Investment Fundamentals','Grow your money',['Understand the investment landscape','Understand equity and stock markets','Learn how to analyse a company','Understand mutual funds','Understand SIP and systematic investing','Understand debt investments','Understand gold and alternative investments','Build and understand a portfolio']],
+ ['Financial Protection','Protect your money',['Understand financial risk and protection','Understand health insurance','Understand life insurance','Understand personal accident and disability protection','Understand vehicle and property insurance','Understand insurance claims and policy management','Protect against fraud and financial scams','Build a complete protection plan']],
+ ['Financial Planning','Plan your future',['Set financial goals','Understand retirement planning','Understand home ownership and property planning','Plan for children’s education and family goals','Understand tax planning','Understand estate and succession planning','Understand financial independence','Build your complete financial plan']],
+ ['Financial Decision Making','Make informed decisions',['Understand behavioural finance','Understand market cycles','Learn to evaluate investment opportunities','Understand portfolio monitoring and rebalancing','Learn to make financial decisions','Understand real-world financial case studies','Understand financial mistakes and recovery','Become your own financial learner']]];
+const V=['What does being financially healthy actually mean?','Understanding income, expenses, assets and liabilities','Calculate your personal net worth','Understand your monthly cash flow','Financial health: Where do you stand today?'];
+const Q4=[['Is take-home salary the same as gross salary?',['Yes','No'],1,'Take-home is what reaches your account after deductions such as PF and tax.'],
+ ['Net worth is…',['Assets minus liabilities','Income minus expenses'],0,'Income minus expenses is cash flow. Net worth compares what you own with what you owe.']];
+const C=[['Salary credited this month',0],['House rent',1],['Bank balance',2],['Outstanding personal loan',3],['Groceries',1],['Recurring deposit balance',2]], K=['Income','Expense','Asset','Liability'];
+// question, options, answer, weight, dimension, stage to revisit, lesson
+const M=[['Which amount can you actually plan your month with?',['Gross salary','Take-home salary'],1,30,'Concepts',3,'Lesson 2'],
+ ['An outstanding personal loan balance is…',['An expense','A liability','An asset'],1,20,'Classification',6,'classification practice'],
+ ['Assets are ₹1,20,000 and liabilities are ₹85,000. Net worth?',['₹35,000','₹2,05,000','₹85,000'],0,15,'Calculation',3,'Lesson 3'],
+ ['Monthly income is ₹42,000 and expenses are ₹39,500. Cash flow?',['−₹2,500','+₹2,500','₹81,500'],1,15,'Calculation',3,'Lesson 4'],
+ ['Can someone have positive net worth but negative monthly cash flow?',['Yes, they measure different things','No, one follows the other'],0,20,'Interpretation',5,'the simulator']];
+const N=['Learn','Practise','Challenges','My Progress','Community','Resources'];
+const AREA={Practise:'Quizzes, worksheets, calculators and simulations from every module, in one place.',Challenges:'Real-life tasks such as the seven-day expense diary, always with a sample-data option.',Community:'Moderated discussion and opt-in leaderboards. Nobody is ever ranked by income, savings or net worth.',Resources:'Glossary, templates, checklists and source links.'};
+const R=[['welcome','Welcome','Says who PFG is for and what it does not promise. The learner can start before creating an account.'],
+ ['start','Choose a start','Beginner route, short diagnostic, or pick a topic. The diagnostic recommends a module and never labels the person.'],
+ ['home','Home','One job: resume. The next action is the biggest thing on the screen.'],
+ ['path','Learning path','All 6 levels and 48 modules, one level open at a time. Later modules are visible, so the road ahead is clear. Fraud safety is always open.'],
+ ['module','Module page','The stage list. It shows the problem, the outcome, the ten stages and the exact rule for unlocking the next module.'],
+ ['stage','Inside a stage','One activity per screen, with all ten stages along the top so the learner always knows where they are.'],
+ ['result','Result','A score by skill, what to revisit and why. It says “not yet”, never “failed”.'],
+ ['passport','My progress','Mastery and XP are kept apart, because effort is not the same as ability.']];
+let st;
+const init=()=>st={scr:'home',cur:3,done:new Set([1,2]),vids:2,a4:{},cls:null,sim:null,ans:{},res:null,area:null,start:0};
+init();
+const btn=(t,a,alt)=>`<button class="btn ${alt?'alt':''}" data-a="${a}">${t}</button>`;
+const bar=()=>`<div class="prog" aria-hidden="true">${S.map((_,i)=>`<i class="${st.done.has(i+1)?'d':i+1==st.cur?'c':''}"></i>`).join('')}</div><p class="s m">${st.done.size} of 10 stages done</p>`;
+const pass=()=>st.done.has(10);
+const need=()=>[3,4,5,6].filter(n=>!st.done.has(n));
+const next=()=>[1,2,3,4,5,6,7,8,9,10].find(n=>!st.done.has(n))||10;
+const opts=(q,i,key,store)=>q[1].map((o,j)=>`<button class="choice" aria-pressed="${store[i]===j}" data-a="${key}:${i}:${j}">${o}</button>`).join('');
+
+const stage={
+1:()=>`<div class="panel"><p class="big" style="font-size:25px;line-height:1.3">“I earn money every month, but I don't know how much I actually have, spend or save.”</p></div><p style="margin-top:16px">If that sounds familiar, you are in the right place. By the end you will be able to explain your financial position in plain words.</p>`,
+2:()=>`<p>A financial snapshot has five parts:</p>${[['Income','Money coming in'],['Expenses','Money going out'],['Assets','What you own'],['Liabilities','What you owe'],['Monthly cash flow','Income minus expenses']].map(x=>`<div class="choice"><b>${x[0]}</b>${x[1]}</div>`).join('')}`,
+3:()=>{const v=Math.min(st.vids,4);return `<div class="two" style="margin-top:0"><div><div class="vid"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="27" fill="#f0b84b"/><path d="M21 16l18 11-18 11z" fill="#173c2b"/></svg><b>${V[v]}</b><span class="s">Lesson ${v+1} of 5</span></div><div class="row">${st.vids<5?btn('Mark lesson complete','vid'):'<b>All five lessons complete</b>'}</div><p class="s m" style="margin-top:10px">Captions, transcript and notes sit below the video.</p></div><div><h3>Lessons</h3><ul class="mods">${V.map((t,i)=>`<li style="grid-template-columns:minmax(0,1fr);gap:2px" class="${i==st.vids?'now':''}"><span>${t}</span><span class="st ${i<st.vids?'ok':i==st.vids?'go':''}">${i<st.vids?'✓ Complete':i==st.vids?'▶ Now':'Next'}</span></li>`).join('')}</ul></div></div>`},
+4:()=>Q4.map((q,i)=>`<div style="margin-bottom:22px"><h3>${q[0]}</h3>${opts(q,i,'q4',st.a4)}${st.a4[i]!=null?`<p class="note" style="margin-top:10px"><b>${st.a4[i]==q[2]?'Correct.':'Not quite.'}</b> ${q[3]}</p>`:''}</div>`).join(''),
+5:()=>{const f=st.sim||{i:32000,e:26000,a:65000,l:60000};return `<div class="two" style="margin-top:0"><div><div class="fields">${[['i','Monthly income'],['e','Monthly expenses'],['a','Total assets'],['l','Total liabilities']].map(x=>`<label for="f${x[0]}">${x[1]} (₹)<input id="f${x[0]}" type="number" min="0" inputmode="numeric" value="${f[x[0]]}"></label>`).join('')}</div><div class="row">${btn('Calculate snapshot','sim')}</div><p class="s m" style="margin-top:10px">Sample figures are fine. Nothing is saved or sent.</p></div><div class="panel stack" aria-live="polite">${st.sim?`<div>Monthly cash flow<div class="big">${rs(f.i-f.e)}</div></div><div>Net worth<div class="big">${rs(f.a-f.l)}</div></div><p class="s">${f.i-f.e<0?'More goes out than comes in this month.':f.i==f.e?'Income and expenses are equal this month.':'More comes in than goes out this month.'} This is a measurement, not a judgement.</p>`:'<p>Change any figure, then calculate to see cash flow and net worth.</p>'}</div></div>`},
+6:()=>`<p style="margin-bottom:16px">Sort each item. The full module uses 12; six are shown here.</p><div class="cls">${C.map((c,i)=>`<label for="c${i}">${c[0]}${st.cls?`<br><b class="s" style="color:${st.cls[i]==c[1]?'var(--green)':'var(--red)'}">${st.cls[i]==c[1]?'✓ Correct':'✗ It is '+(c[1]==0||c[1]>1?(K[c[1]][0]=='L'?'a ':'an ')+(K[c[1]]=='Income'?'income item':K[c[1]].toLowerCase()):'an expense')}</b>`:''}</label><select id="c${i}"><option value="">Choose</option>${K.map((k,j)=>`<option value="${j}" ${st.cls&&st.cls[i]===j?'selected':''}>${k}</option>`).join('')}</select>`).join('')}</div><p id="cm" class="s" role="status" style="margin-top:12px"></p><div class="row">${btn('Check answers','cls')}</div>`,
+7:()=>`<div class="two" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:0"><div class="panel"><h3>Salaried employee</h3><p>Income arrives on a similar date and amount each month. Planning starts from a known figure.</p></div><div class="panel"><h3>Self-employed person</h3><p>Income rises and falls. Slow months and annual costs need money set aside.</p></div></div><p style="margin-top:16px">Know someone in each situation? Ask how they plan for irregular costs.</p>`,
+8:()=>`<h3>Prepare a private one-page snapshot</h3><p>Use your own figures if you are comfortable, or the sample case. Keep it with you: PFG never asks you to upload it.</p><p class="note" style="margin-top:16px">Write down one figure you could not find, and one question to take into Module 01.2.</p>`,
+9:()=>{const w=[];Q4.forEach((q,i)=>{if(st.a4[i]!=null&&st.a4[i]!=q[2])w.push([q[0],q[3],4])});if(st.cls)C.forEach((c,i)=>{if(st.cls[i]!=c[1])w.push([c[0],'This belongs under '+K[c[1]].toLowerCase()+'.',6])});
+ return w.length?`<p>${w.length} ${w.length==1?'answer':'answers'} to go over before the mastery check:</p>${w.map(x=>`<div class="choice"><b>${x[0]}</b>${x[1]}</div>`).join('')}`:st.done.has(4)&&st.done.has(6)?'<p class="panel">Nothing to correct from your checks and practice. You are ready for the mastery check.</p>':'<p class="panel">Your mistakes from stages 4 and 6 will be gathered here, each with an explanation.</p>'},
+10:()=>{const n=need();if(n.length)return `<h3>Finish these first</h3><p>The mastery check opens when they are done.</p>${n.map(x=>`<button class="choice" data-a="st:${x}"><b>${x}. ${S[x-1][0]}</b>${S[x-1][1]}</button>`).join('')}`;
+ return `<p class="note" style="margin-bottom:20px">To pass: 80% overall, 70% in calculation and classification, and the interpretation question correct. Retry as often as you like.</p>${M.map((q,i)=>`<div style="margin-bottom:22px"><h3>${i+1}. ${q[0]}</h3>${opts(q,i,'m',st.ans)}</div>`).join('')}<p id="mm" class="s" role="status"></p>${btn('See my result','grade')}`}};
+
+const scr={
+welcome:()=>`<div class="two" style="margin-top:8px"><div><h2 style="font-size:38px">Don't just learn about money. Learn to handle it.</h2><p style="margin-top:14px">Short lessons, safe practice and clear feedback, with Indian examples in rupees.</p><div class="row">${btn('Start learning','go:start')}${btn('See the learning path','go:path',1)}</div><p class="s m" style="margin-top:14px">No account needed to start. No bank details, ever.</p></div><div class="panel stack"><div><h3>You will</h3><p>Learn a concept, practise it safely, then show you can use it.</p></div><div><h3>You will not get</h3><p>Personal investment advice or pressure to buy anything.</p></div></div></div>`,
+start:()=>`<h2>Where would you like to begin?</h2>${[['From the beginning','Start with Module 01.1. Best if you are new to this.'],['Help me find my place','Answer a few questions and get a suggested module.'],['I have a topic in mind','Browse all 48 modules.']].map((x,i)=>`<button class="choice" aria-pressed="${st.start==i}" data-a="pick:${i}"><b>${x[0]}</b>${x[1]}</button>`).join('')}<div class="row">${btn('Continue',st.start==2?'go:path':'go:home')}</div>${st.start==1?'<p class="note" style="margin-top:16px">The diagnostic is not built in this mock-up. Continue shows its result as Module 01.1.</p>':''}`,
+home:()=>{const p=pass(),n=next();return `<h2>${p?'Module 01.1 complete':'Welcome back'}</h2><div class="two"><div class="panel"><p class="s m">Level 01, Module ${p?'01.2':'01.1'}</p><h3 style="font-size:23px;margin-top:4px">${p?L[0][2][1]:L[0][2][0]}</h3>${p?'<p>Your next module is open.</p>':bar()}<div class="row">${p?btn('See the learning path','go:path'):btn(`Continue: ${S[n-1][0]}`,'st:'+n)}${btn(p?'Review Module 01.1':'See all stages','go:module',1)}</div></div><div><h3>Next after this</h3><ul class="mods">${[1,2].map(i=>`<li style="grid-template-columns:48px minmax(0,1fr);padding-left:0"><b>01.${i+1+(p?1:0)}</b><span>${L[0][2][i+(p?1:0)]}</span></li>`).join('')}</ul><h3>Reminders</h3><p class="s m">Off. You choose if and when we remind you.</p></div></div>`},
+path:()=>`<h2>Your learning path</h2><p class="m">6 levels, 48 modules. Open a level to see its modules.</p><div style="margin-top:12px">${L.map((l,i)=>`<details ${i==0?'open':''}><summary>Level ${i+1}: ${l[0]}<span>${l[1]}</span></summary><ul class="mods">${l[2].map((t,j)=>{const now=!i&&j==0,un=!i&&j==1&&pass(),safe=i==3&&j==6;const s=now?(pass()?['ok','✓ Mastered']:['go',`▶ ${st.done.size} of 10 stages`]):un?['go','▶ Open now']:safe?['ok','Always open']:['', j?`After 0${i+1}.${j}`:`After Level ${i}`];return `<li class="${now?'now':''}"><b>0${i+1}.${j+1}</b><span>${t}${now?`<br>${`<button class="btn alt" style="margin-top:8px" data-a="go:module">Open module</button>`}`:''}</span><span class="st ${s[0]}">${s[1]}</span></li>`}).join('')}</ul></details>`).join('')}</div>`,
+module:()=>`<p class="s m">Level 01, Module 01.1</p><h2>Understand your financial situation</h2><p>“I earn money every month, but I don't know how much I actually have, spend or save.”</p>${bar()}<div class="groups">${G.map(g=>`<div class="grp ${g[0][0]=='A'?'o':''}"><h3>${g[0]}</h3>${g[1].map(n=>{const d=st.done.has(n),c=!d&&n==next(),k=n==10&&need().length;return `<button class="sg ${d?'done':c?'cur':''}" data-a="st:${n}"><b>${n}. ${S[n-1][0]}</b><small>${d?'✓ Done':c?'▶ Continue here':k?'Needs stages 3–6':n==7||n==8?'Optional':'Open'}</small></button>`}).join('')}</div>`).join('')}</div><div class="panel" style="margin-top:22px"><h3>To open Module 01.2</h3><p>Finish stages 3 to 6 and pass the mastery check. Watching the videos alone does not complete the module.</p></div>`,
+stage:()=>{const n=st.cur,o=n==7||n==8,ready=n==3?st.vids==5:n==4?Object.keys(st.a4).length==2:n==5?!!st.sim:n==6?!!st.cls:true;return `<button class="btn alt" data-a="go:module">← All stages</button><div class="steps">${S.map((s,i)=>`<button class="${st.done.has(i+1)?'done':''}" ${i+1==n?'aria-current="step"':''} data-a="st:${i+1}">${st.done.has(i+1)?'✓ ':''}${i+1} ${s[0]}</button>`).join('')}</div><h2>${n}. ${S[n-1][0]}</h2><p class="m" style="margin-bottom:18px">${S[n-1][1]}${o?' (optional)':''}</p>${stage[n]()}${n<10?`<div class="foot">${o?btn('Skip for now','st:'+(n+1),1):'<span></span>'}${ready?btn(`${o?'Mark done':'Done'}, next: ${S[n][0]}`,'done:'+n):`<span class="s m">${{3:'Complete all five lessons to finish this stage',4:'Answer both questions to finish this stage',5:'Calculate a snapshot to finish this stage',6:'Check your answers to finish this stage'}[n]}</span>`}</div>`:''}`},
+result:()=>{if(!st.res)return `<h2>No result yet</h2><p>The result appears after the mastery check. Preview either outcome:</p><div class="row">${btn('Preview a pass','demo:1')}${btn('Preview “not yet”','demo:0',1)}</div>`;const r=st.res;return `<h2>${r.ok?'You can explain a financial snapshot':'Not yet, and here is what to revisit'}</h2><div class="two"><div><p class="big" style="font-size:52px;line-height:1.1">${r.tot}%</p><p class="m">Mastery score</p>${r.dim.map(d=>`<div class="meter"><span>${d[0]}</span><div><i style="width:${d[1]/d[2]*100}%"></i></div><span>${d[1]}/${d[2]}</span></div>`).join('')}</div><div class="panel">${r.ok?`<h3>Module 01.2 is open</h3><p>Now that you know what comes in and goes out, can you explain exactly where your money is going?</p><div class="row">${btn('See the learning path','go:path')}</div>`:'<h3>Then try again</h3><p>Retries are unlimited. Stages you have finished stay finished.</p><div class="row">'+btn('Retry the check','retry')+'</div>'}</div></div>${r.miss.length?`<h3 style="margin-top:24px">Worth another look</h3>${r.miss.map(q=>`<button class="choice" data-a="st:${q[5]}"><b>${q[0]}</b>Answer: ${q[1][q[2]]}. Revisit ${q[6]}.</button>`).join('')}`:''}`},
+passport:()=>`<h2>My progress</h2><p class="m">Private to you.</p><div class="two"><div><h3>Skills</h3><ul class="mods">${['Money foundations and cash-flow control','Saving and emergency preparedness','Credit and borrowing awareness','Financial mathematics and inflation','Investment concepts and risk literacy','Insurance and fraud awareness','Goal and retirement planning literacy','Decision-making and source evaluation'].map((t,i)=>`<li style="grid-template-columns:minmax(0,1fr) auto;padding-inline:0;border-bottom:1px solid var(--line);border-radius:0"><span>${t}</span><span class="st ${i?'':'go'}" style="grid-column:auto">${i?'Not started':[5,6].every(x=>st.done.has(x))?'Practised':'Learning'}</span></li>`).join('')}</ul></div><div class="stack"><div class="panel"><h3>Mastery</h3><p class="big">${pass()?1:0} of 48</p><p class="s">modules passed</p></div><div class="panel"><h3>Effort</h3><p class="big">${st.vids*5+(st.done.has(5)?15:0)+(st.done.has(6)?15:0)} XP</p><p class="s">for taking part. XP never unlocks a module.</p></div></div></div>`,
+area:()=>`<h2>${st.area}</h2><p>${AREA[st.area]}</p><p class="note" style="margin-top:18px">Not designed yet. The roadmap says to prove one complete learning journey first.</p>`};
+
+function draw(top){
+ $('#screen').innerHTML=scr[st.scr]();
+ $('#rail').innerHTML=R.map(r=>`<li><button data-a="go:${r[0]}" ${r[0]==st.scr?'aria-current="page"':''}>${r[1]}</button></li>`).join('');
+ $('#why').textContent=(R.find(r=>r[0]==st.scr)||[0,0,'One of six main menu areas in the roadmap.'])[2];
+ const on=st.scr=='area'?st.area:st.scr=='passport'?'My Progress':['path','module','stage','result'].includes(st.scr)?'Learn':'';
+ $('#nav').innerHTML='<b>PFG</b>'+N.map(n=>`<button data-a="nav:${n}" ${n==on?'aria-current="page"':''}>${n}</button>`).join('');
+ if(top){$('#screen').scrollTop=0;$('#screen').focus({preventScroll:true});if(innerWidth<=640)$('#frame').scrollIntoView({block:'start'})}
+ const c=$('.steps [aria-current]');if(c)c.parentNode.scrollLeft=c.offsetLeft-c.parentNode.offsetLeft-60;
+}
+function grade(a){
+ const miss=M.filter((q,i)=>a[i]!==q[2]),tot=100-miss.reduce((s,q)=>s+q[3],0),got=d=>M.reduce((s,q,i)=>s+(q[4]==d&&a[i]===q[2]?q[3]:0),0);
+ const dim=[['Concepts',30],['Classification',20],['Calculation',30],['Interpretation',20]].map(d=>[d[0],got(d[0]),d[1]]);
+ const ok=tot>=80&&(dim[1][1]+dim[2][1])/50>=.7&&dim[3][1]>0;
+ st.res={tot,dim,ok,miss};return ok;
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-a]');if(!b)return;
+ const [a,x,y]=b.dataset.a.split(':');let top=true;
+ if(a=='go')st.scr=x;
+ if(a=='nav'){st.area=x;st.scr=x=='Learn'?'path':x=='My Progress'?'passport':'area'}
+ if(a=='st'){st.cur=+x;st.scr='stage'}
+ if(a=='pick'){st.start=+x;top=false}
+ if(a=='vid'){st.vids++;top=false}
+ if(a=='q4'){st.a4[x]=+y;top=false}
+ if(a=='m'){st.ans[x]=+y;top=false}
+ if(a=='sim'){const v=k=>Math.max(0,+$('#f'+k).value||0);st.sim={i:v('i'),e:v('e'),a:v('a'),l:v('l')};top=false}
+ if(a=='cls'){const v=C.map((_,i)=>$('#c'+i).value);if(v.includes('')){$('#cm').textContent='Choose a category for every item first.';return}st.cls=v.map(Number);top=false}
+ if(a=='done'){st.done.add(+x);st.cur=+x+1}
+ if(a=='grade'){if(Object.keys(st.ans).length<M.length){$('#mm').textContent='Answer all five questions first.';return}if(grade(st.ans)){st.done.add(9);st.done.add(10)}st.scr='result'}
+ if(a=='retry'){st.ans={};st.res=null;st.cur=10;st.scr='stage'}
+ if(a=='demo'){const ans=M.map(q=>q[2]);if(x=='0')ans[4]=1;const keep=grade(ans);if(keep){st.vids=5;for(const n of [3,4,5,6,9,10])st.done.add(n)}}
+ const key=b.dataset.a;draw(top);
+ if(!top){const f=[...document.querySelectorAll('#screen [data-a]')].find(n=>n.dataset.a==key);if(f)f.focus({preventScroll:true})}
+});
+const size=p=>{$('#frame').classList.toggle('phone',p);$('#phone').setAttribute('aria-pressed',p);$('#wide').setAttribute('aria-pressed',!p)};
+$('#wide').onclick=()=>size(false);$('#phone').onclick=()=>size(true);$('#reset').onclick=()=>{init();st.scr='welcome';st.done=new Set();st.vids=0;st.cur=1;draw(true)};
+
+// flow diagram
+const box=(x,y,w,t,s,f='#eaf4ee',c='#14261d')=>`<rect x="${x}" y="${y}" width="${w}" height="76" rx="10" fill="${f}"/><text x="${x+w/2}" y="${y+33}" text-anchor="middle" font-size="18" font-weight="650" fill="${c}">${t}</text><text x="${x+w/2}" y="${y+56}" text-anchor="middle" font-size="14" fill="${c}">${s}</text>`;
+const ar=(d,c='#176b4b')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="2.5" marker-end="url(#${c=='#176b4b'?'ag':'ar'})"/>`;
+const mk=(id,c)=>`<marker id="${id}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="${c}"/></marker>`;
+$('#flow').innerHTML=`<defs>${mk('ag','#176b4b')}${mk('ar','#a63d2a')}</defs>`+
+ [['Arrive','YouTube, search, friend'],['Welcome','What PFG offers'],['Choose a start','Beginner or diagnostic'],['Home','Resume here'],['Learning path','6 levels, 48 modules'],['Module page','10 stages listed']].map((b,i)=>box(i*204,10,180,...b)+(i<5?ar(`M${i*204+180} 48H${i*204+202}`):'')).join('')+
+ ar('M1110 86V118H90V158')+
+ [['Learn','Stages 1–4'],['Practise','Stages 5–6'],['Apply','Stages 7–8, optional'],['Prove','Stage 9, review']].map((b,i)=>box(i*204,160,180,...b,i==2?'#fff6df':'#173c2b',i==2?'#14261d':'#fff')+(i<3?ar(`M${i*204+180} 198H${i*204+202}`):'')).join('')+
+ ar('M792 198H838')+`<path d="M905 146L970 198L905 250L840 198z" fill="#f0b84b"/><text x="905" y="194" text-anchor="middle" font-size="15" font-weight="650" fill="#2b1f00">Mastery</text><text x="905" y="212" text-anchor="middle" font-size="15" font-weight="650" fill="#2b1f00">check</text><text x="905" y="229" text-anchor="middle" font-size="13" fill="#2b1f00">Stage 10</text>`+
+ ar('M970 198H1018')+`<text x="992" y="188" text-anchor="middle" font-size="14" fill="#176b4b">Pass</text>`+box(1020,160,180,'Next module','Repeat the same flow','#176b4b','#fff')+
+ ar('M905 250V322H90V240','#a63d2a')+ar('M294 322V240','#a63d2a')+`<text x="600" y="348" text-anchor="middle" font-size="16" fill="#a63d2a">Not yet: go back to the weak stage, then retry as often as needed</text>`;
+const tier=(h,p,a,on)=>`<div class="tier"><div><strong>${h}</strong>${p}</div><div class="cells">${a.map((t,i)=>`<span class="${i==on?'on':''}">${t}</span>`).join('')}</div></div>`;
+$('#nest').innerHTML=tier('6 levels','Shown on the learning path',[1,2,3,4,5,6],0)+tier('8 modules','Shown when a level opens',[1,2,3,4,5,6,7,8].map(n=>'1.'+n),0)+tier('10 stages','Shown on the module page',[1,2,3,4,5,6,7,8,9,10],2);
+$('#tb').innerHTML=S.map((s,i)=>`<tr><td><b>${i+1}. ${s[0]}</b></td><td>${s[1]}</td><td>${s[2]}</td><td>${s[3]}</td></tr>`).join('');
+draw();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+Title: Who we are: five questions, five answers
+
+# 1. The hook
+Place: train
+Who: Arnav, Meera
+Board: big
+- Another money channel?
+Arnav: Another money channel? Why should I listen to you?
+- Five questions. Five answers.
+Meera: Good question! Let’s ask them.
+Wait: 1
+
+# 2. Who are you?
+Place: home
+Who: Arnav
+Board: quiz
+- Who are you?
+Arnav: First one. Who are you?
+Wait: 2
+- A YouTube channel and website for adults in India
+Voiceover: We are Personal Finance Gurukul, a YouTube channel and website for adults in India.
+- We learn money from daily life
+Voiceover: A gurukul was a teacher’s home, where students learned from daily life.
+Voiceover: We learn money the same way: from salaries, shops and families.
+
+# 3. What do you want to do?
+Place: family house
+Who: Thomas
+Board: quiz
+- What do you want to do?
+Thomas: What do you want to do?
+Wait: 2
+- Teach the subject school left out
+Voiceover: School taught us maths and science. Most of us never learned how to handle a salary.
+Voiceover: We want to change that.
+
+# 4. What is your aim?
+Place: bank street
+Who: Farida
+Board: quiz
+- And what is your aim for me?
+Farida: I always ask what’s in it for me. So, what is your aim?
+Wait: 2
+- You understand your own money
+Voiceover: That you understand your own money.
+- You make your own decisions
+Voiceover: And make your own decisions, without copying anyone. Not even us!
+
+# 5. How will you do it?
+Place: market
+Who: Meera
+Board: quiz
+- How will you do it?
+Meera: Sounds nice. But how will you do it?
+Wait: 2
+- Learn one small idea
+Voiceover: One small idea at a time, in simple words.
+- Try it with pretend money
+Voiceover: You try it with pretend money, so a mistake costs nothing.
+- Use it in real life
+Voiceover: Then you use it in your own life.
+
+# 6. What will we learn?
+Place: shelter
+Who: Gurpreet
+Board: quiz
+- So what will we learn?
+Gurpreet: Last one! What will we learn? Please, no big words.
+Wait: 2
+- Your salary and savings
+Voiceover: We start with your salary and savings.
+- Loans and investing
+Voiceover: Then loans, and how investing works.
+- Insurance and family plans
+Voiceover: Then insurance, and planning for your family.
+
+# 7. Our promise
+Place: hilltop
+Who: Arnav, Meera, Farida, Gurpreet, Thomas
+Board: list
+- x Tips on what to buy
+Voiceover: No tips on what to buy.
+- x Promises of quick money
+Voiceover: No promises of quick money.
+- All your questions are welcome
+Arnav: And I can ask silly questions?
+Thomas: Those are the best ones.
+
+# 8. Your turn
+Board: end
+- What is your one money question?
+Voiceover: Now it’s your turn. What is your one money question? Tell us in the comments.
+Voiceover: Learn. Experiment. Grow.

@@ -1,0 +1,13 @@
+import sys
+from pages import svg,REV,WM
+from gurpreet import *
+A=[(aarav,'Arnav','Delhi','First job. His salary is gone before the month ends.',CR,'The Free Spirit'),(meera,'Meera','Tamil Nadu','Runs the home. Prices keep going up.',M,'The Steady Keeper'),(farida,'Farida','Hyderabad','Owns a shop. Is this loan a good idea?',G,'The Bold Builder'),(gurpreet,'Gurpreet','Ludhiana, Punjab','Electrician and new father. His pay changes every month.','#E6EDF2','A bit of every style'),(thomas,'Thomas','Mumbai','Retiring soon. Will his savings last?','#BFEEDD','The Long Planner')]
+PET=lambda bg:f'<path d="M0 -372C-86 -306 -128 -222 -128 -136C-128 -50 -76 8 0 8C76 8 128 -50 128 -136C128 -222 86 -306 0 -372z" fill="{bg}"/>'
+line=svg('0 -400 1440 470',p('M0 -30C300 10 520 -50 800 -44S1240 -80 1440 -54V80H0z',K)+''.join(at(200+i*262,10+(i%2)*10,1,a[0]()) for i,a in enumerate(A)),'','All five characters together')
+li=''.join(f'<li>{svg("-135 -376 270 392",PET(a[4])+at(0,-8,.9,a[0]()))}<b>{a[1]}</b><i>{a[2]}</i><p>{a[3]}</p><small>{a[5]}</small></li>' for a in A)
+h=f'''<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PFG | Meet the five</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap"><style>
+*{{box-sizing:border-box}}body{{margin:0;font:400 17px/1.45 Manrope,system-ui,sans-serif;color:#15263A}}header{{background:#0B1B32;padding:26px 0 0;overflow:hidden}}.w{{max-width:1280px;margin:auto;padding:0 max(4vw,20px)}}.logo{{display:flex;align-items:center;gap:10px;font-size:22px}}.logo svg{{width:46px;height:46px}}.wm{{font-weight:800;letter-spacing:-.045em}}
+h1{{color:#fff;font-weight:800;font-size:clamp(38px,5vw,68px);letter-spacing:-.05em;line-height:1.05;margin:30px 0 0}}h1 em{{font-style:normal;color:#75DDB8}}header>svg{{display:block;width:100%;min-width:760px;height:auto;margin-top:10px}}
+ul{{list-style:none;margin:0;padding:50px 0;display:grid;grid-template-columns:repeat(5,1fr);gap:24px;text-align:center}}li svg{{width:100%;height:auto}}b{{display:block;font-weight:800;font-size:27px;letter-spacing:-.04em;color:#0B1B32;margin-top:12px}}i{{font-style:normal;font-weight:700;color:#087F78}}p{{margin:6px 0}}small{{font-size:15px;color:#4d6176;font-weight:600}}
+@media(max-width:860px){{ul{{grid-template-columns:1fr 1fr}}header>svg{{margin-left:calc(50% - 380px)}}}}</style><header><div class="w"><div class="logo">{REV}{WM}</div><h1>Meet <em>the five</em></h1></div>{line}</header><main class="w"><ul>{li}</ul></main></html>'''
+open('../characters.html','w').write(h)

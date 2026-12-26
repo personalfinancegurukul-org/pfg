@@ -1,0 +1,101 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Start of every session: ask first
+
+Read `TODO.md`. In your first reply, tell the user in a few simple lines where things stand and what is next, then ask what they want to work on. If their first message already asks for something specific, do that, and mention the next to-do item at the end. Do not start a to-do item without a yes. Update `TODO.md` when something is finished, added or parked.
+
+## What this is
+
+PersonalFinanceGurukul: an India-first platform that teaches adults (18+) about money. The user approved the v8 design on 24 December 2026, and the real product is now being built. Phase 1 is built in a monorepo next to this folder, `../pfg-app`, by two people with AI, with a goal of about a month from 25 December 2026. Its `README.md` has the structure and rules, `WHY.md` the reason for each part, and `docs/architecture.html` here is the picture. Only the skeleton exists so far. Start each part only after the user says yes:
+
+1. `apps/website` (TanStack Start, at `/`): public pages. `apps/website` in this folder is the old Next.js version: take text, CSS, drawings and sums from it, and add nothing new to it (the user made an exception for My Finance Check on 26 December 2026).
+2. `apps/webapp` (TanStack Start and Query, at `/learn`): sign-up, lessons, progress.
+3. `apps/backend` (Hono, at `/api`): modules `auth`, `progress`, `tracking`. Tracking records actions, never money amounts; the privacy page and consent come first.
+
+`docs/design/v9` is the reference for how every page looks.
+
+## Sources, in order
+
+1. `docs/product-flow/overall_roadmap.html` is the source of truth for content (6 levels, 48 modules, 397 topics, 42 tools). It and `module_phase_1.html` are the user's originals: never edit them. `docs/design/source/roadmap_text.txt` is the roadmap as searchable text.
+2. The brand guidelines, `~/Downloads/Personal Finance Gurukul brand guidelines.html`, lead every design. Ask the user before departing from them. Use the logo artwork unchanged.
+3. `docs/product-flow/platform_flow.html` is an early mock-up with an old 80% pass mark. The designs use 70% to pass and 85% for strong.
+
+## Versions
+
+`docs/design/v9` is current: v8 plus a new landing page (money styles are part of the money house section there) and the money health check. `apps/website` follows it. `v1` to `v8` are frozen: never change them. Small changes go into the current version. For a big change of direction, ask, then copy to a new version folder and change `OUT` in `source/pages.py` and the `v9` paths in `source/check.sh`.
+
+## The public website, `apps/website`
+
+```sh
+npm install        # once
+npm run dev        # http://localhost:3000
+npm test           # the health check's sums, the Money Check and the road's 48 modules and 397 topics
+npm run typecheck
+npm run build      # writes plain files to out/
+```
+
+- Live at https://personalfinancegurukul.netlify.app (Netlify project `personalfinancegurukul`). It isn't linked to GitHub, so a push doesn't publish. To publish, only when the user asks: build with `NETLIFY=true URL=https://personalfinancegurukul.netlify.app npm run build`, then `npx netlify-cli deploy --prod --no-build --dir out --site personalfinancegurukul.netlify.app`. `netlify.toml` in the main folder is for when it gets linked. `personal-finance-gurukul.netlify.app` is a different site (a sales CRM, not in the user's Netlify account): leave it alone. The build is a static export: no server code, so forms, logins and the like need another home.
+- `/finance-check.html` (My Finance Check, playable; the landing page, menu and footer open it) is `public/finance-check.html`. `docs/design/source/play.py` writes it together with the v9 page, changing only links, the font (kept in `public/fonts`, so Google isn't called) and words about saving: never edit it by hand. `/health-check` still works but nothing links to it.
+- Pages: `/` (v9 landing page), `/health-check` (ten steps, then a report), `/our-story` (the channel's aim, the five friends, and one worry solved in five scenes to show how lessons work; no dates or yearly plan, the user's choice), `/road` (every module and topic), `/sign-up` (says accounts are coming soon; Log in goes there too), `/privacy` (says the site never sees what people type: update it before adding accounts, forms, cookies, visitor counting or videos from other sites).
+- `app/opengraph-image.png` is the picture for shared links. It needs the live web address when building, which Netlify gives (`URL`).
+- `lib/health.ts` holds the health check's sums, advice and sample; its rules are also listed for visitors in `components/HealthReport.tsx`, so change both. Answers live in memory only: never store them, send them or put them in a link. `components/MoneyHouse.tsx` is the house drawing.
+- `lib/money.ts` holds the Money Style Quiz (called Money Check until 26 December 2026)'s questions and results. `lib/road.json` came from the roadmap.
+- Drawings in `public/art` are image files, so they can't use the page's colours or font: write real colours in them. Drawings with words in them are in `art/` and go inside the page through `components/Art.tsx`.
+- `app/globals.css` is the design's CSS. Compare a changed page with its v9 page at 390 and 1440 px.
+
+## Design commands
+
+Run from `docs/design/source`:
+
+```sh
+python3 play.py              # rebuild all 29 pages of the current version
+python3 cast.py              # rebuild docs/design/characters.html
+python3 welcome.py           # rebuild docs/Lessons (no voiceover)/00 Welcome/PFG_Welcome_Video/welcome-video.mp4 (about 1 minute; needs ffmpeg, node, Chrome)
+python3 clips.py             # rebuild youtube-intro.mp4 and youtube-end.mp4 in docs/Lessons (no voiceover)/Basic (film.py is shared by both video builders)
+./check.sh                   # every page at 360, 768 and 1440 px, plus all links
+./check.sh lesson            # one interaction test: lesson, budget, quiz, challenges, course, panel, learn, progress, account, health, finance, play or video
+./check.sh shot 00-landing-home.html 390 900 /tmp/out.png   # picture of one page
+```
+
+`check.sh` compiles `shot.swift` (a small WebKit renderer, macOS only). Interaction tests print what the page shows, so read the output; they don't pass or fail on their own. Look at pictures of changed pages too, at phone and desktop size.
+
+## How the pages are made
+
+**Never edit the HTML in `docs/design/v9` by hand.** It is generated, and the next build overwrites it.
+
+Each builder imports everything from the one before it, so running the last one rebuilds all pages:
+
+`art.py` + `gurpreet.py` (characters and places as SVG functions) → `pages.py` (shared CSS, `page()`, `appnav()`; landing, dashboard, road) → `lesson.py` (04a to 04d) → `last.py` (03, 05a, 05b, 06) → `more.py` (07, 08) → `day1.py` (09, 10, 11) → `flow.py` (12, 13, 14) → `map.py` (15) → `account.py` (17 profile, 18 change password) → `course.py` (16, course view; reads the video list from `roadmap_text.txt`) → `health.py` (19, money health check; its sums and report are in `health.js`) → `finance.py` (`My-Finance-Check.html`, a seven-part version of 19 waiting for the user's view; it takes its sums and advice from the first half of `health.js`, its screens, combo boxes (`LIST`) and extra findings (`deeper`) are in `finance.js`; its own class names start with `fc-` so they can't clash with older pages) → `play.py` (`20-finance-check-play.html`, My Finance Check as playable scenes; the user approved it, and the landing page opens it)
+
+- **Video pages:** `17-video-template.html` (every kind of scene) `17-video-welcome.html` and `17-video-who-we-are.html` play a video from the plain script inside them. `video.py` builds them (`health.py` runs it at the end), `video.js` reads the script and plays it, and the scripts are in `source/videos/`. For a new video, add `videos/NAME.txt` and a `video(...)` line in `video.py`, or type in the page and press Save. The rules for writing a script are on the page under "How to write a script" (`HOW`). They are web pages, not mp4 files; `welcome.py` still makes the mp4.
+- `tip.py` makes the small “i” tooltips (`tip()`, `TCSS`, `TJS`). Use them for meanings, never for words people need to answer.
+- `report.js` is the result page of both My Finance Check and the playable version. `play.py` imports `finance.py`, so running it also rebuilds v9; it takes only the styles the result page needs (`only()`), because the form's short class names clash with the scenes.
+- `icons.py` has the seven icons of My Finance Check, shared by `finance.py` and `play.py`.
+- `house.py` draws the money house: water tank = emergency money, umbrella = insurance, sacks = loans, leaking pipe = card dues, garden = investments, kites = goals. `19-health-check.html#sample` opens a sample report.
+
+- Characters stand with their feet at 0,0 and are about 330 units tall; place them with `at(x, y, scale, art, flip)`.
+- `appnav()` is the left side panel and the top bar (menu button, language, sample notifications `NT`, profile menu). `page()` moves it to the top of the body and shifts desktop breakpoints (over 851px) by the panel's width, `PW`. From 1100px it can be collapsed to an icon strip with "PFG" (`MW` wide; class `mini` on `<html>`, remembered in `localStorage` as `pfg-menu`). Below 1100px it opens from the top bar. Landing, sign-up and the flow map don't have it.
+- From 1100px, headers on logged-in pages are kept short (about 330px; the user found 270px cramped, the scene on the right) by the rules at the end of `SD_CSS`, so real content shows on a 1512×738 laptop window without scrolling. Check new pages at that size.
+- `page()` turns `-v4.html` in links into `.html`. That suffix in the code is only a leftover.
+- `pages.py` cuts the salary demo's CSS and script and the landing page questions out of `landing_v3.py` as text, and the logo out of `logo.html`. Those files are inputs, not something to run.
+- `map.py` embeds pictures from `shots/`. After changing a screen on the flow map, take its picture again or the map shows the old one.
+- A new learner's state travels in the URL hash: `n` name, `s` money style (0 to 3), `l` suggested lesson, `d` first-day progress, `m` lessons done in the module, `p` step to open, `r` first test score, `w=1` welcome video watched, `go` place to scroll to on Learn, `t` budget opened from Practise. `SD_JS` adds it to links and leaves the cleaned `m`, `won` and `r` in `<html>`'s dataset. Without it, app pages show Arnav's sample progress (66 topics, score 74, at the Market). Keep his numbers the same on every page.
+
+## Design rules the user has chosen
+
+- **Phone first:** most visitors are on a phone and will rarely use a computer. Design, build and check at 360 to 390 px wide and about 740 px tall before anything else. The question or main point goes near the top, the main button stays in reach, nothing needs swiping sideways, and long lists open on a tap. On the website, phone layout is at the end of `app/globals.css` and goes further than v9, so on phones the website leads, not v9.
+- **Look:** inspired by 16personalities.com. Big drawn scenes, few boxes, wavy section edges, Manrope, navy openings. Icons use solid shapes with a light and a dark half.
+- **Words:** simple, short, very little jargon. The roadmap's own title may appear in small text beside the simple one.
+- **Money:** ₹ with Indian grouping (₹1,00,000). Pretend money, assumed returns stated, no product tips, no promised returns, no cash piles or rockets, no invented testimonials. Every page says "For learning only. Not investment advice."
+- **Characters:** the five in `TODO.md`, no more. Keep their drawings as approved (`docs/design/characters.html`). One lead and one helper per lesson; all five only on big moments. Leads: Arnav Home, Meera Market, Farida Bank Street, Gurpreet The Shelter, Thomas Family House, all five The Hilltop. Show religion and region naturally, never as the subject of a money lesson, and avoid stereotypes.
+- **Clear first, playful second:** on anything with steps, always show which step this is, all the steps, and what is being asked, in plain words. A playful picture may help answer the question, never replace it.
+- **Money styles:** four (Arnav, Meera, Farida, Thomas). Gurpreet is "a mix", not a fifth style.
+- **Sample content:** mark anything that isn't designed yet as such on the page; no dead ends.
+
+## Working with this user
+
+**Say it before you do it.** If you disagree with a request, or see a better way or a risk, say so before taking the step, with your reason and your pick. Then follow the user's decision. Log every disagreement and its outcome in `docs/decisions.md`, newest first.
+
+Discuss and give a clear recommendation before changing the approved look, the characters or the guidelines. Show a drawing for approval before using it on pages.

@@ -1,0 +1,1 @@
+(()=>{const r=[...document.querySelectorAll('header nav:not(.stp)>*,.sd>*,.sdb>*')].filter(e=>e.checkVisibility()).map(e=>e.getBoundingClientRect());let h=0;r.forEach((a,i)=>r.slice(i+1).forEach(b=>{if(a.right>b.left+1&&b.right>a.left+1&&a.bottom>b.top+1&&b.bottom>a.top+1)h++}));return 'ov '+(document.documentElement.scrollWidth-innerWidth)+' hits '+h})()

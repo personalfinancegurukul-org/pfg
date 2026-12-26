@@ -1,0 +1,2762 @@
+
+PersonalFinanceGurukul | Master Learning & Execution Bible 2027–2031
+Master curriculum · Content creation · Interactive playgrounds · Simulators · Real-world challenges
+Complete Financial Education Roadmap
+The complete operating blueprint for an India-first financial learning ecosystem: curriculum, videos, practice, assessment, mastery, community, platform and execution.
+Learn. Practise. Prove. Progress.
+India-first learning examples
+6 core learning levels
+48 core modules
+Video + playground + practice
+PFG MASTER BIBLE · VERSION 1.0 · 22 DECEMBER 2026
+Contents
+1. Learning architecture
+2. Money foundations
+3. Understanding money
+4. Investment fundamentals
+5. Financial protection
+6. Financial planning
+7. Financial decision making
+8. Cross-cutting tracks
+9. Simulator catalogue
+10. Real-world execution
+11. Expert and market references
+12. Content production template
+13. Assessment and progression
+14. Connected ecosystem
+15. Implementation roadmap
+16. Quality and safeguards
+17. Master inventory
+18. Strategic direction
+19. PFG learner promise & product principles20. Video and theory content system21. Learning platform product blueprint22. Practice, assessment & mastery engine23. XP, badges, leaderboard & capability passport24. End-to-end learner journey25. Standard module blueprint & sample journey26. Content production operating system27. Platform technology & data architecture28. 2027–2031 integrated execution roadmap29. KPI framework & review cadence30. Trust, safety, privacy & financial accuracy31. Sustainable business model32. Risks, dependencies & mitigations33. Master registers, templates & launch gates34. Source-of-truth notes & open items
+Document control
+How to use this master bible
+Owner: PersonalFinanceGurukul project owner · Horizon: 2027–2031 · Baseline date: 22 December 2026 · Status: planning blueprint.
+This is the single strategic reference. Keep the original 6-level / 48-module curriculum intact. Use the linked topic register to map theory inventory. Treat new PFG platform, assessment and gamification systems as proposed product specifications until piloted and approved.
+Execution rule: no milestone is complete without evidence, owner approval and an updated status. Review the roadmap quarterly; update time-sensitive financial content before reuse.
+Master bible sections
+Original curriculum: learning architecture, all six levels and 48 modules.
+Specialist tracks, simulator catalogue, real-world execution and references.
+Content production template, assessment philosophy, ecosystem, implementation and safeguards.
+PFG promise, theory/video system and 610-topic mapping rules.
+Learning platform, practice engine, scoring, mastery gates, XP, leaderboards and capability passport.
+End-to-end learner journey, module blueprint, production operations and technology architecture.
+2027–2031 plan, metrics, governance, monetisation, risk register and launch controls.
+Start here
+1. The complete learning architecture
+The objective is to build a complete financial education ecosystem, not just a collection of YouTube videos. Every topic should have a problem to solve, a video to teach it, an interactive experience to practise it, and an optional real-world application.
+The roadmap is designed primarily around Indian learners, Indian Rupees, Indian financial situations and beginner-to-advanced financial education, while remaining expandable globally.
+Level 01 — Money Foundations
+Learn to earn, manage, budget, save and control money. Outcome: Control your money.
+Level 02 — Understanding Money
+Learn inflation, interest, compounding, purchasing power and financial mathematics. Outcome: Understand your money.
+Level 03 — Investment Fundamentals
+Understand investment products, markets, returns, risks and portfolio construction. Outcome: Grow your money.
+Level 04 — Financial Protection
+Understand insurance, emergencies, liabilities and financial risk. Outcome: Protect your money.
+Level 05 — Financial Planning
+Plan financial goals, major purchases, education, retirement and taxes. Outcome: Plan your future.
+Level 06 — Financial Decision Making
+Apply knowledge, evaluate opportunities, understand behavioural biases and review financial decisions. Outcome: Make informed decisions.
+The learning cycle for every topic
+01DiscoverIntroduce a real-world problem
+02UnderstandExplore causes and consequences
+03LearnTeach concept and calculations
+04TestCheck understanding
+05SimulateExperiment with scenarios
+06PractiseComplete a challenge
+07ObserveSee a real-world reference
+08ExecuteOptional suitable real-world action
+09ReviewReflect on results and mistakes
+10ProgressConnect to the next topic
+These are ten learning stages, not ten mandatory videos. You can combine stages into one video when appropriate.
+Learning level 01
+2. Money Foundations
+Learning objective: Help someone who has never properly managed money understand their financial situation, develop healthy financial habits and establish financial stability.
+The learner should finish this level knowing where their money goes, how to manage expenses, how to save, and how to deal with basic debt.
+Module 01.1 — Understand your financial situation
+Real-world problem: I earn money every month, but I don't know how much I actually have, spend or save.
+Videos
+What does being financially healthy actually mean?
+Understanding income, expenses, assets and liabilities
+Calculate your personal net worth
+Understand your monthly cash flow
+Financial health: Where do you stand today?
+Concepts to teach
+Gross salary vs take-home salary
+Fixed vs variable income
+Fixed vs variable expenses
+Assets vs liabilities
+Net worth = Assets − Liabilities
+Cash flow = Money coming in − Money going out
+Financial health vs income level
+Playground / simulator
+Personal financial health dashboard
+Income and expense tracker
+Net worth calculator
+Monthly cash flow calculator
+Hands-on challenge: Create a financial snapshot using your actual numbers or sample data.
+Real-world reference: Interview a salaried employee and a self-employed person. Compare how their income and expenses behave.
+Completion outcome: Learner can explain their financial position.
+Module 01.2 — Where does your salary go?
+Real-world problem: I receive my salary, but by the end of the month, I have almost nothing left.
+Videos
+Why does salary disappear?
+Understanding spending patterns
+Needs vs wants
+Fixed expenses vs lifestyle expenses
+How to identify unnecessary spending
+Build your first monthly budget
+Concepts
+Expense classification
+Spending triggers
+Lifestyle inflation
+Cash flow management
+Monthly and annual expenses
+Expense prioritisation
+Playground
+Monthly budget builder
+Spending category analyser
+Expense leakage detector
+Monthly vs annual expense comparison
+Challenge: Track every expense for seven days and classify it into categories.
+Real-world reference: Follow a ₹30,000 monthly salary example and show where money goes. Interview someone who successfully reduced unnecessary spending.
+Completion outcome: Learner understands their spending behaviour and can create a realistic budget.
+Module 01.3 — Learn to save your first ₹1,000
+Real-world problem: I want to save money, but I don't know where to start.
+Videos
+Why saving is the first financial habit
+Saving before spending
+How much of your income should you save?
+The 50/30/20 budgeting rule
+Different ways to build a savings habit
+How to automate your savings
+Concepts
+Savings rate
+Pay yourself first
+Budget allocation
+Goal-based savings
+Automatic transfers
+Savings consistency
+Playground
+Savings percentage calculator
+₹100 / ₹500 / ₹1,000 monthly savings challenge
+50/30/20 budget simulator
+Savings goal tracker
+Challenge: Find a realistic way to save ₹1,000 over 30 days. Use a simulated budget first; a real savings action is optional.
+Real-world reference: Compare two people with the same income but different savings habits.
+Completion outcome: Learner can build a practical savings habit.
+Module 01.4 — Build your emergency fund
+Real-world problem: What happens if I lose my job or suddenly need money for an emergency?
+Videos
+What is an emergency fund?
+Why is an emergency fund different from regular savings?
+How much emergency money do you need?
+How to build an emergency fund gradually
+Where should emergency money be kept?
+Common emergency fund mistakes
+Concepts
+Essential monthly expenses
+Emergency fund target
+Liquidity
+Accessibility
+Safety vs returns
+Emergency vs planned expenses
+Playground
+Emergency fund calculator
+Job-loss duration simulator
+Medical expense scenario simulator
+Emergency savings progress planner
+Challenge: Calculate how many months you could manage if your income stopped tomorrow.
+Real-world reference: Interview someone who experienced an income interruption and discuss what financial preparation helped.
+Completion outcome: Learner understands emergency preparedness and can establish an appropriate target.
+Module 01.5 — Understand bank accounts and banking
+Real-world problem: I use a bank account, UPI and cards, but don't really understand how banking works.
+Videos
+How does a bank work?
+Savings account vs current account
+Fixed deposits vs recurring deposits
+Understanding bank interest
+UPI, debit cards, credit cards and digital payments
+Bank statements and transaction reconciliation
+Banking safety and fraud awareness
+Concepts
+Deposits and withdrawals
+Interest rates
+Liquidity
+Account charges
+Nomination
+Digital payment security
+Deposit protection basics and applicable limits
+Playground
+Bank account comparison exercise
+FD and RD maturity calculator
+Interest calculation simulator
+Sample bank statement analyser
+Fraud identification quiz
+Challenge: Read a sample bank statement and identify deposits, withdrawals, charges and interest.
+Real-world reference: Interview a bank employee about common customer mistakes and banking products.
+Completion outcome: Learner understands everyday banking and can compare basic deposit products.
+Module 01.6 — Understand debt and borrowing
+Real-world problem: I have EMIs and loans. How do I know whether I am borrowing too much?
+Videos
+What is debt?
+Good debt vs bad debt: Understanding the limitations of this distinction
+Personal loans, education loans and home loans
+How interest on loans works
+Understanding EMI
+Principal vs interest
+What happens when you miss an EMI?
+How to prioritise debt repayment
+Concepts
+Principal
+Interest
+EMI
+Tenure
+Reducing balance vs flat interest
+Debt-to-income ratio
+Credit utilisation
+Prepayment and foreclosure
+Playground
+EMI calculator
+Loan cost comparison
+Short vs long tenure comparison
+Debt repayment planner
+Loan prepayment simulator
+Challenge: Compare two hypothetical loans with different interest rates and tenures. Calculate their total costs.
+Real-world reference: Interview a borrower and a loan professional. Explain the difference between the advertised interest rate and the overall borrowing cost.
+Completion outcome: Learner can understand loan terms and identify borrowing risks.
+Module 01.7 — Understand credit scores and credit reports
+Real-world problem: Why does my loan application get rejected even though I earn regularly?
+Videos
+What is a credit score?
+How credit bureaus work in India
+What affects a credit score?
+Credit cards and credit utilisation
+Late payments and defaults
+How to read a credit report
+How to build healthy credit behaviour
+Concepts
+Credit history
+Repayment history
+Credit enquiries
+Credit utilisation
+Credit mix
+Errors in credit reports
+Creditworthiness
+Playground
+Credit score behaviour simulator
+Repayment habit comparison
+Credit utilisation experiment
+Sample credit report reading exercise
+Challenge: Analyse a fictional credit report and identify five things that could improve the borrower's credit profile.
+Real-world reference: Interview a credit counsellor or lending professional.
+Completion outcome: Learner understands creditworthiness and responsible borrowing.
+Module 01.8 — Build financial discipline
+Real-world problem: I know what I should do with money, but I struggle to follow my plan.
+Videos
+Why financial habits matter
+Delayed gratification and spending decisions
+Impulse buying and emotional spending
+How lifestyle inflation happens
+Building a monthly financial routine
+How to set realistic money goals
+Concepts
+Behavioural finance basics
+Habit formation
+Opportunity cost
+Lifestyle creep
+Financial discipline
+Goal setting
+Playground
+Monthly habit tracker
+Spending decision simulator
+Lifestyle inflation calculator
+Financial goal progress dashboard
+Challenge: Follow a 30-day financial awareness challenge.
+Real-world reference: Compare the financial habits of two people with similar earnings but different financial outcomes.
+Level 01 completion milestone: The learner has created a financial snapshot, monthly budget, savings plan, emergency fund target and basic debt management plan.
+Learning level 02
+3. Understanding Money
+Learning objective: Explain how money behaves over time, how inflation affects purchasing power, how interest works and why time is such an important part of wealth creation.
+This level should be highly visual and calculation-oriented. It is an ideal place to introduce your formula-based educational videos.
+Module 02.1 — Understand the value of money
+Real-world problem: Why can I buy less with the same ₹1,000 than I could a few years ago?
+Videos
+What is money and why does it have value?
+Purchasing power explained
+Why does the price of goods change?
+Inflation explained with everyday examples
+Inflation vs deflation
+How inflation affects your savings
+Concepts
+Purchasing power
+Inflation
+Deflation
+Consumer price indices
+Real vs nominal value
+Cost of living
+Playground
+Historical price comparison
+Purchasing power calculator
+Inflation impact simulator
+Personal inflation basket exercise
+Challenge: Compare the prices of ten everyday items across different years using reliable historical data.
+Reference: RBI, MOSPI and official inflation publications.
+Module 02.2 — Understand interest
+Real-world problem: Why does a bank pay me interest, and why do I pay interest on a loan?
+Videos
+What is interest?
+Simple interest explained
+Compound interest explained
+Annual vs monthly compounding
+How interest rates affect borrowing
+How compounding changes savings over time
+Concepts
+Principal
+Rate of interest
+Time period
+Simple interest formula
+Compound interest formula
+Compounding frequency
+Effective annual rate
+Playground
+Simple interest calculator
+Compound interest calculator
+Compounding frequency comparison
+Loan vs deposit interest experiment
+Challenge: Calculate the value of ₹10,000 under different interest assumptions.
+Module 02.3 — Understand the power of compounding
+Real-world problem: Why does starting early make such a big difference?
+Videos
+What is compounding really?
+Why time matters
+Start early vs start late
+Small regular contributions vs large late contributions
+The effect of interruptions in investing
+Compounding mistakes and unrealistic expectations
+Concepts
+Exponential growth
+Reinvestment
+Time horizon
+Contribution frequency
+Growth assumptions
+Sequence of contributions
+Playground
+Early vs late investor simulator
+Monthly contribution calculator
+Compounding growth visualiser
+Contribution pause experiment
+Challenge: Compare two hypothetical people who start saving at different ages.
+Module 02.4 — Financial rules of thumb and formulas
+Real-world problem: How can I quickly estimate financial outcomes without doing complicated calculations?
+Videos
+Rule of 72: Estimate doubling time
+Rule of 70: Understand inflation's impact
+Rule of 114: Estimate tripling time
+Rule of 144: Estimate quadrupling time
+100 Minus Age: An introduction to asset allocation and its limitations
+Rule of 4%: Understand retirement withdrawal assumptions and limitations
+50/30/20: Budget allocation
+Rule of 6 months: Emergency fund estimation
+Rule of 25: Retirement corpus estimation
+When financial rules of thumb can mislead you
+Concepts
+Approximation
+Growth rate
+Inflation
+Time horizon
+Risk tolerance
+Withdrawal rates
+Assumption sensitivity
+Playground
+Financial rules calculator
+Formula comparison tool
+Rule of 72 vs exact calculation
+Retirement corpus approximation tool
+Challenge: Estimate the doubling time of three hypothetical investments and compare estimates with calculated results.
+Teaching principle: Explain the assumptions behind each rule. Never present a rule of thumb as a guaranteed financial outcome.
+Module 02.5 — Understand inflation deeply
+Real-world problem: I am saving money, but will those savings be enough in the future?
+Videos
+What causes inflation?
+How inflation is measured
+Personal inflation vs reported inflation
+Inflation and salary growth
+Inflation and purchasing power
+How inflation affects retirement
+Nominal returns vs real returns
+Concepts
+Inflation rate
+CPI
+Real return
+Nominal return
+Inflation-adjusted value
+Inflation compounding
+Playground
+Future cost calculator
+Inflation-adjusted salary calculator
+Real return calculator
+Inflation basket comparison
+Challenge: Estimate the future cost of your current monthly household expenses.
+Module 02.6 — Understand time value of money
+Real-world problem: Should I receive ₹1 lakh today or ₹1 lakh after five years?
+Videos
+What is the time value of money?
+Present value explained
+Future value explained
+Discounting and compounding
+Opportunity cost
+How time value applies to loans and investments
+Concepts
+Present value
+Future value
+Discount rate
+Cash flow
+Opportunity cost
+Discounted cash flow basics
+Playground
+Present value calculator
+Future value calculator
+Payment timing comparison
+Discount rate sensitivity tool
+Challenge: Compare receiving a hypothetical payment today with receiving the same amount in five years.
+Module 02.7 — Understand risk and return
+Real-world problem: Why do some investments offer higher potential returns but carry more risk?
+Videos
+What is financial risk?
+What is investment return?
+Risk vs reward
+Volatility vs permanent loss
+Historical returns and future uncertainty
+Why guaranteed high returns are a warning sign
+Risk tolerance vs risk capacity
+Concepts
+Return
+Volatility
+Risk premium
+Drawdown
+Liquidity risk
+Credit risk
+Inflation risk
+Market risk
+Playground
+Risk-return comparison
+Hypothetical market volatility simulator
+Drawdown visualiser
+Risk tolerance questionnaire for educational purposes
+Challenge: Compare three hypothetical investment scenarios and explain which risks are involved.
+Module 02.8 — Understand financial mathematics
+Real-world problem: I see financial percentages everywhere, but I don't know how to compare them properly.
+Videos
+Percentage and percentage change
+CAGR explained
+XIRR explained
+Absolute return vs annualised return
+Real return vs nominal return
+Tax and fee impact on returns
+How to compare two investments correctly
+Concepts
+Percentages
+Weighted averages
+CAGR
+XIRR
+Annualisation
+Real returns
+Net returns
+Playground
+CAGR calculator
+XIRR calculator
+Investment return comparison
+Fee and tax impact calculator
+Challenge: Compare two hypothetical investments with different contribution dates and holding periods.
+Level 02 completion milestone: The learner can calculate, explain and compare basic financial outcomes without confusing estimates, assumptions and guaranteed returns.
+Learning level 03
+4. Investment Fundamentals
+Learning objective: Help learners understand where investments come from, how investment instruments work, how markets function, how returns are generated and how risk should be evaluated.
+This is where learners transition from understanding money to understanding the investment ecosystem.
+Module 03.1 — Understand the investment landscape
+Real-world problem: I have saved money, but I don't understand all the different places where I can put it.
+Videos
+Saving vs investing
+Why do people invest?
+Overview of investment asset classes
+Equity, debt, gold and real estate
+Financial assets vs physical assets
+Regulated vs unregulated investment opportunities
+How to select an investment based on a financial goal
+Concepts
+Investment
+Asset classes
+Capital appreciation
+Income generation
+Liquidity
+Risk and return
+Investment horizon
+Playground
+Investment instrument explorer
+Asset class comparison
+Risk-return matrix
+Investment goal matching exercise
+Challenge: Classify ten different financial products into asset classes and identify their major risks.
+Real-world reference: Interview a financial professional who can explain the different investment options available to an Indian household.
+Module 03.2 — Understand equity and stock markets
+Real-world problem: I hear people talk about stocks and the stock market, but I don't understand what actually happens when I buy a share.
+Videos
+What is a company share?
+Why do companies issue shares?
+What is the stock market?
+NSE and BSE explained
+Primary market vs secondary market
+IPO explained
+How stock prices change
+Why stock markets rise and fall
+What are dividends?
+How to read basic stock market information
+Concepts
+Equity
+Shareholding
+Market capitalisation
+IPO
+Exchange
+Dividend
+Price discovery
+Demand and supply
+Corporate actions
+Playground
+Stock ownership simulator
+Share price movement simulator
+Market capitalisation calculator
+Hypothetical stock portfolio
+IPO allocation learning exercise
+Challenge: Choose a publicly listed company and explain what owning one share means. Use public company information rather than making a recommendation to buy it.
+Real-world reference: Interview a market educator or analyst about how a company becomes publicly listed.
+Module 03.3 — Learn how to analyse a company
+Real-world problem: How can I understand whether a business is financially healthy?
+Videos
+What makes a business valuable?
+Understanding revenue
+Profit vs cash flow
+Understanding balance sheets
+Assets and liabilities of a company
+EPS explained
+P/E ratio explained
+ROE and ROCE explained
+Debt-to-equity ratio
+Reading an annual report
+Business quality vs stock price
+Common mistakes when analysing companies
+Concepts
+Revenue
+Gross profit
+Operating profit
+Net profit
+Cash flow
+EPS
+P/E
+P/B
+ROE
+ROCE
+Debt ratios
+Valuation
+Playground
+Financial statement explorer
+Ratio calculator
+Company comparison tool
+Hypothetical valuation simulator
+Revenue vs profit visualiser
+Challenge: Compare two fictional companies using five financial ratios and explain their differences.
+Real-world reference: Analyse two listed companies using their published annual reports and audited financial statements.
+Module 03.4 — Understand mutual funds
+Real-world problem: I don't have the knowledge or time to select individual stocks. How do mutual funds work?
+Videos
+What is a mutual fund?
+How mutual funds pool money
+Understanding AMC and fund managers
+Equity mutual funds
+Debt mutual funds
+Hybrid mutual funds
+Index funds
+Active vs passive funds
+NAV explained
+Expense ratio
+Exit load
+How to read a mutual fund factsheet
+Concepts
+Asset management company
+NAV
+Units
+AUM
+Expense ratio
+Exit load
+Benchmark
+Tracking error
+Active and passive management
+Fund categories
+Playground
+Mutual fund structure explorer
+NAV and unit calculation
+Expense ratio impact simulator
+Active vs passive comparison
+Mutual fund factsheet reader
+Challenge: Compare three hypothetical mutual fund factsheets and identify their objectives, costs, asset allocation and risks.
+Real-world reference: Interview a mutual fund professional about how fund management and investor costs work.
+Module 03.5 — Understand SIP and systematic investing
+Real-world problem: I cannot invest a large amount at once. Can I start with small amounts?
+Videos
+What is a SIP?
+How monthly investing works
+SIP vs lump sum
+Rupee cost averaging
+What happens when markets fall during a SIP?
+What happens when markets rise?
+Step-up SIP
+SIP interruptions and missed contributions
+SIP return calculations
+Common SIP misconceptions
+Concepts
+Systematic investment plan
+Contribution frequency
+Average purchase cost
+Volatility
+XIRR
+Step-up contribution
+Investment discipline
+Playground
+SIP calculator
+Lump sum vs SIP simulator
+Market volatility and SIP simulator
+Step-up SIP calculator
+Missed contribution scenario
+Challenge: Simulate a monthly contribution of ₹500 under three hypothetical market conditions.
+Real-world reference: Interview an investor who has experienced both rising and falling markets while following a systematic investing plan.
+Module 03.6 — Understand debt investments
+Real-world problem: I want to understand investments that are different from stocks and may provide interest income.
+Videos
+What is debt investing?
+What is a bond?
+Government vs corporate bonds
+How bond prices work
+Bond yields explained
+Interest rate risk
+Credit risk
+Duration and maturity
+Debt mutual funds
+Comparing deposits and debt securities
+Concepts
+Principal
+Coupon
+Yield to maturity
+Bond price
+Duration
+Credit rating
+Default risk
+Interest rate sensitivity
+Maturity
+Playground
+Bond price and yield simulator
+Interest rate movement experiment
+Credit risk scenario explorer
+Debt instrument comparison
+Challenge: Compare three hypothetical debt instruments with different maturities, yields and credit risks.
+Real-world reference: Interview a fixed-income professional or bond market educator.
+Module 03.7 — Understand gold and alternative investments
+Real-world problem: Everyone talks about gold, real estate and alternative assets. What role do they play in financial planning?
+Videos
+Why do people invest in gold?
+Physical gold vs digital gold
+Gold ETFs and gold mutual funds
+Sovereign gold bonds and their terms, where available
+Understanding real estate as an asset
+REITs explained
+Commodities and alternative investments
+Liquidity and ownership costs
+Risks of speculative assets
+Diversification through different assets
+Concepts
+Physical vs financial ownership
+Commodity exposure
+REIT
+Liquidity
+Storage costs
+Transaction costs
+Market valuation
+Concentration risk
+Playground
+Gold investment comparison
+Gold price historical visualiser
+Real estate ownership cost calculator
+REIT vs direct property comparison
+Asset class comparison tool
+Challenge: Compare the full costs and risks of owning physical gold, a gold ETF and a hypothetical real estate investment.
+Real-world reference: Interview a jeweller, property professional and regulated investment professional to explain their respective markets.
+Module 03.8 — Build and understand a portfolio
+Real-world problem: I understand different investment products, but how do I bring them together?
+Videos
+What is a portfolio?
+Asset allocation explained
+Equity and debt allocation
+Diversification vs over-diversification
+Risk tolerance and asset allocation
+The 100 minus age rule and its limitations
+Rebalancing explained
+What happens when one asset class falls?
+Portfolio concentration risk
+How to review an investment portfolio
+Concepts
+Asset allocation
+Diversification
+Correlation
+Rebalancing
+Portfolio volatility
+Risk tolerance
+Risk capacity
+Investment horizon
+Playground
+Portfolio builder
+Asset allocation simulator
+Portfolio rebalancing simulator
+Market crash scenario
+Portfolio concentration analyser
+Challenge: Create a hypothetical ₹10,000 portfolio using different asset allocations. Simulate a market correction and observe how the portfolio changes.
+Level 03 completion milestone: The learner understands major investment instruments, can read basic investment information, calculate returns, recognise risks and construct a hypothetical diversified portfolio.
+Learning level 04
+5. Financial Protection
+Learning objective: Teach people how to protect their financial lives from unexpected events, understand insurance and avoid financial vulnerabilities.
+This level should emphasise protection before wealth accumulation.
+Module 04.1 — Understand financial risk and protection
+Real-world problem: One unexpected event can destroy years of savings. How do I protect myself?
+Videos
+What is financial risk?
+Types of personal financial risks
+Income risk
+Medical risk
+Disability and loss of earning capacity
+Property and liability risk
+Risk prevention vs risk transfer
+How financial protection fits into wealth planning
+Concepts
+Risk exposure
+Risk probability
+Financial impact
+Risk mitigation
+Risk transfer
+Contingency planning
+Playground
+Financial shock simulator
+Risk exposure assessment
+Household financial vulnerability dashboard
+Challenge: Identify five risks that could affect a fictional household and classify them by impact and possible protection.
+Real-world reference: Interview a family that experienced an unexpected financial event, with their permission and without exposing private details.
+Module 04.2 — Understand health insurance
+Real-world problem: A hospital bill could consume my savings. How does health insurance actually protect me?
+Videos
+Why health insurance matters
+Individual vs family floater policies
+Sum insured explained
+Premium explained
+Deductibles and co-payments
+Waiting periods
+Exclusions and sub-limits
+Cashless vs reimbursement claims
+Network hospitals
+How to read a health insurance policy
+Common health insurance mistakes
+Concepts
+Sum insured
+Premium
+Deductible
+Co-payment
+Waiting period
+Exclusions
+Room rent limits
+Claim settlement
+Network hospital
+Playground
+Health insurance policy comparison
+Hospital bill simulator
+Out-of-pocket expense calculator
+Coverage gap analyser
+Challenge: Review two fictional health insurance policies and calculate how much the customer may have to pay in different hospital scenarios.
+Real-world reference: Interview an insurance professional and a hospital billing specialist.
+Module 04.3 — Understand life insurance
+Real-world problem: If I am no longer around, how will my family manage financially?
+Videos
+Why life insurance exists
+Term insurance explained
+Whole life and endowment policies
+ULIPs explained
+Insurance vs investment
+Sum assured
+Premium and policy tenure
+Nominee and beneficiary
+Exclusions and claim process
+Common life insurance mistakes
+Concepts
+Insurable interest
+Sum assured
+Policyholder
+Life assured
+Nominee
+Beneficiary
+Premium
+Policy term
+Death benefit
+Surrender value
+Playground
+Life insurance needs estimator
+Family income replacement calculator
+Policy comparison tool
+Insurance vs investment scenario comparison
+Challenge: Estimate the financial protection requirement for a hypothetical family with income, dependants and outstanding loans.
+Real-world reference: Interview a qualified insurance adviser about how to assess coverage requirements.
+Module 04.4 — Understand personal accident and disability protection
+Real-world problem: What happens if an accident prevents me from working?
+Videos
+What is personal accident insurance?
+Accidental death coverage
+Permanent and temporary disability
+Income protection concepts
+Understanding policy exclusions
+Accident cover vs health insurance
+How to assess protection gaps
+Concepts
+Disability risk
+Accidental death
+Permanent disability
+Temporary disability
+Income replacement
+Policy exclusions
+Playground
+Income interruption simulator
+Disability financial impact calculator
+Personal protection gap assessment
+Challenge: Calculate the financial impact of losing income for three, six and twelve months.
+Real-world reference: Interview a qualified insurance professional or rehabilitation expert.
+Module 04.5 — Understand vehicle and property insurance
+Real-world problem: My vehicle or home gets damaged. What will insurance actually cover?
+Videos
+Why motor insurance is necessary
+Third-party vs own-damage coverage
+Comprehensive motor insurance
+IDV explained
+No-claim bonus
+Home insurance basics
+Property coverage and exclusions
+Claim procedures and documentation
+Concepts
+Third-party liability
+Own damage
+IDV
+No-claim bonus
+Depreciation
+Deductibles
+Property protection
+Liability coverage
+Playground
+Motor policy comparison
+Claim settlement scenario
+IDV and depreciation illustration
+Property protection estimator
+Challenge: Compare two fictional motor insurance policies and identify differences in coverage, deductibles and exclusions.
+Module 04.6 — Understand insurance claims and policy management
+Real-world problem: I have insurance, but I don't know what to do when I need to make a claim.
+Videos
+How insurance claims work
+Claim intimation
+Documentation
+Cashless and reimbursement processes
+Claim rejection and common reasons
+Grievance resolution basics
+Renewal and policy review
+How to organise insurance documents
+Concepts
+Claim documentation
+Policy conditions
+Disclosure requirements
+Claim admissibility
+Grievance procedures
+Renewal
+Policy portability where applicable
+Playground
+Mock claim submission exercise
+Document checklist
+Claim scenario decision tree
+Policy document reading exercise
+Challenge: Complete a fictional insurance claim using sample documents.
+Module 04.7 — Protect against fraud and financial scams
+Real-world problem: I see people promising guaranteed returns, easy loans and quick wealth. How do I identify scams?
+Videos
+Common financial scams in India
+Ponzi schemes explained
+Pyramid schemes explained
+Fake investment opportunities
+Digital payment fraud
+Phishing and impersonation
+Social media financial influencers
+How to verify a financial intermediary
+What to do after suspected fraud
+Concepts
+Ponzi scheme
+Pyramid scheme
+Unauthorised solicitation
+Guaranteed return red flags
+Social engineering
+Phishing
+Regulatory verification
+Complaint reporting
+Playground
+Scam identification quiz
+Fraud scenario simulator
+Suspicious investment offer analyser
+Digital payment safety challenge
+Challenge: Analyse ten fictional financial advertisements and identify warning signs.
+Real-world reference: Interview a cybersecurity professional or financial fraud investigator.
+Module 04.8 — Build a complete protection plan
+Real-world problem: I have savings and investments, but how do I know whether my family is financially protected?
+Videos
+Build your financial protection checklist
+Emergency fund vs insurance
+Life and health protection together
+Outstanding debt and dependants
+Financial documents and nominees
+Review protection every year
+Concepts
+Protection gap
+Household financial obligations
+Insurance needs
+Emergency liquidity
+Nomination
+Financial continuity
+Playground
+Household protection dashboard
+Insurance gap estimator
+Emergency vs insurance scenario comparison
+Family financial continuity planner
+Challenge: Build a hypothetical household protection checklist.
+Level 04 completion milestone: Learner can identify major financial risks, understand insurance contracts and claims, and build a basic protection plan.
+Learning level 05
+6. Financial Planning
+Learning objective: Teach learners to connect income, savings, investments, protection and financial goals into a practical long-term financial plan.
+This level should move from individual financial products to complete life planning.
+Module 05.1 — Set financial goals
+Real-world problem: I want to buy a house, travel, educate my children and retire comfortably. How do I plan for all these goals?
+Videos
+What is financial goal planning?
+Short-term, medium-term and long-term goals
+How to make financial goals measurable
+Prioritising multiple financial goals
+Goal cost vs available resources
+How to calculate the monthly savings required
+What happens when your goals change?
+Concepts
+SMART goals
+Time horizon
+Goal prioritisation
+Target amount
+Inflation-adjusted goals
+Required contribution
+Goal probability
+Playground
+Financial goal planner
+Multiple goal prioritisation tool
+Goal-based savings calculator
+Target vs actual progress tracker
+Challenge: Choose three financial goals and create a hypothetical funding plan for each.
+Real-world reference: Interview a family planning for a home, education and retirement simultaneously.
+Module 05.2 — Understand retirement planning
+Real-world problem: I am earning today, but how will I support myself when I stop working?
+Videos
+Why retirement planning should start early
+What does retirement actually cost?
+How to estimate retirement expenses
+Understanding retirement corpus
+Inflation and retirement
+How long should retirement savings last?
+Retirement income sources
+Understanding withdrawal strategies
+Sequence of returns risk
+Common retirement planning mistakes
+Concepts
+Retirement age
+Life expectancy assumptions
+Retirement corpus
+Inflation
+Real return
+Withdrawal rate
+Sequence risk
+Longevity risk
+Playground
+Retirement corpus calculator
+Retirement expense inflation simulator
+Retirement age comparison
+Withdrawal sustainability simulator
+Retirement income planner
+Challenge: Calculate a hypothetical retirement corpus using three different inflation and return assumptions.
+Real-world reference: Interview a retired person about actual expenses and a retirement planning professional about planning assumptions.
+Module 05.3 — Understand home ownership and property planning
+Real-world problem: Should I buy a house or continue renting?
+Videos
+Rent vs buy
+Understanding home loan eligibility
+Down payment explained
+EMI and loan tenure
+Fixed vs floating interest rates
+Total cost of buying a house
+Maintenance, taxes and transaction costs
+Understanding property appreciation
+When renting may make more sense
+How to plan for a home purchase
+Concepts
+Down payment
+EMI
+Interest
+Loan-to-value ratio
+Opportunity cost
+Property appreciation
+Maintenance
+Registration and transaction costs
+Playground
+Rent vs buy simulator
+Home loan EMI calculator
+Down payment planner
+Total ownership cost calculator
+Property appreciation scenario
+Challenge: Compare buying a hypothetical ₹50 lakh home with renting a similar property. Include transaction and maintenance costs.
+Real-world reference: Interview a home buyer, a tenant, a bank loan specialist and a property professional.
+Module 05.4 — Plan for children's education and family goals
+Real-world problem: Education costs are increasing. How do I prepare without disturbing my other financial goals?
+Videos
+Understanding future education costs
+Inflation in education
+Estimating future education expenses
+Planning multiple family goals
+Time horizon and asset allocation
+Education funding vs other priorities
+What happens if the target amount changes?
+Concepts
+Education inflation
+Goal horizon
+Future value
+Funding gap
+Contribution requirement
+Goal prioritisation
+Playground
+Education cost inflation calculator
+Education funding simulator
+Multiple goal allocation planner
+Funding gap visualiser
+Challenge: Estimate the future cost of a hypothetical degree and create a funding plan.
+Real-world reference: Interview a parent who has funded higher education and discuss their planning experience.
+Module 05.5 — Understand tax planning
+Real-world problem: I earn money and invest, but I don't understand how taxes affect my financial decisions.
+Videos
+Why taxes exist
+Understanding taxable income
+Salary structure and deductions
+Old vs new tax regime
+Tax treatment of common investments
+Capital gains explained
+Tax on interest income
+Tax planning vs tax evasion
+How to organise tax documents
+Common tax planning mistakes
+Concepts
+Taxable income
+Tax slabs
+Deductions
+Exemptions
+Capital gains
+Short-term and long-term capital gains
+TDS
+Tax regime
+Tax residency basics
+Playground
+Illustrative income tax calculator
+Old vs new regime comparison
+Taxable income breakdown
+Investment tax scenario simulator
+Capital gains calculator
+Challenge: Compare the tax calculations of two fictional salaried individuals under the applicable tax rules for the relevant financial year.
+Real-world reference: Interview a practising chartered accountant or qualified tax professional.
+Important: Tax laws change. Every tax lesson and calculator must carry a financial-year label and be reviewed when rules change.
+Module 05.6 — Understand estate and succession planning
+Real-world problem: What happens to my money, assets and responsibilities if something happens to me?
+Videos
+What is estate planning?
+Why making a will matters
+Understanding nominees
+Nominee vs legal heir
+Asset documentation
+Understanding succession basics
+Digital asset documentation
+How to organise family financial information
+Concepts
+Estate
+Will
+Nomination
+Beneficiary
+Legal heir
+Succession
+Asset register
+Documentation
+Playground
+Family asset inventory
+Financial document organiser
+Nomination checklist
+Estate planning readiness assessment
+Challenge: Create a fictional family asset inventory and identify missing documentation.
+Real-world reference: Interview an estate planning lawyer.
+Module 05.7 — Understand financial independence
+Real-world problem: How much money do I need so that I am not completely dependent on my salary?
+Videos
+What is financial independence?
+Financial independence vs early retirement
+Understanding financial freedom
+Calculate your financial independence number
+Passive income vs portfolio withdrawals
+The Rule of 25 and its limitations
+How savings rate changes your journey
+Financial independence scenarios
+Concepts
+Financial independence
+Savings rate
+Financial independence number
+Withdrawal assumptions
+Investment corpus
+Passive income
+Financial resilience
+Playground
+Financial independence calculator
+Savings rate vs retirement timeline
+Financial freedom scenario planner
+Expense reduction experiment
+Challenge: Calculate three hypothetical financial independence targets using different monthly expense assumptions.
+Real-world reference: Interview someone who has achieved financial independence or substantially increased their financial flexibility. Verify their claims and assumptions.
+Module 05.8 — Build your complete financial plan
+Real-world problem: I understand budgeting, investing, insurance and retirement, but how do I bring everything together?
+Videos
+What is a personal financial plan?
+Calculate your current net worth
+Understand your monthly cash flow
+Establish emergency reserves
+Set financial goals
+Plan investment contributions
+Review protection requirements
+Create a financial calendar
+Conduct an annual financial review
+How to update your financial plan after life changes
+Concepts
+Personal financial statement
+Cash flow
+Asset allocation
+Protection planning
+Goal funding
+Financial milestones
+Periodic review
+Playground
+Complete personal financial planning dashboard
+Financial goal tracker
+Net worth projection
+Cash flow projection
+Financial plan stress tester
+Challenge: Build a complete fictional financial plan covering current finances, three goals, protection and a review schedule.
+Level 05 completion milestone: Learner can create an integrated financial plan rather than looking at individual financial products in isolation.
+Learning level 06
+7. Financial Decision Making and Real-World Application
+Learning objective: Transform financial knowledge into practical decision-making ability.
+This is the level where learners should become comfortable evaluating choices, questioning assumptions, handling uncertainty and reviewing outcomes.
+Module 06.1 — Understand behavioural finance
+Real-world problem: Why do I make financial decisions that I know may not be good for me?
+Videos
+What is behavioural finance?
+Fear and greed in investing
+Herd mentality
+Loss aversion
+Confirmation bias
+Overconfidence bias
+FOMO in financial decisions
+Anchoring bias
+How emotions influence buying and selling
+Building a rational decision-making process
+Concepts
+Cognitive biases
+Emotional decision-making
+Herd behaviour
+Loss aversion
+Anchoring
+Confirmation bias
+Overconfidence
+Playground
+Behavioural finance quiz
+Investor psychology simulator
+Market panic scenario
+Investment decision reflection tool
+Challenge: Present five hypothetical investment decisions and ask learners to identify the bias behind each one.
+Real-world reference: Interview an investor who has made a significant emotional financial decision and discuss the lessons.
+Module 06.2 — Understand market cycles
+Real-world problem: Markets keep changing. How should I understand market movements without panicking?
+Videos
+What are market cycles?
+Bull markets
+Bear markets
+Market corrections
+Volatility and drawdowns
+Why market crashes happen
+Recovery after market declines
+Understanding historical market cycles
+Why timing the market is difficult
+Long-term investing vs short-term speculation
+Concepts
+Market cycle
+Bull market
+Bear market
+Correction
+Drawdown
+Recovery
+Volatility
+Market timing
+Playground
+Historical market cycle visualiser
+Market crash simulator
+Recovery time calculator
+Portfolio drawdown simulator
+Challenge: Observe a hypothetical portfolio through a rising market, falling market and recovery.
+Real-world reference: Discuss a historical market event with an experienced market educator.
+Module 06.3 — Learn to evaluate investment opportunities
+Real-world problem: Everyone is recommending a different investment. How do I decide what deserves my attention?
+Videos
+How to evaluate an investment opportunity
+Understanding the product
+Understanding the provider
+Understanding the underlying risks
+Understanding costs and fees
+Liquidity and exit conditions
+Historical performance vs future potential
+Detecting misleading return claims
+Investment suitability
+Building an investment checklist
+Concepts
+Due diligence
+Risk-adjusted return
+Liquidity
+Costs
+Product structure
+Regulatory status
+Investment suitability
+Disclosure
+Playground
+Investment opportunity evaluation tool
+Risk checklist
+Fee comparison calculator
+Investment advertisement verification challenge
+Challenge: Evaluate three fictional investment opportunities using a standard checklist.
+Real-world reference: Interview a qualified investment professional about due diligence.
+Module 06.4 — Understand portfolio monitoring and rebalancing
+Real-world problem: I created an investment portfolio, but how do I know whether it is still aligned with my goals?
+Videos
+Why portfolio monitoring matters
+What should you track?
+Understanding portfolio performance
+Asset allocation drift
+Portfolio rebalancing
+Rebalancing vs frequent trading
+Reviewing investment costs
+When financial goals change
+Building a portfolio review routine
+Concepts
+Portfolio tracking
+Allocation drift
+Rebalancing
+Performance attribution
+Benchmark comparison
+Review frequency
+Transaction costs
+Playground
+Portfolio tracker
+Asset allocation drift calculator
+Rebalancing simulator
+Benchmark comparison
+Portfolio performance dashboard
+Challenge: Review a fictional portfolio and identify whether rebalancing is required under a predefined policy.
+Module 06.5 — Learn to make financial decisions
+Real-world problem: I have several financial choices, but I don't know how to compare them logically.
+Videos
+How to make a financial decision
+Opportunity cost
+Comparing alternatives
+Understanding trade-offs
+Short-term vs long-term decisions
+When to wait and when to act
+How to avoid decision paralysis
+Using data instead of assumptions
+Build your personal decision framework
+Concepts
+Decision matrix
+Opportunity cost
+Expected outcomes
+Risk-adjusted choices
+Trade-offs
+Sensitivity analysis
+Decision criteria
+Playground
+Financial decision comparison tool
+Weighted decision matrix
+Scenario analysis
+Opportunity cost calculator
+Challenge: Evaluate whether a hypothetical person should buy a vehicle, continue using public transport or delay the purchase.
+Module 06.6 — Understand real-world financial case studies
+Real-world problem: Financial concepts make sense in theory, but how do they work in real households and businesses?
+Videos
+Case study: First salary and first budget
+Case study: Building savings from zero
+Case study: Managing multiple loans
+Case study: Starting a family
+Case study: Buying a home
+Case study: Planning for retirement
+Case study: Recovering from a financial mistake
+Case study: Financial independence journey
+Concepts
+Financial trade-offs
+Household cash flow
+Financial priorities
+Risk management
+Goal planning
+Decision-making
+Playground
+Interactive financial case studies
+What-would-you-do decision challenges
+Multiple outcome comparisons
+Household financial scenario builder
+Challenge: Solve a complete household financial case study with a fixed monthly income and multiple obligations.
+Real-world reference: Record interviews with real people from different financial backgrounds. Use consent, anonymisation where needed and clearly distinguish personal experience from general advice.
+Module 06.7 — Understand financial mistakes and recovery
+Real-world problem: I made a poor financial decision. How do I recover without making things worse?
+Videos
+Common personal finance mistakes
+Over-borrowing
+Investing without understanding
+Following tips blindly
+Ignoring insurance
+Panic selling
+Chasing unrealistic returns
+Recovering from financial setbacks
+Learning from financial mistakes
+Concepts
+Financial resilience
+Risk management
+Behavioural bias
+Debt restructuring concepts
+Opportunity cost
+Recovery planning
+Playground
+Financial mistake scenario simulator
+Debt recovery planner
+Investment loss scenario
+Financial resilience assessment
+Challenge: Give learners a fictional financial situation with three mistakes and ask them to prioritise corrective actions.
+Module 06.8 — Become your own financial learner
+Real-world problem: Financial markets and personal circumstances change. How do I continue learning and making informed decisions?
+Videos
+How to stay financially educated
+Finding trustworthy financial information
+Understanding financial news
+Reading official financial documents
+Evaluating financial influencers
+Following regulatory updates
+Building a personal financial learning plan
+Conducting an annual financial review
+Concepts
+Financial literacy
+Source verification
+Financial research
+Evidence-based decision-making
+Continuous learning
+Financial review
+Playground
+Financial news interpretation quiz
+Source credibility checker
+Financial learning tracker
+Annual financial review checklist
+Challenge: Select one financial news story, find its original source and explain what it means without making unsupported assumptions.
+Level 06 completion milestone: Learner can evaluate financial information, recognise uncertainty, compare alternatives and build a repeatable financial decision-making process.
+Specialist learning tracks
+8. Cross-cutting learning tracks
+The six levels cover the main curriculum. However, add a few special tracks that can run alongside the main roadmap. These are important because not every learner has the same financial situation.
+Track A — Increase your earning ability
+Problem: I understand saving money, but my income is too small to reach my goals.
+Topic
+Videos to create
+Playground / activity
+Understanding income
+Active vs passive income
+Income classification
+Salary structure
+CTC vs gross vs take-home
+Salary breakdown calculator
+Salary negotiation
+How to prepare for a raise
+Salary negotiation role-play
+Career growth
+Skills and income growth
+Income progression simulator
+Side income
+Freelancing and additional income
+Side income planner
+Self-employment
+Revenue, expenses and profit
+Small business cash flow simulator
+Multiple income streams
+Income diversification
+Multiple income source planner
+Real-world reference: Interview a salaried professional, freelancer and small business owner.
+Track B — Financial education for students
+Problem: I am young and don't know how to handle money.
+Understanding money for the first time
+Opening and managing a bank account
+Managing pocket money
+Budgeting with limited income
+Understanding digital payments
+Avoiding online scams
+Saving for education
+First salary planning
+Understanding credit cards and loans
+Starting financial habits early
+Playground: Pocket money budget, student savings challenge, first salary simulator.
+Track C — Financial education for couples and families
+Problem: How do two people manage their money and plan their future together?
+Individual vs joint finances
+Joint budgeting
+Sharing financial responsibilities
+Planning for marriage expenses
+Managing family obligations
+Supporting parents
+Planning children-related expenses
+Family emergency funds
+Insurance for dependants
+Joint financial goal planning
+Playground: Household budget simulator, shared financial goal planner and family protection assessment.
+Track D — Financial education for self-employed people
+Problem: My income is irregular. How do I manage finances when I don't receive a fixed salary?
+Business income vs personal income
+Managing irregular cash flow
+Setting aside money for taxes
+Emergency reserves for self-employed people
+Managing seasonal income
+Separating business and personal expenses
+Planning insurance
+Retirement planning without employer benefits
+Understanding business profitability
+Managing working capital
+Playground: Irregular income simulator, business cash flow planner, tax reserve estimator and personal income stabiliser.
+Track E — Financial education for senior citizens
+Problem: I have accumulated money. How do I manage it after retirement?
+Retirement income planning
+Understanding pension income
+Bank deposits and interest income
+Medical expenses after retirement
+Inflation and purchasing power
+Withdrawal planning
+Senior citizen financial fraud
+Nomination and succession
+Managing dependants
+Reviewing financial protection
+Playground: Retirement cash flow simulator, withdrawal planner, inflation impact calculator and fraud awareness challenges.
+Interactive learning
+9. Complete playground and simulator catalogue
+This is one of the most important parts of your ecosystem. Instead of developing separate calculators randomly, build a reusable simulator library.
+Category
+Simulator / playground
+What the learner experiences
+Money management
+Personal finance dashboard
+Understand financial position
+Money management
+Monthly budget builder
+Allocate income
+Money management
+Expense tracker
+Identify spending patterns
+Money management
+Savings challenge
+Develop saving habits
+Money management
+Net worth calculator
+Understand assets and liabilities
+Banking
+FD / RD calculator
+Understand deposit interest
+Banking
+Bank account comparison
+Compare account features
+Debt
+EMI calculator
+Understand loan repayments
+Debt
+Loan comparison
+Compare borrowing costs
+Debt
+Debt repayment planner
+Understand repayment strategies
+Credit
+Credit score simulator
+Understand credit behaviour
+Inflation
+Inflation calculator
+Understand purchasing power
+Inflation
+Future cost calculator
+Estimate future expenses
+Mathematics
+Rule of 72 calculator
+Estimate doubling time
+Mathematics
+Compound interest calculator
+Understand compounding
+Mathematics
+CAGR calculator
+Understand annualised returns
+Mathematics
+XIRR calculator
+Calculate irregular cash flow returns
+Investment
+Investment explorer
+Compare asset classes
+Investment
+SIP calculator
+Understand regular investing
+Investment
+Lump sum simulator
+Explore one-time investment scenarios
+Investment
+Mutual fund explorer
+Understand fund structures
+Investment
+Bond simulator
+Understand bond prices and yields
+Investment
+Stock ownership simulator
+Understand equity ownership
+Investment
+Portfolio builder
+Experiment with allocation
+Investment
+Rebalancing simulator
+Understand portfolio adjustments
+Investment
+Market crash simulator
+Experience hypothetical volatility
+Insurance
+Health insurance simulator
+Understand hospital expense coverage
+Insurance
+Life insurance estimator
+Understand protection requirements
+Insurance
+Motor insurance comparison
+Understand coverage differences
+Insurance
+Insurance claim simulator
+Learn claims procedures
+Planning
+Goal planner
+Create financial goals
+Planning
+Retirement calculator
+Estimate retirement corpus
+Planning
+Education planner
+Estimate education costs
+Planning
+Home loan calculator
+Understand EMI and loan costs
+Planning
+Rent vs buy simulator
+Compare housing decisions
+Planning
+Tax calculator
+Understand tax calculations
+Planning
+Financial independence calculator
+Estimate financial independence target
+Decision making
+Financial decision matrix
+Compare alternatives
+Decision making
+Scam detection challenge
+Recognise suspicious offers
+Decision making
+Behavioural finance simulator
+Understand emotional biases
+Decision making
+Financial case studies
+Solve realistic situations
+Decision making
+Financial health dashboard
+Review overall financial readiness
+9.1 Recommended simulator design standard
+1. Problem statement
+Explain what the learner is trying to understand.
+2. Input controls
+Sliders, amounts, dates, rates, duration and scenario selection.
+3. Live calculation
+Show how results change immediately when inputs change.
+4. Visual explanation
+Charts, comparisons, timelines and breakdowns.
+5. Learning insight
+Explain why the result changed and what assumptions were used.
+6. Challenge
+Ask learners to achieve a task or compare two scenarios.
+7. Reflection
+Ask what they learned and connect it to the next lesson.
+9.2 Simulator difficulty levels
+Stage
+Experience
+Example
+Beginner
+Guided
+Explain each input and show a suggested experiment
+Intermediate
+Independent
+Give a target and let learners discover a solution
+Advanced
+Scenario-based
+Introduce unexpected changes and competing constraints
+For example, the emergency fund simulator: Beginner — calculate six months of expenses. Intermediate — change monthly expenses and income. Advanced — simulate job loss, medical costs and inflation together.
+This way, you don't need three completely different products.
+Application
+10. Real-world execution framework
+The most important thing is that learners shouldn't feel forced to invest money just to complete a course. Provide three execution paths.
+Path A — Virtual execution
+The learner uses only sample data and simulators.Example: Create a hypothetical ₹1,000 investment portfolio.
+Path B — Small real-world execution
+The learner voluntarily applies the lesson using a suitable small amount.Example: Start a savings habit of ₹100 per week or track an actual ₹500 budget.
+Path C — Guided execution
+The learner observes or discusses the decision with a qualified professional or experienced market participant.Example: Understand an actual mutual fund factsheet with a qualified professional, without being asked to purchase anything.
+Small-money learning challenges
+Challenge
+Amount / effort
+Objective
+First savings challenge
+₹100
+Develop savings discipline
+Weekly savings challenge
+₹500
+Understand consistency
+Monthly budget challenge
+₹1,000 allocation exercise
+Understand spending priorities
+Expense tracking
+7 days
+Understand spending behaviour
+Banking challenge
+Sample account statement
+Understand banking
+Investment simulation
+₹1,000 virtual
+Understand investment concepts
+Insurance comparison
+No purchase needed
+Understand protection
+Financial goal challenge
+Sample ₹5,000 goal
+Understand goal planning
+Important: The amount is a learning example, not a universal recommendation. Investment exercises should remain virtual unless a learner has independently assessed suitability, liquidity needs and risks.
+Research and credibility
+11. Expert and market reference library
+Build a collection of people and organisations that can support your content.
+Financial subject
+People to approach
+Personal budgeting
+Salaried professionals, financial coaches
+Banking
+Bank employees, banking educators
+Loans
+Loan officers, credit counsellors
+Credit scores
+Credit professionals
+Mutual funds
+Qualified mutual fund educators, registered distributors
+Equity markets
+Research analysts, market educators
+Bonds
+Fixed-income professionals
+Insurance
+Qualified insurance professionals
+Taxes
+Chartered accountants
+Retirement
+Retirement planning professionals
+Real estate
+Property professionals
+Estate planning
+Lawyers
+Financial scams
+Cybersecurity and fraud specialists
+Behavioural finance
+Researchers and financial educators
+Indian reference sources
+Source
+What to research
+Website
+Reserve Bank of India (RBI)
+Banking, monetary policy, inflation, financial education
+rbi.org.in
+SEBI
+Securities markets, mutual funds, investor education
+sebi.gov.in
+AMFI
+Mutual fund education and industry information
+amfiindia.com
+IRDAI
+Insurance regulation and consumer protection
+irdai.gov.in
+PFRDA
+Pension and retirement education
+pfrda.org.in
+Ministry of Finance India
+Financial policies and tax-related announcements
+finmin.gov.in
+Income Tax Department
+Tax rules and official guidance
+incometax.gov.in
+MOSPI
+Inflation and statistical information
+mospi.gov.in
+NSE
+Market education and market data
+nseindia.com
+BSE
+Market information and company disclosures
+bseindia.com
+Use original regulatory documents and official disclosures for factual claims. Expert interviews and personal stories should complement, not replace, verified information.
+Repeatable production system
+12. Standard content creation template
+This is the template your content team should follow for every individual module. Don't start recording until this information is available.
+Content Production Blueprint
+A. Problem definition
+What is the real-world problem?
+Who experiences this problem?
+Why does this problem matter?
+What happens if someone doesn't understand it?
+What common mistakes do people make?
+B. Learning objectives
+What should learners understand?
+What should they be able to calculate?
+What should they be able to compare?
+What should they be able to decide independently?
+C. Video content
+Video 1: Introduce the problem.
+Video 2: Explain the underlying concept.
+Video 3: Demonstrate calculations.
+Video 4: Show real-life examples.
+Video 5: Discuss mistakes and misconceptions.
+Video 6: Challenge and next steps.
+D. Playground
+Simulator name.
+Inputs and variables.
+Calculation methodology.
+Outputs and charts.
+Scenario comparison.
+Guided instructions.
+Challenge questions.
+E. Real-world application
+Virtual execution activity.
+Optional small-money activity.
+Expert interview or market reference.
+Practical checklist.
+F. Assessment
+Five knowledge questions.
+Two scenario-based questions.
+One practical assignment.
+One reflection question.
+G. Continuation
+What did the learner complete?
+What should they understand next?
+Which next video should they watch?
+Which next simulator should they try?
+12.1 Suggested video script structure
+Sequence
+What to include
+1. Hook
+Start with a question or real-life situation.
+2. Story
+Show a person facing the problem.
+3. Problem breakdown
+Explain why the situation occurs.
+4. Concept
+Teach the financial principle.
+5. Example
+Use relatable Indian numbers and situations.
+6. Demonstration
+Show the calculator or simulator.
+7. Mistakes
+Explain common misconceptions.
+8. Challenge
+Ask the viewer to try something.
+9. Reference
+Introduce a professional or real-world perspective where useful.
+10. Continuation
+Tease the next lesson.
+Example opening script — Topic: Where does your salary go?"Imagine you earn ₹30,000 every month.Your salary arrives on the first of the month. You pay rent, buy groceries, travel, pay bills and enjoy your weekends.But when the month ends, you realise you haven't saved anything.Does this sound familiar?Today, we are going to understand where your money actually goes, identify spending patterns and build a simple monthly budget.And by the end, you will get a chance to build your own budget in our interactive playground."
+Learning outcomes
+13. Quizzes, assignments and learner progression
+Don't make quizzes simply about remembering definitions. Test whether learners can use what they have learned.
+Assessment
+Quantity
+Purpose
+Concept questions
+5
+Check understanding
+Calculation questions
+3
+Test practical knowledge
+Scenario questions
+2
+Test application
+Simulator challenge
+1
+Test experimentation
+Real-world reflection
+1
+Build decision-making ability
+Progression system
+Explorer
+Watched the learning material.
+Learner
+Completed the knowledge check.
+Practitioner
+Completed the simulator challenge.
+Problem Solver
+Completed the case study or assignment.
+Real-World Observer
+Completed an optional real-world observation or expert-guided exercise.
+Journey Completed
+Completed the review and reflection.
+Achievements should recognise learning, not the amount of money invested or the returns earned.
+A learner should be able to complete the journey through virtual activities alone.
+Platform experience
+14. How to connect YouTube, website and playground
+Your ecosystem should have a clear connection between every platform.
+YouTubeDiscover the problem and learn the concept
+↓Continue the journey
+Learning websiteFollow the journey, access resources and quizzes
+↓Practise the concept
+PlaygroundExperiment and practise without financial risk
+↓Ask and learn
+Community and guidanceDiscuss, observe, ask and learn from professionals
+↓Review progress
+Learning completionReview knowledge and continue to the next journey
+Recommended website navigation
+Website section
+Purpose
+Learning Paths
+Six learning levels
+Courses
+Individual learning journeys
+Video Lessons
+Video library
+Playground
+All interactive simulators
+Challenges
+Practical assignments
+Quizzes
+Knowledge assessments
+Real Stories
+Interviews and case studies
+Expert Sessions
+Guided educational sessions
+My Learning
+Progress and achievements
+Resources
+Glossary, worksheets and references
+Delivery plan
+15. Recommended implementation roadmap
+Don't try to produce all six levels at once. Build the curriculum and simulator infrastructure progressively.
+Phase 1 — Build the foundation
+Complete Level 01.
+Produce the first three learning journeys.
+Build budget, expense and savings simulators.
+Create the first quiz and challenge framework.
+Establish your video production style.
+Phase 2 — Introduce financial mathematics
+Complete Level 02.
+Build inflation, interest, compounding and formula calculators.
+Create visual explanations for all major formulas.
+Introduce scenario-based learning.
+Phase 3 — Introduce investments
+Complete Level 03.
+Build SIP, mutual fund, equity and portfolio simulators.
+Introduce market experts.
+Create hypothetical portfolio exercises.
+Phase 4 — Financial protection
+Complete Level 04.
+Build insurance comparison and protection simulators.
+Introduce claim scenarios and fraud awareness.
+Phase 5 — Complete financial planning
+Complete Level 05.
+Build retirement, goal, tax and financial planning tools.
+Introduce complete household financial case studies.
+Phase 6 — Advanced application
+Complete Level 06.
+Build market scenarios, behavioural finance and decision simulators.
+Introduce expert-led workshops and guided learning.
+What I would build first
+This first release is deliberately small enough to execute, but complete enough to test your learning philosophy.
+First release — 3 complete journeys
+Journey 1: Where does my salary go?
+5–6 videos.
+Monthly budget simulator.
+Expense tracking challenge.
+Salary case study.
+Budget quiz.
+Journey 2: How do I save my first ₹1,000?
+5–6 videos.
+Savings calculator.
+Savings habit tracker.
+₹1,000 challenge.
+Savings quiz.
+Journey 3: How much emergency money do I need?
+5–6 videos.
+Emergency fund simulator.
+Income interruption scenarios.
+Emergency fund planning exercise.
+Emergency preparedness quiz.
+These three journeys should test whether people actually move from watching to learning, experimenting and completing activities.
+Trust and responsibility
+16. Quality, accuracy and financial education safeguards
+Because this is a financial education platform, establish these rules from day one.
+Verify every calculation. Maintain a documented formula, assumptions, sample inputs and expected outputs for every simulator.
+Date financial information. Tax rates, regulatory requirements, financial product features and market information must show the relevant date or financial year.
+Separate fact from opinion. Label educational examples, hypothetical scenarios, personal experiences and professional opinions clearly.
+Never promise returns. Historical returns and simulated projections do not guarantee future results.
+Show the risks. Every investment simulator should explain volatility, loss, fees, taxes and liquidity where relevant.
+Avoid product pushing. Teach how to evaluate a product before discussing any specific product.
+Protect learner information. Do not ask learners to disclose account numbers, passwords, policy documents or other confidential financial information publicly.
+Use qualified professionals appropriately. Personalised recommendations, regulated financial activities and professional advice should only be delivered through appropriately qualified and authorised people under applicable Indian requirements.
+Make execution voluntary. A learner should never need to purchase a product or invest real money to earn a learning achievement.
+Review content periodically. Especially tax, insurance, banking, securities and pension content.
+Production management
+17. Master content inventory
+This is how I would track the entire programme. Six main levels, eight core modules per level, plus specialist learning tracks.
+Field
+Description
+Level ID
+PF-01 to PF-06
+Module ID
+PF-01.01, PF-01.02 etc.
+Problem
+Real-world problem
+Video status
+Planned / Scripted / Recorded / Published
+Simulator status
+Planned / Building / Tested / Live
+Quiz status
+Planned / Ready / Live
+Reference status
+Research / Verified
+Expert status
+Not contacted / Contacted / Recorded
+Challenge status
+Planned / Active / Completed
+Review status
+Pending / Approved
+The guiding philosophy
+18. Final strategic direction
+I would make three things non-negotiable for PersonalFinanceGurukul.
+First: Problem-driven education
+Don't start with "Today we are learning about compound interest."
+Start with "Why does someone who saves ₹500 every month end up with a different financial outcome from someone who waits ten years?"
+Introduce the financial concept only when the learner needs it.
+Second: Experience-driven learning
+Don't simply tell people what happens when inflation increases or a market falls. Let them change the numbers and experience the scenarios themselves.
+Third: Progress-driven content
+Every episode must have a logical next step. A learner should always know what they have completed, what they can practise and what they should learn next.
+PERSONALFINANCEGURUKUL
+Learn. Play. Practise. Grow.
+From Financial Knowledge to Financial Confidence.
+We don't just teach people about money. We help them understand it, experiment with it and develop the confidence to make informed financial decisions.
+Final recommendation
+Keep this 48-module curriculum as your master reference. Start production with Level 01, but design the website, simulator architecture, content IDs and progression system to support all six levels from the beginning.
+That way, every new video becomes part of a much larger learning ecosystem instead of another disconnected piece of content.
+PFG product north star
+19. PFG learner promise and product principles
+THE PFG PROMISE
+Don't just learn about money. Learn to handle it.
+PersonalFinanceGurukul helps people move from financial awareness to practical capability through clear lessons, safe practice, useful feedback and demonstrated progress.
+What a learner should receive
+Clarity: plain-language explanations, Indian examples, INR calculations and transparent assumptions.
+Practice: exercises, worksheets, quizzes, calculators, scenario simulators and case studies.
+Feedback: score breakdowns, worked explanations, misconception correction and targeted remediation.
+Progress: visible module status, skill mastery, learning history, achievements and next steps.
+Confidence: the ability to explain a concept and apply it to a fictional or personal situation without pressure to transact.
+Trust: dated facts, verified calculations, transparent limitations and clear separation of education from personalised advice.
+Non-negotiable product principles
+Curriculum first: preserve the original six levels and 48 modules as the master hierarchy.
+Problem-led: every lesson begins with a real learner question or decision.
+Practice before progression: learners demonstrate understanding and application, with retries and help.
+Mastery over gamification: XP and ranks never substitute for assessment evidence.
+Personal progress before public comparison: private learning records are primary; community rankings are optional.
+Accessible by design: mobile-first, low-bandwidth aware, captions, transcripts, keyboard access and readable language.
+No forced financial action: virtual practice is always a valid route to completion.
+Build progressively: validate one complete learning journey before scaling the whole system.
+Definition of success
+A learner succeeds when they can describe the concept in their own words, solve a representative problem, recognise common mistakes, explain the trade-offs in a scenario and identify a sensible next learning step. A video view, quiz click or leaderboard position alone is not success.
+Theory and media architecture
+20. Video and theory content system
+Keep the distinction clear
+Layer
+Meaning
+Operating rule
+610-topic source inventory
+Theory topic bank across the 2027–2031 horizon.
+Preserve source IDs and titles. Map every topic to the 48-module curriculum. Do not invent unavailable titles.
+Learning lesson/video
+A coherent explanation with a clear learner outcome.
+One video may cover one topic or a small cluster of tightly related topics.
+Module learning journey
+A sequence of videos plus practice and assessment.
+Variable number of videos; do not force every module to six.
+Shorts/Reels
+Discovery and reinforcement cuts derived from lessons.
+Not a substitute for complete instruction or the theory inventory.
+Recap / live / carousel
+Distribution, revision and community formats.
+Reuse and reframe the core learning, do not inflate theory counts.
+Recommended video packaging
+The main learning product is a set of connected, useful long-form lessons—not one overloaded mega-video and not six disconnected Shorts. Use a variable number of lessons based on the learner's problem, concept complexity and practice needs. A 6–12 minute range can be a planning guide, not a hard rule.
+Example: PF-01.02 — Where does your salary go?
+Why does my salary disappear? Hook, salary story and cash-flow problem.
+Understand where your money goes. Income, outflows, tracking and categories.
+Needs vs wants. Contextual trade-offs, not moral labels.
+Fixed expenses vs lifestyle expenses. Identify recurring commitments and flexible spending.
+Find unnecessary or low-value spending. Review patterns without shame or unrealistic austerity.
+Build your first monthly budget. Turn the insight into a workable plan.
+Module assets: monthly budget simulator; seven-day expense observation challenge; fictional ₹30,000 take-home salary case; short knowledge check; practical budget challenge; reflection and next-step recommendation.
+Script-ready lesson specification
+Field
+Required content
+Lesson ID
+Stable ID, title, source topic ID(s), Level ID and Module ID.
+Learner problem
+Specific question, context and why it matters.
+Outcome
+Observable verb: explain, calculate, compare, classify, evaluate or create.
+Prerequisites
+What the learner should know first; link to prior lessons.
+Concepts
+Definitions, formulas, assumptions, exceptions and dependencies.
+Worked example
+Indian context and INR values; show every calculation step.
+Misconceptions
+Common wrong beliefs, why they are wrong and correction.
+Visual treatment
+Diagram, animation, on-screen calculation, comparison or story.
+Practice handoff
+Question, worksheet, simulator or challenge after watching.
+Takeaway
+One concise principle and a safe next step.
+Evidence and review
+Primary sources, date checked, reviewer and version.
+Script structure
+Hook: relatable question, tension or surprising comparison.
+Story: realistic Indian household / student / salaried / self-employed context.
+Problem breakdown: what is confusing and what decision is at stake.
+Concept: explain plain language before jargon.
+Worked example: show inputs, steps, units and result.
+Visual demonstration: chart, calculation or scenario.
+Mistakes: explain what learners commonly misunderstand.
+Practice invitation: direct the learner to a specific task.
+Takeaway and continuation: what they can now do and what comes next.
+Content mix and formats
+Core explainers: evergreen theory and concepts.
+Worked examples: calculations, comparisons and step-by-step demonstrations.
+Case studies: fictional or consented, anonymised situations.
+Timely explainers: tax, policy, rate and regulatory topics with visible as-of dates.
+Shorts/Reels: one standalone question, misconception, visual or takeaway from a core lesson.
+Recaps: revision, concept connections and learner questions.
+Carousels / one-page guides: checklists, definitions, formula summaries and visual revision.
+Topic-to-module mapping rules
+Keep the original source topic ID and title intact.
+Assign one primary Level ID and Module ID; add secondary links only when justified.
+Record the learner problem and learning outcome before deciding video packaging.
+Combine topics only when the concepts share a natural learner question and can be taught without cognitive overload.
+Split a topic when it contains multiple distinct decisions, prerequisites or practical skills.
+Record whether a topic becomes a standalone video, part of a cluster, a short-form derivative, a recap or a reference-only resource.
+Track script, research, review, recording, edit, publish and refresh status separately.
+Digital product blueprint
+21. Learning platform product blueprint
+Core product areas
+Area
+Purpose and capabilities
+Home / learner dashboard
+Resume learning, current module, next action, progress, reminders and personal capability summary.
+Learning paths
+Six levels, 48 modules, prerequisites, outcomes and module status.
+Lesson player
+Video, transcript, captions, notes, downloads, concept glossary and practice CTA.
+Practice centre
+Quizzes, worksheets, calculators, simulations, scenario tasks and challenge submissions.
+Evaluation engine
+Scoring, feedback, answer explanations, attempt history, mastery rules and remediation.
+My Learning
+Scores, skills, achievements, streaks, module history and learning passport.
+Community
+Moderated discussions, peer learning, optional challenges and opt-in leaderboards.
+Resource library
+Glossary, templates, source links, checklists, references and downloadable worksheets.
+Admin / content studio
+Curriculum editor, lesson metadata, question bank, versioning, review queues and analytics.
+Help and trust centre
+Disclaimers, privacy controls, reporting, corrections, accessibility and contact routes.
+Primary navigation recommendation
+Learn · Practise · Challenges · My Progress · Community · Resources. Keep the main navigation simple. Place admin and content operations behind role-based access.
+Module page requirements
+Show module problem, outcome, prerequisites, estimated effort and completion criteria.
+Display lesson sequence with watched / not watched status, but never treat watch completion as mastery.
+Show the practice activity directly after the relevant lesson.
+Make score, feedback and retry route visible after each assessment.
+Show the exact unlock requirements before the learner starts.
+Provide an accessible alternative when a simulator or interactive activity is not usable on the learner's device.
+Allow the learner to save progress and return later.
+Mobile-first and low-bandwidth requirements
+Responsive layout and thumb-friendly controls.
+Compressed media, adaptive video quality and downloadable text/worksheet alternatives where licensing allows.
+Captions and transcripts for all core videos.
+Do not rely on colour alone to communicate scores or status.
+Autosave answers safely; warn before losing unsaved work.
+Make core learning usable on modest Android devices and variable network connections.
+Learning outcomes engine
+22. Practice, assessment and mastery engine
+Assessment ladder
+Stage
+Assessment
+Evidence
+1. Recall
+Short knowledge check
+Definitions, distinctions and basic understanding.
+2. Explain
+Explain in own words / identify misconception
+Conceptual understanding, not memorised wording alone.
+3. Apply
+Worked calculation or classification
+Correct method, units and interpretation.
+4. Practise
+Guided simulator or worksheet
+Ability to manipulate inputs and understand consequences.
+5. Decide
+Scenario-based challenge
+Compare alternatives, explain trade-offs and recognise uncertainty.
+6. Reflect
+Review and correction
+Recognise errors and identify a next improvement.
+Recommended score dimensions
+Knowledge: understanding of concepts and terminology.
+Application: ability to use concepts, formulas and tools correctly.
+Decision quality: ability to compare options, identify trade-offs and avoid unsupported certainty.
+Practice consistency: effort over time, shown separately from mastery.
+Do not combine these into one opaque number. Show the overall mastery score and the dimension breakdown. Practice consistency is a behaviour metric and should not artificially inflate the mastery score.
+Initial mastery thresholds for pilot testing
+Score
+Suggested response
+0–49
+Not yet demonstrated. Revisit the key concept, show worked example and offer a guided retry.
+50–69
+Developing. Identify weak concepts and assign targeted practice before reassessment.
+70–84
+Provisional pass for suitable modules; complete required practical challenge where applicable.
+85–100
+Strong demonstrated mastery; offer extension challenge or advanced example.
+Important: These are proposed pilot thresholds, not validated educational standards. Calibrate difficulty and pass marks using learner data, expert review and question analysis. Critical modules may require a practical task or specific competency regardless of the aggregate score.
+Progression rules
+Watching lessons unlocks practice; it does not by itself complete the module.
+Require a minimum knowledge check and the module's designated practical evidence.
+Give unlimited or generous retries, with feedback and changed question variants where possible.
+Do not make a learner repeat mastered lessons unnecessarily; route them to weak concepts.
+Show a clear completion checklist and next module prerequisites.
+Never block essential safety information behind a score or payment.
+Allow virtual-only completion; no real investment, borrowing, insurance purchase or disclosure of private finances is required.
+Feedback design
+For each wrong answer, show: correct answer; reasoning; why the selected answer is tempting but incorrect; the concept to revisit; a worked example; and a fresh practice item. Avoid shame language. Use “not yet” rather than “failed”.
+Assessment quality controls
+Map every question to a learning outcome and difficulty level.
+Use a mix of recall, application, calculation and scenario questions.
+Review answer keys and calculations independently.
+Randomise equivalent question variants, not the underlying learning objective.
+Check for ambiguous wording, cultural bias and inaccessible formats.
+Maintain item version, reviewer, last review date and retirement reason.
+Analyse item difficulty, discrimination, common wrong answers and repeat-attempt patterns.
+Motivation and recognition
+23. XP, badges, leaderboard and capability passport
+Keep three systems separate
+System
+Measures
+Must not mean
+Mastery score
+Demonstrated knowledge and practical ability.
+Money earned, investment returns or social rank.
+XP points
+Participation, practice effort and constructive learning behaviours.
+Proof of financial competence.
+Learning level / passport
+Long-term completion and skills evidenced by assessments.
+Personalised financial suitability or professional certification.
+Illustrative XP design — calibrate in pilot
+Action
+Illustrative XP
+Guardrail
+Complete a lesson and its check-in
+5 XP
+Small reward; avoid rewarding passive autoplay.
+Complete a meaningful practice task
+15 XP
+One credit per valid activity / cooldown.
+Complete a module challenge
+30 XP
+Requires rubric evidence.
+Improve a prior mastery result
+10 XP
+Reward improvement, not repeated farming.
+Help a peer constructively
+5 XP
+Moderated and limited; no popularity contests.
+Weekly consistency milestone
+10 XP
+Do not penalise breaks, illness or limited access.
+XP values are placeholders for usability testing. Add daily / weekly caps, duplicate detection, activity validation and anti-gaming rules. Never sell XP or let purchases change a learner's rank.
+Badge families
+Starter: first lesson, first practice, first challenge.
+Practice: completed a set of varied exercises.
+Problem Solver: passed a practical case.
+Improver: raised a weak skill score after feedback.
+Consistency: sustained a healthy learning rhythm.
+Level completion: completed required module evidence across a level.
+Research literacy: sourced and explained an official financial document.
+Leaderboard model
+Make personal progress the default. Leaderboards are opt-in, alias-based and available in time-bounded cohorts. Use separate recognition categories: Practice Champion, Most Improved, Consistency Champion, Challenge Achiever and Knowledge Champion. Avoid a single lifetime leaderboard that permanently favours early adopters.
+Do not rank users by salary, savings, net worth, investments, returns or financial product ownership.
+Do not publish real names, profile photos or financial information without explicit consent.
+Offer private mode and a clear opt-out.
+Use moderation, reporting, anti-cheat rules and appeal handling.
+Prevent point farming and duplicate accounts.
+Do not use streak-loss pressure or shame-based notifications.
+Personal Financial Capability Passport
+A private learner record showing modules completed, mastery by skill, practical challenges, dates, evidence type, improvements and suggested next learning. Example skill states: Not started · Learning · Practised · Demonstrated · Needs refresh. It is an educational record, not a regulated credential, guarantee of financial outcomes or advice certificate.
+Suggested passport dimensions
+Money foundations and cash-flow control.
+Saving and emergency preparedness.
+Credit and borrowing awareness.
+Financial mathematics and inflation.
+Investment concepts and risk literacy.
+Insurance and fraud awareness.
+Goal and retirement planning literacy.
+Decision-making, source evaluation and behavioural awareness.
+Experience design
+24. End-to-end learner journey
+Discover: learner arrives from YouTube, search, social, referral or partner.
+Orient: explain who PFG is for, what the learning path delivers and what it does not promise.
+Choose a starting point: beginner route or a transparent diagnostic that recommends a starting module without labelling the person.
+Set a learning goal: select a skill to develop and a realistic pace.
+Learn: follow videos, transcript, examples and glossary.
+Check: short formative knowledge check with instant explanations.
+Practise: use simulator, worksheet or guided challenge.
+Demonstrate: complete module assessment and practical evidence.
+Review: receive score breakdown, mistakes, improvement suggestions and retry route.
+Progress: unlock next module when mastery requirements are met.
+Reflect: record confidence, remaining questions and optional real-world observation.
+Return: spaced revision, reminders chosen by learner and periodic skill refresh.
+Retention without manipulation
+Use learner-selected reminders and quiet hours.
+Encourage a sustainable cadence, not daily pressure.
+Provide “continue where you left off” and short revision sessions.
+Celebrate returning after a break.
+Let users pause notifications and delete/export their learning data subject to platform policy.
+Repeatable production unit
+25. Standard module blueprint and sample journey
+Required module record
+Field
+Definition
+Module ID / title
+PF-XX.YY and stable module name.
+Level outcome
+How this module contributes to the larger level.
+Real-world problem
+Exact learner pain point stated in plain language.
+Prerequisites
+Prior concepts or modules.
+Learning objectives
+Observable and assessable outcomes.
+Theory topics
+Source 610 IDs and other approved topics mapped to this module.
+Video sequence
+Lesson titles, purpose, duration estimate and script status.
+Concept library
+Definitions, formulas, examples and misconceptions.
+Playground
+Simulator / calculator / sandbox with assumptions and limitations.
+Hands-on challenge
+Task, instructions, rubric, acceptable evidence and retry.
+Case / reference
+Fictional scenario or verified real-world reference.
+Assessment
+Question blueprint, pass criteria and feedback.
+Completion outcome
+What learner can now explain or do.
+Next step
+Next module and reason for sequence.
+Sample learner journey: PF-01.02 — Where does your salary go?
+Problem
+“I earn money every month, but I don't know how much I actually have, spend or save.”
+Learning objectives
+Distinguish income, expenses, savings and cash-flow balance.
+Classify common household expenses without treating every category as universal.
+Differentiate fixed, variable, needs and wants using context.
+Build a realistic monthly budget using fictional or voluntary numbers.
+Identify one practical improvement and explain its trade-off.
+Lesson sequence
+Why does my salary disappear?
+Understand where your money goes.
+Needs vs wants.
+Fixed expenses vs lifestyle expenses.
+Find low-value or unnecessary spending.
+Build your first monthly budget.
+Practice assets
+Expense classification drag-and-drop or accessible table.
+Monthly budget simulator with editable income and expense categories.
+Seven-day observation challenge (no bank login or account connection required).
+Fictional salary case study with ₹30,000 take-home pay; clearly label all figures as illustrative.
+Budget creation worksheet and reflection.
+Assessment blueprint
+5–8 concept questions, mix of multiple-choice and short answer.
+One classification exercise.
+One budget-building task evaluated against a rubric: completeness, arithmetic, realism, explanation and trade-offs.
+One reflection question: what would you change and why?
+Feedback and completion
+Show calculation errors and category misunderstandings separately. Learner can retry with a different fictional case. Completion requires the concept check and a satisfactory budget task; no real financial disclosure or transaction is required.
+Editorial and production operations
+26. Content production operating system
+End-to-end workflow
+Backlog intake and learner problem definition.
+Map to level, module and source topic IDs.
+Research and evidence capture.
+Learning objective and outline approval.
+Script draft and example calculations.
+Financial accuracy review.
+Instructional / learner clarity review.
+Recording and visual production.
+Editing, captions, transcript and accessibility check.
+Metadata, title, thumbnail, description, sources and disclaimer.
+Pre-publish quality assurance.
+Publish and link to platform practice.
+Moderate comments and questions.
+Review analytics and learner outcomes.
+Update, correct, archive or republish when needed.
+Roles (one person may hold multiple roles at the beginning)
+Role
+Accountability
+Curriculum owner
+Curriculum integrity, sequencing, learning outcomes and module approval.
+Researcher / subject reviewer
+Sources, factual accuracy, date-sensitive rules and calculations.
+Scriptwriter / educator
+Clarity, learner story, examples and teaching sequence.
+Presenter
+Delivery, demonstrations and audience connection.
+Producer / editor
+Audio, visuals, pacing, captions, exports and versioning.
+Platform product owner
+Learning UX, backlog, analytics, accessibility and releases.
+Assessment designer
+Question blueprint, rubric, feedback and item analysis.
+Community moderator
+Safety, conduct, escalation and misinformation handling.
+Editorial calendar and buffer
+Maintain a rolling 8–12 week topic and production calendar where capacity allows.
+Keep at least a two-week buffer of approved, finished content before committing to a demanding cadence.
+Use a weekly production review and monthly curriculum review.
+Do not let publishing frequency override research and quality gates.
+Separate evergreen topics from annual specials and fast-changing topics.
+Video quality checklist
+Clear learner problem in first 30 seconds.
+One primary learning outcome; no unnecessary jargon.
+Every calculation checked independently with inputs and units.
+Examples are realistic, inclusive and clearly hypothetical where applicable.
+Risks, fees, taxes, liquidity and limitations are included when relevant.
+Captions, transcript, readable graphics and audio levels checked.
+Sources, as-of date and educational disclaimer included.
+One specific practice action and next step.
+Build architecture
+27. Platform technology and data architecture
+Core data entities
+Entity
+Key fields / relationship
+Level
+level_id, title, outcome, order, status.
+Module
+module_id, level_id, problem, objectives, prerequisites, completion rule.
+Topic
+source_topic_id, original_title, source, mapped_module_id, mapping_status.
+Lesson
+lesson_id, module_id, title, topic_ids, media, transcript, version, status.
+Practice activity
+activity_id, module_id, type, instructions, rubric, version.
+Question / item
+item_id, outcome_id, difficulty, answer key, explanation, review status.
+Attempt
+user_id, activity_id, answers, score, feedback, attempt_no, timestamp.
+Mastery record
+user_id, module_id, dimension scores, status, evidence, assessed_at.
+XP ledger
+user_id, event, points, idempotency key, timestamp, reversal / audit data.
+Achievement
+badge_id, criteria, version, awarded_at, evidence reference.
+Consent / privacy
+user_id, consent type, purpose, timestamp, revocation and retention status.
+Content review
+content_id, reviewer, source links, date checked, decision, version.
+Technical principles
+Use stable IDs and versioned content; never rely on titles as primary keys.
+Separate curriculum content, learner activity, assessment results and XP ledger.
+Store only data needed for learning; do not collect bank credentials or account balances for basic course completion.
+Use role-based permissions, secure authentication, encrypted transport and appropriate storage protection.
+Maintain audit logs for score changes, moderation actions, content revisions and XP adjustments.
+Design APIs so website, mobile experience and future learning products can reuse the same curriculum and progress records.
+Use analytics with data minimisation and clear disclosures.
+Provide backup, restore, incident response and deletion / export workflows.
+Build-versus-buy rule
+Use proven hosted services for commodity functions where cost and privacy permit (video hosting, email delivery, analytics, authentication). Build the distinctive PFG learning logic: curriculum map, practice tasks, mastery evidence, learner feedback and capability passport. Avoid building a complex social network or custom video platform before validating learner demand.
+Master horizon
+28. Integrated 2027–2031 execution roadmap
+Calendar targets below are planning recommendations, not completed work or guaranteed outcomes. Current recorded stage is foundation / pre-launch planning as of 22 December 2026. Re-baseline dates and capacity before committing publicly.
+Year
+Strategic focus
+Content and curriculum
+Platform and learning product
+Gate / evidence
+2027
+Validate trust, audience, format and first learning journeys.
+Launch PFG content; map source topics to six levels; complete Level 1 priority journeys; build repeatable scripts and review.
+Start-here path, email resource, lesson pages, first budget / expense / savings practice tools, quiz and challenge framework, basic progress record.
+At least one end-to-end journey tested with real learners; evidence of practice completion, comprehension and repeat use. Do not scale on views alone.
+2028
+Strengthen foundations and learning platform.
+Expand Levels 1–2; map and publish the planned 2028 topic range after mapping and review; refresh time-sensitive lessons.
+Budget, emergency fund, loan, interest and compounding tools; question bank; learner dashboard; mastery and retry logic; Level 1–2 worksheets.
+Reliable content operations; validated assessment items; improved learner completion and learning outcomes.
+2029
+Build investment literacy and practical simulations.
+Expand Level 3 and related specialist tracks; develop deeper series and case studies.
+Investment comparison and allocation sandbox, hypothetical portfolio simulator, risk visualisations, scenario-based assessment and opt-in community.
+Investment content and simulators pass accuracy, risk and compliance review; learners can explain uncertainty and trade-offs.
+2030
+Integrate protection and long-term planning.
+Expand Levels 4–5; maintain current insurance, tax, retirement and policy material with date/version control.
+Goal planner, protection needs learning tools, tax-literacy resources, retirement scenario tools and capability passport expansion.
+Modules demonstrate integrated household decision-making; annual content refresh process is working.
+2031
+Advanced decision-making, quality and sustainability.
+Expand Level 6, complete mapped source inventory if validated and capacity permits; update and retire stale lessons.
+Improve the strongest tools; advanced case studies, decision scenarios, skill refresh and learner export / history.
+Audit all six levels, curriculum coverage, learning outcomes, trust metrics and sustainable operations; set post-2031 strategy.
+2027 quarterly execution
+Q1 — Foundation and pilot: finalise PFG identity and public copy; produce a manageable launch buffer; test first three journeys; build a minimal learning website and one complete module experience; collect learner feedback.
+Q2 — Find the learning format: review titles, retention, comments, lesson completion and practice usage; refine scripts; add a repeatable series and FAQ / carousel assets; improve onboarding.
+Q3 — Improve production and platform: standardise editing, captions and QA; test collaborations; improve quiz, simulator and progress features; evaluate course / resource demand only after trust signals.
+Q4 — Review and systemise: audit content accuracy; analyse learner outcomes; review capacity and costs; create next-year plan; refresh weak lessons and document operating procedures.
+Five-year product sequence
+Foundation: content library, simple website, worksheets, email resource, first practice experiences.
+Learning system: structured paths, quizzes, simulator framework, feedback and basic progress.
+Mastery system: module gates, question bank, attempt history, skill breakdown and capability passport.
+Community system: opt-in cohort challenges, moderation and multiple fair leaderboard categories.
+Advanced learning: scenario labs, expert learning, integrated planning journeys and refresh system.
+Release strategy
+Start with a narrow but complete vertical slice: one module, its videos, a practice tool, assessment, feedback, mastery gate, XP event, learner progress record and a small learner cohort. Validate the entire loop before building every feature for all 48 modules.
+Measurement and governance
+29. KPI framework and review cadence
+North-star metric
+Demonstrated learner capability: the proportion of active learners who complete a module's required practice and demonstrate the specified learning outcomes, with improvement or retention evidence over time. Define the denominator and observation window before reporting.
+Dimension
+Metrics
+Interpretation
+Reach and discovery
+Impressions, click-through, views, search traffic, new visitors.
+Are the right learners finding PFG?
+Content quality
+Retention, average view duration, saves, shares, useful comments, correction rate.
+Is content clear and useful?
+Learning engagement
+Lesson starts / completions, practice starts, practice completion, return sessions.
+Do learners move beyond watching?
+Learning outcomes
+Pre/post change, mastery rate, retry improvement, practical rubric score, delayed recall.
+Can learners apply and retain concepts?
+Equity and accessibility
+Mobile completion, low-bandwidth use, caption usage, accessibility defects, dropout by device.
+Who is being excluded?
+Trust and safety
+Accuracy corrections, complaints, privacy incidents, disclosure compliance, source freshness.
+Can learners rely on PFG?
+Sustainability
+Production hours, cost per learning journey, revenue mix, refund / support burden.
+Can the project operate responsibly?
+Review rhythm
+Weekly: publishing health, production buffer, learner questions, platform errors and moderation queue.
+Monthly: topic performance, practice completion, assessment item issues, learner interviews and costs.
+Quarterly: curriculum coverage, mastery validity, accessibility, risk review, product roadmap and phase gates.
+Annually: full content audit, policy/tax refresh, outcomes review, business model review and next-year strategy.
+Targets policy
+Use targets as hypotheses. Establish baselines first. Do not treat subscriber counts, views, watch hours, email list size, revenue or a single high score as evidence that learners have become financially capable. Report both reach and learning outcomes.
+Trust is the product
+30. Trust, safety, privacy and financial accuracy
+Financial education safeguards
+Verify every formula and simulator with documented inputs, assumptions, test cases and expected outputs.
+Date all tax, regulatory, rate and product-feature information; show relevant financial year or “as of” date.
+Separate facts, estimates, hypothetical scenarios, opinions, sponsored content and personal experience.
+Never promise returns, savings, tax outcomes, credit approvals or financial freedom.
+Show risk, volatility, loss, fees, taxes, liquidity and uncertainty where relevant.
+Do not recommend buying or selling named securities or provide personalised investment recommendations without appropriate professional and regulatory review.
+Disclose sponsorships, affiliate relationships and commercial interests prominently.
+Use official and primary sources where possible; retain citations and review history.
+Provide a correction process and publish material corrections transparently.
+Do not require real-money execution or private account data to earn educational completion.
+Privacy and learner protection
+Collect minimum personal data and explain why each field is needed.
+Never ask learners to share passwords, OTPs, bank logins, card details or full account statements.
+Make sharing of learner profile, badge and leaderboard identity opt-in.
+Keep financial situation data private by default; use fictional case studies whenever possible.
+Provide clear privacy notice, consent, retention, export and deletion processes appropriate to applicable law.
+Protect minors with age-appropriate design and safeguarding review before offering targeted services.
+Moderate user-generated financial claims, fraud links, harassment and impersonation.
+Accessibility and inclusion
+Plain language, glossary and bilingual / multilingual expansion plan.
+Captions, transcripts, alt text and keyboard navigation.
+Readable contrast, scalable text and non-colour status cues.
+Examples across income levels, regions, family structures, employment types and abilities.
+Do not shame debt, low income, financial mistakes or lack of prior knowledge.
+Regulatory review
+Before publishing or monetising content involving securities, investment recommendations, insurance solicitation, credit, tax filing or other regulated activities, obtain qualified India-specific legal / compliance review. This document is an operating plan, not legal advice.
+Sustainable economics
+31. Sustainable business model
+Monetisation order
+Build trust and prove learner value with free educational content and starter resources.
+Offer useful worksheets, guides and tools; clearly state what is free and what is paid.
+Pilot a structured beginner course only after a complete learning journey has been tested.
+Consider premium practice packs, advanced courses, cohort learning or workshops when learner demand is evidenced.
+Evaluate sponsorships or affiliate relationships only where they are relevant, transparent and do not compromise editorial independence.
+Reinvest in content accuracy, accessibility, platform reliability and learner support.
+Commercial guardrails
+No product promotion disguised as education.
+No fear-based sales, guaranteed-outcome claims or pressure to invest.
+Clear pricing, scope, refund terms and support expectations.
+Disclose affiliate / sponsor relationships at point of recommendation.
+Do not let commercial partners influence assessment results or leaderboard positions.
+Keep a meaningful free learning route so access is not entirely paywalled.
+Product ladder (hypothesis to validate)
+Stage
+Potential offer
+Validation question
+Free
+YouTube lessons, starter guides, glossary, basic calculators and sample exercises.
+Does this solve a real learner problem and build trust?
+Entry
+Structured worksheets, trackers and focused practice packs.
+Will learners pay for organisation and guided practice?
+Core
+Guided beginner course with assessments and support.
+Do learners complete it and demonstrate outcomes?
+Advanced
+Specialist modules, cohort programmes and scenario labs.
+Is there demonstrated demand and sufficient support capacity?
+Institutional
+School, college, employer or community learning partnerships.
+Can delivery remain accurate, accessible and measurable?
+Failure prevention
+32. Risks, dependencies and mitigations
+Risk
+Why it matters
+Mitigation
+Curriculum drift
+Topics become disconnected from the six-level structure.
+Keep the original curriculum master; require topic-to-module mapping and owner approval.
+Unverified 610 inventory
+Missing titles could be invented or misrepresented.
+Import the complete original list; retain IDs and source; mark unavailable titles as pending.
+Content overload
+610 topics can become an unmanageable publishing obligation.
+Prioritise learner outcomes, cluster related topics thoughtfully and plan capacity before promises.
+Passive learning
+Views do not prove skill.
+Link every module to practice, feedback and practical evidence.
+Unfair competition
+Leaderboard rewards wealth, time or early arrival rather than learning.
+Opt-in cohorts, multiple categories, improvement recognition and no wealth-based rankings.
+Score gaming
+Repeated easy attempts inflate XP or mastery.
+Separate XP from mastery, use variants, caps, rubrics and audit trails.
+Financial misinformation
+Outdated or incorrect information can harm trust.
+Primary sources, dated reviews, independent calculation checks and correction policy.
+Scope creep
+Building all features at once delays validation.
+Ship one end-to-end module first; use stage gates.
+Creator burnout
+Publishing cadence becomes unsustainable.
+Realistic capacity, batch production, buffer and quality-first cadence.
+Privacy / security incident
+Financial data is highly sensitive.
+Data minimisation, access control, secure design, incident response and opt-in sharing.
+Platform dependency
+Algorithm or policy changes disrupt discovery.
+Own website, email consent list, reusable content assets and source backups.
+Commercial conflict
+Revenue can erode editorial trust.
+Disclosures, separation of education and promotion, independent review.
+Critical dependencies
+Authoritative brand assets and public identity.
+Full original 610-topic source file or export.
+Curriculum owner and financial reviewer availability.
+Defined initial learner cohort and feedback channel.
+Platform scope, budget, hosting and privacy decisions.
+Content production capacity and approval workflow.
+Execution control
+33. Master registers, templates and launch gates
+Master topic register — required columns
+Use one row per source topic. Keep source title and source ID immutable; use separate fields for PFG packaging decisions.
+Field
+Purpose
+Source topic ID
+Original number / stable identifier (001–610).
+Original source title
+Exact source wording; do not rewrite this field.
+Source URL / version
+Traceability to the original list and capture date.
+Year / planned slot
+Source schedule allocation; adjustable only with change log.
+Primary Level / Module
+PF-01 to PF-06 and PF-XX.YY mapping.
+Problem / objective
+Learner problem and observable outcome.
+Concepts / example
+Definitions, calculations, Indian context and assumptions.
+Packaging decision
+Standalone lesson / grouped lesson / derivative short / recap / reference.
+Practice link
+Quiz, simulator, worksheet, challenge or case study.
+Script / research / review
+Owner, status, source checks and approval dates.
+Production status
+Backlog, mapped, researched, scripted, reviewed, recorded, edited, scheduled, published, refresh due.
+Performance / learning evidence
+Reach, retention, practice completion, mastery and learner feedback.
+Standard status vocabulary
+Not started → Source captured → Mapped → Prioritised → Researched → Learning design approved → Script drafted → Accuracy reviewed → Script approved → Recorded → Edited → Accessibility checked → Published → Practice linked → Outcomes reviewed → Refresh due / Archived.
+Master module register — required columns
+Module ID · Level ID · title · problem statement · prerequisites · learning objectives · source topic IDs · lesson IDs · concept list · simulator IDs · challenge ID · quiz blueprint · completion rule · outcome statement · references · owner · status · last reviewed.
+Launch gate checklist
+Brand, mission and disclaimers approved.
+Curriculum hierarchy verified: 6 levels and 48 core modules.
+First learning journey includes videos, practice, assessment, feedback and next-step flow.
+All calculations and answer keys independently checked.
+Mobile, low-bandwidth, captions and accessibility checks completed.
+Privacy, consent, moderation and security basics in place.
+Content buffer and realistic publishing capacity confirmed.
+Analytics distinguish views, practice, mastery and return learning.
+Support and correction channels are visible.
+Owner explicitly signs off the release; planned tasks are not marked complete by default.
+First vertical-slice release
+Build PF-01.02 first as the representative proof of concept, while also using the other first-release journeys from the original curriculum roadmap: “How do I save my first ₹1,000?” and “How much emergency money do I need?” Each should have a coherent video sequence, tool, practice challenge, case study, assessment and completion outcome. Do not build the entire platform before validating these journeys.
+Project governance
+Every roadmap change records date, owner, reason and affected module / topic IDs.
+Keep source curriculum, topic inventory, video register and platform backlog as separate linked records.
+Use a decision log for scope, thresholds, cadence, monetisation and technology choices.
+Review roadmap quarterly and re-baseline when actual capacity or learner evidence changes.
+Mark completion only after evidence exists and the owner approves it.
+Accuracy and provenance
+34. Source-of-truth notes and open items
+Authoritative hierarchy
+Original curriculum HTML: source of truth for six levels, 48 modules, module problem statements, original video titles, concepts, playgrounds, challenges, real-world references, outcomes, specialist tracks, assessment philosophy and content template.
+610-topic YouTube roadmap: source of truth for the five-year topic inventory and its original annual sequencing / publishing context. It is a separate theory-topic inventory to map into the 48 modules.
+PFG product and learning decisions: recommended additions in this master bible—practice gates, mastery scores, XP, opt-in leaderboards, capability passport, platform UX and technology—are PFG design decisions to validate, not claims that the source files already contained these features.
+Verified source facts used in this version
+Original curriculum has 6 levels and 8 modules per level (48 core modules), with the IDs PF-01 through PF-06 and module IDs PF-XX.YY.
+The original curriculum includes cross-cutting specialist tracks, simulator catalogue, real-world execution, expert / market references, a content creation template, assessment and progression, ecosystem design, implementation roadmap, safeguards, inventory and strategic direction.
+The public 610-topic roadmap states a five-year plan through 29 December 2031, with topic allocation 1–122 in 2027, 123–245 in 2028 and 246–610 across 2029–2031; it also exposes the first 30 topic titles in its captured page text.
+The public roadmap describes a short every third day and a Friday recap cadence as its original proposal. This is preserved as source context, not an automatically approved PFG commitment.
+Important source limitation
+The accessible public page exposes the 610 count, annual ranges, posting logic and first 30 titles, but the complete 610-title list was not available in the captured source text during this build. Therefore, this bible does not invent the remaining 580 titles or claim they have been mapped. Import the full source list before finalising the topic-by-topic register and detailed video scripts.
+First 30 titles visible in the public source
+ID
+Source title
+001
+How Money Works: Banks, Interest and the Economy in Plain English
+002
+New Year Money Reset: Your Financial Goals for the Year
+003
+Financial Literacy 101: 25 Money Terms Everyone Should Know
+004
+Active, Passive and Portfolio Income: Know the Difference
+005
+Assets vs Liabilities: Is Your House Really an Asset?
+006
+10 Money Myths You Learned From Your Family
+007
+"Gold Never Falls" and Other Investing Myths
+008
+Why Rich People Think About Money Differently
+009
+Time Value of Money: Why 1 Lakh Today Beats 1 Lakh Tomorrow
+010
+Simple vs Compound Interest: See the Difference With Numbers
+011
+Nominal vs Effective Interest Rate: The APR Trap
+012
+Union Budget Explained: What Changes for Your Wallet
+013
+Your Money Personality: Spender, Saver or Investor?
+014
+The 5 Stages of Financial Life
+015
+How to Read Financial News Without Panicking
+016
+Where to Learn Money: Best Books, Channels and Free Courses
+017
+Financial Planner vs Advisor vs Distributor: Who Should You Trust?
+018
+How to Make Your First Monthly Budget
+019
+Zero-Based Budgeting Explained
+020
+The Envelope Method in the Digital Age
+021
+Pay Yourself First: Automate Your Savings
+022
+How to Track Expenses Without Going Crazy
+023
+Fixed vs Variable Expenses: Know the Difference
+024
+Needs vs Wants: How to Tell Honestly
+025
+How to Budget on an Irregular Income
+026
+Financial Year-End Checklist: Tax, Investments and Paperwork
+027
+How to Budget as a Couple
+028
+How to Budget on a Low Salary
+029
+Lifestyle Inflation: The Silent Wealth Killer
+030
+How to Cut 20% From Your Expenses
+Items to resolve before topic-level production planning is locked
+Obtain / export the complete 610-title list, preserving original numbering, title and year allocation.
+Confirm whether the source's three-day posting cadence and weekly recap plan should be retained, modified or replaced by a quality-first cadence.
+Confirm the actual platform launch date, available team, budget and weekly production capacity.
+Choose the first learner segment and language strategy; do not assume one language or learner profile covers everyone.
+Validate mastery thresholds and XP values through a learner pilot before hard-coding them.
+Decide the technology stack, hosting, authentication, privacy policy and data retention with qualified implementation review.
+Obtain appropriate India-specific compliance review for regulated topics and commercial activities.
+Document status: Master blueprint / planning baseline. It is not a statement that any channel, website, course, simulator, email list or platform feature is already live. Owners must update status with evidence.
+PERSONALFINANCEGURUKUL
+Learn. Play. Practise. Grow.
+Master curriculum for financial education, content production and interactive learning. Educational material only; not personalised financial advice.
+

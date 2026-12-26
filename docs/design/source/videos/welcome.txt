@@ -1,0 +1,86 @@
+Title: Welcome to Personal Finance Gurukul
+
+# 1. One question
+Place: train
+Who: Arnav, Gurpreet
+Board: big
+- If your income stopped today, how long would you be okay?
+Voiceover: If your income stopped today, how long would you be okay?
+Arnav (worried): Um… till Friday?
+Gurpreet: My friend, today is Thursday!
+
+# 2. Let’s count it
+Place: home
+Who: Arnav, Meera
+Board: list
+Meera: Let’s count. How much money could you use today?
+- He can use ₹20,000 today
+Arnav: Twenty thousand rupees.
+Meera: And how much does your home need each month?
+- His home needs ₹40,000 a month
+Arnav: Forty thousand.
+- That lasts about 15 days
+Meera: Then you’d be okay for about fifteen days.
+Arnav (worried): Fifteen days? That’s all?
+
+# 3. Your money is a house
+Place: shelter
+Who: Gurpreet, Farida
+Board: house
+- people 2
+- tank 0.5
+Gurpreet: Think of your money as a house. This tank is your emergency money.
+- loan 2
+Farida: These sacks are loans. The EMI comes even in a slow month.
+- leak
+Farida: A card bill you didn’t clear is a leaking pipe.
+- rain
+Gurpreet: You only see the weak spots when it rains.
+
+# 4. Nobody taught us
+Place: family house
+Who: Thomas, Arnav
+Board: list
+- Maths
+- Science
+- History
+Thomas: At school we learned maths, science and history.
+- x How to look after a salary
+Thomas: But how to look after a salary? Not one class.
+Arnav: So it’s not just me?
+Thomas: No. And you can learn it, one small step at a time.
+
+# 5. How it works
+Place: market
+Who: Meera
+Board: steps
+Voiceover: Welcome to Personal Finance Gurukul.
+- Learn one idea
+Meera: Learn one idea, in simple words.
+- Experiment with pretend money
+Meera: Try it with pretend money, so a mistake costs nothing.
+- Grow step by step
+Meera: Then grow, one small step at a time.
+
+# 6. Our promise
+Place: bank street
+Who: Farida
+Board: list
+Farida: I compare before I make a move. So here is our promise.
+- Free lessons
+- No bank details, ever
+- No tips on what to buy
+Farida: Free lessons. No bank details. And no tips on what to buy.
+
+# 7. All aboard
+Place: hilltop
+Who: Arnav, Meera, Farida, Gurpreet, Thomas
+Arnav: So, where do I start?
+Thomas: Find your weak spot before the rain does.
+Meera: Come on. We’ll learn it together!
+
+# 8. Start here
+Board: end
+- Check your money health. It’s free.
+Voiceover: Check your money health today. It’s free, and takes about five minutes.
+Voiceover: Learn. Experiment. Grow.

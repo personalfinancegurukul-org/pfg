@@ -1,0 +1,82 @@
+Title: Your video title goes here
+
+# 1. The hook
+Place: train
+Who: Arnav, Meera
+Board: big
+- Start with one question people ask themselves
+(This line is a note. Only you see it, not the viewer.)
+Arnav (worried): It’s only the 20th. My salary is gone again!
+Meera: Again? Come on, let’s find it.
+
+# 2. Add up the money
+Place: home
+Who: Arnav, Meera
+Board: sum
+- Salary = 30,000
+Meera: You start with thirty thousand rupees.
+- Rent and bills = -14,000
+- Groceries = -5,000
+Arnav: Rent and food. I knew about those.
+- Shopping = -4,000
+- Eating out = -4,000
+- Chai and snacks = -3,000
+Arnav (worried): Wait. Three thousand on chai?
+
+# 3. Compare two choices
+Place: bank street
+Who: Farida
+Board: compare
+- Spend first | Save first
+Farida: I compare before I make a move.
+- You save what is left | You spend what is left
+- Some months, nothing | Every month, something
+Farida: Same salary. Only the order is different.
+
+# 4. The steps
+Place: market
+Who: Meera
+Board: steps
+- Write down every spend for seven days
+Meera: Three small steps. First, just write it down.
+- Circle the ones you didn’t need
+Meera: Then circle what you didn’t need.
+- Move that money on salary day
+Meera: Next month, save that much first.
+
+# 5. The money house
+Place: shelter
+Who: Gurpreet
+Board: house
+- people 3
+- tank 1
+Gurpreet: This tank is your emergency money. It holds one month.
+- rain
+- leak
+Gurpreet: A card bill you don’t clear is a leaking pipe.
+- tank 6
+- health cover
+Gurpreet: Fill it slowly. Six months is a full tank.
+
+# 6. A quick question
+Place: family house
+Who: Thomas
+Board: quiz
+- When is the best day to save?
+Thomas: Your turn. When is the best day to save?
+Wait: 3
+- On salary day, before you spend
+Thomas: On salary day, before you spend.
+
+# 7. What we learned
+Place: hilltop
+Who: Arnav, Meera, Farida, Gurpreet, Thomas
+Board: list
+- Know where your money goes
+- Save first, then spend
+Arnav: Now I know where it went!
+
+# 8. The end
+Board: end
+- Next video: say what comes next
+Voiceover: Learn. Experiment. Grow. See you in the next one.
