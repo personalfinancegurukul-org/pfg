@@ -52,7 +52,7 @@ export default function Home() {
               <h1>If your income stopped today, <em>how long would you be okay?</em></h1>
               <p className="lead">Salary, business, rent or pension: check how ready you are, and what to fix first.</p>
               <div className="cta">
-                <a className="btn" href="/finance-check.html">Check my finances</a>
+                <Link className="btn" href="/finance-check">Check my finances</Link>
                 <span>Free. 5 minutes. No sign-up. Nobody else sees your numbers.</span>
               </div>
             </div>
@@ -98,7 +98,7 @@ export default function Home() {
           </div>
           <div className="w">
             <div className="cta dk" style={{ justifyContent: 'center' }}>
-              <a className="btn" href="/finance-check.html">Check my finances</a>
+              <Link className="btn" href="/finance-check">Check my finances</Link>
             </div>
             <p className="like">Which friend are you most like? <CheckButton link>Find my money style</CheckButton></p>
           </div>
@@ -198,14 +198,14 @@ export default function Home() {
             </div>
           </div>
         </section>
-        <div className="go"><a className="btn" href="/finance-check.html">Check my finances</a></div>
+        <div className="go"><Link className="btn" href="/finance-check">Check my finances</Link></div>
       </main>
       <Curve fill="var(--navy)" />
       <section className="nv end">
         <div className="w">
           <h2>Find your weak spot before the rain does.</h2>
           <p className="lead">Seven short parts. One clear place to start.</p>
-          <a className="btn" href="/finance-check.html">Check my finances</a>
+          <Link className="btn" href="/finance-check">Check my finances</Link>
         </div>
         <img className="scene" src="/art/evening.svg" alt="" loading="lazy" />
       </section>

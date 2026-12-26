@@ -1,6 +1,6 @@
 #!/bin/zsh
 # Check the current version: ./check.sh            every page at phone, tablet and desktop width, then all links
-#                            ./check.sh lesson     one interaction test: lesson, budget, quiz, challenges, course, panel, learn, progress, account, health, finance, play or video
+#                            ./check.sh lesson     one interaction test: lesson, budget, quiz, challenges, course, panel, learn, progress, account, health, finance, play, site (the website's own page: ./check.sh site http://localhost:3000) or video
 #                            ./check.sh shot PAGE WIDTH HEIGHT OUT.png   take a picture of one page
 cd "${0:A:h}"; V=../v9; T=$(mktemp -d); trap 'rm -rf $T' EXIT
 [[ -x shot && shot -nt shot.swift ]] || swiftc -O shot.swift -o shot || exit 1
@@ -17,6 +17,8 @@ case $1 in
  health) ./shot $V/19-health-check.html 1440 900 $T/a.png test_health.js;;
  finance) for w in 390 1440; do echo "--- $w"; ./shot $V/My-Finance-Check.html $w 800 $T/a.png test_finance.js; done;;
  play) for s in "360 640" "390 740" "1440 800"; do (r=$(./shot $V/20-finance-check-play.html ${=s} $T/${s% *}.png test_play.js); print -r -- "--- $s
+$r")& done; wait;;
+ site) for s in "390 740" "1440 800"; do (r=$(./shot ${2:-http://localhost:3000}/finance-check ${=s} $T/${s% *}.png test_play.js); print -r -- "--- $s
 $r")& done; wait;;
  video) for p in 17-video-template 17-video-welcome 17-video-who-we-are; do ./shot $V/$p.html 1440 900 $T/a.png test_video.js; done;;
  account) ./shot $V/17-profile.html 1440 900 $T/a.png test_profile.js; ./shot $V/18-change-password.html 1440 900 $T/b.png test_password.js;;

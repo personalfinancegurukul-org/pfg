@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { Manrope } from 'next/font/google'
 import type { ReactNode } from 'react'
 import { MoneyCheck } from '@/components/MoneyCheck'
-import './globals.css'
+import '../globals.css'
 
 const manrope = Manrope({ subsets: ['latin', 'latin-ext'], variable: '--font-manrope' }) // latin-ext has the ₹ sign
 

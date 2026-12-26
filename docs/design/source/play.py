@@ -168,21 +168,20 @@ def only(css,want=R.compile(r'#rp|\.(rt|fx0|pb|hw|lt0|ru|mo|na|hn|mh|cv|vh|np)(?
     return out
 up=dict(L10=L10,B13=B13,S6=S6,F3=F3,S7=S7)
 page(PC,'My Finance Check',only(fc_css)+css+HCSS+TCSS,body,TJS+HJS+LAST+f"const RISE={RISE},CARD={CARD},CK={json.dumps(CK)},CV={json.dumps(curve('#fff'))},CN={json.dumps(curve(N))},NAV={json.dumps(NAV)},MH={json.dumps(svg('0 0 640 470',mhouse(0),'mh wet','Your money house'))},"+','.join(f"{k}='{v}'" for k,v in up.items())+';'+open('health.js').read().split('// ---- the form')[0]+open('report.js').read()+open('play.js').read())
-# the same page for the real website, apps/website/public/finance-check.html. Only what can't work there changes:
+# the same page for the real website's /finance-check route, as three files in apps/website/check. Only what can't work there changes:
 # its links, its own copy of the font (so Google never sees visitors), and the words about saving and lessons that aren't open yet.
-SITE='../../../apps/website/public/finance-check.html'
+SITE='../../../apps/website/check/'
 ROAD="h=pc==1&&les[0]=='W'?L10+go:`${F3+go}&go=l${pc}`"
-FONT=''.join(f"@font-face{{font-family:Manrope;font-weight:400 800;font-display:swap;src:url(fonts/manrope-{n}.woff2) format('woff2');unicode-range:{u}}}" for n,u in (
+FONT=''.join(f"@font-face{{font-family:Manrope;font-weight:400 800;font-display:swap;src:url(/fonts/manrope-{n}.woff2) format('woff2');unicode-range:{u}}}" for n,u in (
  ('latin-ext','U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF'),
  ('latin','U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD')))
-SAY='Seven short parts about your home and money. See what to fix first, why it matters and how to start. Free, no sign-up, and your answers stay with you.'
 h=open(OUT+PC).read()
 for a,b,n in ((f'href="{F1}"'.replace('-v4',''),'href="/"',2),(f'href=\\"{F1}\\"'.replace('-v4',''),'href=\\"/\\"',1),
- ('<html lang="en">','<html lang="en-IN">',1),
- ('<title>PFG | My Finance Check</title>',f'<title>My Finance Check | PersonalFinanceGurukul</title>\n<meta name="description" content="{SAY}">\n<meta property="og:title" content="My Finance Check"><meta property="og:description" content="{SAY}"><meta property="og:site_name" content="PersonalFinanceGurukul">\n<link rel="icon" href="/art/logo.svg" type="image/svg+xml">',1),
  ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">\n<style>','<style>'+FONT,1),
  (f"L10='{L10}',B13='{B13}',S6='{S6}',F3='{F3}',S7='{S7}'".replace('-v4',''),"L10='',B13='',S6='',F3='',S7='/road'",1),
  (ROAD,'h=`/road#place-${pc}`',1),('>Save my result</a>','>See the whole road</a>',1),
  ('Saving needs a free account. This is a design preview, so nothing is saved yet.','Lessons and practice tools open soon. Until then, each link shows where the lesson is on the road. We don’t keep a copy of this result: it’s gone when you close or reload the page.',1)):
     assert h.count(a)==n,(a,h.count(a));h=h.replace(a,b)
-assert not R.search(r'\d\d[a-d]?-[a-z][\w-]+\.html|fonts\.g',h);open(SITE,'w').write(h)
+assert not R.search(r'\d\d[a-d]?-[a-z][\w-]+\.html|fonts\.g',h)
+m=R.fullmatch(r'.*?<style>(.*?)</style>\s*</head>\s*<body>(.*)<script>(.*)</script>\s*</body>\s*</html>\s*',h,R.S)
+for f,x in zip(('style.css','scenes.html','play.js'),m.groups()):open(SITE+f,'w').write(x)

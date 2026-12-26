@@ -1,6 +1,6 @@
 # To-do list
 
-Last updated 25 December 2026. The design (now `docs/design/v9`) is approved and the real product is being built from it.
+Last updated 26 December 2026. The design (now `docs/design/v9`) is approved and the real product is being built from it.
 
 **Ask the user before starting anything on this list.**
 
@@ -8,11 +8,12 @@ Last updated 25 December 2026. The design (now `docs/design/v9`) is approved and
 - [x] Public website in `apps/website`: landing page with the Money Check, the whole road, and a "coming soon" page for accounts.
 - [x] Privacy page and sharing picture.
 - [x] "Our story" page: why the channel exists, the five friends, how lessons work (acted out in five scenes) and where we focus. No yearly plan or dates on it, as they may change. Add the YouTube and Instagram links when the user sends them.
-- [x] Website online: https://personalfinancegurukul.netlify.app (checked live on 24 December 2026). On 26 December 2026 that address said “site not found”: log in to Netlify and find out why before publishing.
-- [x] Money health check on the website (`/health-check`), with the money house on the landing page and a new privacy page. Money styles are now part of the house section. Built on 25 December 2026, not published yet.
-- [ ] A finance expert checks the health check's rules of thumb (`apps/website/lib/health.ts`) before it goes live.
+- [x] Website online: https://pfg-beta.vercel.app, the main site (checked live on 26 December 2026). A push to `master` publishes it. The My Finance Check links, broken there, are fixed.
+- [ ] Decide what to do with the old copy at https://personal-finance-gurukul.netlify.app (24 December 2026 version, publishing locked).
+- [x] Money health check on the website (`/health-check`), with the money house on the landing page and a new privacy page. Money styles are now part of the house section. Built on 25 December 2026, live since 26 December 2026.
+- [ ] A finance expert checks the health check's rules of thumb (`apps/website/lib/health.ts`) (it is already live, so this is urgent).
 - [ ] Link the report to real lessons and practice tools when they open.
-- [ ] Add a contact email to the privacy page, check that page against what Netlify keeps, and move to the user's own web address when they have one.
+- [ ] Add a contact email to the privacy page, check that page against what Vercel keeps, and move to the user's own web address when they have one.
 - [x] Agree the structure: a monorepo with three apps and three shared packages (`docs/architecture.html`).
 - [ ] Agree what phase 1 includes (goal: about a month from 25 December 2026, two people). Suggested: one full module, not all 397 topics.
 - [x] Skeleton of `../pfg-app`: every address opens a “not built yet” page, one test backend route, and tests for the structure rules.
@@ -23,7 +24,7 @@ Last updated 25 December 2026. The design (now `docs/design/v9`) is approved and
 
 ## Next, waiting for a yes
 - **My Finance Check** (`docs/design/v9/My-Finance-Check.html`, made by `source/finance.py`): a friendlier, seven-part version of the money health check. The user wants it kept separate from page 19 and the playable version (25 December 2026). The landing page's Money Check is now called “Money Style Quiz”.
-- **Playable finance check** (`docs/design/v9/20-finance-check-play.html`, made by `source/play.py`): the user approved the style on 25 December 2026. All seven parts are now scenes, ending in the money house. It has a start page, visible steps, plain questions and a page to check the answers. Savings is a tree that drops leaves, loans and investments are bricks with a slider and a box, and amounts start at ₹0. Waiting for the user: a look at the new scenes on a phone. It asks for age, health insurance is three numbered steps, the result page is the one from My Finance Check (shared in `source/report.js`), and it stays separate from page 19 and the form version (the user's decision). `docs/design/finance-check-play.html` is the user's backup of the approved page, for comparing: don't change, rebuild or delete it. Moved into v9 on 26 December 2026, and the v9 landing page opens it. Also in `apps/website` at `/finance-check.html`, built and tested but not published. A finance expert must check the questions and rules before launch.
+- **Playable finance check** (`docs/design/v9/20-finance-check-play.html`, made by `source/play.py`): the user approved the style on 25 December 2026. All seven parts are now scenes, ending in the money house. It has a start page, visible steps, plain questions and a page to check the answers. Savings is a tree that drops leaves, loans and investments are bricks with a slider and a box, and amounts start at ₹0. Waiting for the user: a look at the new scenes on a phone. It asks for age, health insurance is three numbered steps, the result page is the one from My Finance Check (shared in `source/report.js`), and it stays separate from page 19 and the form version (the user's decision). `docs/design/finance-check-play.html` is the user's backup of the approved page, for comparing: don't change, rebuild or delete it. Moved into v9 on 26 December 2026, and the v9 landing page opens it. Also in `apps/website` at `/finance-check`, live since 26 December 2026. A finance expert still has to check the questions and rules: urgent, as it is public.
 1. **Lessons 2 to 5 of "Where does your salary go?"**, in the group chat story style, so one full module is complete. First ask: does the chat in lesson 1 (`docs/design/v8/10-first-lesson.html`) sound like real friends talking?
 
 2. **More detailed characters.** A more detailed Arnav is drawn (`docs/design/arnav-polish.html`, made by `docs/design/source/arnav_detail.py`). Waiting for the user's yes before doing the other four or putting any on the pages.

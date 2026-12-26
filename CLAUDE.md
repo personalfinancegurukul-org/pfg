@@ -36,11 +36,13 @@ npm run typecheck
 npm run build      # writes plain files to out/
 ```
 
-- Live at https://personalfinancegurukul.netlify.app (Netlify project `personalfinancegurukul`). It isn't linked to GitHub, so a push doesn't publish. To publish, only when the user asks: build with `NETLIFY=true URL=https://personalfinancegurukul.netlify.app npm run build`, then `npx netlify-cli deploy --prod --no-build --dir out --site personalfinancegurukul.netlify.app`. `netlify.toml` in the main folder is for when it gets linked. `personal-finance-gurukul.netlify.app` is a different site (a sales CRM, not in the user's Netlify account): leave it alone. The build is a static export: no server code, so forms, logins and the like need another home.
-- Also hosted at https://pfg-beta.vercel.app. Vercel drops `.html` from page addresses, so `vercel.json` sends `/finance-check.html` to `/finance-check`. Keep the `.html` in links: `npm run dev` needs it.
-- `/finance-check.html` (My Finance Check, playable; the landing page, menu and footer open it) is `public/finance-check.html`. `docs/design/source/play.py` writes it together with the v9 page, changing only links, the font (kept in `public/fonts`, so Google isn't called) and words about saving: never edit it by hand. `/health-check` still works but nothing links to it.
+- Live at https://pfg-beta.vercel.app (Vercel, the main site since 26 December 2026). Pushing to `master` on GitHub (`personalfinancegurukul-org/pfg`) publishes it in about a minute, so push only when the user asks. The build is a static export: no server code, so forms, logins and the like need another home.
+- `apps/website/vercel.json` sends the old address `/finance-check.html` to `/finance-check`, for links people already shared.
+- Netlify is no longer used. `personalfinancegurukul.netlify.app` is gone, and `personal-finance-gurukul.netlify.app` (in the user's account, publishing locked) still shows the 24 December 2026 version. Don't publish to it. `netlify.toml` is left over.
+- `/finance-check` (My Finance Check, playable; the landing page, menu and footer open it) is `app/(check)/finance-check/page.tsx`. It shows the three files in `check/`, which `docs/design/source/play.py` writes together with the v9 page, changing only links, the font (kept in `public/fonts`, so Google isn't called) and words about saving: never edit them by hand. Test it with `./check.sh site http://localhost:3000`. `/health-check` still works but nothing links to it.
+- `app/(site)` and `app/(check)` each have their own root layout, because the check's short class names clash with `globals.css`. The names in brackets aren't part of the address.
 - Pages: `/` (v9 landing page), `/health-check` (ten steps, then a report), `/our-story` (the channel's aim, the five friends, and one worry solved in five scenes to show how lessons work; no dates or yearly plan, the user's choice), `/road` (every module and topic), `/sign-up` (says accounts are coming soon; Log in goes there too), `/privacy` (says the site never sees what people type: update it before adding accounts, forms, cookies, visitor counting or videos from other sites).
-- `app/opengraph-image.png` is the picture for shared links. It needs the live web address when building, which Netlify gives (`URL`).
+- `app/opengraph-image.png` is the picture for shared links. It needs the live web address when building, which Vercel gives by itself.
 - `lib/health.ts` holds the health check's sums, advice and sample; its rules are also listed for visitors in `components/HealthReport.tsx`, so change both. Answers live in memory only: never store them, send them or put them in a link. `components/MoneyHouse.tsx` is the house drawing.
 - `lib/money.ts` holds the Money Style Quiz (called Money Check until 26 December 2026)'s questions and results. `lib/road.json` came from the roadmap.
 - Drawings in `public/art` are image files, so they can't use the page's colours or font: write real colours in them. Drawings with words in them are in `art/` and go inside the page through `components/Art.tsx`.
@@ -56,7 +58,7 @@ python3 cast.py              # rebuild docs/design/characters.html
 python3 welcome.py           # rebuild docs/Lessons (no voiceover)/00 Welcome/PFG_Welcome_Video/welcome-video.mp4 (about 1 minute; needs ffmpeg, node, Chrome)
 python3 clips.py             # rebuild youtube-intro.mp4 and youtube-end.mp4 in docs/Lessons (no voiceover)/Basic (film.py is shared by both video builders)
 ./check.sh                   # every page at 360, 768 and 1440 px, plus all links
-./check.sh lesson            # one interaction test: lesson, budget, quiz, challenges, course, panel, learn, progress, account, health, finance, play or video
+./check.sh lesson            # one interaction test: lesson, budget, quiz, challenges, course, panel, learn, progress, account, health, finance, play, site or video
 ./check.sh shot 00-landing-home.html 390 900 /tmp/out.png   # picture of one page
 ```
 

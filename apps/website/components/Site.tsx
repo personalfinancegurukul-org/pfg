@@ -13,7 +13,7 @@ function Logo() {
   )
 }
 
-// My Finance Check is a ready-made page (public/finance-check.html, written by docs/design/source/play.py), so links to it are plain <a>
+// My Finance Check has its own root layout (app/(check)), so a <Link> to it loads the page afresh and its script runs
 export function Nav() {
   return (
     <nav aria-label="Main">
@@ -22,11 +22,11 @@ export function Nav() {
       <Link className="o x" href="/road">What you’ll learn</Link>
       <Link className="o x" href="/our-story">Our story</Link>
       <Link className="o lg" href="/sign-up">Log in</Link>
-      <a className="btn s" href="/finance-check.html">Check my finances</a>
+      <Link className="btn s" href="/finance-check">Check my finances</Link>
       <details className="mn">
         <summary>Menu</summary>
         <div>
-          <a href="/finance-check.html">My Finance Check</a>
+          <Link href="/finance-check">My Finance Check</Link>
           <Link href="/road">What you’ll learn</Link>
           <Link href="/our-story">Our story</Link>
           <Link href="/sign-up">Log in</Link>
@@ -41,7 +41,7 @@ export function Footer() {
     <footer className="nv">
       <div className="w">
         <Logo />
-        <a href="/finance-check.html">My Finance Check</a>
+        <Link href="/finance-check">My Finance Check</Link>
         <Link href="/our-story">Our story</Link>
         <Link href="/road">What you’ll learn</Link>
         <Link href="/privacy">Privacy</Link>

@@ -11,6 +11,6 @@ class D:NSObject,WKNavigationDelegate{
     if let t=i?.tiffRepresentation,let b=NSBitmapImageRep(data:t){try! b.representation(using:.png,properties:[:])!.write(to:URL(fileURLWithPath:CommandLine.arguments[4]))}
     exit(0)}}}}}}
 let v=WKWebView(frame:NSRect(x:0,y:0,width:w,height:h)); let d=D(); v.navigationDelegate=d
-let u=URL(fileURLWithPath:a[1]); v.loadFileURL(u,allowingReadAccessTo:u.deletingLastPathComponent())
+if a[1].hasPrefix("http"){v.load(URLRequest(url:URL(string:a[1])!))}else{let u=URL(fileURLWithPath:a[1]); v.loadFileURL(u,allowingReadAccessTo:u.deletingLastPathComponent())}
 DispatchQueue.main.asyncAfter(deadline:.now()+30){print("timeout");exit(1)}
 app.run()
