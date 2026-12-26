@@ -75,7 +75,7 @@ const seen=new WeakSet();function step(){for(const a of document.getAnimations()
 '''.replace('__A__',json.dumps({k:v[1:3] for k,v in ARM.items()})).replace('__FPS__',str(FPS))
 # js must define frame(number). sounds: (first sample, one-channel samples), added together
 # music: a file played under them in stereo; it gets quieter while somebody speaks and fades out at the end. level: its loudness (the voice is -16)
-def render(to,title,css,body,js,frames,sounds,music=None,level=-17,port=9400):
+def render(to,title,css,body,js,frames,sounds,music=None,level=-17,port=9400,size=(1920,1080)):
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         html=tmp+'/film.html';page(os.path.relpath(html,OUT),title,FILM_CSS+css,body,FILM_JS+js)
         mix=array.array('h',bytes(2*(frames*RATE//FPS)))
@@ -83,7 +83,7 @@ def render(to,title,css,body,js,frames,sounds,music=None,level=-17,port=9400):
             a=a[:len(mix)-k];mix[k:k+len(a)]=array.array('h',(max(-32768,min(32767,x+y)) for x,y in zip(a,mix[k:k+len(a)])))
         open(tmp+'/sound.raw','wb').write(mix.tobytes())
         n=min(8,frames//40);cut=[frames*k//n for k in range(n+1)]
-        jobs=[subprocess.Popen(['node','film.mjs',html,tmp,str(port+k),str(cut[k]),str(cut[k+1])]) for k in range(n)]
+        jobs=[subprocess.Popen(['node','film.mjs',html,tmp,str(port+k),str(cut[k]),str(cut[k+1]),*map(str,size)]) for k in range(n)]
         assert not any([j.wait() for j in jobs]),'some frames could not be drawn'
         end=frames/FPS
         duck=['-i',music,'-filter_complex',f'[1:a]pan=stereo|c0=c0|c1=c0,asplit[v][k];[2:a]loudnorm=I={level}:TP=-2:LRA=9,aresample={RATE},asetpts=N/SR/TB,apad=whole_dur={end},atrim=0:{end},afade=t=out:st={end-.7}:d=0.7[m];[m][k]sidechaincompress=threshold=.02:ratio=2.2:attack=30:release=300[d];[v][d]amix=inputs=2:normalize=0,volume=-2.5dB,alimiter=limit=.85:level=0[a]','-map','0:v','-map','[a]'] if music else []

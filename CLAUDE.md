@@ -56,6 +56,7 @@ Run from `docs/design/source`:
 python3 play.py              # rebuild all 29 pages of the current version
 python3 cast.py              # rebuild docs/design/characters.html
 python3 welcome.py           # rebuild docs/Lessons (no voiceover)/00 Welcome/PFG_Welcome_Video/welcome-video.mp4 (about 1 minute; needs ffmpeg, node, Chrome)
+python3 demo.py              # rebuild finance-check-demo.mp4 in docs/Lessons (no voiceover)/00 Welcome/PFG_My_Finance_Check_Demo (tall, 1080x1920; plays the real check from apps/website/check, so rebuild it when the check changes)
 python3 clips.py             # rebuild youtube-intro.mp4 and youtube-end.mp4 in docs/Lessons (no voiceover)/Basic (film.py is shared by both video builders)
 ./check.sh                   # every page at 360, 768 and 1440 px, plus all links
 ./check.sh lesson            # one interaction test: lesson, budget, quiz, challenges, course, panel, learn, progress, account, health, finance, play, site or video
