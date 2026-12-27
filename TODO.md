@@ -8,8 +8,9 @@ Last updated 27 December 2026. The design (now `docs/design/v9`) is approved and
 - [x] Public website in `apps/website`: landing page with the Money Check, the whole road, and a "coming soon" page for accounts.
 - [x] Privacy page and sharing picture.
 - [x] `/road` rebuilt to look like v9's Learn page, without anyone's progress (27 December 2026). The menu stays on screen, the logo has its tagline, and the footer is new.
-- [ ] Add YouTube, Instagram and a contact email to the footer when the user sends them.
-- [x] "Our story" page: why the channel exists, the five friends, how lessons work (acted out in five scenes) and where we focus. No yearly plan or dates on it, as they may change. Add the YouTube and Instagram links when the user sends them.
+- [x] YouTube and Instagram links in the footer, and YouTube on "Our story" (28 December 2026).
+- [ ] Add a contact email to the footer when the user sends it.
+- [x] "Our story" page: why the channel exists, the five friends, how lessons work (acted out in five scenes) and where we focus. No yearly plan or dates on it, as they may change.
 - [x] Website online: https://personalfinancegurukul.com, the main site (checked live on 28 December 2026; the old pfg-beta.vercel.app no longer works). A push to `master` publishes it. The My Finance Check links, broken there, are fixed.
 - [ ] Decide what to do with the old copy at https://personal-finance-gurukul.netlify.app (24 December 2026 version, publishing locked).
 - [x] Money health check on the website (`/health-check`), with the money house on the landing page and a new privacy page. Money styles are now part of the house section. Built on 25 December 2026, live since 26 December 2026.
