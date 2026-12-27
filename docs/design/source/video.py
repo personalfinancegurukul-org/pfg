@@ -47,7 +47,7 @@ def video(fn,title,script,edit):
     page(fn,title,vcss,f'''<script type="text/plain" id="src">
 {s}
 </script>
-<header class="nv"><div class="w vw"><div class="vt"><div class="logo">{REV}{WM}</div><h1 id="tt"></h1></div>
+<header class="nv"><div class="w vw"><div class="vt"><div class="logo">{REV}{WT}</div><h1 id="tt"></h1></div>
 <div class="stage" id="stage">{svg('0 0 1600 900',back+people)}<div class="bd" id="bd"></div><p class="cp" id="cp"><b id="cw"></b><span id="ct"></span></p><button class="big" id="big" aria-label="Play the video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2l17 10L5 22z" fill="#fff"/></svg></button></div>
 <div class="ctl"><input type="range" id="sk" min="0" step="0.1" value="0" aria-label="Place in the video"><button id="pl">Play</button><button id="bk">Back</button><button id="nx">Next scene</button><button id="sd" aria-pressed="false">Sound off</button><button id="fs">Full screen</button><span id="tm"></span></div></div></header>
 <main class="w vw sp">

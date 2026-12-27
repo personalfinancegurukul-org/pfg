@@ -7,6 +7,7 @@ OUT='../v9/'  # the current version folder
 g=open('logo.html').read();sv=R.findall(r'<svg.*?</svg>',g,R.S)
 REV=next(x for x in sv if 'mark, reversed"' in x)
 WM='<span class="wm"><span style="color:#75DDB8">Personal</span><span style="color:#D7A94B">Finance</span><span style="color:#0B9B91">Gurukul</span></span>'
+WT=f'<span>{WM}<span class="lgt" aria-hidden="true">Learn <b>•</b> Experiment <b>•</b> Grow</span></span>' # the name with its tagline
 HC='19-health-check.html'
 PC='20-finance-check-play.html' # My Finance Check as scenes; the landing page opens this one
 F1,F2,F3='00-landing-home-v4.html','01-dashboard-v4.html','02-learning-path-v4.html'
@@ -30,6 +31,8 @@ button{font:inherit;cursor:pointer}a{color:var(--tdk)}
 .btn:hover{background:var(--navy)}.btn.s{min-height:46px;padding:0 22px;font-size:16px}.nv .btn:hover{background:#fff;color:var(--navy)}
 :focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:6px}.nv :focus-visible{outline-color:var(--mint)}
 .wm{font-weight:800;letter-spacing:-.045em;white-space:nowrap}
+/* the tagline under the name, as in the brand guidelines */
+.lgt{display:block;font-size:max(11px,.56em);font-weight:500;letter-spacing:.07em;line-height:1.3;color:#dbe6ee;white-space:nowrap}.lgt b{font-weight:800;color:var(--gold)}.logo>span>.wm{display:block;line-height:1.2}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:22px;margin-right:auto}.logo svg{width:46px;height:46px;flex:none}
 nav{display:flex;align-items:center;gap:6px 26px;padding:16px 0}
 nav a.o{font-weight:600;font-size:16px;color:#fff;text-decoration:none;padding:11px 0;white-space:nowrap;border-bottom:3px solid transparent}nav a.o:hover{color:var(--mint)}nav a.o[aria-current]{border-color:var(--gold)}
@@ -63,7 +66,7 @@ def page(fn,title,css,body,js=''):
 </html>
 '''
     h=h.replace('-v4.html','.html');open(OUT+fn.replace('-v4',''),'w').write(h)
-FOOT=lambda t:f'<footer class="nv"><div class="w"><a class="logo" href="{F1}" aria-label="Personal Finance Gurukul home">{REV}{WM}</a><p>For learning only. Not investment advice. For adults aged 18 and over. {t}</p></div></footer>'
+FOOT=lambda t:f'<footer class="nv"><div class="w"><a class="logo" href="{F1}" aria-label="Personal Finance Gurukul home">{REV}{WT}</a><p>For learning only. Not investment advice. For adults aged 18 and over. {t}</p></div></footer>'
 # side panel for every page behind the log-in: who you are and language, the menu, then the account menu.
 # page() moves it to the top of <body>. Below 1100px it is a popover opened from the top bar.
 PW=248
@@ -267,7 +270,7 @@ land_css+=HCSS+'''
 .hs h1{font-size:clamp(38px,4.6vw,66px)}.demo .mh{display:block;width:100%;height:auto;max-height:310px;background:var(--wash);border-radius:18px}.demo .r{min-height:1.12em}.demo label{margin-top:10px}.demo output{flex:none}.demo input{height:40px}
 '''
 faq=faq.replace('<details><summary>What is the Money Style Quiz?','<details><summary>What is My Finance Check?</summary><p>Seven short parts about your home and money. You see what to fix first, why it matters and which lesson helps. About 5 minutes.</p></details>\n<details><summary>Who sees my numbers?</summary><p>Only you. The sums happen in your browser. Nothing is sent to us, and your answers go when you close the page.</p></details>\n<details><summary>What is the Money Style Quiz?',1)
-land=f'''<header class="nv hero" id="top"><div class="w"><nav aria-label="Main"><a class="logo" href="#top" aria-label="Personal Finance Gurukul home">{REV}{WM}</a><a class="o x" href="#house">Your money house</a><a class="o x" href="#road">What you’ll learn</a><a class="o" href="07-sign-up.html?login">Log in</a><a class="btn s" href="{PC}">Check my finances</a></nav>
+land=f'''<header class="nv hero" id="top"><div class="w"><nav aria-label="Main"><a class="logo" href="#top" aria-label="Personal Finance Gurukul home">{REV}{WT}</a><a class="o x" href="#house">Your money house</a><a class="o x" href="#road">What you’ll learn</a><a class="o" href="07-sign-up.html?login">Log in</a><a class="btn s" href="{PC}">Check my finances</a></nav>
 <div class="hg hs"><div><h1>If your income stopped today, <em>how long would you be okay?</em></h1><p class="lead">Salary, business, rent or pension: check how ready you are, and what to fix first.</p><div class="cta"><a class="btn" href="{PC}">Check my finances</a><span>Free. 5 minutes. No sign-up. Nobody else sees your numbers.</span></div></div>
 <div class="demo">{svg('0 30 640 440',mhouse(.2),'mh')}<p class="r" id="say" aria-live="polite" style="margin-top:14px"></p><label for="sv"><span>Money you could use today</span><output id="svo" for="sv"></output></label><input id="sv" type="range" min="0" max="300000" step="5000" value="40000"><label for="sp"><span>What your home needs each month</span><output id="spo" for="sp"></output></label><input id="sp" type="range" min="10000" max="100000" step="1000" value="40000"><small>The tank is full at 6 months. Example figures.</small></div></div></div>
 {hero}{curve(N)}</header>

@@ -62,7 +62,7 @@ hc_css=su_css+HCSS+'''
 .cv+section[style*=wash] blockquote{background:#fff}#rp .top .cv{margin-top:10px}
 @media print{nav,.cv,.np,footer .logo{display:none!important}.nv,body{background:#fff!important}.nv h1,.nv em,.nv .lead{color:#000!important}.pb{break-inside:avoid}}
 '''
-NAV=f'<nav aria-label="Main"><a class="logo" href="{F1}" aria-label="Personal Finance Gurukul home">{REV}{WM}</a></nav>'
+NAV=f'<nav aria-label="Main"><a class="logo" href="{F1}" aria-label="Personal Finance Gurukul home">{REV}{WT}</a></nav>'
 hc=f'''<div id="qz"><header class="nv"><div class="w">{NAV}</div></header>
 <main class="nv"><div class="w su hk"><aside>{svg('0 0 640 470',mhouse(0),'mh')}<p id="cp"></p></aside>
 <div class="cd"><h1 class="vh">Money health check</h1><div class="pr0"><span id="pn"></span><button type="button" id="smp">See a sample report</button></div><div class="bar"><u id="pb"></u></div>

@@ -4,10 +4,13 @@ function Logo() {
   return (
     <Link className="logo" href="/" aria-label="Personal Finance Gurukul home">
       <img src="/art/logo.svg" alt="" width={46} height={46} />
-      <span className="wm">
-        <span style={{ color: '#75DDB8' }}>Personal</span>
-        <span style={{ color: '#D7A94B' }}>Finance</span>
-        <span style={{ color: '#0B9B91' }}>Gurukul</span>
+      <span>
+        <span className="wm">
+          <span style={{ color: '#75DDB8' }}>Personal</span>
+          <span style={{ color: '#D7A94B' }}>Finance</span>
+          <span style={{ color: '#0B9B91' }}>Gurukul</span>
+        </span>
+        <span className="lgt" aria-hidden="true">Learn <b>•</b> Experiment <b>•</b> Grow</span>
       </span>
     </Link>
   )
@@ -16,7 +19,7 @@ function Logo() {
 // My Finance Check has its own root layout (app/(check)), so a <Link> to it loads the page afresh and its script runs
 export function Nav() {
   return (
-    <nav aria-label="Main">
+    <div className="top0"><nav aria-label="Main">
       <Logo />
       <Link className="o x" href="/#house">Your money house</Link>
       <Link className="o x" href="/road">What you’ll learn</Link>
@@ -32,7 +35,7 @@ export function Nav() {
           <Link href="/sign-up">Log in</Link>
         </div>
       </details>
-    </nav>
+    </nav></div>
   )
 }
 
@@ -40,12 +43,25 @@ export function Footer() {
   return (
     <footer className="nv">
       <div className="w">
-        <Logo />
-        <Link href="/finance-check">My Finance Check</Link>
-        <Link href="/our-story">Our story</Link>
-        <Link href="/road">What you’ll learn</Link>
-        <Link href="/privacy">Privacy</Link>
-        <p>For learning only. Not investment advice. For adults aged 18 and over. Figures and characters on this page are examples.</p>
+        <div>
+          <Logo />
+          <p className="fs">Simple money lessons for adults in India.</p>
+        </div>
+        <nav className="fn" aria-label="Footer">
+          <div>
+            <h2>Learn</h2>
+            <Link href="/finance-check">My Finance Check</Link>
+            <Link href="/#house">Your money house</Link>
+            <Link href="/road">What you’ll learn</Link>
+          </div>
+          <div>
+            <h2>About</h2>
+            <Link href="/our-story">Our story</Link>
+            <Link href="/privacy">Privacy</Link>
+            <Link href="/sign-up">Log in</Link>
+          </div>
+        </nav>
+        <p className="fp">For learning only. Not investment advice. For adults aged 18 and over. Figures and characters on this page are examples.</p>
       </div>
     </footer>
   )
@@ -58,4 +74,8 @@ export function Curve({ fill }: { fill: string }) {
       <path d="M0 70C240 0 460 0 720 48S1220 108 1440 24V101H0z" fill={fill} />
     </svg>
   )
+}
+
+export function Play() {
+  return <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 14l28 18-28 18z" fill="#0B1B32" /></svg>
 }

@@ -2,6 +2,15 @@
 
 Where Claude disagreed or saw a risk, what it suggested, and what was decided. Newest first. **Open** means the user hasn't decided yet.
 
+## 27 December 2026
+
+| Topic | Asked for | Claude's concern or suggestion | Outcome |
+|---|---|---|---|
+| Footer | Improve it, it looked off | Agrees: logo and one line, two groups of links, small print under a line. YouTube, Instagram and email are still missing | Built |
+| Tagline with the logo | “Learn • Experiment • Grow” wherever the logo is | Agrees: the brand guidelines show the logo this way. Left off the app's narrow side panel, where it would be too small to read, and the finished videos | Built on the website, My Finance Check and v9's public pages |
+| Menu stays on screen | Keep the header menu sticky | Agrees, on every page with the menu. The risk: `/road` already has a bar that stays, so both were made slimmer. If it feels crowded on a phone, let only the road bar stay there | Built |
+| `/road` like v9's Learn page | Use the content of `02-learning-path.html`, without the app's side panel | The page shows Arnav's progress (17%, Continue), but the website has no accounts or lessons. Suggested the same design without progress, with buttons that work today. The video opens YouTube in a new tab, so the privacy page stays true | Same design, for visitors. Built |
+
 ## 26 December 2026
 
 | Topic | Asked for | Claude's concern or suggestion | Outcome |

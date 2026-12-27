@@ -1,12 +1,14 @@
 # To-do list
 
-Last updated 26 December 2026. The design (now `docs/design/v9`) is approved and the real product is being built from it.
+Last updated 27 December 2026. The design (now `docs/design/v9`) is approved and the real product is being built from it.
 
 **Ask the user before starting anything on this list.**
 
 ## Building the real product
 - [x] Public website in `apps/website`: landing page with the Money Check, the whole road, and a "coming soon" page for accounts.
 - [x] Privacy page and sharing picture.
+- [x] `/road` rebuilt to look like v9's Learn page, without anyone's progress (27 December 2026). The menu stays on screen, the logo has its tagline, and the footer is new.
+- [ ] Add YouTube, Instagram and a contact email to the footer when the user sends them.
 - [x] "Our story" page: why the channel exists, the five friends, how lessons work (acted out in five scenes) and where we focus. No yearly plan or dates on it, as they may change. Add the YouTube and Instagram links when the user sends them.
 - [x] Website online: https://pfg-beta.vercel.app, the main site (checked live on 26 December 2026). A push to `master` publishes it. The My Finance Check links, broken there, are fixed.
 - [ ] Decide what to do with the old copy at https://personal-finance-gurukul.netlify.app (24 December 2026 version, publishing locked).
@@ -41,7 +43,7 @@ Last updated 26 December 2026. The design (now `docs/design/v9`) is approved and
 - [ ] Intro (6.5 seconds) and end screen (20 seconds) for every YouTube video, with the user's cloned voice and ElevenLabs music: `docs/Lessons (no voiceover)/Basic/youtube-intro.mp4` and `youtube-end.mp4`, made by `source/clips.py`. The user likes the picture; waiting for their view on the voice and music.
 - [ ] New welcome video, "The case of the missing salary", remade as an acted-out story (2:02; the user liked the opening test and asked for the rest in the same style, a phone message tone before the money goes, and no butterfly): `docs/Lessons (no voiceover)/00 Welcome/PFG_Welcome_Video/welcome-video.mp4`, made by `source/welcome.py`. Nothing to tap and no waiting. Waiting for their view. Then: YouTube and the Welcome stop on Learn.
 - [ ] "What we offer" (43 seconds): the welcome video from 1:09 to the end without the "A few months later" scene (the user took it out), as its own video. `docs/Lessons (no voiceover)/00 Welcome/PFG_What_We_Offer/what-we-offer.mp4`, words in `PFG_What_We_Offer_script.md` beside it, cut with ffmpeg (frames 2066 to 3072, then 3391 to the end), so cut it again if the welcome video changes. Waiting for the user's view.
-- [ ] Demo video for My Finance Check (80 seconds, tall, Arnav tells how he used it): `docs/Lessons (no voiceover)/00 Welcome/PFG_My_Finance_Check_Demo/finance-check-demo.mp4`, made by `source/demo.py`. Waiting for the user's view. Suggested: post it only after the finance expert's check.
+- [ ] Demo video for My Finance Check (80 seconds, tall, Arnav tells how he used it): `docs/Lessons (no voiceover)/00 Welcome/PFG_My_Finance_Check_Demo/finance-check-demo.mp4`, words in `PFG_My_Finance_Check_Demo_v1_script.md` beside it, made by `source/demo.py`. A new acted-out script that follows the video guideline, "Who ate the ₹50,000?" (`PFG_My_Finance_Check_Demo_script.md`), is waiting for a yes; then a 10-second opening first. Waiting for the user's view. Suggested: post it only after the finance expert's check.
 - [x] Notifications restyled: navy titles, coloured icon circles, an action per item, dots on new ones.
 - [x] Learn's progress road winds, with uneven bends and stops at different heights. The course view still has the straight one.
 - [x] The road icons on the lesson pages (Learn, Practise, Try it, Quiz) open the course view.

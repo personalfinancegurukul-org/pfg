@@ -14,7 +14,7 @@ body{background:var(--navy)}.su{display:grid;grid-template-columns:1fr minmax(0,
 #code{letter-spacing:.35em;font-variant-numeric:tabular-nums;font-size:24px}
 @media(max-width:960px){.su{grid-template-columns:minmax(0,1fr)}.su .who{grid-template-columns:120px 1fr;gap:18px}}
 '''
-su=f'''<header class="nv"><div class="w"><nav aria-label="Main"><a class="logo" href="{F1}" aria-label="Personal Finance Gurukul home">{REV}{WM}</a></nav></div></header>
+su=f'''<header class="nv"><div class="w"><nav aria-label="Main"><a class="logo" href="{F1}" aria-label="Personal Finance Gurukul home">{REV}{WT}</a></nav></div></header>
 <main class="nv"><div class="w su"><div class="who"><div id="pic"></div><div><h1 id="wh"></h1><p class="lead" id="wp"></p><dl id="wd" hidden><dt>Your first lesson</dt><dd id="wl"></dd></dl></div></div><div class="cd" id="cd"></div></div></main>
 {FOOT("Free to join.")}<div hidden id="tp">{"".join("<div>"+svg("-120 -350 240 358",PET(s[4])+at(0,-6,.86,s[3]()))+"</div>" for s in STY)}</div>'''
 page(S7,'Save your place',su_css,su,'''
