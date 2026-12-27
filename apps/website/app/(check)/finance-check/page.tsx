@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { SHARE } from '@/lib/share'
 
 const title = 'My Finance Check'
 const description = 'Seven short parts about your home and money. See what to fix first, why it matters and how to start. Free, no sign-up, and your answers stay with you.'
@@ -8,7 +9,7 @@ const description = 'Seven short parts about your home and money. See what to fi
 export const metadata: Metadata = {
   title: `${title} | PersonalFinanceGurukul`,
   description,
-  openGraph: { title, description, siteName: 'PersonalFinanceGurukul', type: 'website', locale: 'en_IN' },
+  openGraph: { title, description, ...SHARE },
 }
 
 // The scenes in check/ are written by docs/design/source/play.py: change them there, never by hand.

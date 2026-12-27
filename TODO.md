@@ -10,12 +10,13 @@ Last updated 27 December 2026. The design (now `docs/design/v9`) is approved and
 - [x] `/road` rebuilt to look like v9's Learn page, without anyone's progress (27 December 2026). The menu stays on screen, the logo has its tagline, and the footer is new.
 - [ ] Add YouTube, Instagram and a contact email to the footer when the user sends them.
 - [x] "Our story" page: why the channel exists, the five friends, how lessons work (acted out in five scenes) and where we focus. No yearly plan or dates on it, as they may change. Add the YouTube and Instagram links when the user sends them.
-- [x] Website online: https://pfg-beta.vercel.app, the main site (checked live on 26 December 2026). A push to `master` publishes it. The My Finance Check links, broken there, are fixed.
+- [x] Website online: https://personalfinancegurukul.com, the main site (checked live on 28 December 2026; the old pfg-beta.vercel.app no longer works). A push to `master` publishes it. The My Finance Check links, broken there, are fixed.
 - [ ] Decide what to do with the old copy at https://personal-finance-gurukul.netlify.app (24 December 2026 version, publishing locked).
 - [x] Money health check on the website (`/health-check`), with the money house on the landing page and a new privacy page. Money styles are now part of the house section. Built on 25 December 2026, live since 26 December 2026.
 - [ ] A finance expert checks the health check's rules of thumb (`apps/website/lib/health.ts`) (it is already live, so this is urgent).
 - [ ] Link the report to real lessons and practice tools when they open.
-- [ ] Add a contact email to the privacy page, check that page against what Vercel keeps, and move to the user's own web address when they have one.
+- [ ] Add a contact email to the privacy page, and check that page against what Vercel keeps.
+- [x] Links shared on WhatsApp and the like show the picture, now with the tagline (28 December 2026).
 - [x] Agree the structure: a monorepo with three apps and three shared packages (`docs/architecture.html`).
 - [ ] Agree what phase 1 includes (goal: about a month from 25 December 2026, two people). Suggested: one full module, not all 397 topics.
 - [x] Skeleton of `../pfg-app`: every address opens a “not built yet” page, one test backend route, and tests for the structure rules.
