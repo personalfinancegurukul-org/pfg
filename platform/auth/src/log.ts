@@ -1,7 +1,7 @@
 import type { Query } from './settings.ts'
 import type { Visitor } from './visitor.ts'
 
-export type UserId = string | number
+export type UserId = string
 
 type Action =
   | 'signed-up' | 'email-verified' | 'logged-in' | 'new-device' | 'login-refused' | 'logged-out' | 'session-ended' | 'all-sessions-ended'
@@ -11,7 +11,7 @@ type Action =
 /**
  * Adds a line to the security log. Everything that is logged goes through here. Give it the same transaction as the change
  * it is about: if the line can't be saved, the change isn't either. Never put a password, code or token in reason.
- * doneBy is an admin's public id.
+ * doneBy is the admin who did it, when it wasn't the person.
  */
 export async function note(db: Query, action: Action, userId: UserId | null, visitor?: Visitor, reason?: string, doneBy?: string) {
   const v = visitor
@@ -19,14 +19,10 @@ export async function note(db: Query, action: Action, userId: UserId | null, vis
     action, user_id: userId, reason: reason?.slice(0, 80), session_id: v?.sessionId, device_id: v?.deviceKnown ? v.deviceId : null,
     ip: v?.ip, country: v?.country, region: v?.region, city: v?.city,
     device_type: v?.device, platform: v?.platform, manufacturer: v?.manufacturer, model: v?.model, os: v?.os, browser: v?.browser, user_agent: v?.userAgent,
-    installed: v?.installed, app_version: v?.appVersion, app_build: v?.appBuild,
+    installed: v?.installed, app_version: v?.appVersion, app_build: v?.appBuild, done_by: doneBy,
   }
   const values = Object.values(row).map((value) => value ?? null)
-  await db.query(
-    `insert into auth.security_events (${Object.keys(row)}, done_by)
-     values (${values.map((_, i) => `$${i + 1}`)}, (select user_id from auth.users where public_id = $${values.length + 1}))`,
-    [...values, doneBy ?? null],
-  )
+  await db.query(`insert into auth.security_events (${Object.keys(row)}) values (${values.map((_, i) => `$${i + 1}`)})`, values)
 }
 
 const MOST_PER_IP = 50 // in 15 minutes. High, because many Indian phones share one IP

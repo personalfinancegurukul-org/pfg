@@ -4,7 +4,7 @@
 -- Platform: auth. Who a person is, how they log in, and what they may do in each product.
 -- It works for any product, so nothing about one product (such as a money style) belongs here.
 -- Only auth may read or change these tables.
--- Products know a person only by public_id. user_id stays inside auth, because its numbers are easy to guess.
+-- (Old design. The real one has a single uuid, user_id.) Products know a person only by public_id. user_id stays inside auth, because its numbers are easy to guess.
 -- Plain Postgres (15 or newer), so it runs in Docker and on AWS.
 --
 -- Once a file has run on the real database, never edit it. Add the next number.

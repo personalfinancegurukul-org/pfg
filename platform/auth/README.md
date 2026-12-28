@@ -173,7 +173,7 @@ If one person needs several roles later, add a `user_roles` table. For permissio
 | `GET /users/:userId/permissions` | `ROLE_VIEW` | What a person may do |
 | `GET /me/permissions`, `GET /me/permissions/:code` | Login | What I may do, or `{ "allowed": true }` |
 
-`userId` here is `public_id`. These addresses check the session in the database, not only the JWT.
+These addresses check the session in the database, not only the JWT.
 
 ## Rules for logs and secrets
 
@@ -191,7 +191,7 @@ If one person needs several roles later, add a `user_roles` table. For permissio
 
 ## Tables
 
-Nine, in `tables/`: `users`, `one_time_codes`, `user_logins`, `roles`, `permissions`, `role_permissions`, `user_devices`, `sessions`, `security_events`. The bigger design they replaced is in `later.sql`: never run it, only take parts from it when they are needed.
+Nine, in `tables/`: `users`, `one_time_codes`, `linked_accounts`, `roles`, `permissions`, `role_permissions`, `user_devices`, `sessions`, `security_events`. The bigger design they replaced is in `later.sql`: never run it, only take parts from it when they are needed.
 
 ### How they connect
 
@@ -209,11 +209,10 @@ erDiagram
   roles |o--o{ users : "is the role of"
   roles ||--o{ role_permissions : "allows"
   permissions ||--o{ role_permissions : "is given by"
-  users ||--o{ user_logins : "can log in with (later)"
+  users ||--o{ linked_accounts : "can log in with (later)"
   users |o--o{ security_events : "leaves a record in"
   users {
-    bigint user_id PK "stays inside auth"
-    uuid public_id UK "the id other modules save"
+    uuid user_id PK "random, the same in every module"
     bigint role_id FK "empty for an ordinary user"
     text name
     text email UK "unique, any capitals"
@@ -232,7 +231,7 @@ erDiagram
     timestamptz updated_at
   }
   user_devices {
-    bigint user_id PK, FK
+    uuid user_id PK, FK
     uuid device_id PK "random, from a secure cookie"
     text device_type "phone, tablet or computer"
     text os "Android, iOS, Windows"
@@ -243,18 +242,20 @@ erDiagram
     boolean installed "opened as an app (PWA)"
     text app_version
     text app_build
+    jsonb additional_info "anything extra"
     timestamptz first_seen_at
     timestamptz last_seen_at
   }
   sessions {
     uuid session_id PK
-    bigint user_id FK
+    uuid user_id FK
     uuid device_id FK
     text token_hash UK "never the token"
     inet ip
     text country
     text region
     text city
+    jsonb additional_info "anything extra"
     timestamptz created_at
     timestamptz last_seen_at
     timestamptz expires_at
@@ -262,7 +263,7 @@ erDiagram
   }
   one_time_codes {
     bigint code_id PK
-    bigint user_id FK
+    uuid user_id FK
     text purpose "verify-email or reset-password"
     text code_hash "never the code"
     smallint tries
@@ -295,18 +296,18 @@ erDiagram
     timestamptz created_at
     timestamptz updated_at
   }
-  user_logins {
+  linked_accounts {
     text provider PK "google, later"
     text provider_user_id PK
-    bigint user_id FK
+    uuid user_id FK
     timestamptz created_at
   }
   security_events {
     bigint event_id PK
-    bigint user_id FK "emptied if the account is deleted"
+    uuid user_id FK "emptied if the account is deleted"
     text action
     text reason
-    bigint done_by FK "the admin, if there was one"
+    uuid done_by FK "the admin, if there was one"
     uuid session_id "a copy, no link"
     uuid device_id "a copy, no link"
     inet ip
@@ -333,7 +334,7 @@ erDiagram
 |---|---|---|
 | `users` | One row per person | Saved data belongs to nobody |
 | `one_time_codes` | Checks that an email belongs to the person | Anyone could use someone else's email, and a forgotten password is the end |
-| `user_logins` | Later: connects a person to their Google account | We'd recognise people by email, which can change |
+| `linked_accounts` | Later: connects a person to their Google account | We'd recognise people by email, which can change |
 | `roles` | Names a job, such as manager | Every person's permissions are set one by one |
 | `permissions` | Lists every action the backend can check | Nobody knows what can be given |
 | `role_permissions` | Says what each role may do | A role is only a name |
@@ -343,8 +344,7 @@ erDiagram
 
 | Column | Why we have it |
 |---|---|
-| `users.user_id` | A short number that links the auth tables. It is easy to guess, so it never leaves auth |
-| `users.public_id` | The id every other module uses, because it can't be guessed |
+| `users.user_id` | The one id for a person, in auth and in every other module. A random uuid, so it can't be guessed and doesn't show how many people joined. It isn't a password: always check who is asking. Table files before 010 call it `public_id` |
 | `users.name` | One field, as many people in India use a single name |
 | `users.email` | What a person types to log in, and how we contact them. Google login never uses it to find them |
 | `users.language` | The app opens in their language on every phone |
@@ -360,8 +360,8 @@ erDiagram
 | `one_time_codes.purpose` | A code for checking an email can't reset a password |
 | `one_time_codes.code_hash` | If the database leaks, the codes can't be used |
 | `one_time_codes.tries`, `expires_at`, `used_at` | A code dies after 3 tries, 10 minutes or one use |
-| `user_logins.provider` | A second way to log in becomes a new row, not a new column |
-| `user_logins.provider_user_id` | Google's own id, which stays the same when the email changes |
+| `linked_accounts.provider` | A second way to log in becomes a new row, not a new column |
+| `linked_accounts.provider_user_id` | Google's own id, which stays the same when the email changes |
 | `users.role_id` | The person's one role. Empty for an ordinary user. Who gave it, and when, is in `security_events` |
 | `roles.role_code`, `permissions.permission_code` | What code checks, so they never change |
 | `roles.display_name`, `permissions.display_name`, `description` | What people read. Can change at any time |
@@ -372,6 +372,7 @@ erDiagram
 | `user_devices.device_type`, `os`, `browser` | A person can spot a device that isn't theirs. Read from what the browser says, so it can be wrong: iPads say they are Macs |
 | `user_devices.platform`, `manufacturer`, `model`, `app_build` | For an Android or iOS app later. A browser doesn't tell us the last three, so they are empty on the web. Headers: `x-app-platform`, `x-device-manufacturer`, `x-device-model`, `x-app-build` |
 | `user_devices.installed`, `app_version` | Whether it was opened as an installed app, and which version has a bug. The app sends them in `x-app-installed` and `x-app-version` |
+| `user_devices.additional_info`, `sessions.additional_info` | Room for extra facts without a column yet. A JSON object of at most 10,000 bytes, with the same rules as `users.additional_info`. Never tokens or coordinates |
 | `user_devices.first_seen_at`, `last_seen_at` | A new device, and the one used last |
 | `sessions.ip`, `country`, `region`, `city` | For spotting stolen accounts. The place is a rough guess. The IP is emptied after one year |
 | `sessions.last_seen_at` | Shows which logins are still in use |
@@ -393,14 +394,14 @@ erDiagram
 | `countryCode` | It is inside `users.mobile`: `+91` |
 | Gender, date of birth | No feature uses them |
 
-Save a detail about a person only when a feature uses it. Anything only one product needs is saved by that product, next to the person's `public_id`.
+Save a detail about a person only when a feature uses it. Anything only one product needs is saved by that product, next to the person's `user_id`.
 
 ## The user object
 
 Every way to log in gives the rest of the code the same small object, and nothing else:
 
 ```ts
-{ id, name, email, language } // id is public_id, never Google's id or user_id
+{ id, name, email, language } // id is users.user_id, never Google's id
 ```
 
 Active status and roles stay on the server, where `hasPermission()` checks them.

@@ -7,7 +7,7 @@ import { note, type UserId } from './log.ts'
 import type { Query, Settings } from './settings.ts'
 import { rememberDevice, visitorOf, type Visitor } from './visitor.ts'
 
-/** What the rest of the code sees. id is public_id, never the number inside auth. */
+/** What the rest of the code sees. id is users.user_id, the id every module saves. */
 export type User = { id: string; name: string; email: string; language: 'en' | 'hi' }
 
 /** Give this to new Hono<AuthEnv>() to get c.get('user') with its type. */
@@ -89,7 +89,7 @@ export function createSessions(settings: Settings) {
 
     // No JWT, or it ran out: ask the database, then give a new one.
     const { rows } = await database.query(
-      `select s.session_id, s.last_seen_at < now() - interval '5 minutes' as seen_long_ago, u.public_id, u.name, u.email, u.language
+      `select s.session_id, s.last_seen_at < now() - interval '5 minutes' as seen_long_ago, u.user_id, u.name, u.email, u.language
        from auth.sessions s join auth.users u using (user_id)
        where s.token_hash = $1 and ${ACTIVE}`,
       [hashOf(token)],
@@ -106,7 +106,7 @@ export function createSessions(settings: Settings) {
       )
       setSession(c, token)
     }
-    const user: User = { id: row.public_id, name: row.name, email: row.email, language: row.language }
+    const user: User = { id: row.user_id, name: row.name, email: row.email, language: row.language }
     await giveJwt(c, token, user)
     c.set('sessionId', row.session_id)
     return user
@@ -155,14 +155,14 @@ export function createSessions(settings: Settings) {
   /** Logs a person out everywhere. Takes the id other modules know. */
   const endAllSessions = (id: string) =>
     database.transaction(async (db) => {
-      const { rows } = await db.query('select user_id from auth.users where public_id = $1', [id])
+      const { rows } = await db.query('select user_id from auth.users where user_id = $1', [id])
       if (rows[0]) await endSessionsOf(db, rows[0].user_id)
     })
 
   return { startSession, keepInBrowser, requireUser, requireUserNow, sameSite, logout, forget, endAllSessions }
 }
 
-/** Logs a person out everywhere, or everywhere except one login. doneBy is the admin's public id, if it was one. */
+/** Logs a person out everywhere, or everywhere except one login. doneBy is the admin, if it was one. */
 export async function endSessionsOf(db: Query, userId: UserId, visitor?: Visitor, { except = null, doneBy }: { except?: string | null; doneBy?: string } = {}) {
   await db.query('update auth.sessions set ended_at = now() where user_id = $1 and ended_at is null and session_id is distinct from $2::uuid', [userId, except])
   await note(db, 'all-sessions-ended', userId, visitor, except ? 'except-this-one' : undefined, doneBy)

@@ -13,7 +13,7 @@ export function createDevices(settings: Settings, { requireUserNow, logout, forg
   routes.get('/me/devices', requireUserNow, async (c) => {
     const { rows } = await database.query(
       `select d.*, s.session_id, s.country, s.region, s.city, s.created_at as started_at, s.last_seen_at as used_at
-       from (select d.* from auth.user_devices d join auth.users u using (user_id) where u.public_id = $1 order by d.last_seen_at desc limit 50) d
+       from (select * from auth.user_devices where user_id = $1 order by last_seen_at desc limit 50) d
        join auth.users u using (user_id)
        left join auth.sessions s on s.user_id = d.user_id and s.device_id = d.device_id and ${ACTIVE}
        order by d.last_seen_at desc, d.device_id, s.last_seen_at desc`,
@@ -43,8 +43,7 @@ export function createDevices(settings: Settings, { requireUserNow, logout, forg
     if (!/^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(id)) return c.json({ error: 'not-found' }, 404)
     const ended = await database.transaction(async (db) => {
       const { rows } = await db.query(
-        `update auth.sessions s set ended_at = now() from auth.users u
-         where s.session_id = $1 and s.ended_at is null and u.user_id = s.user_id and u.public_id = $2 returning s.user_id`,
+        'update auth.sessions set ended_at = now() where session_id = $1 and user_id = $2 and ended_at is null returning user_id',
         [id, c.get('user').id],
       )
       if (rows[0]) await note(db, 'session-ended', rows[0].user_id, visitorOf(c, settings), id)
@@ -55,10 +54,7 @@ export function createDevices(settings: Settings, { requireUserNow, logout, forg
 
   // Every device, this one too.
   routes.delete('/me/sessions', requireUserNow, async (c) => {
-    await database.transaction(async (db) => {
-      const { rows } = await db.query('select user_id from auth.users where public_id = $1', [c.get('user').id])
-      await endSessionsOf(db, rows[0].user_id, visitorOf(c, settings))
-    })
+    await database.transaction((db) => endSessionsOf(db, c.get('user').id, visitorOf(c, settings)))
     forget(c)
     return c.json({ ok: true })
   })

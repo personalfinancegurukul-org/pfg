@@ -153,10 +153,10 @@ export function createRoles(settings: Settings, { requireUserNow }: ReturnType<t
   // Finds one person, so an admin can get the id the next two need.
   routes.get('/users', need('USER_ROLE_ASSIGN'), async (c) => {
     const { rows } = await database.query(
-      'select public_id, name, email, u.is_active, role_code from auth.users u left join auth.roles using (role_id) where lower(email) = lower($1)',
+      'select user_id, name, email, u.is_active, role_code from auth.users u left join auth.roles using (role_id) where lower(email) = lower($1)',
       [(c.req.query('email') ?? '').trim().replaceAll('\0', '')],
     )
-    return c.json(rows.map((u) => ({ id: u.public_id, name: u.name, email: u.email, isActive: u.is_active, roleCode: u.role_code })))
+    return c.json(rows.map((u) => ({ id: u.user_id, name: u.name, email: u.email, isActive: u.is_active, roleCode: u.role_code })))
   })
 
   routes.get('/users/:userId/permissions', need('ROLE_VIEW'), async (c) => {
@@ -176,7 +176,7 @@ export function createRoles(settings: Settings, { requireUserNow }: ReturnType<t
     const allowed = await permissionsOf(giver) // before the transaction, which must use only its own connection
 
     const problem = await database.transaction(async (db) => {
-      const person = (await db.query('select user_id, role_id from auth.users where public_id = $1 for update', [id])).rows[0]
+      const person = (await db.query('select user_id, role_id from auth.users where user_id = $1 for update', [id])).rows[0]
       const next = roleId && (await db.query('select role_code from auth.roles where role_id = $1', [roleId])).rows[0]
       if (!person || (roleId && !next)) return 'not-found'
       // Without ROLE_MANAGE, neither the old role nor the new one may allow more than the giver has.
@@ -200,7 +200,7 @@ export function createRoles(settings: Settings, { requireUserNow }: ReturnType<t
     if (id === giver) return c.json({ error: 'own-account' }, 409)
     const allowed = await permissionsOf(giver)
     const problem = await database.transaction(async (db) => {
-      const person = (await db.query('select user_id, role_id, is_active from auth.users where public_id = $1 for update', [id])).rows[0]
+      const person = (await db.query('select user_id, role_id, is_active from auth.users where user_id = $1 for update', [id])).rows[0]
       if (!person) return 'not-found'
       if (await areAbove(db, [person.role_id], allowed)) return 'not-allowed'
       if (person.is_active === isActive) return undefined

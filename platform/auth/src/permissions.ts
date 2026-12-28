@@ -14,7 +14,7 @@ export function createPermissions({ database }: Settings) {
        join auth.roles r using (role_id)
        join auth.role_permissions rp using (role_id)
        join auth.permissions p using (permission_id)
-       where u.public_id = $1 and u.is_active and r.is_active and p.is_active
+       where u.user_id = $1 and u.is_active and r.is_active and p.is_active
        order by p.permission_code`,
       [userId],
     )

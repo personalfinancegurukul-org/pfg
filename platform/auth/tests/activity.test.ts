@@ -130,7 +130,7 @@ test('an admin can switch someone off and on, but not themselves or someone abov
   await join(people.meena)
   await auth.makeSuperAdmin(asha.email)
   const admin = await login(laptop)
-  const ids = Object.fromEntries((await rows('select name, public_id from auth.users')).map((u) => [u.name, u.public_id]))
+  const ids = Object.fromEntries((await rows('select name, user_id from auth.users')).map((u) => [u.name, u.user_id]))
   const turn = async (cookie: string, name: string, isActive: unknown) => (await call('PUT', `/users/${ids[name]}/active`, cookie, { isActive })).status
 
   assert.equal(await turn(ravi, 'Meena', false), 403)
