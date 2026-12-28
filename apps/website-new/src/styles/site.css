@@ -1,0 +1,12 @@
+/* The website's own look. Colours and basics come from @pfg/brand. */
+header, footer { background: var(--navy); color: #dbe6ee; padding: 16px 20px; }
+header a, footer a { color: #fff; font-weight: 600; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 8px; }
+nav a, footer a { display: inline-flex; align-items: center; min-height: 44px; }
+nav a[aria-current] { color: var(--mint); }
+main { min-height: 60vh; align-content: start; }
+
+@media (min-width: 900px) {
+  header { display: flex; align-items: center; justify-content: space-between; padding-inline: 4vw; }
+  nav { margin: 0; }
+}

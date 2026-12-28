@@ -1,0 +1,41 @@
+/* Sign-up and login. Follows docs/design/v9/07-sign-up.html, but tighter on phones: there is a password box too. */
+.account { min-height: 100vh; min-height: 100dvh; grid-column: 1 / -1; background: var(--navy); color: #dbe6ee; padding: 14px 20px 32px; }
+.account > * { max-width: 1180px; margin-inline: auto; }
+.account-logo { display: block; width: fit-content; margin-left: 0; text-decoration: none; }
+.account-tagline { display: block; margin: -10px 0 0 48px; font-size: 11px; font-weight: 500; letter-spacing: .07em; color: #dbe6ee; }
+.account-tagline b { color: var(--gold); }
+.account-hello { display: grid; grid-template-columns: 62px 1fr; gap: 14px; align-items: center; margin: 10px 0 14px; }
+.account-hello img { width: 100%; height: auto; }
+.account-hello h1 { color: #fff; font-size: 25px; }
+.account-hello p { margin-top: 6px; font-size: 16px; line-height: 1.35; }
+.account-card { background: #fff; color: var(--ink); border-radius: 28px; padding: 18px 22px 22px; }
+.account-card h2 { margin: 0; color: var(--navy); font-size: 25px; font-weight: 800; line-height: 1.15; letter-spacing: -.04em; outline: 0; }
+.account-card h2 + p { margin-top: 10px; overflow-wrap: anywhere; }
+.account-card :focus-visible { outline-color: var(--navy); }
+.account-step { color: var(--tdk); font-size: 15px; font-weight: 700; }
+.account-field { display: grid; grid-template-columns: auto 1fr; align-items: baseline; gap: 0 10px; margin-top: 10px; }
+.account-field label { color: var(--navy); font-weight: 700; }
+.account-field small { font-size: 15px; color: var(--soft); }
+.account-field input, .account-field p { grid-column: 1 / -1; }
+.account-field input { width: 100%; margin-top: 4px; padding: 10px 16px; font: 600 18px 'Manrope Variable', sans-serif; color: var(--navy); background: #fff; border: 2px solid #8fa3b3; border-radius: 16px; }
+.account-field input[aria-invalid=true] { border-color: #A33A22; }
+.account-error { color: #A33A22; font-size: 16px; font-weight: 600; }
+.account-check { display: flex; align-items: center; gap: 13px; min-height: 44px; margin-top: 10px; color: var(--navy); font-weight: 600; cursor: pointer; }
+.account-check input { flex: none; width: 26px; height: 26px; margin: 0; accent-color: var(--tdk); }
+.account-button { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 54px; margin-top: 10px; border: 0; border-radius: 99px; background: var(--tdk); color: #fff; font: 700 18px 'Manrope Variable', sans-serif; text-decoration: none; cursor: pointer; }
+.account-button:hover { background: var(--navy); }
+.account-button:disabled { opacity: .6; cursor: default; }
+.account-after { display: flex; flex-wrap: wrap; align-items: center; gap: 0 20px; margin-top: 8px; }
+.account-after a, .account-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; color: var(--tdk); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
+.account footer { margin-top: 22px; font-size: 15px; color: #c3d2de; }
+
+@media (min-width: 900px) {
+  .account { padding: 24px 40px 40px; }
+  .account-logo { margin-left: max(0px, calc(50% - 590px)); } /* lines up with the page under it */
+  .account main { display: grid; grid-template-columns: 1fr minmax(0, 500px); gap: 80px; align-items: center; padding-block: 20px; }
+  .account-hello { grid-template-columns: 230px 1fr; gap: 30px; }
+  .account-hello h1 { font-size: 48px; }
+  .account-hello p { margin-top: 16px; font-size: 20px; }
+  .account-card { padding: 34px 40px; }
+  .account-card h2 { font-size: 34px; }
+}

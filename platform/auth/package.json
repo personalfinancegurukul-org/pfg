@@ -1,0 +1,41 @@
+{
+  "name": "@platform/auth",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Login, sessions, roles and a security log for any application",
+  "type": "module",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./tables/*": "./tables/*"
+  },
+  "files": [
+    "dist",
+    "tables"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test && npm run build",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@node-rs/argon2": "^2.2.2"
+  },
+  "peerDependencies": {
+    "hono": "^5.0.6"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@types/node": "^26.6.12",
+    "hono": "^5.0.6",
+    "typescript": "^7.1.2"
+  }
+}

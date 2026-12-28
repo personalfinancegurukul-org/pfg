@@ -1,0 +1,91 @@
+// The rules that keep the parts separate. If one fails, move the code; don't loosen the rule.
+import assert from 'node:assert/strict'
+import { existsSync, readFileSync, readdirSync } from 'node:fs'
+import { dirname, join, normalize } from 'node:path'
+import { test } from 'node:test'
+
+const folders = (path: string) => readdirSync(path, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => join(path, e.name))
+const json = (path: string) => JSON.parse(readFileSync(path, 'utf8'))
+// apps/website is the old Next.js site that is live now. It isn't a workspace, so these rules skip it.
+const workspaces = (json('package.json').workspaces as string[]).flatMap((w) => (w.endsWith('/*') ? folders(w.slice(0, -2)) : [w]))
+const names = new Map(workspaces.map((w) => [json(`${w}/package.json`).name as string, w]))
+
+const files = workspaces.flatMap((w) =>
+  readdirSync(`${w}/src`, { recursive: true, encoding: 'utf8' })
+    .filter((f) => /\.tsx?$/.test(f) && !f.endsWith('routeTree.gen.ts'))
+    .map((f) => ({ home: w, path: join(w, 'src', f) })),
+)
+
+/** What a file imports: a project path for its own files, a package name for everything else. */
+const imports = files.flatMap(({ home, path }) =>
+  [...readFileSync(path, 'utf8').matchAll(/(?:from|import)\s*\(?\s*['"]([^'"]+)['"]/g)].map(([, to]) => ({
+    home,
+    path,
+    to: to.startsWith('@/') ? join(home, 'src', to.slice(2)) : to.startsWith('.') ? normalize(join(dirname(path), to)) : to,
+    own: /^(@\/|\.)/.test(to),
+  })),
+)
+type Import = (typeof imports)[number]
+const none = (bad: (i: Import) => unknown) => assert.deepEqual(imports.filter(bad).map((i) => `${i.path} imports ${i.to}`), [])
+const library = (name: string) => name.split('/').slice(0, name.startsWith('@') ? 2 : 1).join('/')
+
+test('no file reaches into another app or package by path', () => none((i) => i.own && !i.to.startsWith(`${i.home}/src/`)))
+
+test('nothing imports an app', () => none((i) => names.get(library(i.to))?.startsWith('apps/')))
+
+test('every app and package lists what it uses', () => {
+  none((i) => {
+    if (i.own || i.to.startsWith('node:')) return false
+    const { dependencies, peerDependencies } = json(`${i.home}/package.json`)
+    return !{ ...dependencies, ...peerDependencies }[library(i.to)]
+  })
+})
+
+/** The part of a folder such as features/ that a path is in, or undefined. */
+const part = (path: string, folder: string) => path.match(new RegExp(`/src/${folder}/([^/]+)`))?.[1]
+
+test('backend modules use each other only through index.ts', () => {
+  none((i) => part(i.to, 'modules') && part(i.to, 'modules') !== part(i.path, 'modules') && !i.to.endsWith('/index.ts'))
+})
+
+test('only backend modules use the database', () => {
+  none((i) => part(i.to, 'database') && !part(i.path, 'modules') && !part(i.path, 'database'))
+})
+
+test('the platform never uses a product’s code', () => none((i) => i.home.startsWith('platform/') && i.to.startsWith('@pfg/')))
+
+test('auth and each backend module own their tables and never touch another’s', () => {
+  const owners = [...folders('platform').map((p) => [p, p.split('/').at(-1)!]), ...folders('apps/backend/src/modules').map((m) => [m, `pfg_${m.split('/').at(-1)}`])]
+  const schemas = owners.map(([, own]) => own).join('|')
+  const bad = owners.flatMap(([m, own]) => {
+    if (!existsSync(`${m}/tables`)) return []
+    return readdirSync(`${m}/tables`).flatMap((f) => {
+      const sql = readFileSync(`${m}/tables/${f}`, 'utf8').replace(/--.*/g, '')
+      const used = [...sql.matchAll(new RegExp(`\\b(${schemas}|public)\\s*\\.`, 'g'))].map(([, s]) => s)
+      const bare = [...sql.matchAll(/\b(?:table|references)\s+(?:if (?:not )?exists\s+)?(\w+)(?![\w.])/gi)].map(([, t]) => t)
+      return [...used.filter((s) => s !== own), ...bare].map((s) => `${m}/tables/${f} uses ${s}`)
+    })
+  })
+  assert.deepEqual(bad, [])
+})
+
+test('features never import each other', () => {
+  none((i) => part(i.path, 'features') && part(i.to, 'features') && part(i.path, 'features') !== part(i.to, 'features'))
+})
+
+test('there is no junk drawer', () => {
+  const all = workspaces.flatMap((w) => [w, ...readdirSync(`${w}/src`, { recursive: true, encoding: 'utf8' }).map((f) => `${w}/src/${f}`)])
+  assert.deepEqual(all.filter((p) => /\/(utils?|common|helpers?|misc|shared)(\.tsx?)?$/i.test(p)), [])
+})
+
+test('every part and library has a reason in WHY.md', () => {
+  const reasons = readFileSync('WHY.md', 'utf8').split('\n').filter((l) => l.startsWith('| `') && l.split('|').slice(2, 4).every((c) => c.trim()))
+  const written = new Set(reasons.flatMap((l) => [...l.split('|')[1].matchAll(/`([^`]+)`/g)].map((m) => m[1])))
+  const modules = folders('apps/backend/src/modules').map((m) => m.replace('apps/backend/src/', ''))
+  const libraries = ['.', ...workspaces]
+    .map((w) => json(`${w}/package.json`))
+    .flatMap((p) => Object.keys({ ...p.dependencies, ...p.devDependencies }))
+    .filter((l) => !names.has(l))
+  assert.deepEqual([...new Set([...workspaces, ...modules, ...libraries])].filter((p) => !written.has(p)), [])
+  for (const p of written) if (/^(apps|packages|platform)\//.test(p)) assert.ok(existsSync(p), `${p} is in WHY.md but doesn't exist`)
+})

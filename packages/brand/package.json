@@ -1,0 +1,8 @@
+{
+  "name": "@pfg/brand",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts", "./brand.css": "./src/brand.css", "./logo.svg": "./src/logo.svg" },
+  "dependencies": { "@fontsource-variable/manrope": "^6.0.0" },
+  "peerDependencies": { "react": "^19.3.1" }
+}

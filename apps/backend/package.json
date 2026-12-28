@@ -1,0 +1,22 @@
+{
+  "name": "@pfg/backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env.example --env-file-if-exists=.env --conditions=source --watch src/start.ts",
+    "start": "node --conditions=source src/start.ts",
+    "db": "node --env-file=.env.example --env-file-if-exists=.env --conditions=source src/database/update.ts",
+    "typecheck": "tsc --noEmit",
+    "make-admin": "node --env-file=.env.example --env-file-if-exists=.env --conditions=source src/modules/auth/make-admin.ts"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.2.0",
+    "@pfg/contracts": "*",
+    "@platform/auth": "*",
+    "hono": "^5.0.6",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.23.1"
+  }
+}

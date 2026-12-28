@@ -1,0 +1,687 @@
+[
+ {
+  "name": "Home",
+  "title": "Money Foundations",
+  "outcome": "Control your money",
+  "intro": "Arnav’s salary never lasts the month. Help him see where it goes and save his first ₹1,000.",
+  "modules": [
+   {
+    "title": "Understand your financial situation",
+    "topics": [
+     "What does being financially healthy actually mean?",
+     "Understanding income, expenses, assets and liabilities",
+     "Calculate your personal net worth",
+     "Understand your monthly cash flow",
+     "Financial health: Where do you stand today?"
+    ]
+   },
+   {
+    "title": "Where does your salary go?",
+    "topics": [
+     "Why does salary disappear?",
+     "Understanding spending patterns",
+     "Needs vs wants",
+     "Fixed expenses vs lifestyle expenses",
+     "How to identify unnecessary spending",
+     "Build your first monthly budget"
+    ]
+   },
+   {
+    "title": "Learn to save your first ₹1,000",
+    "topics": [
+     "Why saving is the first financial habit",
+     "Saving before spending",
+     "How much of your income should you save?",
+     "The 50/30/20 budgeting rule",
+     "Different ways to build a savings habit",
+     "How to automate your savings"
+    ]
+   },
+   {
+    "title": "Build your emergency fund",
+    "topics": [
+     "What is an emergency fund?",
+     "Why is an emergency fund different from regular savings?",
+     "How much emergency money do you need?",
+     "How to build an emergency fund gradually",
+     "Where should emergency money be kept?",
+     "Common emergency fund mistakes"
+    ]
+   },
+   {
+    "title": "Understand bank accounts and banking",
+    "topics": [
+     "How does a bank work?",
+     "Savings account vs current account",
+     "Fixed deposits vs recurring deposits",
+     "Understanding bank interest",
+     "UPI, debit cards, credit cards and digital payments",
+     "Bank statements and transaction reconciliation",
+     "Banking safety and fraud awareness"
+    ]
+   },
+   {
+    "title": "Understand debt and borrowing",
+    "topics": [
+     "What is debt?",
+     "Good debt vs bad debt: Understanding the limitations of this distinction",
+     "Personal loans, education loans and home loans",
+     "How interest on loans works",
+     "Understanding EMI",
+     "Principal vs interest",
+     "What happens when you miss an EMI?",
+     "How to prioritise debt repayment"
+    ]
+   },
+   {
+    "title": "Understand credit scores and credit reports",
+    "topics": [
+     "What is a credit score?",
+     "How credit bureaus work in India",
+     "What affects a credit score?",
+     "Credit cards and credit utilisation",
+     "Late payments and defaults",
+     "How to read a credit report",
+     "How to build healthy credit behaviour"
+    ]
+   },
+   {
+    "title": "Build financial discipline",
+    "topics": [
+     "Why financial habits matter",
+     "Delayed gratification and spending decisions",
+     "Impulse buying and emotional spending",
+     "How lifestyle inflation happens",
+     "Building a monthly financial routine",
+     "How to set realistic money goals"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "The Market",
+  "title": "Understanding Money",
+  "outcome": "Understand your money",
+  "intro": "Meera’s bills keep going up. Learn why, how savings grow and what risk really means.",
+  "modules": [
+   {
+    "title": "Understand the value of money",
+    "topics": [
+     "What is money and why does it have value?",
+     "Purchasing power explained",
+     "Why does the price of goods change?",
+     "Inflation explained with everyday examples",
+     "Inflation vs deflation",
+     "How inflation affects your savings"
+    ]
+   },
+   {
+    "title": "Understand interest",
+    "topics": [
+     "What is interest?",
+     "Simple interest explained",
+     "Compound interest explained",
+     "Annual vs monthly compounding",
+     "How interest rates affect borrowing",
+     "How compounding changes savings over time"
+    ]
+   },
+   {
+    "title": "Understand the power of compounding",
+    "topics": [
+     "What is compounding really?",
+     "Why time matters",
+     "Start early vs start late",
+     "Small regular contributions vs large late contributions",
+     "The effect of interruptions in investing",
+     "Compounding mistakes and unrealistic expectations"
+    ]
+   },
+   {
+    "title": "Financial rules of thumb and formulas",
+    "topics": [
+     "Rule of 72: Estimate doubling time",
+     "Rule of 70: Understand inflation's impact",
+     "Rule of 114: Estimate tripling time",
+     "Rule of 144: Estimate quadrupling time",
+     "100 Minus Age: An introduction to asset allocation and its limitations",
+     "Rule of 4%: Understand retirement withdrawal assumptions and limitations",
+     "50/30/20: Budget allocation",
+     "Rule of 6 months: Emergency fund estimation",
+     "Rule of 25: Retirement corpus estimation",
+     "When financial rules of thumb can mislead you"
+    ]
+   },
+   {
+    "title": "Understand inflation deeply",
+    "topics": [
+     "What causes inflation?",
+     "How inflation is measured",
+     "Personal inflation vs reported inflation",
+     "Inflation and salary growth",
+     "Inflation and purchasing power",
+     "How inflation affects retirement",
+     "Nominal returns vs real returns"
+    ]
+   },
+   {
+    "title": "Understand time value of money",
+    "topics": [
+     "What is the time value of money?",
+     "Present value explained",
+     "Future value explained",
+     "Discounting and compounding",
+     "Opportunity cost",
+     "How time value applies to loans and investments"
+    ]
+   },
+   {
+    "title": "Understand risk and return",
+    "topics": [
+     "What is financial risk?",
+     "What is investment return?",
+     "Risk vs reward",
+     "Volatility vs permanent loss",
+     "Historical returns and future uncertainty",
+     "Why guaranteed high returns are a warning sign",
+     "Risk tolerance vs risk capacity"
+    ]
+   },
+   {
+    "title": "Understand financial mathematics",
+    "topics": [
+     "Percentage and percentage change",
+     "CAGR explained",
+     "XIRR explained",
+     "Absolute return vs annualised return",
+     "Real return vs nominal return",
+     "Tax and fee impact on returns",
+     "How to compare two investments correctly"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Bank Street",
+  "title": "Investment Fundamentals",
+  "outcome": "Grow your money",
+  "intro": "Farida wants her money to grow. See how shares, funds and gold work before you choose any.",
+  "modules": [
+   {
+    "title": "Understand the investment landscape",
+    "topics": [
+     "Saving vs investing",
+     "Why do people invest?",
+     "Overview of investment asset classes",
+     "Equity, debt, gold and real estate",
+     "Financial assets vs physical assets",
+     "Regulated vs unregulated investment opportunities",
+     "How to select an investment based on a financial goal"
+    ]
+   },
+   {
+    "title": "Understand equity and stock markets",
+    "topics": [
+     "What is a company share?",
+     "Why do companies issue shares?",
+     "What is the stock market?",
+     "NSE and BSE explained",
+     "Primary market vs secondary market",
+     "IPO explained",
+     "How stock prices change",
+     "Why stock markets rise and fall",
+     "What are dividends?",
+     "How to read basic stock market information"
+    ]
+   },
+   {
+    "title": "Learn how to analyse a company",
+    "topics": [
+     "What makes a business valuable?",
+     "Understanding revenue",
+     "Profit vs cash flow",
+     "Understanding balance sheets",
+     "Assets and liabilities of a company",
+     "EPS explained",
+     "P/E ratio explained",
+     "ROE and ROCE explained",
+     "Debt-to-equity ratio",
+     "Reading an annual report",
+     "Business quality vs stock price",
+     "Common mistakes when analysing companies"
+    ]
+   },
+   {
+    "title": "Understand mutual funds",
+    "topics": [
+     "What is a mutual fund?",
+     "How mutual funds pool money",
+     "Understanding AMC and fund managers",
+     "Equity mutual funds",
+     "Debt mutual funds",
+     "Hybrid mutual funds",
+     "Index funds",
+     "Active vs passive funds",
+     "NAV explained",
+     "Expense ratio",
+     "Exit load",
+     "How to read a mutual fund factsheet"
+    ]
+   },
+   {
+    "title": "Understand SIP and systematic investing",
+    "topics": [
+     "What is a SIP?",
+     "How monthly investing works",
+     "SIP vs lump sum",
+     "Rupee cost averaging",
+     "What happens when markets fall during a SIP?",
+     "What happens when markets rise?",
+     "Step-up SIP",
+     "SIP interruptions and missed contributions",
+     "SIP return calculations",
+     "Common SIP misconceptions"
+    ]
+   },
+   {
+    "title": "Understand debt investments",
+    "topics": [
+     "What is debt investing?",
+     "What is a bond?",
+     "Government vs corporate bonds",
+     "How bond prices work",
+     "Bond yields explained",
+     "Interest rate risk",
+     "Credit risk",
+     "Duration and maturity",
+     "Debt mutual funds",
+     "Comparing deposits and debt securities"
+    ]
+   },
+   {
+    "title": "Understand gold and alternative investments",
+    "topics": [
+     "Why do people invest in gold?",
+     "Physical gold vs digital gold",
+     "Gold ETFs and gold mutual funds",
+     "Sovereign gold bonds and their terms, where available",
+     "Understanding real estate as an asset",
+     "REITs explained",
+     "Commodities and alternative investments",
+     "Liquidity and ownership costs",
+     "Risks of speculative assets",
+     "Diversification through different assets"
+    ]
+   },
+   {
+    "title": "Build and understand a portfolio",
+    "topics": [
+     "What is a portfolio?",
+     "Asset allocation explained",
+     "Equity and debt allocation",
+     "Diversification vs over-diversification",
+     "Risk tolerance and asset allocation",
+     "The 100 minus age rule and its limitations",
+     "Rebalancing explained",
+     "What happens when one asset class falls?",
+     "Portfolio concentration risk",
+     "How to review an investment portfolio"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "The Shelter",
+  "title": "Financial Protection",
+  "outcome": "Protect your money",
+  "intro": "Gurpreet has a new baby and uneven pay. Keep one bad day from undoing years of work.",
+  "modules": [
+   {
+    "title": "Understand financial risk and protection",
+    "topics": [
+     "What is financial risk?",
+     "Types of personal financial risks",
+     "Income risk",
+     "Medical risk",
+     "Disability and loss of earning capacity",
+     "Property and liability risk",
+     "Risk prevention vs risk transfer",
+     "How financial protection fits into wealth planning"
+    ]
+   },
+   {
+    "title": "Understand health insurance",
+    "topics": [
+     "Why health insurance matters",
+     "Individual vs family floater policies",
+     "Sum insured explained",
+     "Premium explained",
+     "Deductibles and co-payments",
+     "Waiting periods",
+     "Exclusions and sub-limits",
+     "Cashless vs reimbursement claims",
+     "Network hospitals",
+     "How to read a health insurance policy",
+     "Common health insurance mistakes"
+    ]
+   },
+   {
+    "title": "Understand life insurance",
+    "topics": [
+     "Why life insurance exists",
+     "Term insurance explained",
+     "Whole life and endowment policies",
+     "ULIPs explained",
+     "Insurance vs investment",
+     "Sum assured",
+     "Premium and policy tenure",
+     "Nominee and beneficiary",
+     "Exclusions and claim process",
+     "Common life insurance mistakes"
+    ]
+   },
+   {
+    "title": "Understand personal accident and disability protection",
+    "topics": [
+     "What is personal accident insurance?",
+     "Accidental death coverage",
+     "Permanent and temporary disability",
+     "Income protection concepts",
+     "Understanding policy exclusions",
+     "Accident cover vs health insurance",
+     "How to assess protection gaps"
+    ]
+   },
+   {
+    "title": "Understand vehicle and property insurance",
+    "topics": [
+     "Why motor insurance is necessary",
+     "Third-party vs own-damage coverage",
+     "Comprehensive motor insurance",
+     "IDV explained",
+     "No-claim bonus",
+     "Home insurance basics",
+     "Property coverage and exclusions",
+     "Claim procedures and documentation"
+    ]
+   },
+   {
+    "title": "Understand insurance claims and policy management",
+    "topics": [
+     "How insurance claims work",
+     "Claim intimation",
+     "Documentation",
+     "Cashless and reimbursement processes",
+     "Claim rejection and common reasons",
+     "Grievance resolution basics",
+     "Renewal and policy review",
+     "How to organise insurance documents"
+    ]
+   },
+   {
+    "title": "Protect against fraud and financial scams",
+    "topics": [
+     "Common financial scams in India",
+     "Ponzi schemes explained",
+     "Pyramid schemes explained",
+     "Fake investment opportunities",
+     "Digital payment fraud",
+     "Phishing and impersonation",
+     "Social media financial influencers",
+     "How to verify a financial intermediary",
+     "What to do after suspected fraud"
+    ]
+   },
+   {
+    "title": "Build a complete protection plan",
+    "topics": [
+     "Build your financial protection checklist",
+     "Emergency fund vs insurance",
+     "Life and health protection together",
+     "Outstanding debt and dependants",
+     "Financial documents and nominees",
+     "Review protection every year"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Family House",
+  "title": "Financial Planning",
+  "outcome": "Plan your future",
+  "intro": "Thomas is about to retire. Get ready for a home, children, tax and life after work.",
+  "modules": [
+   {
+    "title": "Set financial goals",
+    "topics": [
+     "What is financial goal planning?",
+     "Short-term, medium-term and long-term goals",
+     "How to make financial goals measurable",
+     "Prioritising multiple financial goals",
+     "Goal cost vs available resources",
+     "How to calculate the monthly savings required",
+     "What happens when your goals change?"
+    ]
+   },
+   {
+    "title": "Understand retirement planning",
+    "topics": [
+     "Why retirement planning should start early",
+     "What does retirement actually cost?",
+     "How to estimate retirement expenses",
+     "Understanding retirement corpus",
+     "Inflation and retirement",
+     "How long should retirement savings last?",
+     "Retirement income sources",
+     "Understanding withdrawal strategies",
+     "Sequence of returns risk",
+     "Common retirement planning mistakes"
+    ]
+   },
+   {
+    "title": "Understand home ownership and property planning",
+    "topics": [
+     "Rent vs buy",
+     "Understanding home loan eligibility",
+     "Down payment explained",
+     "EMI and loan tenure",
+     "Fixed vs floating interest rates",
+     "Total cost of buying a house",
+     "Maintenance, taxes and transaction costs",
+     "Understanding property appreciation",
+     "When renting may make more sense",
+     "How to plan for a home purchase"
+    ]
+   },
+   {
+    "title": "Plan for children's education and family goals",
+    "topics": [
+     "Understanding future education costs",
+     "Inflation in education",
+     "Estimating future education expenses",
+     "Planning multiple family goals",
+     "Time horizon and asset allocation",
+     "Education funding vs other priorities",
+     "What happens if the target amount changes?"
+    ]
+   },
+   {
+    "title": "Understand tax planning",
+    "topics": [
+     "Why taxes exist",
+     "Understanding taxable income",
+     "Salary structure and deductions",
+     "Old vs new tax regime",
+     "Tax treatment of common investments",
+     "Capital gains explained",
+     "Tax on interest income",
+     "Tax planning vs tax evasion",
+     "How to organise tax documents",
+     "Common tax planning mistakes"
+    ]
+   },
+   {
+    "title": "Understand estate and succession planning",
+    "topics": [
+     "What is estate planning?",
+     "Why making a will matters",
+     "Understanding nominees",
+     "Nominee vs legal heir",
+     "Asset documentation",
+     "Understanding succession basics",
+     "Digital asset documentation",
+     "How to organise family financial information"
+    ]
+   },
+   {
+    "title": "Understand financial independence",
+    "topics": [
+     "What is financial independence?",
+     "Financial independence vs early retirement",
+     "Understanding financial freedom",
+     "Calculate your financial independence number",
+     "Passive income vs portfolio withdrawals",
+     "The Rule of 25 and its limitations",
+     "How savings rate changes your journey",
+     "Financial independence scenarios"
+    ]
+   },
+   {
+    "title": "Build your complete financial plan",
+    "topics": [
+     "What is a personal financial plan?",
+     "Calculate your current net worth",
+     "Understand your monthly cash flow",
+     "Establish emergency reserves",
+     "Set financial goals",
+     "Plan investment contributions",
+     "Review protection requirements",
+     "Create a financial calendar",
+     "Conduct an annual financial review",
+     "How to update your financial plan after life changes"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "The Hilltop",
+  "title": "Financial Decision Making",
+  "outcome": "Make informed decisions",
+  "intro": "All five friends meet again. Weigh up any money choice calmly, on your own.",
+  "modules": [
+   {
+    "title": "Understand behavioural finance",
+    "topics": [
+     "What is behavioural finance?",
+     "Fear and greed in investing",
+     "Herd mentality",
+     "Loss aversion",
+     "Confirmation bias",
+     "Overconfidence bias",
+     "FOMO in financial decisions",
+     "Anchoring bias",
+     "How emotions influence buying and selling",
+     "Building a rational decision-making process"
+    ]
+   },
+   {
+    "title": "Understand market cycles",
+    "topics": [
+     "What are market cycles?",
+     "Bull markets",
+     "Bear markets",
+     "Market corrections",
+     "Volatility and drawdowns",
+     "Why market crashes happen",
+     "Recovery after market declines",
+     "Understanding historical market cycles",
+     "Why timing the market is difficult",
+     "Long-term investing vs short-term speculation"
+    ]
+   },
+   {
+    "title": "Learn to evaluate investment opportunities",
+    "topics": [
+     "How to evaluate an investment opportunity",
+     "Understanding the product",
+     "Understanding the provider",
+     "Understanding the underlying risks",
+     "Understanding costs and fees",
+     "Liquidity and exit conditions",
+     "Historical performance vs future potential",
+     "Detecting misleading return claims",
+     "Investment suitability",
+     "Building an investment checklist"
+    ]
+   },
+   {
+    "title": "Understand portfolio monitoring and rebalancing",
+    "topics": [
+     "Why portfolio monitoring matters",
+     "What should you track?",
+     "Understanding portfolio performance",
+     "Asset allocation drift",
+     "Portfolio rebalancing",
+     "Rebalancing vs frequent trading",
+     "Reviewing investment costs",
+     "When financial goals change",
+     "Building a portfolio review routine"
+    ]
+   },
+   {
+    "title": "Learn to make financial decisions",
+    "topics": [
+     "How to make a financial decision",
+     "Opportunity cost",
+     "Comparing alternatives",
+     "Understanding trade-offs",
+     "Short-term vs long-term decisions",
+     "When to wait and when to act",
+     "How to avoid decision paralysis",
+     "Using data instead of assumptions",
+     "Build your personal decision framework"
+    ]
+   },
+   {
+    "title": "Understand real-world financial case studies",
+    "topics": [
+     "Case study: First salary and first budget",
+     "Case study: Building savings from zero",
+     "Case study: Managing multiple loans",
+     "Case study: Starting a family",
+     "Case study: Buying a home",
+     "Case study: Planning for retirement",
+     "Case study: Recovering from a financial mistake",
+     "Case study: Financial independence journey"
+    ]
+   },
+   {
+    "title": "Understand financial mistakes and recovery",
+    "topics": [
+     "Common personal finance mistakes",
+     "Over-borrowing",
+     "Investing without understanding",
+     "Following tips blindly",
+     "Ignoring insurance",
+     "Panic selling",
+     "Chasing unrealistic returns",
+     "Recovering from financial setbacks",
+     "Learning from financial mistakes"
+    ]
+   },
+   {
+    "title": "Become your own financial learner",
+    "topics": [
+     "How to stay financially educated",
+     "Finding trustworthy financial information",
+     "Understanding financial news",
+     "Reading official financial documents",
+     "Evaluating financial influencers",
+     "Following regulatory updates",
+     "Building a personal financial learning plan",
+     "Conducting an annual financial review"
+    ]
+   }
+  ]
+ }
+]

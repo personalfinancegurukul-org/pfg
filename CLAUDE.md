@@ -8,11 +8,11 @@ Read `TODO.md`. In your first reply, tell the user in a few simple lines where t
 
 ## What this is
 
-PersonalFinanceGurukul: an India-first platform that teaches adults (18+) about money. The user approved the v8 design on 24 December 2026, and the real product is now being built. Phase 1 is built in a monorepo next to this folder, `../pfg-app`, by two people with AI, with a goal of about a month from 25 December 2026. Its `README.md` has the structure and rules, `WHY.md` the reason for each part, and `docs/architecture.html` here is the picture. Only the skeleton exists so far. Start each part only after the user says yes:
+PersonalFinanceGurukul: an India-first platform that teaches adults (18+) about money. The user approved the v8 design on 24 December 2026, and the real product is now being built. Phase 1 is built in this repo by two people with AI, with a goal of about a month from 25 December 2026. It was a separate folder, `../pfg-app`, until 27 December 2026; that copy is an old backup, so don't change it. `readme.md` has the structure and rules, `WHY.md` the reason for each part, `docs/REBUILD-GUIDE.md` the steps, and `docs/architecture.html` is the picture. Run `npm run check` in the main folder before a release. Sign-up and login work; `TODO.md` says what is next. In the web app, pages in `routes/_in` need login. Start each part only after the user says yes:
 
-1. `apps/website` (TanStack Start, at `/`): public pages. `apps/website` in this folder is the old Next.js version: take text, CSS, drawings and sums from it, and add nothing new to it (the user made an exception for My Finance Check on 26 December 2026).
+1. `apps/website-new` (TanStack Start, at `/`): public pages. `apps/website` is the old Next.js version and is the one that is live: it isn't a workspace and has its own `npm install`. Take text, CSS, drawings and sums from it, and add nothing new to it (the user made an exception for My Finance Check on 26 December 2026). `website-new` takes its place and name when it matches.
 2. `apps/webapp` (TanStack Start and Query, at `/learn`): sign-up, lessons, progress.
-3. `apps/backend` (Hono, at `/api`): modules `auth`, `progress`, `tracking`. Tracking records actions, never money amounts; the privacy page and consent come first.
+3. `apps/backend` (Hono, at `/api`): modules `auth`, `profile`, `progress`, `tracking`, `experiments`. Login is our own, in `platform/auth`, which knows nothing about PFG: read its `README.md` before any login work. The database is plain Postgres (Docker now, AWS later). Tracking records actions, never money amounts; the privacy page and consent come first. Each module stands alone: its own `tables` folder of SQL, its own schema (`pfg_NAME`), and no links to another module's tables.
 
 `docs/design/v9` is the reference for how every page looks.
 

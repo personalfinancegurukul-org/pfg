@@ -18,11 +18,30 @@ Last updated 27 December 2026. The design (now `docs/design/v9`) is approved and
 - [ ] Add a contact email to the privacy page, check that page against what Vercel keeps, and move to the user's own web address when they have one.
 - [x] Agree the structure: a monorepo with three apps and three shared packages (`docs/architecture.html`).
 - [ ] Agree what phase 1 includes (goal: about a month from 25 December 2026, two people). Suggested: one full module, not all 397 topics.
-- [x] Skeleton of `../pfg-app`: every address opens a “not built yet” page, one test backend route, and tests for the structure rules.
-- [ ] Bring the website into `../pfg-app/apps/website`, page by page, landing page first. Same looks; compare pictures before it replaces the live site. Ask before starting.
-- [ ] Learning app in `../pfg-app/apps/webapp`. Ask before starting.
-- [ ] Choose where `../pfg-app` is hosted and put its three apps behind one address.
-- [ ] Backend modules in `../pfg-app/apps/backend`: `tracking` (after the privacy page and consent), `auth`, `progress`. Needs a database and login service, and the decision on passwords or email codes (suggested: email codes).
+- [x] Skeleton, moved here from `../pfg-app` on 27 December 2026 (branch `new-platform`): every address opens a “not built yet” page, one test backend route, and tests for the structure rules.
+- [x] Database table files, one set per backend module (`apps/backend/src/modules/*/tables`). Tested on a throwaway Postgres only.
+- [x] Database on each computer with Docker: `npm run db` starts and updates it, `npm run db:reset` empties it (28 December 2026). Made-up learners: later.
+- [ ] Permanent IDs for every module, topic and quiz in `packages/content`, before any progress is saved.
+- [ ] Each backend module can remove one learner's data, called together when an account is deleted.
+- [ ] Bring the website into `apps/website-new`, page by page, landing page first. Same looks; compare pictures before it replaces the live site. Ask before starting.
+- [ ] Learning app in `apps/webapp`. Ask before starting.
+- [ ] Choose where the new apps are hosted and put its three apps behind one address.
+
+### Now, one step at a time. Finish one and let the user try it before the next
+- [x] **1. Sign-up**, from the page to the database: details, code by email, account (28 December 2026). Emails go to a file for now.
+- [x] **2. Login**, from the page to the database: log in, log out, forgot password, and pages that need login (28 December 2026). Also devices, a 10-minute JWT and addresses under `/api/v1`.
+- [x] **Roles and permissions** from the user's spec: tables, addresses, checks, and `npm run make-admin` (28 December 2026). No admin screens yet, and PFG's own roles and permissions aren't decided.
+- [x] **Closing auth** (28 December 2026): a full log of who, which device and where; devices and logins, log out one or all; change password; switch a person off and on. The addresses work, the pages come with step 3.
+- [ ] **3. Profile**: show and change your own details, change password, and "where you're logged in". Also save the 18+ tick from sign-up (today it is checked on the page but not saved) and the agreement to the privacy page.
+
+### Placeholders: not now
+- [ ] **Choose what people must verify**, in auth's settings (`apps/backend/src/modules/auth/index.ts`): `mustVerify: ['email']` now, `['email', 'mobile']` later. Build it with the first of Google login or SMS. Google already checks the email, so those people skip the email code, but still verify a mobile if the list has it.
+- [ ] Before real people sign up: choose an email service, update the privacy page, and tell auth the visitor's real IP once hosting is chosen (`apps/backend/src/modules/auth`).
+- [ ] Before launch: delete security log rows and empty session IPs after a year (a daily job; a lawyer confirms the year), delete an account, email people about a new device or changed password, and fill country, region and city from the hosting (`placeOf`).
+- [ ] The rest of login: the list is at the end of `platform/auth/README.md`.
+- [ ] `notifications`, a separate module. It is given a user and a message, asks auth which devices that person is logged in on, and sends. Auth knows people and devices; only `notifications` keeps push tokens (Firebase) and knows how to send. Security messages go to every device, reminders only to the one used last. No money details in a message.
+- [ ] `progress`, then `tracking` (after the privacy page and consent), then `experiments`.
+- [ ] **Tracking plan, for when auth is closed:** save where visitors come from when they open the landing page, and link it to the account if they sign up. Add `utm_source`, `utm_medium` and `utm_content` to `pfg_tracking.visits` (`campaign` and `came_from` are there; no city). Order: columns, privacy text and consent banner for the user to approve, then `POST /api/v1/tracking/visits`. Never use auth's security log for this.
 
 ## Next, waiting for a yes
 - **My Finance Check** (`docs/design/v9/My-Finance-Check.html`, made by `source/finance.py`): a friendlier, seven-part version of the money health check. The user wants it kept separate from page 19 and the playable version (25 December 2026). The landing page's Money Check is now called “Money Style Quiz”.
@@ -34,7 +53,7 @@ Last updated 27 December 2026. The design (now `docs/design/v9`) is approved and
 ## Design still to do
 - [x] Left side panel on every logged-in page (v8): then the menu. On phones the menu button opens it. On desktop it collapses to icons with "PFG".
 - [x] Profile (`docs/design/v8/17-profile.html`) and change password (`docs/design/v8/18-change-password.html`), opened from the account menu.
-- [ ] Decide: passwords or email codes. Sign-up still promises "No password to remember", which clashes with the change password screen.
+- [ ] The v9 sign-up design still says "No password to remember". The real page is right; change the design when it is next touched.
 - [ ] Decide which languages to offer. Hindi shows as coming soon.
 - [x] Learn road (`docs/design/v8/02-learning-path.html`): street scene with the next step, progress road that stays on screen, finished modules as score badges that open, current module opened into its next steps.
 - [x] Top bar on every logged-in page: menu button, language, notifications, profile menu (View profile, Change password, Log out).

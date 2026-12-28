@@ -1,0 +1,11 @@
+# The database for your own computer only. Start it with: npm run db
+name: pfg
+services:
+  database:
+    image: postgres:16
+    ports: ['127.0.0.1:5433:5432'] # 5433, so it doesn't clash with another Postgres
+    environment: { POSTGRES_USER: pfg, POSTGRES_PASSWORD: pfg, POSTGRES_DB: pfg }
+    volumes: ['database:/var/lib/postgresql/data']
+    healthcheck: { test: ['CMD', 'pg_isready', '-h', '127.0.0.1', '-U', 'pfg'], interval: 1s, retries: 60 }
+volumes:
+  database:
