@@ -5,7 +5,7 @@ description: How every Personal Finance Gurukul video is planned, written, drawn
 
 # PFG video guideline
 
-**The model is the Welcome video, "The case of the missing salary"** (`docs/Lessons (no voiceover)/00 Welcome/PFG_Welcome_Video/welcome-video.mp4`, made by `docs/design/source/welcome.py`). The user approved its style. Watch stills of it before you start.
+**The model is the Welcome video, "The case of the missing salary"** (`docs/Lessons/00 Welcome/v2/welcome-video.mp4`, made by `docs/design/source/welcome.py`). The user approved its style. Watch stills of it before you start.
 
 **The one rule: act it out, don't tell it.** If a scene is a person standing beside a card of text, it isn't finished. The New Year video was first made that way and the user rejected it: "the font and animation and engaging thing are missing".
 
@@ -18,7 +18,7 @@ description: How every Personal Finance Gurukul video is planned, written, drawn
 
 ## 1. Before you write
 
-1. Look for a script the user already wrote or changed, in the **main folder** under `docs/Lessons (no voiceover)/`, not only in your worktree. **The user's words win.** Never overwrite their script. If the words are too long or hard, say so and suggest a cut; don't cut quietly.
+1. Look for a script the user already wrote or changed, in the **main folder** under `docs/Lessons/`, not only in your worktree. **The user's words win.** Never overwrite their script. If the words are too long or hard, say so and suggest a cut; don't cut quietly.
 2. Settle these five. Take them from the request or the roadmap, and ask only what you can't work out:
    - **One idea:** "After this, the viewer can ___." Two ideas means two videos.
    - **Who leads**, and who helps (section 5).
@@ -166,7 +166,7 @@ Work in this order: **feel it, see it, name it, try it.** The proper word comes 
 
 ## 9. Script format
 
-Save as `docs/Lessons (no voiceover)/<place>/PFG_<Name>_Video/PFG_<Name>_Video_script.md`. Start with the one idea, lead, length, size and action. Then, for each scene:
+Save as `docs/Lessons/<place>/PFG_<Name>_Video/PFG_<Name>_Video_script.md`. Start with the one idea, lead, length, size and action. Then, for each scene:
 
 | Time | Voice (who, feeling, exact words) | Picture (what happens) | Words on screen (1 to 5) | Sound |
 |---|---|---|---|---|

@@ -1,2 +1,6 @@
 .DS_Store
 __pycache__/
+
+# The repository is public: new videos and the channel plan stay on our computers. Videos already in git stay tracked.
+docs/Lessons/**/*.mp4
+docs/roadmap/PersonalFinanceGurukul_Channel_Roadmap.html

@@ -1,5 +1,5 @@
 # The welcome video, "The case of the missing salary", acted out instead of told. Every movement is worked out from the time, in frame().
-# Builds ../../Lessons (no voiceover)/00 Welcome/PFG_Welcome_Video/welcome-video.mp4. Voices and music are in voice/, made in ElevenLabs;
+# Builds ../../Lessons/00 Welcome/v2/welcome-video.mp4. Voices and music are in voice/, made in ElevenLabs;
 # the small sounds are made here. Run: python3 welcome.py (film.py draws the frames)
 import math,random
 from film import *
@@ -462,4 +462,4 @@ for k in range(int(STOP*100)):             # in steps of 10 ms
     for n in range(k*h,min((k+1)*h,len(bed))):bed[n]=int(mus[(n-int(base*RATE))%len(mus)]*(level+(new-level)*(n-k*h)/h))
     level=new
 if __name__=='__main__':
-    render('../../Lessons (no voiceover)/00 Welcome/PFG_Welcome_Video/welcome-video.mp4','Welcome video',css,body,js,FRAMES,[(0,bed)]+[(int(AT[n]*RATE),snd(n,RATE)) for n in VOICE]+[(max(0,int(t*RATE)),a) for t,a in FX])
+    render('../../Lessons/00 Welcome/v2/welcome-video.mp4','Welcome video',css,body,js,FRAMES,[(0,bed)]+[(int(AT[n]*RATE),snd(n,RATE)) for n in VOICE]+[(max(0,int(t*RATE)),a) for t,a in FX])
