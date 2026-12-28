@@ -1,6 +1,6 @@
 import { createHmac, randomInt, timingSafeEqual } from 'node:crypto'
-import type { UserId } from './log.ts'
-import type { Query } from './settings.ts'
+import type { UserId } from '../activity/security-log.ts'
+import type { Query } from '../settings.ts'
 
 export type Purpose = 'verify-email' | 'reset-password'
 

@@ -1,11 +1,10 @@
 import { createHash, createHmac, randomBytes } from 'node:crypto'
 import type { Context } from 'hono'
 import { deleteCookie, getCookie, setCookie } from 'hono/cookie'
-import { defineMiddleware } from 'hono/handler'
 import { sign, verify } from 'hono/jwt'
-import { note, type UserId } from './log.ts'
-import type { Query, Settings } from './settings.ts'
-import { rememberDevice, visitorOf, type Visitor } from './visitor.ts'
+import { note, type UserId } from '../activity/security-log.ts'
+import { rememberDevice, visitorOf, type Visitor } from '../activity/visitor.ts'
+import type { Query, Settings } from '../settings.ts'
 
 /** What the rest of the code sees. id is users.user_id, the id every module saves. */
 export type User = { id: string; name: string; email: string; language: 'en' | 'hi' }
@@ -23,6 +22,8 @@ export const ACTIVE = `s.ended_at is null and s.expires_at > now() and u.is_acti
     select from auth.role_permissions rp join auth.permissions p using (permission_id) where rp.role_id = u.role_id and p.module = 'AUTH'))`
 
 const hashOf = (token: string) => createHash('sha256').update(token).digest('hex')
+
+export type Sessions = ReturnType<typeof createSessions>
 
 export function createSessions(settings: Settings) {
   const { database, origin } = settings
@@ -81,6 +82,7 @@ export function createSessions(settings: Settings) {
     setCookie(c, jwtCookie, jwt, { ...cookieOptions, maxAge: JWT_MINUTES * 60 })
   }
 
+  /** Who sent this request. With trustJwt, a good JWT is enough; without it, always asks the database. */
   async function findUser(c: Context, trustJwt: boolean): Promise<User | undefined> {
     const token = getCookie(c, cookie)
     if (!token) return undefined
@@ -112,30 +114,6 @@ export function createSessions(settings: Settings) {
     return user
   }
 
-  /**
-   * Lets only logged-in people through. After it, c.get('user') says who.
-   * It trusts a JWT for up to 10 minutes, so someone logged out elsewhere or switched off can stay in that long.
-   */
-  const requireUser = userFrom(true)
-
-  /** The same, but always asks the database. For serious changes, such as roles or a password. */
-  const requireUserNow = userFrom(false)
-
-  function userFrom(trustJwt: boolean) {
-    return defineMiddleware<AuthEnv>(async (c, next) => {
-      const user = await findUser(c, trustJwt)
-      if (!user) return c.json({ error: 'not-logged-in' }, 401)
-      c.set('user', user)
-      await next()
-    })
-  }
-
-  /** Refuses changes sent from another website, which would carry our cookie. */
-  const sameSite = defineMiddleware(async (c, next) => {
-    if (!/^(GET|HEAD|OPTIONS)$/.test(c.req.method) && c.req.header('origin') !== origin) return c.json({ error: 'wrong-site' }, 403)
-    await next()
-  })
-
   /** Clears the login from this browser. */
   function forget(c: Context) {
     deleteCookie(c, cookie, cookieOptions)
@@ -159,7 +137,7 @@ export function createSessions(settings: Settings) {
       if (rows[0]) await endSessionsOf(db, rows[0].user_id)
     })
 
-  return { startSession, keepInBrowser, requireUser, requireUserNow, sameSite, logout, forget, endAllSessions }
+  return { startSession, keepInBrowser, findUser, logout, forget, endAllSessions }
 }
 
 /** Logs a person out everywhere, or everywhere except one login. doneBy is the admin, if it was one. */

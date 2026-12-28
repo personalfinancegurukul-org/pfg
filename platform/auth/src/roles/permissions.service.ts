@@ -1,9 +1,9 @@
-import { defineMiddleware } from 'hono/handler'
-import { note } from './log.ts'
-import type { AuthEnv } from './sessions.ts'
-import type { Settings } from './settings.ts'
+import { note } from '../activity/security-log.ts'
+import type { Settings } from '../settings.ts'
 
 export type Permission = { permissionId: number; permissionCode: string; displayName: string; module: string | null }
+
+export type Permissions = ReturnType<typeof createPermissions>
 
 export function createPermissions({ database }: Settings) {
   /** Everything a person may do: the active permissions of their active role. Takes the id other modules know. */
@@ -31,15 +31,6 @@ export function createPermissions({ database }: Settings) {
     }
   }
 
-  /** Put it after requireUser: .delete('/reports/:id', requirePermission('REPORT_DELETE'), ...) */
-  const requirePermission = (permissionCode: string) =>
-    defineMiddleware<AuthEnv>(async (c, next) => {
-      const user = c.get('user')
-      if (!user) return c.json({ error: 'not-logged-in' }, 401)
-      if (!(await hasPermission(user.id, permissionCode))) return c.json({ error: 'not-allowed' }, 403)
-      await next()
-    })
-
   /**
    * Makes someone SUPER_ADMIN, and repairs that role if it was damaged. For a command on the server, never for an address:
    * it asks for no permission. False if no active person has checked that email.
@@ -62,5 +53,5 @@ export function createPermissions({ database }: Settings) {
       return true
     })
 
-  return { permissionsOf, hasPermission, requirePermission, makeSuperAdmin }
+  return { permissionsOf, hasPermission, makeSuperAdmin }
 }

@@ -1,36 +1,34 @@
 import { Hono } from 'hono'
 import { bodyLimit } from 'hono/body-limit'
-import { createDevices } from './devices.ts'
-import { createPasswordLogin } from './password.ts'
-import { createPermissions } from './permissions.ts'
-import { createRoles } from './roles.ts'
-import { createSessions } from './sessions.ts'
+import { loginRoutes } from './login/login.routes.ts'
+import { createPermissionGuards } from './roles/permissions.guard.ts'
+import { createPermissions } from './roles/permissions.service.ts'
+import { roleRoutes } from './roles/roles.routes.ts'
+import { createSessionGuards } from './sessions/sessions.guard.ts'
+import { sessionRoutes } from './sessions/sessions.routes.ts'
+import { createSessions } from './sessions/sessions.service.ts'
 import { checkSettings, type Settings } from './settings.ts'
 
 // Login, sessions, roles and the security log, for any product. The plan and rules are in ../README.md.
 // This is the front door: products import only this file, and later may reach it over the network instead.
 // It must never import a product's code.
 
-export type { Permission } from './permissions.ts'
-export type { AuthEnv, User } from './sessions.ts'
+export type { Permission } from './roles/permissions.service.ts'
+export type { AuthEnv, User } from './sessions/sessions.service.ts'
 export type { Database, Email, Place, Query, Settings } from './settings.ts'
 
 export function createAuth(settings: Settings) {
   checkSettings(settings)
   const sessions = createSessions(settings)
-  const { requireUser, requireUserNow, sameSite, endAllSessions } = sessions
+  const guards = createSessionGuards(settings, sessions)
   const permissions = createPermissions(settings)
+  const { requirePermission } = createPermissionGuards(guards, permissions)
 
   const routes = new Hono()
-    .use(sameSite, bodyLimit({ maxSize: 10_000 }))
-    .get('/me', requireUser, (c) => c.json(c.get('user')))
-    .post('/logout', async (c) => {
-      await sessions.logout(c)
-      return c.json({ ok: true })
-    })
-    .route('/', createDevices(settings, sessions))
-    .route('/', createRoles(settings, sessions, permissions))
-    .route('/', createPasswordLogin(settings, sessions))
+    .use(guards.sameSite, bodyLimit({ maxSize: 10_000 }))
+    .route('/', sessionRoutes(settings, sessions, guards))
+    .route('/', roleRoutes(settings, guards, permissions))
+    .route('/', loginRoutes(settings, sessions, guards)) // last, because its limit on tries is only for these
 
-  return { routes, sameSite, requireUser, requireUserNow, endAllSessions, ...permissions }
+  return { routes, ...guards, endAllSessions: sessions.endAllSessions, requirePermission, ...permissions }
 }

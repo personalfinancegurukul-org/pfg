@@ -22,6 +22,28 @@ Aim: the smallest login that is safe. If something isn't listed under "Build now
 | Redis, Keycloak, a separate login service | Postgres sessions are too slow, or applications on different websites need one shared login |
 | Merchants, companies, invitations | Not planned |
 
+## Folders
+
+One folder for each feature, so a change stays in one place:
+
+```
+src/
+  index.ts       the front door: createAuth()
+  settings.ts    what the application must pass in
+  login/         sign-up, email check, log in, forgot, reset and change password, email codes
+  sessions/      staying logged in, the JWT, devices, logging out
+  roles/         roles, permissions, switching people off
+  activity/      the security log, and what we know about a visitor
+```
+
+| File ends with | What goes in it |
+|---|---|
+| `.routes.ts` | Addresses: reads and checks the request, calls a service, answers. No SQL |
+| `.service.ts` | Rules and SQL. Knows nothing about addresses |
+| `.guard.ts` | Middleware that says who may pass |
+
+It is the NestJS way of sorting files, without the NestJS framework. `sessions.service.ts` is the one service that touches the request, because it reads and sets the cookies. Google login will be `login/google.routes.ts` and `login/google.service.ts`.
+
 ## Design patterns
 
 | Pattern | How we use it |
@@ -181,7 +203,7 @@ These addresses check the session in the database, not only the JWT.
 2. Secrets come from the environment. The backend stops at start if one is missing.
 3. Write the log row in the same transaction as the change it records.
 4. Limit repeated login requests from one IP, with a high number, because many Indian phones share one.
-5. Everything goes in the log through one function, `note()` in `src/log.ts`, with a fixed list of actions.
+5. Everything goes in the log through one function, `note()` in `src/activity/security-log.ts`, with a fixed list of actions.
 6. If the log row can't be saved, the change isn't saved either.
 7. The database refuses to edit the log or delete rows younger than a year. This stops mistakes and bugs, not the owner of the database. On the live server, let the backend log in as a user that doesn't own the tables.
 8. Only the IP is hard to fake, once `clientIp` is right. The rest is what the browser or app says: a clue, never proof. Never block someone because of their city.

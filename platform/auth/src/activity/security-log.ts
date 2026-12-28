@@ -1,4 +1,4 @@
-import type { Query } from './settings.ts'
+import type { Query } from '../settings.ts'
 import type { Visitor } from './visitor.ts'
 
 export type UserId = string

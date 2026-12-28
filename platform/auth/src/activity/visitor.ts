@@ -2,7 +2,7 @@ import { randomUUID } from 'node:crypto'
 import { isIP } from 'node:net'
 import type { Context } from 'hono'
 import { getCookie, setCookie } from 'hono/cookie'
-import type { Place, Settings } from './settings.ts'
+import type { Place, Settings } from '../settings.ts'
 
 /** What we note about a request. Only the IP is hard to fake: the rest is what the browser or app says, so it is a clue, never proof. */
 export type Visitor = Place & {

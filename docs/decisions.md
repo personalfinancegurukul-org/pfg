@@ -6,6 +6,7 @@ Where Claude disagreed or saw a risk, what it suggested, and what was decided. N
 
 | Topic | Asked for | Claude's concern or suggestion | Outcome |
 |---|---|---|---|
+| Folders in the auth module | NestJS or Spring Boot style folders instead of a flat list | Agrees with one folder for each feature, as in NestJS. Not Spring's folders by layer (one change would open three), not the NestJS framework, and no repository, DTO or entity files | Built: `login`, `sessions`, `roles`, `activity` |
 | One id for each user | A `uuid` as `user_id`, and no `public_id` | Agrees: nothing to mix up, and it was free to change before anyone signed up. Roles and permissions keep numbers, as in the RBAC spec | Built |
 | `additional_info` in `user_devices` and `sessions` | JSON for anything extra | Agrees, with the same limits as in `users`. The security log stays without JSON | Added |
 | Activity log and security audit | Five tables, a service with 11 methods, JSON details, coordinates, and every device detail | We had four of the five tables under other names. One log, not two. One function, not 11. No JSON (a secret would end up in it) and no coordinates. Wait with SMS events, alerts, request ids and automatic clean-up until something uses them. Suggested waiting with manufacturer, model, build and platform too | Built that way, but the user keeps manufacturer, model, build and platform, empty for now, and country, region and city beside the IP |
