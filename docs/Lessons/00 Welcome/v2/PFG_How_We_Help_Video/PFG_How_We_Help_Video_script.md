@@ -1,4 +1,3 @@
-# How we helped Arnav: video script
 
 - **Status:** script written, waiting for approval. The video isn't made yet.
 - **Goal:** introduce Personal Finance Gurukul and what we offer, from the customer's side.

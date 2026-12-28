@@ -6,6 +6,7 @@ Where Claude disagreed or saw a risk, what it suggested, and what was decided. N
 
 | Topic | Asked for | Claude's concern or suggestion | Outcome |
 |---|---|---|---|
+| Welcome video v3 | Make the final video from the new script | The script is 793 words, all narrator, about 7 minutes. Suggested about 3 minutes, acted by the five friends, with subscribe and the tagline said only once, in the ending clip | Agreed. The user's script is unchanged; the short one is a separate file |
 | Footer | Improve it, it looked off | Agrees: logo and one line, two groups of links, small print under a line. YouTube, Instagram and email are still missing | Built |
 | Tagline with the logo | “Learn • Experiment • Grow” wherever the logo is | Agrees: the brand guidelines show the logo this way. Left off the app's narrow side panel, where it would be too small to read, and the finished videos | Built on the website, My Finance Check and v9's public pages |
 | Menu stays on screen | Keep the header menu sticky | Agrees, on every page with the menu. The risk: `/road` already has a bar that stays, so both were made slimmer. If it feels crowded on a phone, let only the road bar stay there | Built |
