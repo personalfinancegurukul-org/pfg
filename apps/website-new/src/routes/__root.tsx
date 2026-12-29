@@ -1,8 +1,9 @@
 import logo from '@pfg/brand/logo.svg'
-import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router'
+import { HeadContent, Outlet, Scripts, createRootRoute } from '@tanstack/react-router'
 import type { ReactNode } from 'react'
 import { Link } from '@/components/Link'
 import { Curve, Footer, Nav } from '@/components/Site'
+import { useCountVisit } from '@/lib/visit'
 import site from '@/styles/site.css?url'
 
 // No styles here: the website's are in _site, because the finance check's short class names clash with them.
@@ -12,6 +13,7 @@ export const Route = createRootRoute({
     links: [{ rel: 'icon', href: logo }],
   }),
   shellComponent: Document,
+  component: () => { useCountVisit(); return <Outlet /> },
   notFoundComponent: () => (
     <>
       <link rel="stylesheet" href={site} />

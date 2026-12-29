@@ -1,7 +1,7 @@
 import type { OverviewLevel, OverviewModule } from '@pfg/contracts'
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { Link } from '@tanstack/react-router'
-import { type CSSProperties, useState } from 'react'
+import { type CSSProperties, type ReactNode, useState } from 'react'
 import { overview } from './api'
 import home from './art/road-1.svg'
 import market from './art/road-2.svg?raw'
@@ -9,6 +9,7 @@ import bank from './art/road-3.svg?raw'
 import shelter from './art/road-4.svg'
 import family from './art/road-5.svg'
 import hilltop from './art/road-6.svg'
+import welcome from './art/welcome.jpg'
 import evening from '@/art/evening.svg'
 import scene from '@/art/scene.svg?raw' // its trees and houses run on past its edges, which an <img> would cut
 import { RoadBar } from './RoadBar'
@@ -40,7 +41,11 @@ export function Overview({ name }: { name: string }) {
     )
   if (!data) return <main className="wrap" aria-busy="true"><p className="note">Opening your learning…</p></main>
 
-  const { next, levels } = data
+  const { next, levels, sidePaths } = data
+  const stops = [
+    { id: 'welcome', name: 'Welcome', note: '5 min video' },
+    ...levels.map((l) => ({ id: l.id, name: l.name, note: `${lessons(l)} lessons` })),
+  ]
   const here = levels.find((l) => l.modules.some((m) => m.lessons.some((x) => x.id === next?.lessonId)))
   return (
     <main className="ov">
@@ -51,15 +56,25 @@ export function Overview({ name }: { name: string }) {
           {next ? (
             <>
               <p>Start here: <b>{next.title}</b>{next.minutes && <> ({next.minutes}&nbsp;min)</>}</p>
-              <Link className="ov-go" to="/lesson/$slug" params={{ slug: next.lessonId }}>Start</Link>
+              <div className="ov-links">
+                <Link className="ov-go" to="/lesson/$slug" params={{ slug: next.lessonId }}>Start</Link>
+                <a href="#welcome">Watch the welcome</a>
+                <a href={`#${levels[0].id}`}>See the first place</a>
+              </div>
             </>
           ) : <p>The first lessons are coming soon.</p>}
         </div>
         <div className="ov-scene" aria-hidden="true" dangerouslySetInnerHTML={{ __html: scene }} />
         <Curve fill="var(--tdk)" />
       </div>
-      <RoadBar levels={levels} here={here?.id} />
+      <RoadBar stops={stops}><b>{levels.reduce((n, l) => n + lessons(l), 0)}</b>lessons in all</RoadBar>
+      <Welcome />
       {levels.map((l, i) => <Place key={l.id} level={l} at={i} last={i === levels.length - 1} here={l === here} next={next?.lessonId} />)}
+      <div className="ov-side">
+        <h2>Side paths for your life</h2>
+        <p>Extra paths next to the main road, for where you are in life.</p>
+        <ul>{sidePaths.map((s) => <li key={s}>{s}</li>)}</ul>
+      </div>
       <div className="ov-end">
         <h2>One small step at a time</h2>
         <p>You don’t need to finish the whole road. {next ? <>Start with <b>{next.title}</b></> : 'The first lessons are coming soon.'}</p>
@@ -82,44 +97,75 @@ function bend(i: number, last: boolean) {
     : `M50 0V12C50 20 ${a} 18 ${a} 26C${a} 34 50 32 50 40V48C50 58 ${b} 56 ${b} 67C${b} 78 50 76 50 86V100`
 }
 
-type PlaceProps = { level: OverviewLevel; at: number; last: boolean; here: boolean; next?: string }
-function Place({ level: l, at, last, here, next }: PlaceProps) {
-  const [open, setOpen] = useState(here) // phones only: wider screens always show the modules
-  const { ground, night, picture, drawing } = PLACES[l.id] ?? { ground: '#fff' }
-  const road = bend(at, last)
+const lessons = (l: OverviewLevel) => l.modules.reduce((n, m) => n + m.lessons.length, 0)
+const PLAY = <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M19 15.5v17a2 2 0 003 1.7l13.5-8.5a2 2 0 000-3.4L22 13.8a2 2 0 00-3 1.7z" fill="#0B1B32" /></svg>
+
+type BandProps = { id: string; className?: string; ground: string; road: string; mark: ReactNode; here?: boolean; picture: ReactNode; children: ReactNode }
+/** One stretch of the road: words on one side, the marker, a picture on the other. */
+function Band({ id, className = '', ground, road, mark, here, picture, children }: BandProps) {
   return (
-    <section id={l.id} className={`ov-place${at % 2 ? ' flip' : ''}${night ? ' night' : ''}`} style={{ '--ground': ground } as CSSProperties}>
+    <section id={id} className={`ov-place ${className}`} style={{ '--ground': ground } as CSSProperties}>
       <Curve fill={ground} />
       <div className="ov-ground">
         <svg className="ov-line" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d={road} /><path d={road} /></svg>
-        <div className="ov-text">
-          <h2>{l.name}</h2>
-          <p className="ov-level">Level {l.number}: {l.title}</p>
-          <p className="ov-intro">{l.intro}</p>
-          <p className="ov-facts">{here && <span>You’re here</span>}<b>{l.modules.length} modules, {l.modules.reduce((n, m) => n + m.lessons.length, 0)} lessons</b></p>
-          <button className="ov-show" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? 'Hide' : 'See'} the {l.modules.length} modules</button>
-          <ol className={open ? 'ov-modules on' : 'ov-modules'}>{l.modules.map((m, i) => <Module key={m.id} module={m} number={i + 1} next={next} />)}</ol>
-        </div>
-        <span className={here ? 'ov-mark here' : 'ov-mark'} aria-hidden="true"><b>{l.number}</b></span>
-        <div className="ov-picture" aria-hidden="true">
-          {drawing ? <div dangerouslySetInnerHTML={{ __html: drawing }} /> : picture && <img src={picture} alt="" loading="lazy" width={560} height={356} />}
-        </div>
+        <div className="ov-text">{children}</div>
+        <span className={here ? 'ov-mark here' : 'ov-mark'} aria-hidden="true"><b>{mark}</b></span>
+        <div className="ov-picture">{picture}</div>
       </div>
     </section>
   )
 }
 
-function Module({ module: m, number, next }: { module: OverviewModule; number: number; next?: string }) {
-  const title = <><i aria-hidden="true">{number}</i><span>{m.title}<small>{m.lessons.length} lessons{!m.open && <em>Coming soon</em>}</small></span></>
-  if (!m.open) return <li className="soon"><div className="ov-module">{title}</div></li>
+function Welcome() {
   return (
-    <li>
+    <Band id="welcome" className="hello" ground="#fff" road="M50 0V20C50 40 62 36 62 52S50 74 50 86V100" mark={PLAY} picture={
+      // opens YouTube itself: playing it here would mean changing the privacy page first
+      <a className="ov-video" href="https://www.youtube.com/watch?v=KXWVNfcklgc" target="_blank" rel="noreferrer" aria-label="Play on YouTube: the welcome video, 5 min">
+        <img src={welcome} alt="" width={1000} height={562} />
+        <span>{PLAY}Play on YouTube<small>5 min</small></span>
+      </a>
+    }>
+      <h2>Welcome</h2>
+      <p className="ov-level">Before you start</p>
+      <p className="ov-intro">See what we’re trying to do and how this road works.</p>
+      <ul className="ov-ticks">
+        <li>What this place is for</li>
+        <li>How you learn, experiment and grow</li>
+        <li>What you’ll learn along the way</li>
+      </ul>
+    </Band>
+  )
+}
+
+type PlaceProps = { level: OverviewLevel; at: number; last: boolean; here: boolean; next?: string }
+function Place({ level: l, at, last, here, next }: PlaceProps) {
+  const [open, setOpen] = useState(here) // phones only: wider screens always show the modules
+  const { ground, night, picture, drawing } = PLACES[l.id] ?? { ground: '#fff' }
+  return (
+    <Band id={l.id} className={`${at % 2 ? 'flip' : ''} ${night ? 'night' : ''}`} ground={ground} road={bend(at, last)} mark={l.number} here={here}
+      picture={drawing ? <div aria-hidden="true" dangerouslySetInnerHTML={{ __html: drawing }} /> : picture && <img src={picture} alt="" loading="lazy" width={560} height={356} />}>
+      <h2>{l.name}</h2>
+      <p className="ov-level">Level {l.number}: {l.title}</p>
+      <p className="ov-intro">{l.intro}</p>
+      <p className="ov-facts"><span>{l.outcome}</span><b>{l.modules.length} modules, {lessons(l)} lessons</b>{here && <em>You’re here</em>}</p>
+      <button className="ov-show" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? 'Hide' : 'See'} the {l.modules.length} modules</button>
+      <ol className={open ? 'ov-modules on' : 'ov-modules'}>{l.modules.map((m, i) => <Module key={m.id} module={m} number={i + 1} next={next} />)}</ol>
+    </Band>
+  )
+}
+
+/** Every module opens to show its lessons. They are links once the module is ready. */
+function Module({ module: m, number, next }: { module: OverviewModule; number: number; next?: string }) {
+  return (
+    <li className={m.open ? undefined : 'soon'}>
       <details open={m.lessons.some((x) => x.id === next)}>
-        <summary className="ov-module">{title}</summary>
+        <summary className="ov-module"><i aria-hidden="true">{number}</i><span>{m.title}<small>{m.lessons.length} lessons{!m.open && <em>Coming soon</em>}</small></span></summary>
         <ol className="ov-lessons">
           {m.lessons.map((x) => (
             <li key={x.id} className={x.id === next ? 'next' : undefined}>
-              <Link to="/lesson/$slug" params={{ slug: x.id }}><b>{x.title}</b><small>{x.id === next ? 'Start here' : x.minutes && `${x.minutes} min`}</small></Link>
+              {m.open
+                ? <Link to="/lesson/$slug" params={{ slug: x.id }}><b>{x.title}</b><small>{x.id === next ? 'Start here' : x.minutes && `${x.minutes} min`}</small></Link>
+                : <p>{x.title}</p>}
             </li>
           ))}
         </ol>

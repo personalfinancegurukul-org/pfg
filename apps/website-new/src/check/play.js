@@ -180,7 +180,8 @@ const wind=()=>{const X=[[],[240],[185,310],[155,245,335],[140,205,270,335],[132
 amount('gc',[0,10000,25000,50000,100000,200000,300000,500000,1000000,1500000,2500000,5000000,7500000,10000000,20000000],0,()=>{if(fly[sel]){fly[sel].c=V.gc;wind()}});
 const drop=i=>{sel=-1;fly.splice(i,1);choose(fly.length-1)};
 const choose=i=>{sel=i;if(fly[i])put('gc',fly[i].c);wind()};
-all('[data-gk]').forEach(b=>b.onclick=()=>{const x=b.dataset.gk,i=fly.findIndex(f=>f.k==x);hush();if(i>=0)choose(i);else{fly.push({k:x,n:'',c:0,y:GC[x]});choose(fly.length-1)}});
+// a tap adds a goal, or opens one already added. a tap on the open one takes it off
+all('[data-gk]').forEach(b=>b.onclick=()=>{const x=b.dataset.gk,i=fly.findIndex(f=>f.k==x);hush();if(i>=0)i==sel?drop(i):choose(i);else{fly.push({k:x,n:'',c:0,y:GC[x]});choose(fly.length-1)}});
 document.querySelector('[data-rm=gk]').onclick=()=>drop(sel);
 all('[data-yr]').forEach(b=>b.onclick=()=>{fly[sel].y=clamp(fly[sel].y+ +b.dataset.yr,1,20);wind()});
 $('gw').oninput=()=>{fly[sel].n=$('gw').value.trim();wind()};
@@ -228,7 +229,7 @@ const list=()=>{const f=first(),full=f<0,any=seen.size>0;$('all').classList.togg
  all('.ovr button').forEach((b,p)=>{const s=b.querySelector('small'),ok=ready(p);b.classList.toggle('ok',ok);b.disabled=!ok&&p!=f;s.textContent=ok?SAYS[p]():s.dataset.ask;b.querySelector('em').textContent=ok?'Change':''})};
 const NAMES=all('.ovr b').map(e=>e.textContent);
 // words inside a drawing keep their size when the drawing gets smaller
-const fit=()=>{const s=document.querySelector('.pg:not([hidden]) .sc>svg');if(s){const v=clamp(1/s.getScreenCTM().a,.75,1.8);SC[s.closest('.pg').id]=v;s.style.setProperty('--k',v)}};{const o=new ResizeObserver(()=>{fit();if(!$('gol').hidden)wind();if(!$('ins').hidden)heaps()});all('.sc').forEach(e=>o.observe(e))}
+const fit=()=>{const s=document.querySelector('.pg:not([hidden]) .sc>svg');if(s){/*mix*/if(s.closest('#age')){const b=s.parentNode,w=clamp(345*b.clientWidth/b.clientHeight,285,390);s.setAttribute('viewBox',`${195-w/2} -300 ${w} 330`)}/*xim*/const v=clamp(1/s.getScreenCTM().a,.75,1.8);SC[s.closest('.pg').id]=v;s.style.setProperty('--k',v)}};{const o=new ResizeObserver(()=>{fit();if(!$('gol').hidden)wind();if(!$('ins').hidden)heaps()});all('.sc').forEach(e=>o.observe(e))}
 const stage=x=>{const p=PARTS.findIndex(l=>l.includes(x)),l=shown(p);$(x).querySelector('.whr i').textContent=l.length>1?`, ${l.indexOf(x)+1} of ${l.length}`:''};
 const go=x=>{hush();const was=document.querySelector('.pg:not([hidden])')?.id;if(STOP[was]&&STOP[was]())seen.delete(was); // an amount is missing, so that part is open again
  all('.pg').forEach(s=>s.hidden=s.id!=x);if(x=='all')list();else if(x!='end'){const p=PARTS.findIndex(l=>l.includes(x)),f=first();stage(x);$(x).querySelectorAll('.stg button').forEach((b,i)=>{b.classList.toggle('ok',ready(i));b.disabled=!ready(i)&&i!=f&&i!=p;b.setAttribute('aria-label',NAMES[i]+(ready(i)?', done':''))})}

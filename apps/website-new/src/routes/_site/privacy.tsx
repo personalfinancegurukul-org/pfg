@@ -18,7 +18,7 @@ const ANSWERS = [
   ['What happens to my finance check answers?', 'They stay in your browser, where the sums are done, and are never sent to us. Nobody at PersonalFinanceGurukul can see them. They are gone when you close or reload the page. If you print your result or save it as a PDF, that copy is yours to look after.'],
   ['And my Money Style Quiz answers?', 'The same. They are never sent to us, and they are gone when you close the Money Style Quiz.'],
   ['And the sliders on the main page?', 'It works the same way. The sums happen in your browser, and we don’t see the amounts you pick.'],
-  ['Do you use cookies or follow me around?', 'No. We don’t set cookies, show ads, count visitors or use tools that track you on other websites.'],
+  ['Do you use cookies or follow me around?', 'We don’t show ads, follow you to other websites or use another company’s counting tool. We do count each visit once: the time, the first page you opened, the site you came from, the kind of phone and browser, and your state and country. We don’t save your name or your internet (IP) address with it, so we can’t tell who came. The pages you read without logging in don’t set cookies.'],
   ['What does any website see?', 'To send you a page, the company that runs our servers sees basic details such as your internet (IP) address and type of browser. It may keep them for a short time to keep the site safe.'],
   ['Will this change?', 'Yes, when accounts open, because saving your progress means keeping some details. We’ll update this page before that happens and ask you first.'],
 ]
@@ -40,7 +40,7 @@ function Privacy() {
         {ANSWERS.map(([q, a]) => (
           <section key={q}><h2>{q}</h2><p>{a}</p></section>
         ))}
-        <small>Last updated 26 December 2026.</small>
+        <small>Last updated 29 December 2026.</small>
         <div className="cta"><CheckButton>Take the Money Style Quiz</CheckButton></div>
       </main>
       <Curve fill="var(--navy)" />

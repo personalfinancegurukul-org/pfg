@@ -6,6 +6,7 @@
     "dev": "node --env-file=.env.example --env-file-if-exists=.env --conditions=source --watch src/start.ts",
     "start": "node --conditions=source src/start.ts",
     "db": "node --env-file=.env.example --env-file-if-exists=.env --conditions=source src/database/update.ts",
+    "visits": "node --env-file=.env.example --env-file-if-exists=.env --conditions=source src/modules/tracking/show-visits.ts",
     "typecheck": "tsc --noEmit",
     "make-admin": "node --env-file=.env.example --env-file-if-exists=.env --conditions=source src/modules/auth/make-admin.ts"
   },

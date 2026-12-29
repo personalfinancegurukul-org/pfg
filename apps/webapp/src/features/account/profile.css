@@ -1,0 +1,40 @@
+/* The profile page, from docs/design/v9/17-profile.html. Phone first. Text sizes come from @pfg/brand's type.css. */
+.me-top { position: relative; overflow: clip; padding: 22px 20px 50px; background: var(--navy); color: #dbe6ee; }
+.me-top h1 { color: #fff; font-size: var(--h1); line-height: var(--h1-line); overflow-wrap: anywhere; }
+.me-top em { color: var(--mint); font-style: normal; }
+.me-top p { margin-top: 6px; }
+.me-top a { display: inline-flex; align-items: center; min-height: 44px; color: var(--mint); font-weight: 700; }
+.me-scene { max-width: 300px; margin: 10px auto 0; }
+.me-scene svg { display: block; width: 100%; height: auto; overflow: visible; }
+.me-curve { position: absolute; left: 0; bottom: -1px; width: 100%; height: 44px; }
+
+.me-parts { display: grid; gap: 40px; padding: 14px 20px 48px; }
+.me h2 { margin: 0; color: var(--navy); font-size: var(--h2); font-weight: 700; line-height: var(--h2-line); letter-spacing: -.035em; }
+.me h2 + p { margin-top: 4px; color: var(--soft); }
+.me-face { display: flex; align-items: center; gap: 18px; margin-top: 18px; color: var(--soft); font-size: var(--small); line-height: var(--small-line); }
+.me-face i { flex: none; display: grid; place-items: center; width: 88px; height: 88px; border: 5px solid var(--gold); border-radius: 50%; background: var(--mint); color: var(--navy); font-size: 30px; font-style: normal; font-weight: 800; }
+.me-names { margin-top: 8px; }
+.me-email { display: grid; margin-top: 16px; color: var(--navy); font-weight: 600; overflow-wrap: anywhere; }
+.me-email small { margin-top: 2px; color: var(--soft); font-size: var(--small); font-weight: 400; }
+.me-saved { min-height: 24px; margin-top: 10px; color: var(--tdk); font-weight: 700; }
+.me ul { margin: 8px 0 0; padding: 0; list-style: none; }
+.me li { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 14px 0; border-bottom: 1.5px solid var(--line); color: var(--soft); font-size: var(--small); line-height: var(--small-line); }
+.me li img { width: 44px; height: 44px; }
+.me li b { display: block; color: var(--navy); font-size: var(--h5); line-height: var(--h5-line); }
+.me li a { display: flex; align-items: center; min-height: 44px; font-size: var(--body); font-weight: 700; }
+.me li small { font-size: var(--small); font-weight: 600; }
+.me-never { margin-top: 18px; }
+
+@media (min-width: 700px) {
+  .me-top { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 30px; align-items: end; padding: 24px 40px 44px; }
+  .me-top > div:first-child { align-self: center; padding-bottom: 20px; }
+  .me-scene { max-width: none; width: 100%; margin: 0; }
+  .me-parts { padding: 20px 40px 60px; }
+  .me-names { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
+  .me .account-button { width: fit-content; padding-inline: 34px; }
+}
+@media (min-width: 1180px) {
+  .me { --edge: max(40px, calc(50% - 580px)); }
+  .me-top, .me-parts { padding-inline: var(--edge); }
+  .me-parts { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 76px; }
+}

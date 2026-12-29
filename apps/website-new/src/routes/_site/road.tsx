@@ -6,7 +6,7 @@ import { CheckButton } from '@/components/MoneyCheck'
 import { Modules } from '@/components/Modules'
 import { RoadBar } from '@/components/RoadBar'
 import { Curve, Footer, Nav, Play } from '@/components/Site'
-import { road } from '@pfg/content'
+import { road, sidePaths } from '@pfg/content'
 import { page } from '@/lib/page'
 
 export const Route = createFileRoute('/_site/road')({
@@ -21,7 +21,6 @@ const STOPS = [
   { id: 'welcome', name: 'Welcome', note: '5 min video' },
   ...road.map((p, i) => ({ id: `place-${i + 1}`, name: p.name, note: `${topics(p)} topics` })),
 ]
-const SIDE = ['Increase your earning ability', 'Students aged 18 and over', 'Couples and families', 'Self-employed people', 'Senior citizens']
 
 // the road swings the other way in every second section, and ends at the last one's marker
 function path(i: number) {
@@ -106,7 +105,7 @@ function Road() {
           <div className="w">
             <h2>Side paths for your life</h2>
             <p className="lead">Extra paths next to the main road, for where you are in life.</p>
-            <ul>{SIDE.map((t) => <li key={t}>{t}</li>)}</ul>
+            <ul>{sidePaths.map((t) => <li key={t}>{t}</li>)}</ul>
           </div>
         </section>
       </main>

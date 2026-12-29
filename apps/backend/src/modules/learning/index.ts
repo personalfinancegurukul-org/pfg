@@ -1,4 +1,4 @@
-import { road } from '@pfg/content'
+import { road, sidePaths } from '@pfg/content'
 import { type Lesson, modules } from '@pfg/content/lessons'
 import type { Overview } from '@pfg/contracts'
 import { Hono } from 'hono'
@@ -19,7 +19,7 @@ function overview(): Overview {
     })
   }
   const first = levels.flatMap((l) => l.modules).find((m) => m.open)?.lessons[0]
-  return { next: first ? { lessonId: first.id, title: first.title, minutes: first.minutes } : null, levels }
+  return { next: first ? { lessonId: first.id, title: first.title, minutes: first.minutes } : null, levels, sidePaths }
 }
 
 // Gives the app the course from packages/content. An answer leaves only after the person has answered.

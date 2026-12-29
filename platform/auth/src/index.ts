@@ -13,6 +13,7 @@ import { checkSettings, type Settings } from './settings.ts'
 // This is the front door: products import only this file, and later may reach it over the network instead.
 // It must never import a product's code.
 
+export { deviceOf } from './activity/visitor.ts'
 export type { Permission } from './roles/permissions.service.ts'
 export type { AuthEnv, User } from './sessions/sessions.service.ts'
 export type { Database, Email, Place, Query, Settings } from './settings.ts'

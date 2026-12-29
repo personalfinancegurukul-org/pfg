@@ -1,8 +1,8 @@
-import type { OverviewLevel } from '@pfg/contracts'
-import { useEffect, useState } from 'react'
+import { type ReactNode, useEffect, useState } from 'react'
 
 // Each stop's height on the road, and the bends to the next one (from v9 page 02)
 const BENDS = [
+  ['32%', 'M0 14C19 14 19 30 38 30C52 30 52 16 66 16C83 16 83 26 100 26h1'],
   ['59%', 'M0 26C22.5 26 22.5 37 45 37C72.5 37 72.5 10 100 10h1'],
   ['23%', 'M0 10C18 10 18 30 36 30C51 30 51 15 66 15C83 15 83 31 100 31h1'],
   ['70%', 'M0 31C24 31 24 7 48 7C74 7 74 20 100 20h1'],
@@ -11,27 +11,29 @@ const BENDS = [
   ['20%', ''], // the road ends here
 ]
 
-/** The winding road that stays on screen: a link to each place, with the one being read marked. */
-export function RoadBar({ levels, here }: { levels: OverviewLevel[]; here?: string }) {
-  const [now, setNow] = useState(here ?? levels[0]?.id)
+type Stop = { id: string; name: string; note: string }
+/** The winding road that stays on screen: a link to each stop, with the one being read marked. The first is the welcome. */
+export function RoadBar({ stops, children }: { stops: Stop[]; children: ReactNode }) {
+  const [now, setNow] = useState(0)
   useEffect(() => {
     const top = (id: string) => document.getElementById(id)?.getBoundingClientRect().top ?? Infinity
-    const see = () => setNow(levels.filter((l) => top(l.id) < innerHeight * 0.45).at(-1)?.id ?? levels[0]?.id)
+    const see = () => setNow(Math.max(0, stops.filter((s) => top(s.id) < innerHeight * 0.45).length - 1))
     see()
     addEventListener('scroll', see, { passive: true })
     return () => removeEventListener('scroll', see)
-  }, [levels])
+  }, [stops])
   return (
     <nav className="ov-bar" aria-label="Places on the road">
+      <p>{children}</p>
       <ol>
-        {levels.map((l, i) => (
-          <li key={l.id}>
-            <a href={`#${l.id}`} aria-label={`Level ${l.number}, ${l.name}`} aria-current={l.id === now ? 'true' : undefined}>
+        {stops.map((s, i) => (
+          <li key={s.id}>
+            <a href={`#${s.id}`} aria-label={`${s.name}, ${s.note}`} aria-current={i === now ? 'true' : undefined}>
               <span className="ov-bend">
                 <svg viewBox="0 0 100 44" preserveAspectRatio="none" aria-hidden="true"><path d={BENDS[i][1]} /><path d={BENDS[i][1]} /></svg>
-                <span className="ov-pin" style={{ top: BENDS[i][0] }}>{l.number}</span>
+                <span className="ov-pin" style={{ top: BENDS[i][0] }}>{i || <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 12v24l20-12z" /></svg>}</span>
               </span>
-              <b>{l.name}</b>
+              <b>{s.name}</b><small>{s.note}</small>
             </a>
           </li>
         ))}

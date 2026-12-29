@@ -224,3 +224,21 @@ test('auth won’t start with a missing or unsafe setting', () => {
   assert.doesNotThrow(start({ origin: 'http://localhost:3000' }))
   for (const change of [{ secret: 'short' }, { origin: 'http://app.test' }, { origin: 'https://app.test/' }, { database: undefined }, { product: '' }]) assert.throws(start(change))
 })
+
+test('you can change your own name, and only yours', async (t) => {
+  const { request, join, get, rows } = await start(t)
+  const cookie = await join()
+  await join({ ...asha, name: 'Ravi', email: 'ravi@example.com' })
+  const rename = (name: unknown, headers: Record<string, string> = { cookie }) =>
+    request('/auth/me', { method: 'PATCH', body: JSON.stringify({ name }), headers: { origin, 'content-type': 'application/json', ...headers } })
+
+  const reply = await rename('  Asha Rao ')
+  assert.equal(reply.status, 200)
+  const jwt = reply.headers.getSetCookie().filter((c) => c.startsWith('__Host-jwt=')).at(-1)!.split(';')[0]
+  for (const cookies of [cookie, `${cookie}; ${jwt}`]) assert.equal(((await (await get('/auth/me', cookies)).json()) as any).name, 'Asha Rao', 'the new name shows at once')
+  assert.deepEqual((await rows('select name from auth.users order by name')).map((r) => r.name), ['Asha Rao', 'Ravi'])
+
+  for (const bad of ['', '   ', 'a'.repeat(81), 'a\nb', 5, undefined]) assert.equal((await rename(bad)).status, 400)
+  assert.equal((await rename('Nobody', {})).status, 401, 'not logged in')
+  assert.equal((await rename('Nobody', { cookie, origin: 'https://evil.test' })).status, 403, 'sent by another website')
+})

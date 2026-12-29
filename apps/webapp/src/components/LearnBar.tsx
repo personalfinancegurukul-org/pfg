@@ -4,6 +4,7 @@ import { useQueryClient } from '@tanstack/react-query'
 import { Link, useNavigate } from '@tanstack/react-router'
 import { useRef, useState } from 'react'
 import { send, words } from '@/features/account/api'
+import { initialsOf } from '@/features/account/initials'
 import { leaveNote } from '@/features/account/note'
 import bell from './icons/bell.svg'
 import challenges from './icons/challenges.svg'
@@ -36,7 +37,6 @@ export function LearnBar({ user }: { user: Me }) {
   const queries = useQueryClient()
   const navigate = useNavigate()
   const names = user.name.trim().split(/\s+/)
-  const initials = [names[0], ...names.slice(1).slice(-1)].map((n) => [...n][0]?.toUpperCase()).join('')
 
   /** One button: folds the panel on a laptop, opens it on a phone. */
   function menu() {
@@ -68,13 +68,13 @@ export function LearnBar({ user }: { user: Me }) {
           <select aria-label="Language"><option>English</option><option disabled>हिन्दी (coming soon)</option></select>
         </label>
         <button popoverTarget="bar-news" aria-label="Notifications"><img src={bell} alt="" /></button>
-        <button className="bar-me" popoverTarget="bar-account" aria-label="Your account"><i aria-hidden="true">{initials}</i><b>{names[0]}</b></button>
+        <button className="bar-me" popoverTarget="bar-account" aria-label="Your account"><i aria-hidden="true">{initialsOf(user.name)}</i><b>{names[0]}</b></button>
       </div>
       <div className="bar-drop" id="bar-news" popover="auto" role="region" aria-label="Notifications"><b>Notifications</b><p>Nothing new. We’ll tell you here.</p></div>
       <div className="bar-drop" id="bar-account" popover="auto" role="region" aria-label="Your account">
         <b>{user.name}</b><p>{user.email}</p>
         <ul>
-          <li><span>View profile <small>Soon</small></span></li>
+          <li><Link to="/profile" onClick={() => document.getElementById('bar-account')?.hidePopover()}>View profile</Link></li>
           <li><span>Change password <small>Soon</small></span></li>
           <li><a href="/">Visit the website</a></li>{/* a separate app, so a plain link */}
           <li><button onClick={logOut}>Log out</button></li>

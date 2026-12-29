@@ -14,6 +14,7 @@ import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
 import { Route as LogInRouteImport } from './routes/log-in'
 import { Route as SignUpRouteImport } from './routes/sign-up'
 import { Route as InIndexRouteImport } from './routes/_in/index'
+import { Route as InProfileRouteImport } from './routes/_in/profile'
 import { Route as InProgressRouteImport } from './routes/_in/progress'
 import { Route as InLessonSlugRouteImport } from './routes/_in/lesson.$slug'
 
@@ -41,6 +42,11 @@ const InIndexRoute = InIndexRouteImport.update({
   path: '/',
   getParentRoute: () => InRoute,
 } as any)
+const InProfileRoute = InProfileRouteImport.update({
+  id: '/profile',
+  path: '/profile',
+  getParentRoute: () => InRoute,
+} as any)
 const InProgressRoute = InProgressRouteImport.update({
   id: '/progress',
   path: '/progress',
@@ -57,6 +63,7 @@ export interface FileRoutesByFullPath {
   '/forgot-password': typeof ForgotPasswordRoute
   '/log-in': typeof LogInRoute
   '/sign-up': typeof SignUpRoute
+  '/profile': typeof InProfileRoute
   '/progress': typeof InProgressRoute
   '/lesson/$slug': typeof InLessonSlugRoute
 }
@@ -64,6 +71,7 @@ export interface FileRoutesByTo {
   '/forgot-password': typeof ForgotPasswordRoute
   '/log-in': typeof LogInRoute
   '/sign-up': typeof SignUpRoute
+  '/profile': typeof InProfileRoute
   '/progress': typeof InProgressRoute
   '/': typeof InIndexRoute
   '/lesson/$slug': typeof InLessonSlugRoute
@@ -74,6 +82,7 @@ export interface FileRoutesById {
   '/forgot-password': typeof ForgotPasswordRoute
   '/log-in': typeof LogInRoute
   '/sign-up': typeof SignUpRoute
+  '/_in/profile': typeof InProfileRoute
   '/_in/progress': typeof InProgressRoute
   '/_in/': typeof InIndexRoute
   '/_in/lesson/$slug': typeof InLessonSlugRoute
@@ -85,6 +94,7 @@ export interface FileRouteTypes {
     | '/forgot-password'
     | '/log-in'
     | '/sign-up'
+    | '/profile'
     | '/progress'
     | '/lesson/$slug'
   fileRoutesByTo: FileRoutesByTo
@@ -92,6 +102,7 @@ export interface FileRouteTypes {
     | '/forgot-password'
     | '/log-in'
     | '/sign-up'
+    | '/profile'
     | '/progress'
     | '/'
     | '/lesson/$slug'
@@ -101,6 +112,7 @@ export interface FileRouteTypes {
     | '/forgot-password'
     | '/log-in'
     | '/sign-up'
+    | '/_in/profile'
     | '/_in/progress'
     | '/_in/'
     | '/_in/lesson/$slug'
@@ -150,6 +162,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InIndexRouteImport
       parentRoute: typeof InRoute
     }
+    '/_in/profile': {
+      id: '/_in/profile'
+      path: '/profile'
+      fullPath: '/profile'
+      preLoaderRoute: typeof InProfileRouteImport
+      parentRoute: typeof InRoute
+    }
     '/_in/progress': {
       id: '/_in/progress'
       path: '/progress'
@@ -168,12 +187,14 @@ declare module '@tanstack/react-router' {
 }
 
 interface InRouteChildren {
+  InProfileRoute: typeof InProfileRoute
   InProgressRoute: typeof InProgressRoute
   InIndexRoute: typeof InIndexRoute
   InLessonSlugRoute: typeof InLessonSlugRoute
 }
 
 const InRouteChildren: InRouteChildren = {
+  InProfileRoute: InProfileRoute,
   InProgressRoute: InProgressRoute,
   InIndexRoute: InIndexRoute,
   InLessonSlugRoute: InLessonSlugRoute,

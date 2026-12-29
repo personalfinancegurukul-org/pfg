@@ -1,6 +1,6 @@
 import type { Me } from '@pfg/contracts'
 
-type Path = 'sign-up' | 'verify-email' | 'login' | 'logout' | 'forgot-password' | 'reset-password'
+type Path = 'sign-up' | 'verify-email' | 'login' | 'logout' | 'forgot-password' | 'reset-password' | 'me'
 
 /** What people see for each problem the backend can answer with. */
 export const words: Record<string, string> = {
@@ -12,10 +12,10 @@ export const words: Record<string, string> = {
 }
 
 /** Sends a form to the login part of the backend. Returns undefined when it worked, or the name of the problem. */
-export async function send(path: Path, body: Record<string, string> = {}): Promise<string | undefined> {
+export async function send(path: Path, body: Record<string, string> = {}, method: 'POST' | 'PATCH' = 'POST'): Promise<string | undefined> {
   try {
     const reply = await fetch(`/api/v1/auth/${path}`, {
-      method: 'POST',
+      method,
       headers: {
         'content-type': 'application/json',
         'x-app-platform': 'WEB',

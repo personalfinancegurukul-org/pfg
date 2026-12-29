@@ -91,6 +91,13 @@ export function loginRoutes(settings: Settings, sessions: Sessions, { requireUse
     return (await passwords.resetPassword(typed, c.get('visitor'))) ? c.json({ ok: true }) : c.json({ error: 'code-refused' }, 400)
   })
 
+  routes.patch('/me', requireUserNow, async (c) => {
+    const typed = await fields(c, 'name')
+    if ('wrong' in typed) return wrongField(c, typed.wrong)
+    await sessions.rename(c, c.get('user'), typed.name)
+    return c.json({ ok: true })
+  })
+
   routes.post('/change-password', requireUserNow, async (c) => {
     const typed = await fields(c, 'password', 'newPassword')
     if ('wrong' in typed) return wrongField(c, typed.wrong)

@@ -65,6 +65,7 @@ It is the NestJS way of sorting files, without the NestJS framework. `sessions.s
 | `POST /login` | `email`, `password`. Starts a session. If the email isn't checked yet, sends a new code and answers 403 |
 | `POST /logout` | Ends the session |
 | `GET /me` | Returns the user object, or 401 |
+| `PATCH /me` | `name`. Saves a new name |
 | `POST /forgot-password` | Sends a code. Gives the same answer whether or not the email has an account |
 | `POST /reset-password` | `email`, `code`, `password`. Saves the new password and ends all sessions. Then the person logs in |
 | `GET /google`, `GET /google/callback` | Later |

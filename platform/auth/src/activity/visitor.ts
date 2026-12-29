@@ -39,6 +39,14 @@ const first = (text: string, names: [RegExp, string][]) => names.find(([pattern]
 /** Text from outside, safe to save: no control characters, and not too long. */
 const clean = (text: string | null | undefined, most: number) => text?.replace(/\p{Cc}/gu, '').trim().slice(0, most) || null
 
+/** The kind of device, from what the browser says about itself. */
+export const deviceOf = (agent: string): Pick<Visitor, 'device' | 'os' | 'browser'> => ({
+  device: !agent ? null : /iPad|Tablet|Android(?!.*Mobile)/i.test(agent) ? 'tablet' : /Mobi|iPhone/i.test(agent) ? 'phone' : 'computer',
+  // Order matters: Android also says Linux, and nearly every browser also says Chrome or Safari.
+  os: first(agent, [[/Android/, 'Android'], [/iPhone|iPad/, 'iOS'], [/Windows/, 'Windows'], [/Mac OS X/, 'macOS'], [/Linux/, 'Linux']]),
+  browser: first(agent, [[/Edg/, 'Edge'], [/OPR/, 'Opera'], [/SamsungBrowser/, 'Samsung Internet'], [/Firefox|FxiOS/, 'Firefox'], [/Chrome|CriOS/, 'Chrome'], [/Safari/, 'Safari']]),
+})
+
 export function visitorOf(c: Context, settings: Settings): Visitor {
   const ip = settings.clientIp(c)?.replace(/^::ffff:(?=\d+\.)/i, '') ?? ''
   const agent = c.req.header('user-agent') ?? ''
@@ -63,9 +71,6 @@ export function visitorOf(c: Context, settings: Settings): Visitor {
     installed: installed === 'yes' ? true : installed === 'no' ? false : null,
     appVersion: short('x-app-version'),
     appBuild: short('x-app-build'),
-    device: !agent ? null : /iPad|Tablet|Android(?!.*Mobile)/i.test(agent) ? 'tablet' : /Mobi|iPhone/i.test(agent) ? 'phone' : 'computer',
-    // Order matters: Android also says Linux, and nearly every browser also says Chrome or Safari.
-    os: first(agent, [[/Android/, 'Android'], [/iPhone|iPad/, 'iOS'], [/Windows/, 'Windows'], [/Mac OS X/, 'macOS'], [/Linux/, 'Linux']]),
-    browser: first(agent, [[/Edg/, 'Edge'], [/OPR/, 'Opera'], [/SamsungBrowser/, 'Samsung Internet'], [/Firefox|FxiOS/, 'Firefox'], [/Chrome|CriOS/, 'Chrome'], [/Safari/, 'Safari']]),
+    ...deviceOf(agent),
   }
 }

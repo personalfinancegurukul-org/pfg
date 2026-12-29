@@ -114,6 +114,12 @@ export function createSessions(settings: Settings) {
     return user
   }
 
+  /** Saves a new name and puts it in this browser's JWT. Their other devices show it within 10 minutes. */
+  async function rename(c: Context, user: User, name: string) {
+    await database.query('update auth.users set name = $2, updated_at = now() where user_id = $1', [user.id, name])
+    await giveJwt(c, getCookie(c, cookie)!, { ...user, name })
+  }
+
   /** Clears the login from this browser. */
   function forget(c: Context) {
     deleteCookie(c, cookie, cookieOptions)
@@ -137,7 +143,7 @@ export function createSessions(settings: Settings) {
       if (rows[0]) await endSessionsOf(db, rows[0].user_id)
     })
 
-  return { startSession, keepInBrowser, findUser, logout, forget, endAllSessions }
+  return { startSession, keepInBrowser, findUser, rename, logout, forget, endAllSessions }
 }
 
 /** Logs a person out everywhere, or everywhere except one login. doneBy is the admin, if it was one. */

@@ -14,6 +14,9 @@ export function MoneyCheck() {
   const [answers, setAnswers] = useState<number[]>([])
   const n = answers.length
 
+  // the app's profile page links to /#money-check
+  useEffect(() => { if (location.hash === '#money-check' && !dialog.current?.open) dialog.current?.showModal() }, [])
+
   // after each answer, start reading at the top of the next question
   useEffect(() => {
     if (n) heading.current?.focus()

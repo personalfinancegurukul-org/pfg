@@ -20,6 +20,7 @@
     "test": "node --env-file=apps/backend/.env.example --conditions=source --test tests/*.test.ts platform/*/tests/*.test.ts",
     "typecheck": "concurrently -g -n website,webapp,backend,auth \"npm run typecheck -w @pfg/website-new\" \"npm run typecheck -w @pfg/webapp\" \"npm run typecheck -w @pfg/backend\" \"npm run typecheck -w @platform/auth\"",
     "check": "npm test && npm run build && npm run typecheck",
+    "visits": "npm run -s visits -w @pfg/backend",
     "make-admin": "npm run make-admin -w @pfg/backend --"
   },
   "devDependencies": {

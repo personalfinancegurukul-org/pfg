@@ -12,6 +12,7 @@ export type Overview = {
   /** The lesson behind the big button, or null when no module is open. */
   next: { lessonId: string; title: string; minutes: number | null } | null
   levels: OverviewLevel[]
+  sidePaths: string[] // extra paths beside the road, names only for now
 }
 export type OverviewLevel = { id: string; number: number; name: string; title: string; intro: string; outcome: string; modules: OverviewModule[] }
 export type OverviewModule = {
@@ -47,3 +48,12 @@ export type Question =
 export type Answer = { answers: number[] }
 /** The right numbers and the reasons, in the same order as the answers. */
 export type Marked = { right: number[]; why: string[] }
+
+/** POST /api/v1/tracking/visits. One for each visit, never who it was. The backend adds the time, device and place. */
+export type Visit = {
+  page: string // the first page they opened, without ? or #
+  from: string | null // the site they came from: youtube.com
+  source: string | null // utm_source, medium and campaign from a link we shared
+  medium: string | null
+  campaign: string | null
+}

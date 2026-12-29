@@ -180,7 +180,8 @@ const wind=()=>{const X=[[],[240],[185,310],[155,245,335],[140,205,270,335],[132
 amount('gc',[0,10000,25000,50000,100000,200000,300000,500000,1000000,1500000,2500000,5000000,7500000,10000000,20000000],0,()=>{if(fly[sel]){fly[sel].c=V.gc;wind()}});
 const drop=i=>{sel=-1;fly.splice(i,1);choose(fly.length-1)};
 const choose=i=>{sel=i;if(fly[i])put('gc',fly[i].c);wind()};
-all('[data-gk]').forEach(b=>b.onclick=()=>{const x=b.dataset.gk,i=fly.findIndex(f=>f.k==x);hush();if(i>=0)choose(i);else{fly.push({k:x,n:'',c:0,y:GC[x]});choose(fly.length-1)}});
+// a tap adds a goal, or opens one already added. a tap on the open one takes it off
+all('[data-gk]').forEach(b=>b.onclick=()=>{const x=b.dataset.gk,i=fly.findIndex(f=>f.k==x);hush();if(i>=0)i==sel?drop(i):choose(i);else{fly.push({k:x,n:'',c:0,y:GC[x]});choose(fly.length-1)}});
 document.querySelector('[data-rm=gk]').onclick=()=>drop(sel);
 all('[data-yr]').forEach(b=>b.onclick=()=>{fly[sel].y=clamp(fly[sel].y+ +b.dataset.yr,1,20);wind()});
 $('gw').oninput=()=>{fly[sel].n=$('gw').value.trim();wind()};

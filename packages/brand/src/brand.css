@@ -1,4 +1,5 @@
 /* Colours, font and basics for every app. Phone first: larger screens come in min-width rules. */
+@import './type.css';
 @import '@fontsource-variable/manrope';
 
 :root {

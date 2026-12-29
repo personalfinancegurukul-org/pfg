@@ -111,32 +111,25 @@ input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:52px
 @media(max-height:680px){#ins .tr button svg{height:22px!important}#ins .tr button{min-height:52px}.who button{min-height:44px}.a-nav{padding-top:8px}.new .ovr button{min-height:44px}.new .ovr{margin-top:8px}.new .a-house{flex-basis:112px}.new #smp{margin:-2px auto}.new .dkp{padding-top:0;padding-bottom:6px}.bks{gap:3px;margin-top:4px}.bk,.bk input[type=range]{height:44px}.it0 button{padding:3px 2px;line-height:1.05}.ovr{-webkit-mask:linear-gradient(#000 calc(100% - 26px),transparent);mask:linear-gradient(#000 calc(100% - 26px),transparent);padding-bottom:14px}.ovr li button{padding:4px 0}.ovr small{font-size:15px;margin-top:0}.pg:not(:where(#end)) h1{font-size:23px}.hnt,.lb,.why{font-size:15px}.cn{padding:4px 8px 5px}.cn b{margin:0}.stp button:not(.tpb){width:52px;height:52px}.stg{padding-top:4px}.whr button{margin:-5px 0}.ck button{min-height:44px}.am+input[type=range]{height:44px}.ovr button{min-height:54px}#all h1{padding-top:14px}.tr svg{height:36px!important}.dkp{padding:10px 20px 12px}.nt{bottom:calc(100% + 11px);padding:7px 14px;line-height:1.25}.go{margin-top:8px}.go .btn,.go .b2{min-height:50px}.say{min-height:0}}
 @media(prefers-reduced-motion:reduce){.rn,.hrn{display:none!important}}
 '''
-# the mix the user asked for on 29 December 2026: the scenes, with the clear white card of My-Finance-Check.html.
-# The start page has the card at every size. From 961px each scene fills the page and its question sits in the card.
+# the mix the user asked for on 29 December 2026: the scenes, with the clear white start card of My-Finance-Check.html.
+# On computers the questions keep the live page's layout: one 560px form in the middle, straight down to Next, so the mouse
+# hardly moves. Tried and turned down by the user: a scene filling the page, one card in the middle, answers side by side.
 CARDS='.pg:not(#all,#end)'
 MIX='/*mix*/'+'''
 #all .a-list{background:#fff;color:var(--navy);border-radius:28px 28px 0 0;margin-top:10px}#all h1{color:var(--navy);padding-top:18px}#all .hnt,#all .fin{color:var(--soft)}#all .ovr button{color:var(--navy)}#all .ovr li+li{border-color:var(--line)}#all .ovr small{color:var(--soft)}#all .ovr .ok small{color:var(--tdk)}#all .rmv{color:var(--tdk)}#all .go .btn{background:var(--tdk);color:#fff}#all .ovr svg{background:var(--wash)}
 #all.new .ovr li+li{border:0}#all.new .ovr button{background:#f3f7fa}#all.new .ovr svg{background:none;padding:2px}#all.new .ovr button:not(:disabled){box-shadow:inset 0 0 0 2px var(--tdk)}
+P .big,P .am{font-weight:700;font-variant-numeric:tabular-nums}P .lb{font-weight:600}#end :is(h2,h3,h4){font-weight:700}
+#all .fin{text-wrap:balance}
+/* the start page on phones: the options grow to fill the space, so none is left above the button */
+@media(max-width:960px){#all .ovr{flex:1 1 auto}#all .ovr ol{min-height:100%;display:grid;grid-auto-rows:minmax(max-content,1fr)}#all .ovr button{height:100%}#all .dkp{margin-top:0}#all.new .ovr{max-height:420px}#all:not(.new) .ovr{max-height:640px}#all.new .dkp{margin-top:auto}}
+@media(max-width:960px) and (min-height:681px){#all.new .a-house{flex-basis:clamp(110px,24vh,260px)}}
+@media(max-width:960px) and (min-height:780px){#all.new .ovr svg{width:42px;height:42px}#all.new .ovr button{gap:12px;border-radius:20px}}
 @media(min-width:961px){
-#all .a-list{flex:0 0 560px;border-radius:32px;margin:0;padding:16px 18px 8px}#all.new .ovr button{min-height:62px;padding:8px 16px;gap:14px}#all.new .ovr svg{width:40px;height:40px}#all.new .ovr b{font-size:18px}#all.new .ovr ol{gap:10px}
-P{display:grid;--cw:clamp(500px,42vw,600px);--mr:max(24px,calc(50vw - 690px));grid-template-columns:minmax(0,1fr) var(--cw) var(--mr);grid-template-rows:repeat(5,auto);align-content:center}P[hidden]{display:none}
-P>.sc{position:absolute;inset:0 calc(var(--cw) + var(--mr)) 0 0}P .rn{right:-100vw}
-P>:is(.stg,.whr,h1,.hnt,.dkp){grid-column:2;background:#fff;color:var(--navy);max-width:none;margin:0;padding-inline:36px}
-P>.stg{padding:22px 30px 0;border-radius:32px 32px 0 0}P>h1{font-size:36px}P>.hnt{padding-top:6px}P>.dkp{padding-block:14px 26px;border-radius:0 0 32px 32px}P .dkp>div{max-width:none}
-P .stg button+button::before{background:var(--line)}P .stg [aria-current] svg{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--navy)}
-P .dkp :is(.big,.say,.am,.lb,.ends,.yr,.yr b,.yr input,.rmv){color:var(--navy)}P .yr input{border-color:var(--navy)}P .yr input::placeholder{color:var(--soft)}
-P input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(90deg,var(--gold) var(--v),#d7e0e7 var(--v))}P input[type=range]::-moz-range-track{background:linear-gradient(90deg,var(--gold) var(--v),#d7e0e7 var(--v))}
-P .bk{background:#f3f7fa;color:var(--navy)}P .bk.on{box-shadow:inset 0 0 0 2px var(--gold)}P .bk .bn{color:var(--navy)}P .bk:not(.on) .bn{background:#e3eaf0}P .bk label input{border-bottom-color:#8fa3b3}
-P .rad label{color:var(--navy);box-shadow:inset 0 0 0 2px #b9cad6}P .rad label:has(:checked){background:var(--cream);box-shadow:inset 0 0 0 3px var(--gold)}P .rad input{border-color:#6d7f8f}P .rad :checked{border-color:var(--navy);background-color:#fff}P .rad [type=checkbox]:checked{background-color:var(--gold)}
-P .ck button:not([aria-pressed=true]){background:#f3f7fa}P .ck .cur{outline-color:var(--navy)}
-P .who button:not([aria-pressed=true]){color:var(--navy);border-color:#b9cad6}
-P .tr.t3 button{background:#f3f7fa;color:var(--navy)}P .tr.t3 button[aria-pressed=true]{background:var(--cream);box-shadow:inset 0 0 0 3px var(--gold)}
-P .yr button:not(.tpb){background:#e3eaf0}P .tpb{background:var(--wash)}
-P .go .btn{background:var(--tdk);color:#fff}P .go .btn:hover{background:var(--navy)}
-P .nt{position:relative;bottom:auto;margin:10px 0 18px}
+#all .a-list{flex:0 0 560px;border-radius:32px;margin:0;padding:16px 18px 8px}#all.new .ovr button{min-height:62px;padding:8px 16px;gap:14px}#all.new .ovr svg{width:40px;height:40px}#all.new .ovr ol{gap:10px}
+/* loans and investments have long lists, so in a short window their drawing grows into the empty space beside the title */
+@media(max-height:760px){#car .sc>svg,#inv .sc>svg{transform-origin:50% 100%;transform:translateX(215px) scale(1.4)}#inv .sc>svg{transform:translateX(225px) scale(1.75)}}
 }
-@media(min-width:961px) and (max-height:700px){P>.stg{padding-top:10px}P>h1{font-size:28px}P>.dkp{padding-block:8px 14px}#all.new .ovr button{min-height:50px;padding-block:4px}#all h1{padding-top:8px}}
-'''.replace('P{',CARDS+'{').replace('P[',CARDS+'[').replace('P>',CARDS+'>').replace('P .',CARDS+' .').replace('P input',CARDS+' input')+'/*xim*/'
+'''.replace('P>',CARDS+'>').replace('P .',CARDS+' .')+'/*xim*/'
 # seven parts, in order: icon, name, what it asks. a part can have two scenes. play.js fills in done, current and the answers
 SEVEN=[('fam','Family','Who depends on you, and your age'),('inc','Income','What comes in each month'),('exp','Expenses','What goes out, and loans'),('em','Emergency fund','How long your savings would last'),('ins','Insurance','Health and life cover'),('inv','Investments','What you own and add'),('goal','Goals','What you’re saving for')]
 def bars(n):
@@ -169,7 +162,7 @@ ins=scene('ins',5,'Who has health insurance?','Have two? Repeat the steps.','<g 
 lif=scene('lif',5,'Do you have life insurance?','Each lit window is one year of your pay.',flat,picks('lh',[('yes','Yes'),('no','None'),('un','Not sure')],'Do you have life insurance?')+'<div id="la" style="margin-top:8px">'+money('lc','in all','What your family would get',tip('lc','Where do I find this?','Look for “sum assured” on the policy. It’s what your family would get if you died, not the premium you pay.'))+'</div><p class="say sm" id="lm" aria-live="polite"></p>'+lb('Tap any you have')+picks('lx',[('job','All from my job'),('acc','Accident cover')],'Tap any you have','checkbox','f2'),'gn dk','#13294A')
 inv=scene('inv',6,'What have you invested in?','Tap yours, then add the amount.',gard('g1'),lb('<span id="vs" aria-live="polite"></span>'+tip('tv','What should I count?','What it’s worth today. Leave out the home you live in and your emergency money. Savings policies and chit funds go in Other.'))+bricks('iv',[(k,n,c,n+', worth today') for k,n,c in IV]),'gn','#CFEFE2',vb='0 -250 390 270')
 wtr=scene('wtr',6,'How much do you invest each month?','This waters your garden.',gard('g2')+f'<g id="cn">{at(0,0,1,can)}<g id="dp"></g></g>',money('vm','a month','What you add to your investments',tip('vm','What should I count?','SIPs, RD, PPF and so on. Leave out PF cut from your salary.'))+'<p class="lb">Do they all have a nominee?'+tip('no','What is a nominee?','The person who can claim the money if something happens to you. You can usually check or add one in the bank or policy app.')+'</p>'+picks('no',[('all','Yes'),('some','Some'),('no','No, or not sure')],'Do they all have a nominee?'),'gn','#CFEFE2')
-gol=scene('gol',7,'What are you saving for?','Tap your goals. Further away? Drag its kite higher.',wind,'<p class="say sm" id="gs" hidden></p><div id="ge"><div class="yr"><b id="gn"></b><input id="gw" maxlength="16" placeholder="Name it" aria-label="Name of your goal" autocomplete="off"><button type="button" data-yr="-1" aria-label="One year sooner">−</button><span id="gy" aria-live="polite"></span><button type="button" data-yr="1" aria-label="One year later">+</button></div>'+money('gc','at today’s price','What it costs today',rm='gk')+'</div>'+items('gk',[(k,n) for k,n,*_ in GO]),'gn','#FBDDA9','Check my answers')
+gol=scene('gol',7,'What are you saving for?','Tap your goals. Tap again to remove. Further away? Drag its kite higher.',wind,'<p class="say sm" id="gs" hidden></p><div id="ge"><div class="yr"><b id="gn"></b><input id="gw" maxlength="16" placeholder="Name it" aria-label="Name of your goal" autocomplete="off"><button type="button" data-yr="-1" aria-label="One year sooner">−</button><span id="gy" aria-live="polite"></span><button type="button" data-yr="1" aria-label="One year later">+</button></div>'+money('gc','at today’s price','What it costs today',rm='gk')+'</div>'+items('gk',[(k,n) for k,n,*_ in GO]),'gn','#FBDDA9','Check my answers')
 # links go from docs/design into v9
 body=f'''<main>{over}
 <section class="pg" id="fam" hidden style="background:#BFEEDD">{bars(1)}<h1 tabindex="-1">Who depends on your income?</h1>{hint('Tap + for each person.','fam')}<div class="sc"><svg viewBox="0 -300 390 330" preserveAspectRatio="xMidYMax meet" aria-hidden="true">{fam}<g id="tb"></g></svg></div>
@@ -202,20 +195,38 @@ FONT=''.join(f"@font-face{{font-family:Manrope;font-weight:400 800;font-display:
  ('latin-ext','U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF'),
  ('latin','U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD')))
 h=open(OUT+PC).read()
-for a,b,n in ((f'href="{F1}"'.replace('-v4',''),'href="/"',2),(f'href=\\"{F1}\\"'.replace('-v4',''),'href=\\"/\\"',1),
- ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">\n<style>','<style>'+FONT,1),
- (f"L10='{L10}',B13='{B13}',S6='{S6}',F3='{F3}',S7='{S7}'".replace('-v4',''),"L10='',B13='',S6='',F3='',S7='/road'",1),
- (ROAD,'h=`/road#place-${pc}`',1),('>Save my result</a>','>See the whole road</a>',1),
- ('Saving needs a free account. This is a design preview, so nothing is saved yet.','Lessons and practice tools open soon. Until then, each link shows where the lesson is on the road. We don’t keep a copy of this result: it’s gone when you close or reload the page.',1)):
-    assert h.count(a)==n,(a,h.count(a));h=h.replace(a,b)
-assert not R.search(r'\d\d[a-d]?-[a-z][\w-]+\.html|fonts\.g',h)
-m=R.fullmatch(r'.*?<style>(.*?)</style>\s*</head>\s*<body>(.*)<script>(.*)</script>\s*</body>\s*</html>\s*',h,R.S)
-for f,x in zip(('style.css','scenes.html','play.js'),m.groups()):
-    open(SITES[0]+f,'w').write(R.sub(r'/\*mix\*/.*?/\*xim\*/','',x,flags=R.S)) # the live site keeps its look until the new one takes its place
+# every text size becomes one of the names in packages/brand/src/type.css. Badges under 13px and words inside drawings stay
+TYPE=open('../../../packages/brand/src/type.css').read()
+BIG={'78':'h1','62':'h1','60':'h2','58':'h1','48':'h1','44':'h1','42':'h3','40':'h3','38':'h2','34':'h3','28':'h3','21':'body'} # by the largest size in clamp()
+def step(px):
+    px=float(px)
+    return f'{px:g}px' if px<13 else next(v for top,v in ((15,'var(--small)'),(20,'var(--body)'),(23,'var(--h4)'),(26,'24px'),(29,'var(--h1)'),(99,'var(--h2)')) if px<=top)
+def scale(css):
+    css=R.sub(r'font-size:clamp\([^)]*?([\d.]+)px\)',lambda m:f'font-size:var(--{BIG[m[1]]})',css)
+    css=R.sub(r'font-size:([\d.]+)px',lambda m:'font-size:'+step(m[1]),css)
+    return R.sub(r'font:(\d+) ([\d.]+)px',lambda m:f'font:{m[1]} {step(m[2])}',css)
+a,b=h.index('<style>')+7,h.index('</style>');LIVE=R.sub(r'/\*mix\*/.*?/\*xim\*/','',h,flags=R.S)
+LINES=':where(.pg) h1{line-height:var(--h1-line)!important}#end h1{line-height:var(--h1-line)}#end h2{line-height:var(--h2-line)}#end h3{line-height:var(--h3-line)}.why{padding:13px 0;margin:-13px 0}@media(max-width:700px) and (max-height:680px){:where(.pg) h1{line-height:32px!important}.hnt{margin-top:0}}'
+h=h[:a]+TYPE+scale(h[a:b])+LINES+h[b:];open(OUT+PC,'w').write(h)
+def site(h):
+  for a,b,n in ((f'href="{F1}"'.replace('-v4',''),'href="/"',2),(f'href=\\"{F1}\\"'.replace('-v4',''),'href=\\"/\\"',1),
+   ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">\n<style>','<style>'+FONT,1),
+   (f"L10='{L10}',B13='{B13}',S6='{S6}',F3='{F3}',S7='{S7}'".replace('-v4',''),"L10='',B13='',S6='',F3='',S7='/road'",1),
+   (ROAD,'h=`/road#place-${pc}`',1),('>Save my result</a>','>See the whole road</a>',1),
+   ('Saving needs a free account. This is a design preview, so nothing is saved yet.','Lessons and practice tools open soon. Until then, each link shows where the lesson is on the road. We don’t keep a copy of this result: it’s gone when you close or reload the page.',1)):
+      assert h.count(a)==n,(a,h.count(a));h=h.replace(a,b)
+  assert not R.search(r'\d\d[a-d]?-[a-z][\w-]+\.html|fonts\.g',h)
+  m=R.fullmatch(r'.*?<style>(.*?)</style>\s*</head>\s*<body>(.*)<script>(.*)</script>\s*</body>\s*</html>\s*',h,R.S)
+  return m.groups()
+for f,x,old in zip(('style.css','scenes.html','play.js'),site(h),site(LIVE)):
+    open(SITES[0]+f,'w').write(old) # the live site keeps its look until the new one takes its place
     # the new site has accounts and lessons, so its result ends there. IN is the note the web app leaves after login.
     if f=='play.js':
         for a,b in (('<a class="btn" href="${S7}">See the whole road</a>','<a class="btn" href="${IN?\'/learn/\':\'/learn/sign-up\'}">${IN?\'Continue learning\':\'Start learning free\'}</a><a class="lk0" style="display:inline-flex;align-items:center;min-height:44px" href="${S7}">See the whole road</a>'),
          ('Lessons and practice tools open soon. Until then, each link shows where the lesson is on the road.','The first lessons are open. Each link above shows where its lesson is on the road.')):
             assert x.count(a)==1,(a,x.count(a));x=x.replace(a,b)
         x="const IN=(()=>{try{return localStorage.getItem('pfg-member')==='yes'}catch{return false}})();"+x
+    # the new site counts visits, so only the answers can be promised
+    if f=='scenes.html':
+        a='Nothing is saved or sent.';assert x.count(a)==1;x=x.replace(a,'Your answers are never saved or sent.')
     open(SITES[1]+f,'w').write(x)

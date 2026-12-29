@@ -1,0 +1,22 @@
+/* Text sizes for every page: Google's Material Design 3 type scale (m3.material.io/styles/typography), in our font, Manrope.
+   The user chose one known standard on 29 December 2026. Use these names and nothing in between.
+   Thickness is from the brand guidelines: 800 for display and h1, 700 for h2 to h6, buttons and bold words, 600 for labels, 400 for reading. */
+:root {
+  --display: 36px; --display-line: 44px; /* the top line of the home page only */
+  --h1: 28px; --h1-line: 36px; /* a page's title, or the question */
+  --h2: 24px; --h2-line: 32px; /* a section, or an amount of money */
+  --h3: 22px; --h3-line: 28px; /* a card, or what the page answers back */
+  --h4: 22px; --h4-line: 28px;
+  --h5: 16px; --h5-line: 24px;
+  --h6: 14px; --h6-line: 20px;
+  --body: 16px; --body-line: 24px; /* reading text, labels and buttons */
+  --small: 14px; --small-line: 20px; /* notes. Nothing people must read is smaller */
+}
+@media (min-width: 900px) {
+  :root {
+    --display: 57px; --display-line: 64px;
+    --h1: 36px; --h1-line: 44px;
+    --h2: 32px; --h2-line: 40px;
+    --h3: 24px; --h3-line: 32px;
+  }
+}
