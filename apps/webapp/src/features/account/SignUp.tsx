@@ -4,6 +4,7 @@ import { type FormEvent, useState } from 'react'
 import { AccountPage, Field } from './AccountPage'
 import { me, send } from './api'
 import { CodeStep } from './CodeStep'
+import { leaveNote } from './note'
 import { emailMistake, passwordMistake, useAccountForm } from './useAccountForm'
 
 /** Three steps: your details, the code from your email, and done. The password stays in memory only. */
@@ -61,6 +62,7 @@ export function SignUp() {
           onBack={() => setStep('details')}
           onDone={() => {
             queries.removeQueries(me)
+            leaveNote(person.name)
             setPerson({ ...person, password: '' })
             setStep('done')
           }}

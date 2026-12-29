@@ -111,6 +111,32 @@ input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:52px
 @media(max-height:680px){#ins .tr button svg{height:22px!important}#ins .tr button{min-height:52px}.who button{min-height:44px}.a-nav{padding-top:8px}.new .ovr button{min-height:44px}.new .ovr{margin-top:8px}.new .a-house{flex-basis:112px}.new #smp{margin:-2px auto}.new .dkp{padding-top:0;padding-bottom:6px}.bks{gap:3px;margin-top:4px}.bk,.bk input[type=range]{height:44px}.it0 button{padding:3px 2px;line-height:1.05}.ovr{-webkit-mask:linear-gradient(#000 calc(100% - 26px),transparent);mask:linear-gradient(#000 calc(100% - 26px),transparent);padding-bottom:14px}.ovr li button{padding:4px 0}.ovr small{font-size:15px;margin-top:0}.pg:not(:where(#end)) h1{font-size:23px}.hnt,.lb,.why{font-size:15px}.cn{padding:4px 8px 5px}.cn b{margin:0}.stp button:not(.tpb){width:52px;height:52px}.stg{padding-top:4px}.whr button{margin:-5px 0}.ck button{min-height:44px}.am+input[type=range]{height:44px}.ovr button{min-height:54px}#all h1{padding-top:14px}.tr svg{height:36px!important}.dkp{padding:10px 20px 12px}.nt{bottom:calc(100% + 11px);padding:7px 14px;line-height:1.25}.go{margin-top:8px}.go .btn,.go .b2{min-height:50px}.say{min-height:0}}
 @media(prefers-reduced-motion:reduce){.rn,.hrn{display:none!important}}
 '''
+# the mix the user asked for on 29 December 2026: the scenes, with the clear white card of My-Finance-Check.html.
+# The start page has the card at every size. From 961px each scene fills the page and its question sits in the card.
+CARDS='.pg:not(#all,#end)'
+MIX='/*mix*/'+'''
+#all .a-list{background:#fff;color:var(--navy);border-radius:28px 28px 0 0;margin-top:10px}#all h1{color:var(--navy);padding-top:18px}#all .hnt,#all .fin{color:var(--soft)}#all .ovr button{color:var(--navy)}#all .ovr li+li{border-color:var(--line)}#all .ovr small{color:var(--soft)}#all .ovr .ok small{color:var(--tdk)}#all .rmv{color:var(--tdk)}#all .go .btn{background:var(--tdk);color:#fff}#all .ovr svg{background:var(--wash)}
+#all.new .ovr li+li{border:0}#all.new .ovr button{background:#f3f7fa}#all.new .ovr svg{background:none;padding:2px}#all.new .ovr button:not(:disabled){box-shadow:inset 0 0 0 2px var(--tdk)}
+@media(min-width:961px){
+#all .a-list{flex:0 0 560px;border-radius:32px;margin:0;padding:16px 18px 8px}#all.new .ovr button{min-height:62px;padding:8px 16px;gap:14px}#all.new .ovr svg{width:40px;height:40px}#all.new .ovr b{font-size:18px}#all.new .ovr ol{gap:10px}
+P{display:grid;--cw:clamp(500px,42vw,600px);--mr:max(24px,calc(50vw - 690px));grid-template-columns:minmax(0,1fr) var(--cw) var(--mr);grid-template-rows:repeat(5,auto);align-content:center}P[hidden]{display:none}
+P>.sc{position:absolute;inset:0 calc(var(--cw) + var(--mr)) 0 0}P .rn{right:-100vw}
+P>:is(.stg,.whr,h1,.hnt,.dkp){grid-column:2;background:#fff;color:var(--navy);max-width:none;margin:0;padding-inline:36px}
+P>.stg{padding:22px 30px 0;border-radius:32px 32px 0 0}P>h1{font-size:36px}P>.hnt{padding-top:6px}P>.dkp{padding-block:14px 26px;border-radius:0 0 32px 32px}P .dkp>div{max-width:none}
+P .stg button+button::before{background:var(--line)}P .stg [aria-current] svg{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--navy)}
+P .dkp :is(.big,.say,.am,.lb,.ends,.yr,.yr b,.yr input,.rmv){color:var(--navy)}P .yr input{border-color:var(--navy)}P .yr input::placeholder{color:var(--soft)}
+P input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(90deg,var(--gold) var(--v),#d7e0e7 var(--v))}P input[type=range]::-moz-range-track{background:linear-gradient(90deg,var(--gold) var(--v),#d7e0e7 var(--v))}
+P .bk{background:#f3f7fa;color:var(--navy)}P .bk.on{box-shadow:inset 0 0 0 2px var(--gold)}P .bk .bn{color:var(--navy)}P .bk:not(.on) .bn{background:#e3eaf0}P .bk label input{border-bottom-color:#8fa3b3}
+P .rad label{color:var(--navy);box-shadow:inset 0 0 0 2px #b9cad6}P .rad label:has(:checked){background:var(--cream);box-shadow:inset 0 0 0 3px var(--gold)}P .rad input{border-color:#6d7f8f}P .rad :checked{border-color:var(--navy);background-color:#fff}P .rad [type=checkbox]:checked{background-color:var(--gold)}
+P .ck button:not([aria-pressed=true]){background:#f3f7fa}P .ck .cur{outline-color:var(--navy)}
+P .who button:not([aria-pressed=true]){color:var(--navy);border-color:#b9cad6}
+P .tr.t3 button{background:#f3f7fa;color:var(--navy)}P .tr.t3 button[aria-pressed=true]{background:var(--cream);box-shadow:inset 0 0 0 3px var(--gold)}
+P .yr button:not(.tpb){background:#e3eaf0}P .tpb{background:var(--wash)}
+P .go .btn{background:var(--tdk);color:#fff}P .go .btn:hover{background:var(--navy)}
+P .nt{position:relative;bottom:auto;margin:10px 0 18px}
+}
+@media(min-width:961px) and (max-height:700px){P>.stg{padding-top:10px}P>h1{font-size:28px}P>.dkp{padding-block:8px 14px}#all.new .ovr button{min-height:50px;padding-block:4px}#all h1{padding-top:8px}}
+'''.replace('P{',CARDS+'{').replace('P[',CARDS+'[').replace('P>',CARDS+'>').replace('P .',CARDS+' .').replace('P input',CARDS+' input')+'/*xim*/'
 # seven parts, in order: icon, name, what it asks. a part can have two scenes. play.js fills in done, current and the answers
 SEVEN=[('fam','Family','Who depends on you, and your age'),('inc','Income','What comes in each month'),('exp','Expenses','What goes out, and loans'),('em','Emergency fund','How long your savings would last'),('ins','Insurance','Health and life cover'),('inv','Investments','What you own and add'),('goal','Goals','What you’re saving for')]
 def bars(n):
@@ -167,10 +193,10 @@ def only(css,want=R.compile(r'#rp|\.(rt|fx0|pb|hw|lt0|ru|mo|na|hn|mh|cv|vh|np)(?
         i=e
     return out
 up=dict(L10=L10,B13=B13,S6=S6,F3=F3,S7=S7)
-page(PC,'My Finance Check',only(fc_css)+css+HCSS+TCSS,body,TJS+HJS+LAST+f"const RISE={RISE},CARD={CARD},CK={json.dumps(CK)},CV={json.dumps(curve('#fff'))},CN={json.dumps(curve(N))},NAV={json.dumps(NAV)},MH={json.dumps(svg('0 0 640 470',mhouse(0),'mh wet','Your money house'))},"+','.join(f"{k}='{v}'" for k,v in up.items())+';'+open('health.js').read().split('// ---- the form')[0]+open('report.js').read()+open('play.js').read())
+page(PC,'My Finance Check',only(fc_css)+css+HCSS+TCSS+MIX,body,TJS+HJS+LAST+f"const RISE={RISE},CARD={CARD},CK={json.dumps(CK)},CV={json.dumps(curve('#fff'))},CN={json.dumps(curve(N))},NAV={json.dumps(NAV)},MH={json.dumps(svg('0 0 640 470',mhouse(0),'mh wet','Your money house'))},"+','.join(f"{k}='{v}'" for k,v in up.items())+';'+open('health.js').read().split('// ---- the form')[0]+open('report.js').read()+open('play.js').read())
 # the same page for the real website's /finance-check route, as three files in apps/website/check. Only what can't work there changes:
 # its links, its own copy of the font (so Google never sees visitors), and the words about saving and lessons that aren't open yet.
-SITE='../../../apps/website/check/'
+SITES=['../../../apps/website/check/','../../../apps/website-new/src/check/'] # the live site, and the new one that will replace it
 ROAD="h=pc==1&&les[0]=='W'?L10+go:`${F3+go}&go=l${pc}`"
 FONT=''.join(f"@font-face{{font-family:Manrope;font-weight:400 800;font-display:swap;src:url(/fonts/manrope-{n}.woff2) format('woff2');unicode-range:{u}}}" for n,u in (
  ('latin-ext','U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF'),
@@ -184,4 +210,12 @@ for a,b,n in ((f'href="{F1}"'.replace('-v4',''),'href="/"',2),(f'href=\\"{F1}\\"
     assert h.count(a)==n,(a,h.count(a));h=h.replace(a,b)
 assert not R.search(r'\d\d[a-d]?-[a-z][\w-]+\.html|fonts\.g',h)
 m=R.fullmatch(r'.*?<style>(.*?)</style>\s*</head>\s*<body>(.*)<script>(.*)</script>\s*</body>\s*</html>\s*',h,R.S)
-for f,x in zip(('style.css','scenes.html','play.js'),m.groups()):open(SITE+f,'w').write(x)
+for f,x in zip(('style.css','scenes.html','play.js'),m.groups()):
+    open(SITES[0]+f,'w').write(R.sub(r'/\*mix\*/.*?/\*xim\*/','',x,flags=R.S)) # the live site keeps its look until the new one takes its place
+    # the new site has accounts and lessons, so its result ends there. IN is the note the web app leaves after login.
+    if f=='play.js':
+        for a,b in (('<a class="btn" href="${S7}">See the whole road</a>','<a class="btn" href="${IN?\'/learn/\':\'/learn/sign-up\'}">${IN?\'Continue learning\':\'Start learning free\'}</a><a class="lk0" style="display:inline-flex;align-items:center;min-height:44px" href="${S7}">See the whole road</a>'),
+         ('Lessons and practice tools open soon. Until then, each link shows where the lesson is on the road.','The first lessons are open. Each link above shows where its lesson is on the road.')):
+            assert x.count(a)==1,(a,x.count(a));x=x.replace(a,b)
+        x="const IN=(()=>{try{return localStorage.getItem('pfg-member')==='yes'}catch{return false}})();"+x
+    open(SITES[1]+f,'w').write(x)

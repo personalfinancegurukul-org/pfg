@@ -7,6 +7,7 @@
   },
   "module": {
     "id": "financial-situation",
+    "open": true,
     "number": 1,
     "title": "Understand your financial situation",
     "problem": "I earn money every month, but I don’t know how much I actually have, spend or save.",

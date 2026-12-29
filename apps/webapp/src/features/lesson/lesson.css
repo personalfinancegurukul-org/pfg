@@ -1,0 +1,70 @@
+/* A lesson: Watch, Quiz, Next. Colours follow docs/design/v9/22-lesson-net-worth.html. */
+.ls-top { background: var(--navy); color: #dbe6ee; padding: 10px 20px 18px; border-radius: 0 0 50% 50% / 0 0 18px 18px; }
+.ls-top a { display: inline-flex; align-items: center; min-height: 40px; color: var(--mint); font-size: 15px; font-weight: 700; }
+.ls-top h1 { color: #fff; font-size: 28px; line-height: 1.12; }
+.ls-top p { margin-top: 6px; font-size: 15px; line-height: 1.4; }
+.ls-top ol { display: flex; gap: 22px; margin: 14px 0 0; padding: 0; list-style: none; font-weight: 700; }
+.ls-top li { display: flex; align-items: center; gap: 8px; }
+.ls i { font-style: normal; }
+.ls-top i { display: grid; place-items: center; width: 30px; height: 30px; border: 2px solid #8fa3b3; border-radius: 50%; font-size: 15px; }
+.ls-top [aria-current] { color: #fff; }
+.ls-top [aria-current] i { border-color: var(--gold); background: var(--gold); color: var(--navy); }
+.ls-top .done i { border-color: var(--mint); background: var(--mint); color: var(--navy); }
+
+.ls-body { max-width: 720px; padding: 20px 20px 30px; outline: 0; }
+.ls h2 { margin: 0; color: var(--navy); font-size: 24px; font-weight: 800; line-height: 1.2; letter-spacing: -.035em; outline: 0; }
+.ls-body > * + * { margin-top: 12px; }
+.ls-go { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 54px; padding: 10px 26px; border: 0; border-radius: 28px; background: var(--tdk); color: #fff; font: 700 18px/1.25 'Manrope Variable', sans-serif; text-align: center; text-decoration: none; cursor: pointer; }
+.ls-go:hover { background: var(--navy); }
+.ls-go:disabled { background: #DCE5EB; color: #4d6176; cursor: default; }
+/* phones: the main button is always in reach, at the bottom of the screen */
+.ls-bar { position: sticky; bottom: 0; z-index: 4; margin-inline: -20px; padding: 10px 20px calc(10px + env(safe-area-inset-bottom)); background: #fff; box-shadow: 0 -8px 20px #0b1b3214; }
+.ls-link { min-height: 44px; padding: 0; border: 0; background: none; color: var(--tdk); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
+
+.ls-points { display: grid; gap: 12px; margin-bottom: 0; padding: 0; list-style: none; }
+.ls-points li { position: relative; padding-left: 32px; }
+.ls-points li::before { content: '✓'; position: absolute; left: 4px; color: var(--teal); font-weight: 800; }
+.ls-ideas { display: grid; gap: 14px; margin-bottom: 0; padding: 16px 18px; border-radius: 20px; background: var(--wash); }
+.ls-ideas dt { color: var(--navy); font-weight: 800; }
+.ls-ideas dd { margin: 0; }
+.ls-video { display: flex; align-items: center; gap: 14px; padding: 16px; border-radius: 20px; background: var(--navy); color: #fff; font-weight: 700; text-decoration: none; }
+.ls-video i { display: grid; flex: none; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--gold); color: var(--navy); }
+.ls-video small { display: block; color: #c3d2de; font-weight: 400; }
+
+.ls-count { color: var(--tdk); font-size: 15px; font-weight: 700; }
+.ls-count + h2 { margin-top: 4px; }
+.ls-choice button, .ls-sort button { border: 2px solid #8fa3b3; background: #fff; color: var(--navy); font: 600 17px/1.3 'Manrope Variable', sans-serif; cursor: pointer; }
+.ls-choice button { display: block; width: 100%; min-height: 54px; margin-top: 10px; padding: 12px 18px; border-radius: 18px; text-align: left; }
+.ls-sort > div { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.ls-sort > div > div { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 10px; margin-top: 8px; }
+.ls-sort p { color: var(--navy); font-weight: 600; line-height: 1.35; }
+.ls-sort button { min-height: 46px; padding: 6px 10px; border-radius: 23px; font-size: 16px; }
+.ls-sort small { display: block; margin-top: 6px; color: var(--soft); font-size: 15px; }
+.ls button[aria-pressed=true] { border-color: var(--tdk); background: var(--wash); }
+.ls button.right { border-color: var(--tdk); background: var(--wash); }
+.ls button.wrong { border-color: #A33A22; background: #FBEDE9; }
+.ls button span { display: block; font-size: 14px; color: var(--tdk); }
+.ls button.wrong span { color: #A33A22; }
+.ls-result { display: grid; gap: 12px; scroll-margin-bottom: 96px; }
+.ls-result .bad { color: #A33A22; font-weight: 600; }
+.ls-take { padding: 16px 18px; border-radius: 20px; background: var(--wash); }
+.ls-take.try { background: var(--cream); }
+.ls-take b { display: block; color: var(--navy); }
+
+@media (max-width: 899px) {
+  /* during the quiz the question comes first */
+  .ls-short { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 4px 12px; }
+  .ls-short :is(h1, p) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .ls-short a { font-size: 0; }
+  .ls-short a::before { content: '← Road'; font-size: 15px; }
+  .ls-short ol { gap: 12px; margin: 0; font-size: 15px; }
+  .ls-short li { gap: 5px; }
+  .ls-short i { width: 26px; height: 26px; font-size: 13px; }
+}
+@media (min-width: 900px) {
+  .ls-bar { position: static; margin: 0; padding: 8px 0 0; box-shadow: none; }
+  .ls-top { padding: 18px 40px 26px; }
+  .ls-top h1 { font-size: 38px; }
+  .ls-body { padding: 28px 40px 40px; }
+  .ls-go { width: fit-content; min-width: 220px; }
+}

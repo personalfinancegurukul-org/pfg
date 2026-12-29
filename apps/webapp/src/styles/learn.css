@@ -1,15 +1,5 @@
 /* The web app's own look. Colours and basics come from @pfg/brand. */
-header { background: var(--navy); color: #dbe6ee; padding: 16px 20px; font-size: 15px; }
-header a { color: #fff; font-weight: 600; text-decoration: none; }
-nav { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 8px; }
-nav a, nav button { display: inline-flex; align-items: center; min-height: 44px; }
-nav button { padding: 0; border: 0; background: none; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
 .again { min-height: 48px; padding: 0 26px; border: 0; border-radius: 99px; background: var(--tdk); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
-nav a[aria-current] { color: var(--mint); }
-main { width: 100%; align-content: start; }
-
-@media (min-width: 900px) {
-  body { display: grid; grid-template-columns: 300px minmax(0, 1fr); min-height: 100vh; }
-  nav { display: grid; margin-block: 24px; }
-  main.wrap { margin: 0; }
-}
+main { width: 100%; }
+body > footer { padding: 18px 20px 28px; color: var(--soft); font-size: 15px; }
+@media (min-width: 700px) { body > footer { padding-inline: 40px; } }

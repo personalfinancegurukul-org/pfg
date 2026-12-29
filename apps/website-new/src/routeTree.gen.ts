@@ -9,122 +9,225 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as IndexRouteImport } from './routes/index'
-import { Route as HealthCheckRouteImport } from './routes/health-check'
-import { Route as OurStoryRouteImport } from './routes/our-story'
-import { Route as PrivacyRouteImport } from './routes/privacy'
-import { Route as RoadRouteImport } from './routes/road'
+import { Route as SiteRouteImport } from './routes/_site'
+import { Route as FinanceCheckRouteImport } from './routes/finance-check'
+import { Route as FinanceCheckDothtmlRouteImport } from './routes/finance-check[.]html'
+import { Route as SignUpRouteImport } from './routes/sign-up'
+import { Route as SiteIndexRouteImport } from './routes/_site/index'
+import { Route as SiteHealthCheckRouteImport } from './routes/_site/health-check'
+import { Route as SiteOurStoryRouteImport } from './routes/_site/our-story'
+import { Route as SitePrivacyRouteImport } from './routes/_site/privacy'
+import { Route as SiteRoadRouteImport } from './routes/_site/road'
 
-const IndexRoute = IndexRouteImport.update({
+const SiteRoute = SiteRouteImport.update({
+  id: '/_site',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FinanceCheckRoute = FinanceCheckRouteImport.update({
+  id: '/finance-check',
+  path: '/finance-check',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FinanceCheckDothtmlRoute = FinanceCheckDothtmlRouteImport.update({
+  id: '/finance-check.html',
+  path: '/finance-check.html',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SignUpRoute = SignUpRouteImport.update({
+  id: '/sign-up',
+  path: '/sign-up',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SiteIndexRoute = SiteIndexRouteImport.update({
   id: '/',
   path: '/',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => SiteRoute,
 } as any)
-const HealthCheckRoute = HealthCheckRouteImport.update({
+const SiteHealthCheckRoute = SiteHealthCheckRouteImport.update({
   id: '/health-check',
   path: '/health-check',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => SiteRoute,
 } as any)
-const OurStoryRoute = OurStoryRouteImport.update({
+const SiteOurStoryRoute = SiteOurStoryRouteImport.update({
   id: '/our-story',
   path: '/our-story',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => SiteRoute,
 } as any)
-const PrivacyRoute = PrivacyRouteImport.update({
+const SitePrivacyRoute = SitePrivacyRouteImport.update({
   id: '/privacy',
   path: '/privacy',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => SiteRoute,
 } as any)
-const RoadRoute = RoadRouteImport.update({
+const SiteRoadRoute = SiteRoadRouteImport.update({
   id: '/road',
   path: '/road',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => SiteRoute,
 } as any)
 
 export interface FileRoutesByFullPath {
-  '/': typeof IndexRoute
-  '/health-check': typeof HealthCheckRoute
-  '/our-story': typeof OurStoryRoute
-  '/privacy': typeof PrivacyRoute
-  '/road': typeof RoadRoute
+  '/': typeof SiteIndexRoute
+  '/finance-check': typeof FinanceCheckRoute
+  '/finance-check.html': typeof FinanceCheckDothtmlRoute
+  '/sign-up': typeof SignUpRoute
+  '/health-check': typeof SiteHealthCheckRoute
+  '/our-story': typeof SiteOurStoryRoute
+  '/privacy': typeof SitePrivacyRoute
+  '/road': typeof SiteRoadRoute
 }
 export interface FileRoutesByTo {
-  '/': typeof IndexRoute
-  '/health-check': typeof HealthCheckRoute
-  '/our-story': typeof OurStoryRoute
-  '/privacy': typeof PrivacyRoute
-  '/road': typeof RoadRoute
+  '/finance-check': typeof FinanceCheckRoute
+  '/finance-check.html': typeof FinanceCheckDothtmlRoute
+  '/sign-up': typeof SignUpRoute
+  '/health-check': typeof SiteHealthCheckRoute
+  '/our-story': typeof SiteOurStoryRoute
+  '/privacy': typeof SitePrivacyRoute
+  '/road': typeof SiteRoadRoute
+  '/': typeof SiteIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
-  '/': typeof IndexRoute
-  '/health-check': typeof HealthCheckRoute
-  '/our-story': typeof OurStoryRoute
-  '/privacy': typeof PrivacyRoute
-  '/road': typeof RoadRoute
+  '/_site': typeof SiteRouteWithChildren
+  '/finance-check': typeof FinanceCheckRoute
+  '/finance-check.html': typeof FinanceCheckDothtmlRoute
+  '/sign-up': typeof SignUpRoute
+  '/_site/health-check': typeof SiteHealthCheckRoute
+  '/_site/our-story': typeof SiteOurStoryRoute
+  '/_site/privacy': typeof SitePrivacyRoute
+  '/_site/road': typeof SiteRoadRoute
+  '/_site/': typeof SiteIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/health-check' | '/our-story' | '/privacy' | '/road'
+  fullPaths:
+    | '/'
+    | '/finance-check'
+    | '/finance-check.html'
+    | '/sign-up'
+    | '/health-check'
+    | '/our-story'
+    | '/privacy'
+    | '/road'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/health-check' | '/our-story' | '/privacy' | '/road'
-  id: '__root__' | '/' | '/health-check' | '/our-story' | '/privacy' | '/road'
+  to:
+    | '/finance-check'
+    | '/finance-check.html'
+    | '/sign-up'
+    | '/health-check'
+    | '/our-story'
+    | '/privacy'
+    | '/road'
+    | '/'
+  id:
+    | '__root__'
+    | '/_site'
+    | '/finance-check'
+    | '/finance-check.html'
+    | '/sign-up'
+    | '/_site/health-check'
+    | '/_site/our-story'
+    | '/_site/privacy'
+    | '/_site/road'
+    | '/_site/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
-  IndexRoute: typeof IndexRoute
-  HealthCheckRoute: typeof HealthCheckRoute
-  OurStoryRoute: typeof OurStoryRoute
-  PrivacyRoute: typeof PrivacyRoute
-  RoadRoute: typeof RoadRoute
+  SiteRoute: typeof SiteRouteWithChildren
+  FinanceCheckRoute: typeof FinanceCheckRoute
+  FinanceCheckDothtmlRoute: typeof FinanceCheckDothtmlRoute
+  SignUpRoute: typeof SignUpRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/': {
-      id: '/'
+    '/_site': {
+      id: '/_site'
+      path: ''
+      fullPath: '/'
+      preLoaderRoute: typeof SiteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/finance-check': {
+      id: '/finance-check'
+      path: '/finance-check'
+      fullPath: '/finance-check'
+      preLoaderRoute: typeof FinanceCheckRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/finance-check.html': {
+      id: '/finance-check.html'
+      path: '/finance-check.html'
+      fullPath: '/finance-check.html'
+      preLoaderRoute: typeof FinanceCheckDothtmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sign-up': {
+      id: '/sign-up'
+      path: '/sign-up'
+      fullPath: '/sign-up'
+      preLoaderRoute: typeof SignUpRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_site/': {
+      id: '/_site/'
       path: '/'
       fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
-      parentRoute: typeof rootRouteImport
+      preLoaderRoute: typeof SiteIndexRouteImport
+      parentRoute: typeof SiteRoute
     }
-    '/health-check': {
-      id: '/health-check'
+    '/_site/health-check': {
+      id: '/_site/health-check'
       path: '/health-check'
       fullPath: '/health-check'
-      preLoaderRoute: typeof HealthCheckRouteImport
-      parentRoute: typeof rootRouteImport
+      preLoaderRoute: typeof SiteHealthCheckRouteImport
+      parentRoute: typeof SiteRoute
     }
-    '/our-story': {
-      id: '/our-story'
+    '/_site/our-story': {
+      id: '/_site/our-story'
       path: '/our-story'
       fullPath: '/our-story'
-      preLoaderRoute: typeof OurStoryRouteImport
-      parentRoute: typeof rootRouteImport
+      preLoaderRoute: typeof SiteOurStoryRouteImport
+      parentRoute: typeof SiteRoute
     }
-    '/privacy': {
-      id: '/privacy'
+    '/_site/privacy': {
+      id: '/_site/privacy'
       path: '/privacy'
       fullPath: '/privacy'
-      preLoaderRoute: typeof PrivacyRouteImport
-      parentRoute: typeof rootRouteImport
+      preLoaderRoute: typeof SitePrivacyRouteImport
+      parentRoute: typeof SiteRoute
     }
-    '/road': {
-      id: '/road'
+    '/_site/road': {
+      id: '/_site/road'
       path: '/road'
       fullPath: '/road'
-      preLoaderRoute: typeof RoadRouteImport
-      parentRoute: typeof rootRouteImport
+      preLoaderRoute: typeof SiteRoadRouteImport
+      parentRoute: typeof SiteRoute
     }
   }
 }
 
+interface SiteRouteChildren {
+  SiteHealthCheckRoute: typeof SiteHealthCheckRoute
+  SiteOurStoryRoute: typeof SiteOurStoryRoute
+  SitePrivacyRoute: typeof SitePrivacyRoute
+  SiteRoadRoute: typeof SiteRoadRoute
+  SiteIndexRoute: typeof SiteIndexRoute
+}
+
+const SiteRouteChildren: SiteRouteChildren = {
+  SiteHealthCheckRoute: SiteHealthCheckRoute,
+  SiteOurStoryRoute: SiteOurStoryRoute,
+  SitePrivacyRoute: SitePrivacyRoute,
+  SiteRoadRoute: SiteRoadRoute,
+  SiteIndexRoute: SiteIndexRoute,
+}
+
+const SiteRouteWithChildren = SiteRoute._addFileChildren(SiteRouteChildren)
+
 const rootRouteChildren: RootRouteChildren = {
-  IndexRoute: IndexRoute,
-  HealthCheckRoute: HealthCheckRoute,
-  OurStoryRoute: OurStoryRoute,
-  PrivacyRoute: PrivacyRoute,
-  RoadRoute: RoadRoute,
+  SiteRoute: SiteRouteWithChildren,
+  FinanceCheckRoute: FinanceCheckRoute,
+  FinanceCheckDothtmlRoute: FinanceCheckDothtmlRoute,
+  SignUpRoute: SignUpRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

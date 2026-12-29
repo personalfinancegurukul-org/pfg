@@ -6,8 +6,10 @@ Where Claude disagreed or saw a risk, what it suggested, and what was decided. N
 
 | Topic | Asked for | Claude's concern or suggestion | Outcome |
 |---|---|---|---|
+| My Finance Check looked shrunk | Use the design of `My-Finance-Check.html`, then “something better, both of the world” | Agrees: on a computer everything sat in a thin column with a tiny drawing. Mixed them: the playable scenes stay and fill the page, and the steps, question and answers sit in the white card. On phones only the start page changes, with the house kept on top so Start stays near the thumb. The live site keeps its look until `website-new` replaces it | Built, in v9 page 20 and `website-new` |
 | Steps in a lesson | Watch, then quiz, then playground, then next | Agrees, it is simpler than the four steps Claude had suggested (See, Sort, Try, Check) | Data built this way; the two sample pages still have four steps |
 | Lesson data | One JSON with levels, modules, topics and stages | Same shape, but one file for each module, because one file would be very long and two people would clash in it. IDs are names, not numbers | Built, with one CSV of everything |
+| Privacy page | Asked why we have it; hide it or put it in the to-do list | Hide it only until launch: sign-up saves names and emails, so people must be told before they join, and Indian law asks for it | Links hidden in the new site and the app, page kept, in `TODO.md` as a must before launch. The live site keeps its page |
 | Supporting videos | The channel videos listed under a module are extras | Agrees: optional, and not counted in progress | In the data as `supportingVideos` |
 
 ## 28 December 2026

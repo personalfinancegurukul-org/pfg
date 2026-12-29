@@ -52,6 +52,8 @@ test('only backend modules use the database', () => {
   none((i) => part(i.to, 'database') && !part(i.path, 'modules') && !part(i.path, 'database'))
 })
 
+test('quiz answers stay in the backend', () => none((i) => i.to === '@pfg/content/lessons' && i.home !== 'apps/backend'))
+
 test('the platform never uses a product’s code', () => none((i) => i.home.startsWith('platform/') && i.to.startsWith('@pfg/')))
 
 test('auth and each backend module own their tables and never touch another’s', () => {

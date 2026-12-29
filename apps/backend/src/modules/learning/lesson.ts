@@ -1,0 +1,50 @@
+import { type QuizItem, modules } from '@pfg/content/lessons'
+import type { LessonPage, Marked, Question } from '@pfg/contracts'
+
+/** A lesson people may open, with its module, or undefined. */
+function find(id: string) {
+  const file = modules.find((f) => f.module.open && f.module.topics.some((t) => t.id === id))
+  const at = file?.module.topics.findIndex((t) => t.id === id) ?? -1
+  return file && { file, at, lesson: file.module.topics[at] }
+}
+
+const itemsOf = (id: string) => find(id)?.lesson.stages.flatMap((s) => (s.type === 'quiz' ? s.items : [])) ?? []
+
+/** Names each field to send, so an answer can't slip out with a new field in the JSON. */
+function question(q: QuizItem): Question[] {
+  if (q.type === 'choice') return [{ id: q.id, type: q.type, question: q.question, options: q.options }]
+  if (q.type === 'sort') return [{ id: q.id, type: q.type, question: q.question, hint: q.hint, choices: q.choices, items: q.items.map((i) => i.text) }]
+  return []
+}
+
+export function lessonPage(id: string): LessonPage | undefined {
+  const found = find(id)
+  if (!found) return undefined
+  const { file: { level, module: m }, at, lesson: t } = found
+  const next = m.topics[at + 1]
+  return {
+    id: t.id,
+    number: t.number,
+    title: t.shortTitle ?? t.title,
+    minutes: t.durationMinutes,
+    module: { number: `${level.number}.${m.number}`, title: m.title, lessons: m.topics.length },
+    videos: t.stages.flatMap((s) => (s.type === 'watch' ? s.items.map((v) => ({ title: v.title, url: v.video === 'upcoming' ? null : v.video })) : [])),
+    keyPoints: t.keyPoints,
+    concepts: t.stages.flatMap((s) => (s.type === 'quiz' ? s.concepts.map((c) => ({ name: c.name, explanation: c.explanation })) : [])),
+    questions: itemsOf(id).flatMap(question),
+    playgrounds: t.stages.flatMap((s) => (s.type === 'play' ? s.items.map((p) => p.title) : [])),
+    takeaway: t.takeaway,
+    action: t.action,
+    next: next ? { id: next.id, title: next.shortTitle ?? next.title } : null,
+  }
+}
+
+/** Marks one question. Undefined when there is no such question, null when the answers don't fit it. */
+export function mark(lessonId: string, questionId: string, answers: unknown): Marked | null | undefined {
+  const q = itemsOf(lessonId).find((x) => x.id === questionId)
+  if (!q || q.type === 'open') return undefined
+  const parts = q.type === 'choice' ? [q] : q.items
+  const choices = q.type === 'choice' ? q.options.length : q.choices.length
+  const fits = Array.isArray(answers) && answers.length === parts.length && answers.every((a) => Number.isInteger(a) && a >= 0 && a < choices)
+  return fits ? { right: parts.map((p) => p.answer), why: parts.map((p) => p.why) } : null
+}

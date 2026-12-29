@@ -14,6 +14,7 @@ Every app, shared package, backend module and outside library has one line here.
 | `modules/auth` | Gives the shared login PFG's settings | PFG's emails end up in the shared login |
 | `modules/profile` | Keeps what only PFG knows about a learner | Money styles end up in the shared login |
 | `modules/experiments` | Shows a feature to some users first | Every change reaches everyone at once |
+| `modules/learning` | Gives the app its levels, modules and lessons | Quiz answers end up in the browser |
 | `modules/progress` | Remembers what a learner finished | People start again on every phone |
 | `modules/tracking` | Shows where people visit and leave | We guess what to improve |
 

@@ -3,6 +3,7 @@ import { Outlet, createFileRoute, useNavigate, useRouter } from '@tanstack/react
 import { useEffect } from 'react'
 import { LearnBar } from '@/components/LearnBar'
 import { me } from '@/features/account/api'
+import { leaveNote } from '@/features/account/note'
 
 /** Every page in the _in folder needs login. This only guides people: the backend is what protects the data. */
 export const Route = createFileRoute('/_in')({ component: LoggedIn })
@@ -11,6 +12,8 @@ function LoggedIn() {
   const { data: user, isPending, isError, refetch } = useQuery(me)
   const navigate = useNavigate()
   const router = useRouter()
+
+  useEffect(() => { if (user !== undefined) leaveNote(user?.name) }, [user])
 
   // Remember the page they wanted, once, before the address changes to the login page.
   useEffect(() => {
@@ -30,8 +33,9 @@ function LoggedIn() {
     )
   return (
     <>
-      <LearnBar name={user.name} />
+      <LearnBar user={user} />
       <Outlet />
+      <footer>For learning only. Not investment advice.</footer>
     </>
   )
 }

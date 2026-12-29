@@ -1,0 +1,72 @@
+/* The side panel and top bar of v9. The panel is 248px wide, or 76px when folded. */
+body:has(.bar) { --side: 0px; padding: 56px 0 0 var(--side); }
+html:has(.bar) { scroll-padding-top: 56px; }
+
+.bar { position: fixed; inset: 0 0 auto var(--side); z-index: 20; display: flex; align-items: center; gap: 2px; height: 56px; padding: 0 8px; border-bottom: 1px solid #24405f; background: var(--navy); color: #fff; }
+.bar button { display: flex; align-items: center; justify-content: center; gap: 9px; min-width: 44px; height: 44px; padding: 0 8px; border: 0; border-radius: 12px; background: none; color: #fff; font: 600 15px 'Manrope Variable', sans-serif; cursor: pointer; }
+.bar button:hover, .bar-language:hover { background: #15304e; }
+.bar button > :is(svg, img) { width: 24px; height: 24px; }
+.bar-wide { display: none; }
+.bar-logo { display: flex; align-items: center; min-height: 44px; text-decoration: none; }
+.bar-logo .logo { font-size: 15px; }
+.bar-logo .logo img { width: 30px; height: auto; }
+.bar-logo .logo:not(.short) { display: flex; }
+.bar-logo .short { display: none; font-size: 20px; letter-spacing: 0; }
+.bar-language { position: relative; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-left: auto; border-radius: 12px; }
+.bar-language img { width: 22px; height: 22px; }
+.bar-language select { position: absolute; inset: 0; width: 100%; opacity: 0; border: 0; border-radius: 12px; background: transparent; color: #fff; font: 600 15px 'Manrope Variable', sans-serif; cursor: pointer; }
+.bar-language:focus-within { outline: 3px solid var(--gold); }
+.bar-language option { background: #fff; color: var(--navy); }
+.bar-me i { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--mint); color: var(--navy); font-size: 13px; font-style: normal; font-weight: 800; }
+.bar-me b { display: none; overflow: hidden; max-width: 140px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+
+.bar-drop { position: fixed; inset: 62px 12px auto auto; width: 250px; margin: 0; padding: 14px 8px 8px; border: 0; border-radius: 18px; background: #fff; color: var(--ink); box-shadow: 0 10px 34px #0b1b3240; font-size: 15px; }
+.bar-drop > * { padding-inline: 12px; overflow-wrap: anywhere; }
+.bar-drop > b { color: var(--navy); }
+.bar-drop > p { padding-bottom: 6px; color: var(--soft); }
+.bar-drop > p:empty { display: none; }
+.bar-drop [role=alert] { color: #A33A22; }
+.bar-drop ul { margin: 4px 0 0; padding: 4px 0 0; border-top: 1px solid var(--line); list-style: none; }
+.bar-drop li > * { display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 44px; padding: 0 12px; border: 0; border-radius: 12px; background: none; color: var(--navy); font: 600 15px 'Manrope Variable', sans-serif; text-decoration: none; }
+.bar-drop li > :is(a, button) { cursor: pointer; }
+.bar-drop li > :is(a, button):hover { background: var(--wash); }
+.bar-drop li > span, .bar-drop small { color: var(--soft); }
+
+.side { position: fixed; inset: 0 auto 0 0; z-index: 30; flex-direction: column; gap: 16px; width: 248px; height: 100dvh; max-height: none; margin: 0; padding: 20px 14px 12px; border: 0; border-right: 1px solid #24405f; background: var(--navy); color: #c9d7e2; }
+.side:popover-open { display: flex; }
+.side::backdrop { background: #0b1b3299; }
+.side .bar-logo { padding: 0 8px; }
+.side nav { display: grid; gap: 2px; }
+.side nav > * { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px; border-radius: 12px; color: #c9d7e2; font-size: 15px; font-weight: 500; text-decoration: none; }
+.side nav img { width: 22px; height: 22px; }
+.side nav a:hover { background: #15304e; color: #fff; }
+.side nav [aria-current] { background: #1b3a5c; color: #fff; font-weight: 700; }
+.side nav [aria-current]::after { content: ''; width: 8px; height: 8px; margin-left: auto; border-radius: 50%; background: var(--gold); }
+.side nav small { margin-left: auto; font-size: 13px; }
+
+@media (max-width: 600px) {
+  .bar .bar-logo .logo > span { display: none; }
+  .bar .bar-logo .short, .bar .bar-logo .short > span { display: flex; }
+}
+@media (min-width: 601px) {
+  .bar { gap: 6px; padding: 0 12px; }
+  .bar-language { width: auto; padding-left: 10px; }
+  .bar-language select { position: static; width: 92px; height: 44px; opacity: 1; }
+  .bar-me b { display: block; }
+  .bar-me::after { content: ''; width: 7px; height: 7px; margin: 0 3px 3px 0; border: solid #c9d7e2; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+}
+@media (min-width: 1100px) {
+  body:has(.bar) { --side: 248px; }
+  body:has(.side.small) { --side: 76px; }
+  .side { display: flex; }
+  .bar .bar-logo, .bar-phone { display: none; }
+  .bar-wide { display: inline; }
+  .side.small { width: 76px; padding-inline: 12px; overflow-x: hidden; }
+  .small .bar-logo { flex-direction: column; padding: 0; }
+  .small .logo:not(.short) > span { display: none; }
+  .small .logo img { margin: 0; }
+  .small .short { display: flex; font-size: 17px; line-height: 1.1; }
+  .small nav > * { position: relative; justify-content: center; padding: 0; }
+  .small nav :is(span, small) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .small nav [aria-current]::after { position: absolute; top: 4px; right: 4px; margin: 0; }
+}

@@ -25,7 +25,7 @@ Last updated 27 December 2026. The design (now `docs/design/v9`) is approved and
 - [x] Database on each computer with Docker: `npm run db` starts and updates it, `npm run db:reset` empties it (28 December 2026). Made-up learners: later.
 - [ ] Permanent IDs for every module, topic and quiz in `packages/content`, before any progress is saved.
 - [ ] Each backend module can remove one learner's data, called together when an account is deleted.
-- [ ] Bring the website into `apps/website-new`, page by page, landing page first. Same looks; compare pictures before it replaces the live site. Ask before starting.
+- [x] Bring the website into `apps/website-new`, page by page, landing page first. Same looks; compare pictures before it replaces the live site. Ask before starting.
 - [ ] Learning app in `apps/webapp`. Ask before starting.
 - [ ] Choose where the new apps are hosted and put its three apps behind one address.
 
@@ -39,6 +39,17 @@ Last updated 27 December 2026. The design (now `docs/design/v9`) is approved and
 - [ ] **Learning journey and personal plan**: the high-level design is in `docs/learning-journey/HLD.md` (29 December 2026), waiting for the user's yes. Its build order is in section 8; step 1 is permanent IDs and the Learn page with the standard road.
 
 - [x] **Lesson content, the structure** (29 December 2026): all 48 modules as JSON in `packages/content/src/modules`, and the same in `packages/content/all-modules.csv`. One roadmap video = one lesson = Watch → Quiz → Play (if there is one) → Next. Add video links in either file, then run `python3 packages/content/sync.py`.
+- [x] **Course overview** at `/learn/` (29 December 2026): the 6 levels and 48 modules from the JSON, through `GET /api/v1/learn` (backend module `learning`). Nothing is locked. A module opens with `"open": true` in its JSON; the others say “Coming soon”. Only 1.1 is open. It has the look of the website's `/road`, as the user asked.
+- [x] **Lesson page** at `/learn/lesson/ID` (29 December 2026): Watch (key points until the video link is added), Quiz (marked by the backend), Next. All 5 lessons of 1.1.
+- [x] **Menu when logged in** (29 December 2026): v9's side panel and top bar, in `components/LearnBar.tsx`. Home, Practise, Challenges, View profile and Change password say “Soon”: give each an address when its page is built.
+- [x] Login, sign-up and forgot password have the road's scene and three promises (29 December 2026): the user found the v9 look too empty.
+- [x] **Phone check of every page** at 360×640 and 390×740 (29 December 2026): the lesson's button stays at the bottom of the screen, the header is small during the quiz, and every link is big enough to tap. Do this for each new page.
+- [x] The app's logo opens your road, not the website (29 December 2026). The website shows “Hi NAME, You’re logged in” with Continue learning, and the profile menu has “Visit the website”.
+- [x] The road ends at place 6 on the website and in the app, in the page and in the bar on top (29 December 2026). The app's road page has an ending with a Start button.
+- [x] My Finance Check has big scenes with a white question card on computers, and a white card on the start page (29 December 2026). `MIX` in `play.py`; the old live site doesn't get it.
+- [ ] Next: save progress and show Continue, then the playgrounds (Play step), then the module test.
+- [x] **Website pages moved into `apps/website-new`** (29 December 2026): landing, road, our story, privacy, health check and My Finance Check, compared with the live site at 390 and 1440 px. New: Log in and Sign up links, which turn into “Continue learning” after login. `play.py` now writes the finance check for both sites. Until the new site replaces it, change both when the live site changes.
+- [ ] **Before the new website goes live: the privacy page.** Hidden on 29 December 2026 (the user's choice): it still says there is no sign-up. Write new words about accounts and saved progress, get the user's yes, then put the links back in the website's footer and the app's account menu.
 - [ ] Lesson content, still to do: video links, quiz choices for modules 1.2 to 6.8 (first 1.2 to 1.4), module tests except 1.1, a check of which lesson each concept and playground was matched to, and a finance expert's check.
 - [ ] Change the sample pages `docs/design/v9/21-module-situation.html` and `22-lesson-net-worth.html` (made by `source/situation.py`) from four steps to Watch → Quiz → Play, and the HLD to levels, modules, lessons and items, with one progress row for each item.
 
