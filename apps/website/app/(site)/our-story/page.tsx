@@ -32,7 +32,7 @@ export default function OurStory() {
           <Nav />
           <div className="crumb">
             <h1>We learned maths. <em>Nobody taught us money.</em></h1>
-            <p className="lead">So five friends are learning it together, and you’re invited. Personal Finance Gurukul is a YouTube channel and a website for adults in India.</p>
+            <p className="lead">So five friends are learning it together, and you’re invited. Personal Finance Gurukul is a <a href="https://www.youtube.com/@PersonalFinanceGurukul" target="_blank" rel="noreferrer" style={{ color: 'var(--mint)' }}>YouTube channel</a> and a website for adults in India.</p>
           </div>
         </div>
         <Art name="hero" />

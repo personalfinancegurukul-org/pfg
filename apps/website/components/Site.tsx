@@ -60,6 +60,11 @@ export function Footer() {
             <Link href="/privacy">Privacy</Link>
             <Link href="/sign-up">Log in</Link>
           </div>
+          <div>
+            <h2>Follow us</h2>
+            <a href="https://www.youtube.com/@PersonalFinanceGurukul" target="_blank" rel="noreferrer">YouTube</a>
+            <a href="https://www.instagram.com/personalfinancegurukul/" target="_blank" rel="noreferrer">Instagram</a>
+          </div>
         </nav>
         <p className="fp">For learning only. Not investment advice. For adults aged 18 and over. Figures and characters on this page are examples.</p>
       </div>

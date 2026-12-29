@@ -8,9 +8,16 @@ Date: 26-Dec-2026
 		-> what the customer's benefit ?
 		-> why he needs it ?
 		-> how do we identify the problem
-		-> how we guide the solution ?
-		-> how do we help him ?
+		-> how we guide the solution or how do we help him ?
 		-> What are step he needs to follow ?
+
+
+
+        explain with explain of arav missing salary issue 
+        explain benefit he got
+        how he identified it was needed
+        how we guided hime
+        what step he took from the learn and the example
 
 
 
