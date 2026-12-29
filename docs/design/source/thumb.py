@@ -21,14 +21,17 @@ if opt.coin:pic+=at(cx,cy,cs,coin)
 if opt.tag:pic+=f'<rect id="tb" x="{x}" y="{ty}" height="{54*s}" rx="{27*s}" fill="{G}"/><text id="tt" x="{x+28*s}" y="{ty+38*s}" font-size="{30*s}" font-weight="700" fill="{N}">{esc(opt.tag)}</text>'
 pic+=''.join(f'<text class="w" x="{x}" font-weight="800" fill="{M if i and i==len(opt.words)-1 else P}">{esc(w)}</text>' for i,w in enumerate(opt.words))
 if opt.sub:pic+=f'<text id="sb" x="{x}" font-size="{36*s*(.9 if opt.reel else 1)}" font-weight="600" fill="#DCE5EB">{esc(opt.sub)}</text>'
-ly=300 if opt.reel else 640
-pic+=REV.replace('<svg',f'<svg x="{x}" y="{ly-36*s}" width="{60*s}" height="{60*s}"',1)+tx(x+74*s,ly+6*s,30*s,f'<tspan fill="{M}">Personal</tspan><tspan fill="{G}">Finance</tspan><tspan fill="{T}">Gurukul</tspan>',P,'start')
+lt=250 if opt.reel else x # the logo's top; the reel's grid cuts off anything above 240
+# logo, name and tagline always go together, in the top right corner, as far from the top and right as the words are from the left (the user, 30 December 2026). frame() moves them there
+dot=f'<tspan fill="{G}"> • </tspan>'
+pic+='<g id="lk">'+REV.replace('<svg','<svg x="0" y="0" width="84" height="84"',1)+tx(98,46,36,f'<tspan fill="{M}">Personal</tspan><tspan fill="{G}">Finance</tspan><tspan fill="{T}">Gurukul</tspan>',P,'start')+tx(99,77,25,f'Learn{dot}Experiment{dot}Grow',P,'start',600)+'</g>'
 MOOD=dict(happy=dict(c=1,o=.55,brow=1.2,eye=1.12,tilt=-6),worried=dict(c=-.8,o=.12,wor=1,brow=.6,eye=1.12,tilt=6),shocked=dict(c=-.6,o=.75,brow=.8,eye=1.35,wor=.8),curious=dict(c=.5,o=.08,brow=1.1,eye=1.05,tilt=8))[opt.mood]
 HANDS=dict(happy='armTo("t",1,-92,-232,20);armTo("t",0,60,-150,20)',worried='armTo("t",1,-44,-250,30);armTo("t",0,46,-250,30)',shocked='armTo("t",1,-46,-238,34);armTo("t",0,46,-238,34)',curious='armTo("t",1,-20,-216,34);armTo("t",0,32,-130,12)')[opt.mood] if opt.who=='arnav' else '' if opt.who=='thomas' else f'raise("t",{.95 if opt.mood in ("happy",) else .1},"{opt.who}")'
 own=js[js.index('const cl='):js.index('// ---- scene 1')]+f'''function frame(){{put('f-t',{fx},{fy},{fs},-2);{HANDS};face('t',{json.dumps(dict(MOOD,look=-1))});
 const w=[...document.querySelectorAll('.w')],fit=(e,z,m)=>{{e.setAttribute('font-size',z);const b=e.getComputedTextLength();if(b>m){{z*=m/b;e.setAttribute('font-size',z)}}return z}};
 const z=Math.min(...w.map(e=>fit(e,{ws},{wide})));let y={ty+(64*s if opt.tag else 0)}+z;w.forEach(e=>{{e.setAttribute('font-size',z);e.setAttribute('y',y);y+=z*1.08}});
 const sb=$('sb');if(sb){{fit(sb,+sb.getAttribute('font-size'),{wide});sb.setAttribute('y',y-z*.35+{8*s})}}
+const lk=$('lk'),b=lk.getBBox(),k={.8*s};lk.setAttribute('transform',`translate(${{{W0-x}-(b.x+b.width)*k}} ${{{lt}-b.y*k}}) scale(${{k}})`);
 const tt=$('tt');if(tt)$('tb').setAttribute('width',tt.getComputedTextLength()+{56*s});if($('lg'))$('lg').setAttribute('d','M-20 52L-26 82h12M16 52L22 82h12')}}'''
 with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
     page(os.path.relpath(tmp+'/t.html',OUT),'Thumbnail',FILM_CSS+css,f'<div class="stg" style="width:{W0}px;height:{H0}px">{svg(f"0 0 {W0} {H0}",pic,"","")}</div>',FILM_JS+own)

@@ -61,6 +61,7 @@ python3 -B thumb.py OUT.png "Where did my" "salary go?" --who meera --mood shock
 - **Who:** the friend who leads the video. `arnav`, `meera`, `farida`, `gurpreet` or `thomas`.
 - **Mood:** `happy`, `worried`, `shocked` or `curious`. Match the video's opening.
 - **Extras, two at most:** `--tag` (lesson number or short label), `--sub` (one short line), `--place` (`home`, `market`, `bank`, `shelter`, `family`, `hill`), `--coin`.
+- **Logo, name and tagline together, always** (the user, 30 December 2026): the lotus, PersonalFinanceGurukul, and "Learn • Experiment • Grow" under it, small, in the top right corner, 72 px from the top and the right. `thumb.py` draws all three; never cover or remove one.
 - **Look at the picture**, also shrunk to 360 px wide (long) and cropped to the middle 1080x1440 (reel, as the Instagram grid shows it). Nothing cut off, touching or too small.
 
 ## 5. Save and check
@@ -69,6 +70,7 @@ A video in `videos/<name>/`: save `publishing-metadata.md` and `thumbnail.png` i
 
 Check, and report what you found:
 
+- [ ] Title, thumbnail and description match what the video really teaches, and its level, module and topic in the roadmap (`docs/design/source/roadmap_text.txt`). For a lesson, name them in the `.md`. Outside the roadmap: name the video's purpose instead.
 - [ ] Characters counted for each title and description.
 - [ ] Each chapter time looked up in the video, none under 10 seconds, all inside its length.
 - [ ] Every link opens (`curl`).

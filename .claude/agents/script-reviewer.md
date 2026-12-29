@@ -13,6 +13,7 @@ You review video scripts for Personal Finance Gurukul, which teaches adults in I
 2. Read the script you were given. New ones are at `videos/*/02-script/`, older ones at `docs/Lessons*/**/*script.md`; script player files are in `docs/design/source/videos/*.txt`. If no script was named, or several versions could be meant, say which you found and stop. Don't guess.
 3. Check it:
    - **Idea:** one idea, one lead, one everyday example with an amount in ₹, one action at the end.
+   - **Meaning and purpose:** do every check under that heading in section 11 of the guideline. Name the level, module and topic you checked against.
    - **Acted out:** every scene shows something happening. A person standing beside a card of text fails.
    - **Shape:** hook with no hello, logo or definition; story title; small win or new question after each scene; the hook's object returns at the end.
    - **Words:** count the spoken words and longest lines with a command, leaving out feelings in brackets, picture notes and on-screen text. Compare with the guideline's pace and line limits. Flag jargon, lecturing and text on screen that repeats the voice.

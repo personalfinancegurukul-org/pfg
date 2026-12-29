@@ -50,6 +50,9 @@ Look here before calling ElevenLabs: a line in this list needs no new recording.
 | All five | Happy New Year! | cheering, all five together | `y42.mp3` |
 | Voiceover | Personal Finance Gurukul. | proud | `y43.mp3` |
 | Voiceover | Learn. Experiment. Grow. | proud | `y44.mp3` |
+| Voiceover | That’s where we come in. Six stops, from the basics to making your own choices. | warm and sure, a small smile | `y45.mp3` |
+| Voiceover | And every Friday, a quick check. What did you learn? What did you try? What’s next? | friendly, a pause after each question | `y46.mp3` |
+| Voiceover | Welcome to Personal Finance Gurukul. (cut from the v0 channel intro, 0:29.75 to 0:32.15) | happy, welcoming | `y47.mp3` |
 | Arnav | Happy New Year! | cheering | `samples/arnav-happy-new-year.mp3` |
 | Meera | Happy New Year! | cheering | `samples/meera-happy-new-year.mp3` |
 | Farida | Happy New Year! | cheering | `samples/farida-happy-new-year.mp3` |

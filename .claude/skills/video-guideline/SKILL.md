@@ -41,6 +41,7 @@ Timings are from the 2-minute Welcome video. Stretch the story for a longer vide
 | **End** | last 6 to 9 s | "Learn. Experiment. Grow.", one action, logo, the learning-only line |
 
 - **Hook types:** a number that drops or jumps; a question about the viewer ("If your income stopped today, how long would you be okay?"); a common mistake acted out; two people with the same money and different results; a surprising sum (₹150 a day is ₹54,750 a year).
+- **The intro never cuts a story in two.** Play it only where one part has ended: after the hook if a new part starts there, or after the whole story if the hook and story are one conversation (New Year video, 30 December 2026). Say the welcome just before it.
 - **Never open with** "Hi guys", "Welcome back", "In this video", a definition or the logo.
 - **Plant and pay back:** whatever object is in the hook must return at the end.
 - For the standard YouTube intro and end screen, use `Basic/youtube-intro.mp4` (6.5 s, after the hook) and `Basic/youtube-end.mp4` (20 s). The user likes the picture; check whether the voice and music have been approved.
@@ -101,20 +102,20 @@ Sizes are real pixels in a 1920x1080 picture. In `welcome.py` the drawing is 160
 - Shapes: solid, rounded, with a light half and a dark half. Wavy ground. Big props, few boxes.
 - One focus at a time. Faces go closer only for a strong feeling.
 - Logo: the approved artwork, unchanged. On navy use the reversed mark with "Personal" in mint.
-- **Watermark, on every video, start to end** (wide video, 1920x1080). Same size everywhere; the user found 1.35 times this too big. Copy `logo()` from `docs/design/source/what_you_get.py` (on 28 December 2026 still only in the worktree `.claude/worktrees/how-we-help-script`).
+- **Watermark, on every video, start to end** (wide video, 1920x1080). The same size and place in every scene of every video, in the same corner as on the thumbnails (the user, 30 December 2026). Plan each scene around it: words, faces and props make room for the logo, the logo never moves. Copy `logo()` from `docs/design/source/what_you_get.py` (on 28 December 2026 still only in the worktree `.claude/worktrees/how-we-help-script`).
 
 | Part | Value |
 |---|---|
-| Place | Top left: 14 px from the left, 40 px from the top (9 px until 28 December 2026: too close to the edge to see clearly). YouTube's controls cover the bottom and its info button the top right |
-| Box | 52 px high, about 320 px wide, corners 14 px, navy `#0B1B32` at 90% |
-| Lotus | reversed mark, 38 px high (never under 24 px) |
-| Name | PersonalFinanceGurukul, Manrope 800, 23 px, letter spacing -0.045em: "Personal" mint, "Finance" gold, "Gurukul" teal |
-| Tagline | Learn • Experiment • Grow, Manrope 600, 14 px, letter spacing 0.03em, white with gold dots |
+| Place | Top right: 60 px from the right and 60 px from the top, always the same gap. YouTube's info button can cover it for a moment |
+| Box | 68 px high, about 420 px wide, corners 18 px, navy `#0B1B32` at 90% |
+| Lotus | reversed mark, 50 px high (never under 24 px) |
+| Name | PersonalFinanceGurukul, Manrope 800, 30 px, letter spacing -0.045em: "Personal" mint, "Finance" gold, "Gurukul" teal |
+| Tagline | Learn • Experiment • Grow, Manrope 600, 18.5 px, letter spacing 0.03em, white with gold dots |
 | In and out | fades in at 0.3 s for 0.4 s, and out in the last 0.6 s |
 
-  - Keep the top left 340 x 100 px of every scene empty: no words, faces or props there.
-  - Over the coin ending's night part (from 13.35 s of `youtube-end-coin.mp4`) leave out the box, as headlines sit right beside it. They must start at least 380 px from the left.
-  - The tagline can't be read on a phone at this size. Making it readable there would make the watermark too big for the user.
+  - Keep the top right 520 x 145 px of every scene empty: no words, faces or props there. Headlines at the top end before x = 1400.
+  - Over the coin ending's night part (from 13.35 s of `youtube-end-coin.mp4`) the headlines sit left of the logo, centred on x = 750 (`coin_end.py v2` does this since 30 December 2026).
+  - The tagline is still very small on a phone. The user saw a bigger logo and chose this size.
 - For the feel, open `docs/design/v9/00-landing-home.html`: night street, train, money house, road with six places.
 
 ## 5. Characters and voices
@@ -220,16 +221,27 @@ End the file with the sums used, the assumptions, and what a finance expert shou
 
 1. New file `docs/design/source/<name>.py`, starting with `from film import *`, in the way of `welcome.py`. The script player (`video.py`, `newyear.py`) is for quick drafts only, not finished videos.
 2. Work in a worktree. Look at stills while you build, not after.
-3. Before you say it's ready, check each of these and report the results:
+3. Before you say it's ready, check each of these and report the results.
+
+   **Meaning and purpose** (check on the script first, before anything is drawn, and again on the finished video):
+   - [ ] **The story is whole.** Write it in one line for each step: the problem, what the friend learns, how, what changes, what the viewer does next. A step you can't point to in the video is missing. Joining good clips doesn't make a story.
+   - [ ] **It shows how, not only that.** If the video is about the channel or a plan, the viewer sees how we help: the steps, the way from basics to advanced, and what keeps them on track (the Friday check).
+   - [ ] **The intro is in the right place:** it interrupts no story or conversation, and the welcome comes just before it (section 2).
+   - [ ] **It fits its place in the roadmap.** Name the level, module and topic from `docs/design/source/roadmap_text.txt`. The video teaches that topic at that level, uses no idea from a later level without explaining it, and leaves out nothing the topic promises. A video outside the roadmap (welcome, festival, channel) says so and names its purpose instead.
+   - [ ] **Title, thumbnail, description and video say the same thing.** The video answers the title, and everything in the description and chapters is really in it.
+   - [ ] **Every promise is real:** dates, guides, links and weekly checks the video mentions exist, or the user is told.
+
+   **Picture, sound and safety:**
    - [ ] The hook works with no sound and no introduction.
    - [ ] One still for every 2 seconds: no two neighbours look the same, nothing is cut off, no caption covers a face or key words.
    - [ ] The main line of every scene readable at 360 px wide; Manrope loaded.
    - [ ] Beside stills of the Welcome video, it looks like the same family.
    - [ ] Spoken words match the script (transcribe the joined recordings). Every sum is right.
    - [ ] Size, frames, length; no black gaps; loudness and peak.
-   - [ ] The learning-only line, the AI voices note, the logo, the watermark (size and place as in section 4, covering nothing).
+   - [ ] The learning-only line, the AI voices note, the logo, the watermark (size and place as in section 4).
+   - [ ] **Nothing overlaps the watermark**, in any second: no words, faces, props or signs under it or touching it. Look at the top right corner on a sheet of stills, at least two a second, and look closer at headlines and signs that pop in. Move the content, never the logo. Joined clips and shared endings count too, and there is only one watermark on screen.
 4. Copy the mp4 into the video's `final/` in the main folder and open that folder. Say what you couldn't check: how the voices sound to a person, and a real phone.
-5. Offer a thumbnail: 1280x720, navy, one face with a strong feeling, two to four words.
+5. Offer a thumbnail: 1280x720, navy, one face with a strong feeling, two to four words, and always the logo, name and tagline together, small, in the top right corner, 72 px from the top and the right (the user, 30 December 2026; `thumb.py` does it).
 
 ## Keep this guide alive
 
@@ -239,6 +251,8 @@ When the user likes or dislikes something in a video, add it here in one line wi
 - 26 December 2026: disliked people standing beside text cards, small lettering and no real movement. The style must come from the website and the Welcome video.
 - 27 December 2026: approved the New Year opening (`new-year-opening.mp4`, made by `newyear_film.py`): a joke told only with movement, a new background colour on every beat, one or two funny words a day, silence at the slam, then a question landing word by word.
 - 27 December 2026: the full New Year video (`newyear_full.py`) builds on the Welcome video and reuses its movements. Copy its way of working for the next one: a `LINES` table with where each voice really starts and ends, captions of one sentence at a time, a check that no drawing name repeats, and pictures at any second with `python3 newyear_full.py FOLDER 12 30`.
-- 28 December 2026: asked for a watermark (logo, name, tagline) top left on videos, visible in YouTube's player. 1.35 times the size in section 4 was too big. Later the same day: move it a bit lower so it is seen clearly, now 40 px from the top.
+- 28 December 2026: asked for a watermark (logo, name, tagline) top left on videos, visible in YouTube's player. 1.35 times the size used then was too big. Later the same day: a bit lower, 40 px from the top. **Replaced on 30 December 2026, next line.**
+- 30 December 2026: move the logo to the top right on thumbnails and videos, and move the scene's content out of its way. Of three sizes for videos the user chose the middle one, 1.3 times the old size (section 4 has the numbers).
+- 30 December 2026: from the New Year video. The intro cut the story in two; the first cut never showed how the channel helps Arnav through the year; headlines and cards ran under the logo. All three are now checks in section 11.
 - 28 December 2026: “too big” for the words, icons and drawings of “What you get”: follow the brand guideline. `what_you_get.py` is the model for sizes.
 - 28 December 2026: in the ending, show the next video's thumbnail in the “Watch next” box and the channel's mark in the Subscribe circle: `coin_end.py v2 THUMB.png`.

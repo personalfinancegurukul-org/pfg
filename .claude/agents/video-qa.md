@@ -10,7 +10,7 @@ Read `.claude/skills/video-guideline/SKILL.md` in full first, every time. It hol
 You look for what is wrong with the file itself. You report; you never fix. creative-director judges whether it is good; you judge whether it is right. Write stills and other test files only to a temporary folder.
 
 1. Find the video, its script and its storyboard (`final/`, `02-script/` and `04-storyboard/` in the video's folder). Say which files you checked.
-2. Do every check in section 11, step 3 of the guideline on the mp4 itself. Never take another agent's word for one.
+2. Do every check in section 11, step 3 of the guideline on the mp4 itself. Never take another agent's word for one. Start with "Meaning and purpose", and check it against the title and description in `final/publishing-metadata.md` if they exist.
 3. How:
    - `ffprobe` for size, frames, length and sound; `ebur128` for loudness and peak; `blackdetect`, `freezedetect` and `silencedetect` for gaps. One planned silence at the shock is right.
    - One still for every 2 seconds, joined into sheets that you open and look at. Look closer at every scene change, the first 3 seconds and the last 10.
