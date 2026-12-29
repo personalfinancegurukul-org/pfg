@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en-IN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video prompt maker</title>
+<style>
+@font-face{font-family:Manrope;src:url(../apps/website/public/fonts/manrope-latin.woff2) format("woff2");font-weight:200 800;unicode-range:U+0000-20A8,U+2122-2300}
+@font-face{font-family:Manrope;src:url(../apps/website/public/fonts/manrope-latin-ext.woff2) format("woff2");font-weight:200 800;unicode-range:U+20A9-20CF}
+:root{--ink:#15263A;--soft:#4d6176;--line:#9fb0bd;--teal:#087F78;--mint:#75DDB8;--wash:#E7FAF1;--navy:#0B1B32}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.5 Manrope,system-ui,sans-serif}
+h1,h2,p,fieldset,legend{margin:0;padding:0;border:0}
+h1,h2{font-weight:800;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.05;color:#fff}h1 em{font-style:normal;color:var(--mint)}h2{font-size:26px;line-height:1.15}
+.w{max-width:1120px;margin:auto;padding:0 18px}
+header{background:var(--navy);color:#dbe6ee;padding:34px 0 0}header p{max-width:56ch;margin-top:12px}
+.wave{display:block;width:100%;height:40px;margin-top:20px}
+main{display:grid;gap:34px;padding-top:14px;padding-bottom:110px}
+form{display:grid;gap:20px;align-content:start}
+label,legend{display:block;font-weight:700}small{display:block;font-weight:400;font-size:15px;color:var(--soft)}
+input:not([type=radio]),select,textarea{display:block;width:100%;margin-top:6px;padding:11px 13px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:inherit;font:inherit;font-weight:400}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.pick{display:grid;gap:8px;margin-top:8px}.pick label{display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:12px;background:var(--wash);font-weight:600;cursor:pointer}
+.pick label:has(:checked){background:var(--teal);color:#fff}.pick input{width:20px;height:20px;margin:0;accent-color:var(--navy)}
+.part{display:grid;gap:20px}
+summary{font-weight:700;color:var(--teal);cursor:pointer;padding:6px 0}details .part{padding-top:14px}
+#out{height:460px;background:var(--wash);border-color:transparent;font-size:16px}
+.bar{position:fixed;inset:auto 0 0;display:flex;gap:10px;padding:12px 18px;background:#fff;border-top:1px solid #DCE5EB}
+button{padding:13px 20px;border:0;border-radius:99px;font:inherit;font-weight:700;cursor:pointer;background:var(--wash);color:var(--teal)}
+#copy{flex:1;background:var(--teal);color:#fff}
+@media(min-width:880px){main{grid-template-columns:1fr 1fr;gap:56px;padding-bottom:50px}.res{position:sticky;top:20px;align-self:start}.bar{position:static;padding:14px 0;border:0}#out{height:min(560px,62vh)}}
+</style></head><body>
+<header><div class="w"><h1>Video prompt maker: <em>fill, copy, paste</em></h1>
+<p>Fill in what you know. Copy the prompt and paste it into Claude Code, opened in the project folder.</p></div>
+<svg class="wave" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 24C200 54 400 0 640 20S1040 48 1200 16V46H0z" fill="#fff"/></svg></header>
+<main class="w">
+<form id="f" autocomplete="off">
+<fieldset><legend>What do you want to do?</legend><div class="pick">
+<label><input type="radio" name="job" value="new" checked>Make a new video</label>
+<label><input type="radio" name="job" value="go">Carry on with a video</label>
+<label><input type="radio" name="job" value="fix">Change something in a video</label></div></fieldset>
+
+<div class="part" data-job="new">
+<label>What is the video about?<small>The only thing you must fill in.</small><input name="topic" placeholder="How much emergency money do I need?"></label>
+<label>Where will it go, and how long?<select name="len">
+<option value="1.25,tall">Reel or Short: about 75 seconds, tall</option>
+<option value="2.5,wide">YouTube: 2 to 3 minutes</option>
+<option value="5,wide" selected>YouTube: 5 minutes</option>
+<option value="10,wide">YouTube lesson: 10 minutes</option></select></label>
+<label>Who leads the story?<select name="lead"><option value="">Claude chooses</option><option>Arnav</option><option>Meera</option><option>Farida</option><option>Gurpreet</option><option>Thomas</option></select></label>
+<label>Voices<select name="voice"><option value="mac">Free Mac voices, for a first draft</option><option value="eleven">ElevenLabs voices, uses credits</option></select></label>
+<details><summary>More choices</summary><div class="part">
+<label>After watching, people can…<input name="can" placeholder="work out their own emergency amount"></label>
+<label>Example to use<small>One person, one everyday object, one amount in ₹.</small><input name="ex" placeholder="A leaking water tank and ₹60,000"></label>
+<label>What should people do at the end?<select name="end"><option value="">Claude chooses</option><option value="Try My Finance Check on the website">Try My Finance Check</option><option value="Look at the learning road on the website">Look at the learning road</option><option value="Subscribe to the channel">Subscribe</option></select></label>
+<label>Which agents?<select name="team"><option value="small">Small team: faster, enough for most videos</option><option value="full">All the agents: for a big video</option></select></label>
+<label>Must be in it<textarea name="must" rows="2"></textarea></label>
+<label>Leave out<textarea name="not" rows="2"></textarea></label></div></details>
+</div>
+
+<div class="part" data-job="go fix" hidden>
+<label>Which video?<small>Its folder name inside videos/.</small><input name="folder" list="vids" placeholder="rule-of-72"><datalist id="vids"><option>rule-of-72</option><option>sip-vs-lump-sum</option></datalist></label></div>
+<div class="part" data-job="go" hidden>
+<label>What should happen next?<select name="next"><option value="">Claude finds the next step</option><option>Write the brief and check the facts</option><option>Write or improve the script</option><option>Make the storyboard and drawings</option><option>Build the 10-second hook</option><option>Build the whole video</option><option>Add captions, join everything and check it</option><option>Make the thumbnail, title and description</option></select></label></div>
+<div class="part" data-job="fix" hidden>
+<label>Where in the video?<small>A time, a scene or “everywhere”.</small><input name="at" placeholder="0:42 to 0:50"></label>
+<label>What is wrong, and what do you want instead?<textarea name="wrong" rows="4" placeholder="The number goes too fast. Keep it on screen longer."></textarea></label></div>
+<label>Anything else?<textarea name="more" rows="2"></textarea></label>
+</form>
+
+<section class="res" aria-labelledby="h"><h2 id="h">Your prompt</h2>
+<textarea id="out" readonly aria-labelledby="h"></textarea>
+<div class="bar"><button id="copy" type="button">Copy the prompt</button><button type="reset" form="f">Clear</button></div>
+<p id="say" role="status"></p></section>
+</main>
+<script>
+const f=document.getElementById('f'),out=document.getElementById('out'),say=document.getElementById('say'),btn=document.getElementById('copy');
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').split('-').filter(w=>!/^(a|an|the|i|you|do|does|is|are|to|of|in|my|your|how|what|why|much|many|need|should|can)$/.test(w)).slice(0,5).join('-');
+const NEED={new:['topic','what the video is about'],go:['folder','which video'],fix:['wrong','what is wrong']};
+function prompt(v){
+ const L=[],add=(k,x)=>x&&L.push(`- ${k}: ${x}`),where=v.folder?`videos/${v.folder}/`:'[WHICH VIDEO?]';
+ if(v.job=='new'){
+  const [m,shape]=v.len.split(','),tall=shape=='tall',n=slug(v.topic),r=x=>Math.round(x*m/10)*10;
+  L.push(`Create a Personal Finance Gurukul video about: ${v.topic||'[WHAT IS IT ABOUT?]'}`,'','What I want');
+  add('Length',`${m==1.25?'about 75 seconds':m==2.5?'2 to 3 minutes':m+' minutes'}, about ${r(95)} to ${r(120)} spoken words`);
+  add('Format',tall?'tall, 1080x1920, for Reels and Shorts':'wide, 1920x1080, for YouTube');
+  add('Lead',v.lead||'choose the friend who fits best, and tell me why');
+  add('After watching, people can',v.can||'suggest one thing');
+  add('Example',v.ex||'suggest one person, one everyday object and one amount in ₹');
+  add('Action at the end',v.end||'suggest one that exists on the website today');
+  add('Must be in it',v.must);add('Leave out',v.not);add('Also',v.more);
+  L.push('','How to work',
+   '- Follow the video-guideline skill. First look for a script or folder that already exists for this topic, and never overwrite my words.',
+   `- Save everything in ${n?`videos/${n}/`:'a new folder in videos/'}, with the numbered folders from the guideline.`,
+   v.team=='full'?'- Use all the video agents this video needs, starting with video-producer.':'- Use the small team of agents: content-strategist, script-writer, script-reviewer, motion-graphics and video-qa.',
+   '- If the video has any rate, rule, tax or sum, use financial-researcher too, with official Indian sources.',
+   v.voice=='mac'?'- Voices: use the free voices of this Mac. Don’t use ElevenLabs.':'- Voices: use ElevenLabs. Reuse recorded lines first, then tell me the cost and wait for my yes before recording.',
+   '','Stop and wait for my yes','1. After the script. Show me all the words.','2. After the hook, about 10 seconds. Open it for me.','3. After the finished video. Open it for me.','','Always','- Show me any new drawing before you use it.');
+ }else if(v.job=='go'){
+  L.push(`Carry on with the video in ${where}`,'',v.next?`Next step: ${v.next}.`:'Find out where it stands and tell me the next step.');
+  if(v.more)L.push(`Also: ${v.more}`);
+  L.push('','How to work','- Follow the video-guideline skill and use the right video agent for this step.','- First check what is in the folder and in TODO.md. If an earlier step or a yes from me is missing, tell me before you start.','- Keep the words I already approved.','- Don’t record with ElevenLabs without telling me the cost and getting my yes.','- When this step is done, show me the result and stop.');
+ }else{
+  L.push(`Change the video in ${where}`,'');add('Where',v.at||'find the place from what I say below');add('What is wrong, and what I want',v.wrong||'[WHAT IS WRONG?]');add('Also',v.more);
+  L.push('','How to work','- Follow the video-guideline skill and give this to the agent that made that part.','- Change only this. If it needs new words, a new drawing or a new recording, ask me first.','- Keep the old video file until I say yes to the new one.','- Check the new video, open it for me, and tell me exactly what changed.');
+ }
+ L.push('- Don’t commit, push or upload anything unless I ask.','- Write to me in simple, short English.');
+ return L.join('\n');
+}
+const read=()=>Object.fromEntries([...new FormData(f)].map(([k,x])=>[k,x.trim()]));
+function show(){const v=read();document.querySelectorAll('[data-job]').forEach(e=>e.hidden=!e.dataset.job.split(' ').includes(v.job));out.value=prompt(v);say.textContent=''}
+f.addEventListener('input',show);f.addEventListener('submit',e=>e.preventDefault());f.addEventListener('reset',()=>setTimeout(show));
+btn.onclick=async()=>{
+ const v=read(),miss=[NEED[v.job],...(v.job=='fix'?[NEED.go]:[])].find(([k])=>!v[k]);
+ if(miss){say.textContent=`First fill in ${miss[1]}.`;f.elements[miss[0]].focus();return}
+ let ok=true;try{await navigator.clipboard.writeText(out.value)}catch{out.select();ok=document.execCommand('copy')}
+ say.textContent=ok?'Copied. Now paste it into Claude.':'Copying didn’t work. Select the text and copy it yourself.';
+ if(ok){btn.textContent='Copied ✓';setTimeout(()=>btn.textContent='Copy the prompt',2000)}
+};
+show();
+</script></body></html>

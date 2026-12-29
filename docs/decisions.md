@@ -6,6 +6,8 @@ Where Claude disagreed or saw a risk, what it suggested, and what was decided. N
 
 | Topic | Asked for | Claude's concern or suggestion | Outcome |
 |---|---|---|---|
+| All 397 lesson scripts as stories | Update them all to be story and example based, like the SIP video | Rewriting all at once risks the same mistake 397 times. Suggested one module first, new files beside the first scripts, and joining small topics into fewer episodes | **Open.** Review, story plan and Module 01.1 are done as a sample |
+| Video from a picture of Dave Ramsey's “7 Baby Steps” | A video script and its HTML page for the picture | The name, words and look belong to his company, the steps are made for the US, and “It works every single time!” is a promise. Suggested our own Indian version: own title, words and pictures, insurance added, costliest loan first | **Open.** Draft made that way: `videos/seven-money-steps/02-script/script.md`. Waiting for the user's yes |
 | Channel plan in `.gitignore` | Take `docs/roadmap/PersonalFinanceGurukul_Channel_Roadmap.html` out of it | The repository is public, so once the plan is pushed anyone can read it, and it stays in the history. Suggested keeping it ignored | The user chose to publish it: out of `.gitignore`, committed and pushed |
 | Sixteen video agents | An agent for every job, from producer to automation developer | All 16 on every video would be slow and costly, and some jobs overlap. Suggested the full team only for big videos and about five for the rest | All 16 made, as asked. Each has its own job, and `video-producer` suggests the small team first |
 

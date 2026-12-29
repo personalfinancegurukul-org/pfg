@@ -20,7 +20,7 @@ case $1 in
 $r")& done; wait;;
  site) for s in "390 740" "1440 800"; do (r=$(./shot ${2:-http://localhost:3000}/finance-check ${=s} $T/${s% *}.png test_play.js); print -r -- "--- $s
 $r")& done; wait;;
- video) for p in 17-video-template 17-video-welcome 17-video-who-we-are; do ./shot $V/$p.html 1440 900 $T/a.png test_video.js; done;;
+ video) for p in 17-video-template 17-video-welcome 17-video-who-we-are 17-video-seven-steps; do ./shot $V/$p.html 1440 900 $T/a.png test_video.js; done;;
  account) ./shot $V/17-profile.html 1440 900 $T/a.png test_profile.js; ./shot $V/18-change-password.html 1440 900 $T/b.png test_password.js;;
  *) for w in 360 768 1100 1440; do for f in $V/*.html; do (r=$(./shot $f $w 700 $T/${f:t}$w.png check_layout.js); [[ $r == "ov 0 hits 0"* ]] || echo "PROBLEM ${f:t} at $w: $r") & done; wait; done; echo "layout checked"
   python3 - <<'P'
