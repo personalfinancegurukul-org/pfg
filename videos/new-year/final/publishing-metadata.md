@@ -1,6 +1,6 @@
 # Publish kit: `youtube.mp4` (long, 2:48)
 
-**Thumbnail:** `thumbnail.png` ("Fix it all? Start small."). Two other choices are in `../10-thumbnail/`.
+**Thumbnail:** `thumbnail.png` ("Fix it all? Start small.", Arnav with the "ALL" sack, on cream). The same on navy: `../10-thumbnail/navy-with-sack.png`.
 
 ## Title
 

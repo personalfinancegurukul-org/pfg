@@ -1,6 +1,6 @@
 # Publish kit: `PFG_Welcome_Video_v4-1.mp4` (long, 3:42)
 
-**Thumbnail:** `PFG_Welcome_Video_v4-1_thumbnail.png`
+**Thumbnail:** `PFG_Welcome_Video_v4-1_thumbnail-light.png` (30 December 2026; the older dark one is `PFG_Welcome_Video_v4-1_thumbnail.png`)
 
 ## Title
 

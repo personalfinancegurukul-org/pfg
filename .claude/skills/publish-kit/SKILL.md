@@ -57,11 +57,13 @@ python3 -B thumb.py OUT.png "Where did my" "salary go?" --who meera --mood shock
 python3 -B thumb.py OUT.png "Where did my" "salary go?" --who meera --mood shocked --tag "Lesson 2" --place home --coin --reel   # reel, 1080x1920
 ```
 
-- **Words:** two to five in all, on one to three lines. The last line is mint. Don't repeat the whole title: the two are read together.
+- **Words:** two to five in all, on one to three lines. The last line is teal. Don't repeat the whole title: the two are read together.
 - **Who:** the friend who leads the video. `arnav`, `meera`, `farida`, `gurpreet` or `thomas`.
 - **Mood:** `happy`, `worried`, `shocked` or `curious`. Match the video's opening.
 - **Extras, two at most:** `--tag` (lesson number or short label), `--sub` (one short line), `--place` (`home`, `market`, `bank`, `shelter`, `family`, `hill`), `--coin`.
+- **Light look, always** (the user, 30 December 2026): cream background, navy words, the last line in Teal Dark, a teal hill. `thumb.py` does this by itself. `--navy` gives the older dark look: only if the user asks. The model is `videos/new-year/final/thumbnail.png`.
 - **Logo, name and tagline together, always** (the user, 30 December 2026): the lotus, PersonalFinanceGurukul, and "Learn • Experiment • Grow" under it, small, in the top right corner, 72 px from the top and the right. `thumb.py` draws all three; never cover or remove one.
+- **Never like another thumbnail of ours** (the user, 30 December 2026: New Year and the welcome video had the same Arnav). Put it beside all the others (`find videos docs/Lessons -iname "*thumb*.png"`). Pose, prop and picture must differ, not only the words. Use an object from this video's own story: `--sack ALL` (Arnav holds a heavy sack), `--day 1` (a January page), `--glass` (Meera with the magnifying glass), `--board "Money = ?"` (Arnav with a hand up beside a blackboard).
 - **Look at the picture**, also shrunk to 360 px wide (long) and cropped to the middle 1080x1440 (reel, as the Instagram grid shows it). Nothing cut off, touching or too small.
 
 ## 5. Save and check

@@ -241,7 +241,7 @@ End the file with the sums used, the assumptions, and what a finance expert shou
    - [ ] The learning-only line, the AI voices note, the logo, the watermark (size and place as in section 4).
    - [ ] **Nothing overlaps the watermark**, in any second: no words, faces, props or signs under it or touching it. Look at the top right corner on a sheet of stills, at least two a second, and look closer at headlines and signs that pop in. Move the content, never the logo. Joined clips and shared endings count too, and there is only one watermark on screen.
 4. Copy the mp4 into the video's `final/` in the main folder and open that folder. Say what you couldn't check: how the voices sound to a person, and a real phone.
-5. Offer a thumbnail: 1280x720, navy, one face with a strong feeling, two to four words, and always the logo, name and tagline together, small, in the top right corner, 72 px from the top and the right (the user, 30 December 2026; `thumb.py` does it).
+5. Offer a thumbnail: 1280x720, light (cream, as `videos/new-year/final/thumbnail.png`; the user, 30 December 2026), one face with a strong feeling, two to four words, and always the logo, name and tagline together, small, in the top right corner, 72 px from the top and the right (the user, 30 December 2026; `thumb.py` does it).
 
 ## Keep this guide alive
 
