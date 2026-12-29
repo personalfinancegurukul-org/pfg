@@ -25,6 +25,7 @@ export function Nav() {
       <Logo />
       <Link className="o x" href="/#house">Your money house</Link>
       <Link className="o x" href="/road">What you’ll learn</Link>
+      <Link className="o x" href="/how-it-works">How it works</Link>
       <Link className="o x" href="/our-story">Our story</Link>
       {member
         ? <><Link className="o x" href="/finance-check">Check my finances</Link><Link className="btn s in" href="/learn/"><i aria-hidden="true">{[...member][0].toUpperCase()}</i>Continue learning</Link></>
@@ -35,6 +36,7 @@ export function Nav() {
           {member && <Link href="/learn/">Continue learning</Link>}
           <Link href="/finance-check">My Finance Check</Link>
           <Link href="/road">What you’ll learn</Link>
+          <Link href="/how-it-works">How it works</Link>
           <Link href="/our-story">Our story</Link>
           {!member && <><Link href="/learn/log-in">Log in</Link><Link href="/learn/sign-up">Sign up free</Link></>}
         </div>
@@ -60,6 +62,7 @@ export function Footer() {
             <Link href="/finance-check">My Finance Check</Link>
             <Link href="/#house">Your money house</Link>
             <Link href="/road">What you’ll learn</Link>
+            <Link href="/how-it-works">How it works</Link>
           </div>
           <div>
             <h2>About</h2>

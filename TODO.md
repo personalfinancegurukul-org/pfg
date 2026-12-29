@@ -50,6 +50,7 @@ Last updated 27 December 2026. The design (now `docs/design/v9`) is approved and
 - [x] The road ends at place 6 on the website and in the app, in the page and in the bar on top (29 December 2026). The app's road page has an ending with a Start button.
 - [x] My Finance Check keeps the live page's layout on computers (one form in the middle, people a bit bigger) and uses the shared text sizes in `packages/brand/src/type.css` (next: use them on the other pages, after the user's yes), and a white card on the start page (29 December 2026). `MIX` in `play.py`; the old live site doesn't get it.
 - [x] **Saved progress** (30 December 2026): each answer is saved as one row (`pfg_progress.item_progress`, best score kept). The road shows ticks and Continue, and a quiz left halfway goes on from there. A lesson is done when every question is answered, right or wrong; 70% is for the module test.
+- [x] **How it works** at `/how-it-works` on the new website (30 December 2026), a public page made from v9's team page 15. Seven stops; practice tools and the module test say “Coming soon”: change that when they are built. The pictures in `apps/website-new/public/how` are of the real app at 390 px wide (570 px tall, double size): take them again when the road or lesson page changes.
 - [ ] **The order agreed on 30 December 2026**, after comparing with every v9 page. Ask before each step:
   1. Module page (v9 page 21), module test and result (14, 06) for module 1.1.
   2. Home (01, 09) and My Progress (08), with real numbers, and the numbers on the profile page.

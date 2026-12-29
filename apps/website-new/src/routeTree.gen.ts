@@ -15,6 +15,7 @@ import { Route as FinanceCheckDothtmlRouteImport } from './routes/finance-check[
 import { Route as SignUpRouteImport } from './routes/sign-up'
 import { Route as SiteIndexRouteImport } from './routes/_site/index'
 import { Route as SiteHealthCheckRouteImport } from './routes/_site/health-check'
+import { Route as SiteHowItWorksRouteImport } from './routes/_site/how-it-works'
 import { Route as SiteOurStoryRouteImport } from './routes/_site/our-story'
 import { Route as SitePrivacyRouteImport } from './routes/_site/privacy'
 import { Route as SiteRoadRouteImport } from './routes/_site/road'
@@ -48,6 +49,11 @@ const SiteHealthCheckRoute = SiteHealthCheckRouteImport.update({
   path: '/health-check',
   getParentRoute: () => SiteRoute,
 } as any)
+const SiteHowItWorksRoute = SiteHowItWorksRouteImport.update({
+  id: '/how-it-works',
+  path: '/how-it-works',
+  getParentRoute: () => SiteRoute,
+} as any)
 const SiteOurStoryRoute = SiteOurStoryRouteImport.update({
   id: '/our-story',
   path: '/our-story',
@@ -70,6 +76,7 @@ export interface FileRoutesByFullPath {
   '/finance-check.html': typeof FinanceCheckDothtmlRoute
   '/sign-up': typeof SignUpRoute
   '/health-check': typeof SiteHealthCheckRoute
+  '/how-it-works': typeof SiteHowItWorksRoute
   '/our-story': typeof SiteOurStoryRoute
   '/privacy': typeof SitePrivacyRoute
   '/road': typeof SiteRoadRoute
@@ -79,6 +86,7 @@ export interface FileRoutesByTo {
   '/finance-check.html': typeof FinanceCheckDothtmlRoute
   '/sign-up': typeof SignUpRoute
   '/health-check': typeof SiteHealthCheckRoute
+  '/how-it-works': typeof SiteHowItWorksRoute
   '/our-story': typeof SiteOurStoryRoute
   '/privacy': typeof SitePrivacyRoute
   '/road': typeof SiteRoadRoute
@@ -91,6 +99,7 @@ export interface FileRoutesById {
   '/finance-check.html': typeof FinanceCheckDothtmlRoute
   '/sign-up': typeof SignUpRoute
   '/_site/health-check': typeof SiteHealthCheckRoute
+  '/_site/how-it-works': typeof SiteHowItWorksRoute
   '/_site/our-story': typeof SiteOurStoryRoute
   '/_site/privacy': typeof SitePrivacyRoute
   '/_site/road': typeof SiteRoadRoute
@@ -104,6 +113,7 @@ export interface FileRouteTypes {
     | '/finance-check.html'
     | '/sign-up'
     | '/health-check'
+    | '/how-it-works'
     | '/our-story'
     | '/privacy'
     | '/road'
@@ -113,6 +123,7 @@ export interface FileRouteTypes {
     | '/finance-check.html'
     | '/sign-up'
     | '/health-check'
+    | '/how-it-works'
     | '/our-story'
     | '/privacy'
     | '/road'
@@ -124,6 +135,7 @@ export interface FileRouteTypes {
     | '/finance-check.html'
     | '/sign-up'
     | '/_site/health-check'
+    | '/_site/how-it-works'
     | '/_site/our-story'
     | '/_site/privacy'
     | '/_site/road'
@@ -181,6 +193,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteHealthCheckRouteImport
       parentRoute: typeof SiteRoute
     }
+    '/_site/how-it-works': {
+      id: '/_site/how-it-works'
+      path: '/how-it-works'
+      fullPath: '/how-it-works'
+      preLoaderRoute: typeof SiteHowItWorksRouteImport
+      parentRoute: typeof SiteRoute
+    }
     '/_site/our-story': {
       id: '/_site/our-story'
       path: '/our-story'
@@ -207,6 +226,7 @@ declare module '@tanstack/react-router' {
 
 interface SiteRouteChildren {
   SiteHealthCheckRoute: typeof SiteHealthCheckRoute
+  SiteHowItWorksRoute: typeof SiteHowItWorksRoute
   SiteOurStoryRoute: typeof SiteOurStoryRoute
   SitePrivacyRoute: typeof SitePrivacyRoute
   SiteRoadRoute: typeof SiteRoadRoute
@@ -215,6 +235,7 @@ interface SiteRouteChildren {
 
 const SiteRouteChildren: SiteRouteChildren = {
   SiteHealthCheckRoute: SiteHealthCheckRoute,
+  SiteHowItWorksRoute: SiteHowItWorksRoute,
   SiteOurStoryRoute: SiteOurStoryRoute,
   SitePrivacyRoute: SitePrivacyRoute,
   SiteRoadRoute: SiteRoadRoute,

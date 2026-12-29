@@ -1,7 +1,7 @@
 import { Link as RouterLink } from '@tanstack/react-router'
 import type { ComponentProps } from 'react'
 
-type Page = '/' | '/road' | '/our-story' | '/health-check' | '/privacy'
+type Page = '/' | '/road' | '/our-story' | '/how-it-works' | '/health-check' | '/privacy'
 type Fresh = '/finance-check' | '/learn/' | '/learn/log-in' | '/learn/sign-up'
 type Props = Omit<ComponentProps<'a'>, 'href'> & { href: Page | `${Page}#${string}` | Fresh }
 
