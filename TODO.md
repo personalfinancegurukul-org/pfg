@@ -34,6 +34,8 @@ Last updated 27 December 2026. The design (now `docs/design/v9`) is approved and
 - [x] **Closing auth** (28 December 2026): a full log of who, which device and where; devices and logins, log out one or all; change password; switch a person off and on. The addresses work, the pages come with step 3.
 - [ ] **3. Profile**: show and change your own details, change password, and "where you're logged in". Also save the 18+ tick from sign-up (today it is checked on the page but not saved) and the agreement to the privacy page.
 
+- [ ] **Learning journey and personal plan**: the high-level design is in `docs/learning-journey/HLD.md` (29 December 2026), waiting for the user's yes. Its build order is in section 8; step 1 is permanent IDs and the Learn page with the standard road.
+
 ### Placeholders: not now
 - [ ] **Choose what people must verify**, in auth's settings (`apps/backend/src/modules/auth/index.ts`): `mustVerify: ['email']` now, `['email', 'mobile']` later. Build it with the first of Google login or SMS. Google already checks the email, so those people skip the email code, but still verify a mobile if the list has it.
 - [ ] Before real people sign up: choose an email service, update the privacy page, and tell auth the visitor's real IP once hosting is chosen (`apps/backend/src/modules/auth`).
