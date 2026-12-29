@@ -32,14 +32,37 @@ export type LessonPage = {
   minutes: number | null
   module: { number: string; title: string; lessons: number }
   videos: { title: string; url: string | null }[] // null until the video is ready: show keyPoints
+  story: Story | null // comes before the main points
   keyPoints: string[]
   concepts: { name: string; explanation: string }[]
   questions: Question[]
   answered: { id: string; right: boolean }[] // by this person, in any try
-  playgrounds: string[]
+  play: TwoBars | null // extra: the lesson is done without it
+  playgrounds: string[] // tools that aren't ready yet
   takeaway: string
   action: string
   next: { id: string; title: string } | null
+}
+/** A chat between two friends, then numbers to tap through until the video is ready. `bar` is 0 for the first bar, 1 for the second. */
+export type Story = {
+  title: string
+  chat: { who: 'arnav' | 'gurpreet'; text: string }[]
+  next: string // each `next` is the words on the button
+  heading: string
+  bars: [string, string]
+  steps: { say: string; fresh?: boolean; lines: { text: string; bar: 0 | 1; amount: number }[]; next: string }[] // fresh starts again from nothing
+}
+/** A tool with sliders: one pile, less another. In `below`, {gap} becomes the amount missing. */
+export type TwoBars = {
+  title: string
+  lead: string
+  result: string
+  bars: [string, string]
+  inputs: { id: string; label: string; bar: 0 | 1; start: number; max: number; step: number }[]
+  below: string
+  zero: string
+  above: string
+  reset: string
 }
 export type Question =
   | { id: string; type: 'choice'; question: string; options: string[] }

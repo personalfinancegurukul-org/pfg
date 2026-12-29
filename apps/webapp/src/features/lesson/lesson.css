@@ -51,7 +51,55 @@
 .ls-take.try { background: var(--cream); }
 .ls-take b { display: block; color: var(--navy); }
 
+/* the friends' chat, and the numbers to tap through */
+.ls-chat { display: grid; gap: 12px; margin-bottom: 0; padding: 0; list-style: none; }
+.ls-chat li { display: flex; align-items: flex-end; gap: 10px; }
+.ls-chat img { flex: none; width: 44px; height: 44px; border-radius: 50%; }
+.ls-chat p { padding: 10px 16px; border-radius: 20px 20px 20px 5px; background: var(--wash); color: var(--navy); font-weight: 600; line-height: 1.4; }
+.ls-chat b { display: block; color: var(--tdk); font-size: 14px; }
+.ls-chat .me { flex-direction: row-reverse; }
+.ls-chat .me p { border-radius: 20px 20px 5px 20px; background: var(--gold); }
+.ls-chat .me b { color: var(--navy); }
+.ls-say { color: var(--navy); font-size: 19px; font-weight: 700; line-height: 1.35; }
+.ls-bars { display: grid; gap: 10px; margin-bottom: 0; }
+.ls-bars div { display: grid; grid-template-columns: 1fr auto; color: var(--navy); font-weight: 700; line-height: 1.3; }
+.ls-bars dd { margin: 0; font-variant-numeric: tabular-nums; }
+.ls-bars i { grid-column: 1 / -1; min-width: 4px; height: 26px; margin-top: 4px; border-radius: 8px; transition: width .4s; }
+.ls [data-bar='0'] { background: var(--tdk); }
+.ls [data-bar='1'] { background: var(--gold); }
+.ls-lines { margin-bottom: 0; padding: 0; list-style: none; }
+.ls-lines li { display: flex; align-items: center; gap: 10px; min-height: 36px; border-bottom: 1px solid var(--line); }
+.ls-lines i { flex: none; width: 10px; height: 10px; border-radius: 50%; }
+.ls-lines b { margin-left: auto; color: var(--navy); font-variant-numeric: tabular-nums; }
+.ls-friend { display: none; }
+.ls-again { display: flex; flex-wrap: wrap; gap: 0 22px; }
+
+/* the sliders: the result stays in view while the amounts change */
+.ls-total { position: sticky; top: 56px; z-index: 3; margin-inline: -20px; padding: 8px 20px 12px; background: #fff; box-shadow: 0 8px 14px -8px #0b1b3230; }
+.ls-total p { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; color: var(--navy); font-weight: 700; }
+.ls-total p b { font-size: 26px; font-weight: 800; letter-spacing: -.03em; line-height: 1.25; }
+.ls-total .ls-bars { gap: 5px; margin-top: 2px; font-size: 14px; }
+.ls-total .ls-bars i { height: 12px; margin-top: 1px; transition: none; }
+.ls-means { margin-top: 14px; }
+.ls fieldset { margin: 18px 0 0; padding: 0; border: 0; }
+.ls legend { padding: 0; color: var(--navy); font-size: 19px; font-weight: 800; }
+.ls-slide { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 12px; margin-top: 10px; scroll-margin: 200px 0 100px; }
+.ls-slide label { color: var(--navy); font-weight: 600; line-height: 1.3; }
+.ls-amount { display: flex; align-items: center; gap: 4px; min-height: 44px; padding: 0 12px; border: 2px solid #8fa3b3; border-radius: 14px; color: var(--navy); font-weight: 700; }
+.ls-amount:focus-within { border-color: var(--tdk); }
+.ls-amount input { width: 100px; min-height: 40px; padding: 0; border: 0; outline: 0; background: none; color: inherit; font: 700 17px 'Manrope Variable', sans-serif; font-variant-numeric: tabular-nums; text-align: right; }
+.ls-slide [type=range] { grid-column: 1 / -1; width: 100%; height: 44px; margin: 0; appearance: none; background: none; cursor: grab; touch-action: pan-y; }
+.ls-slide ::-webkit-slider-runnable-track { height: 10px; border-radius: 9px; background: var(--line); }
+.ls-slide ::-moz-range-track { height: 10px; border-radius: 9px; background: var(--line); }
+/* a thumb's size. Two rules, because a browser drops a rule with a part it doesn't know */
+.ls-slide ::-webkit-slider-thumb { appearance: none; width: 34px; height: 34px; margin-top: -12px; border: 7px solid #fff; border-radius: 50%; background: var(--tdk); box-shadow: 0 0 0 2px var(--tdk), 0 6px 14px #0b1b3240; }
+.ls-slide ::-moz-range-thumb { width: 20px; height: 20px; border: 7px solid #fff; border-radius: 50%; background: var(--tdk); box-shadow: 0 0 0 2px var(--tdk); }
+
 @media (max-width: 899px) {
+  .ls-top ol:has(li:nth-child(4)) { gap: 12px; }
+  .ls-top ol:has(li:nth-child(4)) li { gap: 6px; }
+  /* four steps don't fit beside the way back, so only this one shows its name */
+  .ls-short ol:has(li:nth-child(4)) li:not([aria-current]) span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   /* during the quiz the question comes first */
   .ls-short { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 4px 12px; }
   .ls-short :is(h1, p) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -62,9 +110,22 @@
   .ls-short i { width: 26px; height: 26px; font-size: 13px; }
 }
 @media (min-width: 900px) {
-  .ls-bar { position: static; margin: 0; padding: 8px 0 0; box-shadow: none; }
+  .ls-bar { margin: 0; padding: 10px 0; box-shadow: none; }
   .ls-top { padding: 18px 40px 26px; }
   .ls-top h1 { font-size: 38px; }
   .ls-body { padding: 28px 40px 40px; }
   .ls-go { width: fit-content; min-width: 220px; }
+  .ls-body:has(.ls-tool) { max-width: 1080px; }
+  .ls-tool { display: grid; grid-template-columns: 1fr 1fr; gap: 0 60px; }
+  .ls-tool > * { grid-column: 1; }
+  .ls-total { grid-area: 1 / 2; align-self: start; top: 80px; margin: 18px 0 0; padding: 0; box-shadow: none; }
+  .ls-total p b { font-size: 34px; }
+  .ls-total .ls-bars { gap: 12px; margin-top: 10px; font-size: 17px; }
+  .ls-total .ls-bars i { height: 30px; margin-top: 4px; }
+  .ls-tool > .ls-means { grid-area: 1 / 2; align-self: end; }
+  .ls-link { justify-self: start; }
+}
+@media (min-width: 1280px) {
+  .ls-body:has(.ls-friend) { position: relative; min-height: 380px; }
+  .ls-friend { display: block; position: absolute; top: 28px; left: 100%; width: 200px; }
 }

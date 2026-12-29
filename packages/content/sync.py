@@ -4,7 +4,7 @@
 Add a video link in EITHER place, then run this: it is copied to the other one.
   JSON: change  "video": "upcoming"  to  "video": "https://youtu.be/..."
   CSV:  change  upcoming  in the "Video link" column to the link
-Everything else is changed in the JSON only; the CSV is written again each time.
+Everything else, such as a story or a tool's numbers, is changed in the JSON only; the CSV is written again each time.
 It changes nothing if it finds a mistake."""
 import csv, json, pathlib, re, sys
 

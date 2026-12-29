@@ -16,3 +16,11 @@ test('every module has its lessons in a file, with the same titles as the road',
 })
 
 test('money is written the Indian way', () => assert.equal(rupees(100000), '₹1,00,000'))
+
+test('the numbers in a story and a tool fit their words and sliders', () => {
+  for (const s of modules.flatMap((f) => f.module.topics).flatMap((t) => t.stages)) {
+    if (s.type === 'watch' && s.story) for (const step of s.story.steps) assert.ok(step.say && step.next && step.lines.every((l) => l.amount > 0 && s.story!.bars[l.bar]))
+    if (s.type !== 'play') continue
+    for (const { twoBars: tool } of s.items) if (tool) assert.ok(tool.below.includes('{gap}') && tool.inputs.every((x) => tool.bars[x.bar] && x.start <= x.max && x.start % x.step === 0 && x.max % x.step === 0))
+  }
+})

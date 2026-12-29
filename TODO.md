@@ -51,11 +51,13 @@ Last updated 27 December 2026. The design (now `docs/design/v9`) is approved and
 - [x] My Finance Check keeps the live page's layout on computers (one form in the middle, people a bit bigger) and uses the shared text sizes in `packages/brand/src/type.css` (next: use them on the other pages, after the user's yes), and a white card on the start page (29 December 2026). `MIX` in `play.py`; the old live site doesn't get it.
 - [x] **Saved progress** (30 December 2026): each answer is saved as one row (`pfg_progress.item_progress`, best score kept). The road shows ticks and Continue, and a quiz left halfway goes on from there. A lesson is done when every question is answered, right or wrong; 70% is for the module test.
 - [x] **How it works** at `/how-it-works` on the new website (30 December 2026), a public page made from v9's team page 15. Seven stops; practice tools and the module test say “Coming soon”: change that when they are built. The pictures in `apps/website-new/public/how` are of the real app at 390 px wide (570 px tall, double size): take them again when the road or lesson page changes.
+- [x] **Net worth lesson, the sample for the others** (30 December 2026), from v9 page 22: the friends' chat, numbers to tap through (until the video is ready), the quiz, then sliders to play with. The words and numbers are in the lesson's JSON: `story` in the watch step and `twoBars` in the play step (types in `packages/content/src/lessons.ts`), so another lesson needs no new code. Play is extra: the lesson is done after the quiz (the user's choice). Amounts typed there are never saved or sent.
+- [ ] After the user's yes on the sample: stories for the other four lessons of 1.1 (the user approves the words), the cash flow tool with the same sliders, then the tools for lessons 2 and 5. Then take “Coming soon” off practice tools on `/how-it-works`.
 - [ ] **The order agreed on 30 December 2026**, after comparing with every v9 page. Ask before each step:
   1. Module page (v9 page 21), module test and result (14, 06) for module 1.1.
   2. Home (01, 09) and My Progress (08), with real numbers, and the numbers on the profile page.
   3. Change password page (18), and saving the 18+ tick and the money style.
-  4. The first Play tool: net worth (22).
+  4. The other Play tools of module 1.1.
   5. Practise (05a, 05b) and Challenges (11), without groups at first.
   After launch: AI coach and comments (16), and groups, as they cost money and need someone to watch them.
 - [x] **Website pages moved into `apps/website-new`** (29 December 2026): landing, road, our story, privacy, health check and My Finance Check, compared with the live site at 390 and 1440 px. New: Log in and Sign up links, which turn into “Continue learning” after login. `play.py` now writes the finance check for both sites. Until the new site replaces it, change both when the live site changes.

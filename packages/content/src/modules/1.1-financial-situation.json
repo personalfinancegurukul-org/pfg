@@ -308,7 +308,115 @@
                 "script": "PFG_M01-1_V03_Net_Worth",
                 "required": true
               }
-            ]
+            ],
+            "story": {
+              "title": "A new car. So he’s rich?",
+              "chat": [
+                {
+                  "who": "arnav",
+                  "text": "My friend Rohan bought a car. He must be rich!"
+                },
+                {
+                  "who": "gurpreet",
+                  "text": "Maybe. How much does he still owe on it?"
+                },
+                {
+                  "who": "arnav",
+                  "text": "Owe? I only looked at the car."
+                },
+                {
+                  "who": "gurpreet",
+                  "text": "That’s half the picture. Count what he owns, then take away what he owes."
+                }
+              ],
+              "next": "See Rohan’s numbers",
+              "heading": "What Rohan really has",
+              "bars": [
+                "Owns",
+                "Owes"
+              ],
+              "steps": [
+                {
+                  "say": "Rohan earns ₹80,000 a month.",
+                  "lines": [],
+                  "next": "Add what he owns"
+                },
+                {
+                  "say": "Car, bank and PF: he owns ₹4,20,000.",
+                  "lines": [
+                    {
+                      "text": "Car, today’s value",
+                      "bar": 0,
+                      "amount": 350000
+                    },
+                    {
+                      "text": "Bank",
+                      "bar": 0,
+                      "amount": 10000
+                    },
+                    {
+                      "text": "Provident fund (PF)",
+                      "bar": 0,
+                      "amount": 60000
+                    }
+                  ],
+                  "next": "Take away what he owes"
+                },
+                {
+                  "say": "But he owes ₹5,10,000.",
+                  "lines": [
+                    {
+                      "text": "Car loan",
+                      "bar": 1,
+                      "amount": 380000
+                    },
+                    {
+                      "text": "Personal loan",
+                      "bar": 1,
+                      "amount": 100000
+                    },
+                    {
+                      "text": "Credit card",
+                      "bar": 1,
+                      "amount": 30000
+                    }
+                  ],
+                  "next": "What’s left?"
+                },
+                {
+                  "say": "His net worth is −₹90,000.",
+                  "lines": [],
+                  "next": "Now look at Meena"
+                },
+                {
+                  "say": "Meena earns ₹35,000 a month and owes nothing. Her net worth is ₹1,90,000.",
+                  "fresh": true,
+                  "lines": [
+                    {
+                      "text": "Bank and fixed deposit",
+                      "bar": 0,
+                      "amount": 70000
+                    },
+                    {
+                      "text": "Provident fund (PF)",
+                      "bar": 0,
+                      "amount": 55000
+                    },
+                    {
+                      "text": "Gold",
+                      "bar": 0,
+                      "amount": 30000
+                    },
+                    {
+                      "text": "Two-wheeler, today’s value",
+                      "bar": 0,
+                      "amount": 35000
+                    }
+                  ],
+                  "next": "See the main points"
+                }
+              ]
+            }
           },
           {
             "type": "quiz",
@@ -423,9 +531,64 @@
                 "tool": "net-worth-calculator",
                 "title": "Net worth calculator",
                 "goal": "Change what Rohan owns and owes. Watch when his net worth goes above zero.",
-                "required": true,
-                "status": "sample built",
-                "source": "roadmap"
+                "required": false,
+                "status": "draft",
+                "source": "roadmap",
+                "twoBars": {
+                  "title": "Can you bring Rohan above zero?",
+                  "lead": "These are his numbers. Change them, or try your own.",
+                  "result": "Net worth",
+                  "bars": [
+                    "Owns",
+                    "Owes"
+                  ],
+                  "inputs": [
+                    {
+                      "id": "bank",
+                      "label": "Bank and deposits",
+                      "bar": 0,
+                      "start": 10000,
+                      "max": 500000,
+                      "step": 10000
+                    },
+                    {
+                      "id": "vehicle",
+                      "label": "Car or bike, today’s value",
+                      "bar": 0,
+                      "start": 350000,
+                      "max": 1000000,
+                      "step": 10000
+                    },
+                    {
+                      "id": "savings",
+                      "label": "PF, gold and other savings",
+                      "bar": 0,
+                      "start": 60000,
+                      "max": 1000000,
+                      "step": 10000
+                    },
+                    {
+                      "id": "loans",
+                      "label": "Loans left to pay",
+                      "bar": 1,
+                      "start": 480000,
+                      "max": 1000000,
+                      "step": 10000
+                    },
+                    {
+                      "id": "cards",
+                      "label": "Credit card and small debts",
+                      "bar": 1,
+                      "start": 30000,
+                      "max": 200000,
+                      "step": 5000
+                    }
+                  ],
+                  "below": "{gap} more in savings, or {gap} less in loans, would reach zero. A negative number is a starting point, not a failure.",
+                  "zero": "Exactly zero: what’s owned covers what’s owed.",
+                  "above": "Above zero: more is owned than owed. This is one day’s picture. What matters is which way it moves.",
+                  "reset": "Back to Rohan’s numbers"
+                }
               }
             ]
           }

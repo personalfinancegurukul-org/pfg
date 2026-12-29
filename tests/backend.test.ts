@@ -97,3 +97,12 @@ test('every lesson of an open module can be finished', async (t) => {
     for (const q of (await get(`/lessons/${l.id}`)).questions) assert.equal((await answer(`${l.id}/questions/${q.id}`, (q.items ?? [q]).map(() => 0))).status, 200)
   assert.equal((await get('/')).next, null)
 })
+
+test('a lesson brings its story and tool, and one without them still opens', async (t) => {
+  const { get } = await start(t)
+  const worth = await get('/lessons/net-worth')
+  const pile = (bar: number) => worth.play.inputs.reduce((n: number, x: any) => n + (x.bar === bar ? x.start : 0), 0)
+  assert.deepEqual([pile(0), pile(1), worth.story.chat.length, worth.playgrounds], [420000, 510000, 4, []])
+  const cash = await get('/lessons/cash-flow')
+  assert.deepEqual([cash.story, cash.play, cash.playgrounds.length], [null, null, 1])
+})

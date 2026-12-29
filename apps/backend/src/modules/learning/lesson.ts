@@ -30,6 +30,7 @@ export function lessonPage(id: string, items: Item[]): LessonPage | undefined {
   const { file: { level, module: m }, at, lesson: t } = found
   const next = m.topics[at + 1]
   const questions = quizOf(t).flatMap(question)
+  const tools = t.stages.flatMap((s) => (s.type === 'play' ? s.items : []))
   return {
     id: t.id,
     number: t.number,
@@ -37,11 +38,13 @@ export function lessonPage(id: string, items: Item[]): LessonPage | undefined {
     minutes: t.durationMinutes,
     module: { number: `${level.number}.${m.number}`, title: m.title, lessons: m.topics.length },
     videos: t.stages.flatMap((s) => (s.type === 'watch' ? s.items.map((v) => ({ title: v.title, url: v.video === 'upcoming' ? null : v.video })) : [])),
+    story: t.stages.flatMap((s) => (s.type === 'watch' && s.story ? [s.story] : []))[0] ?? null,
     keyPoints: t.keyPoints,
     concepts: t.stages.flatMap((s) => (s.type === 'quiz' ? s.concepts.map((c) => ({ name: c.name, explanation: c.explanation })) : [])),
     questions,
     answered: items.filter((i) => i.lessonId === id && questions.some((q) => q.id === i.itemId)).map((i) => ({ id: i.itemId, right: i.score === 100 })),
-    playgrounds: t.stages.flatMap((s) => (s.type === 'play' ? s.items.map((p) => p.title) : [])),
+    play: tools.find((p) => p.twoBars)?.twoBars ?? null,
+    playgrounds: tools.filter((p) => !p.twoBars).map((p) => p.title),
     takeaway: t.takeaway,
     action: t.action,
     next: next ? { id: next.id, title: next.shortTitle ?? next.title } : null,

@@ -2,9 +2,11 @@ import type { LessonPage, Marked, Question } from '@pfg/contracts'
 import { useQueryClient } from '@tanstack/react-query'
 import { useEffect, useRef, useState } from 'react'
 import { check, remember } from './api'
+import arnav from './art/full-arnav.svg'
+import gurpreet from './art/full-gurpreet.svg'
 
 /** One question at a time. The backend marks and saves each one, and gives the reason. */
-export function Quiz({ lesson, done }: { lesson: LessonPage; done: (score: number) => void }) {
+export function Quiz({ lesson, finish, done }: { lesson: LessonPage; finish: string; done: (score: number) => void }) {
   const [at, setAt] = useState(0)
   const all = lesson.questions
   // Someone who left halfway gets the questions that are left. Everyone else gets all of them. Fixed when the quiz opens.
@@ -20,7 +22,7 @@ export function Quiz({ lesson, done }: { lesson: LessonPage; done: (score: numbe
       lessonId={lesson.id}
       question={list[at]}
       count={`Question ${all.indexOf(list[at]) + 1} of ${all.length}`}
-      last={at === list.length - 1}
+      after={at === list.length - 1 ? finish : 'Next question'}
       next={(right) => {
         const total = score + (right ? 1 : 0)
         if (at === list.length - 1) return done(total)
@@ -31,8 +33,8 @@ export function Quiz({ lesson, done }: { lesson: LessonPage; done: (score: numbe
   )
 }
 
-type AskProps = { lessonId: string; question: Question; count: string; last: boolean; next: (right: boolean) => void }
-function Ask({ lessonId, question: q, count, last, next }: AskProps) {
+type AskProps = { lessonId: string; question: Question; count: string; after: string; next: (right: boolean) => void }
+function Ask({ lessonId, question: q, count, after, next }: AskProps) {
   const rows = q.type === 'sort' ? q.items : [q.question]
   const choices = q.type === 'sort' ? q.choices : q.options
   const [picked, setPicked] = useState<(number | undefined)[]>(() => rows.map(() => undefined))
@@ -65,6 +67,7 @@ function Ask({ lessonId, question: q, count, last, next }: AskProps) {
 
   return (
     <>
+      <img className="ls-friend" src={q.type === 'sort' ? gurpreet : arnav} alt="" />
       <p className="ls-count">{count}</p>
       <h2 ref={heading} tabIndex={-1}>{q.question}</h2>
       {q.type === 'sort' && <p className="note">{q.hint} Pick one for each.</p>}
@@ -95,7 +98,7 @@ function Ask({ lessonId, question: q, count, last, next }: AskProps) {
       </div>
       <div className="ls-bar">
         {marked
-          ? <button className="ls-go" onClick={() => next(good === rows.length)}>{last ? 'Finish the lesson' : 'Next question'}</button>
+          ? <button className="ls-go" onClick={() => next(good === rows.length)}>{after}</button>
           : <button className="ls-go" disabled={!ready || busy} onClick={send}>{busy ? 'Checking…' : 'Check my answer'}</button>}
       </div>
     </>
