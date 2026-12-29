@@ -1,0 +1,911 @@
+{
+  "level": {
+    "id": "bank-street",
+    "number": 3,
+    "name": "Bank Street",
+    "title": "Investment Fundamentals"
+  },
+  "module": {
+    "id": "mutual-funds",
+    "number": 4,
+    "title": "Understand mutual funds",
+    "problem": "I don't have the knowledge or time to select individual stocks. How do mutual funds work?",
+    "outcome": "You understand how mutual funds work and can compare them fairly.",
+    "topics": [
+      {
+        "id": "mutual-fund",
+        "number": 1,
+        "title": "What is a mutual fund?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A mutual fund pools money from many investors.",
+          "A professional manager invests it.",
+          "Funds follow SEBI rules.",
+          "You own units of the fund."
+        ],
+        "takeaway": "A mutual fund pools money, is professionally managed and SEBI-regulated.",
+        "action": "Explain a mutual fund to someone at home in two sentences.",
+        "reflect": "What was the first question they asked?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is a mutual fund?",
+                "video": "upcoming",
+                "script": "PFG_M03-4_V01_What_is_a_mutual_fund",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Who decides which shares or bonds the fund buys?",
+                "answer": "The professional fund manager.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mutual-funds-pool-money",
+        "number": 2,
+        "title": "How mutual funds pool money",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Your investment buys units.",
+          "Units are priced at the NAV.",
+          "₹10,000 at NAV 25 buys 400 units.",
+          "As the fund's value changes, so does NAV."
+        ],
+        "takeaway": "You buy units at NAV; your value moves with the fund.",
+        "action": "Work out how many units ₹5,000 would buy at a sample NAV.",
+        "reflect": "What are the benefits and limits of pooling?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How mutual funds pool money",
+                "video": "upcoming",
+                "script": "PFG_M03-4_V02_How_mutual_funds_pool_money",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "units",
+                "name": "Units",
+                "explanation": "The pieces of a fund that you own."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹5,000 at NAV ₹50?",
+                "answer": "100 units.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "mutual-fund-structure-explorer",
+                "title": "Mutual fund structure explorer",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "amc-fund-managers",
+        "number": 3,
+        "title": "Understanding AMC and fund managers",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "The asset management company runs the fund.",
+          "The fund manager decides what to buy.",
+          "Trustees oversee; custodians hold the securities.",
+          "This separation protects investors."
+        ],
+        "takeaway": "AMCs run funds, managers invest, trustees oversee and custodians hold assets.",
+        "action": "Find the AMC and fund manager named in one factsheet.",
+        "reflect": "How much should a manager's name matter?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding AMC and fund managers",
+                "video": "upcoming",
+                "script": "PFG_M03-4_V03_Understanding_AMC_and_fund_managers",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "asset-management-company",
+                "name": "Asset management company",
+                "explanation": "The firm, or AMC, that runs a mutual fund's schemes."
+              },
+              {
+                "id": "aum",
+                "name": "AUM",
+                "explanation": "Assets under management: the total money a fund looks after."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Who holds the securities?",
+                "answer": "Custodian.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "equity-mutual-funds",
+        "number": 4,
+        "title": "Equity mutual funds",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "They invest mainly in shares.",
+          "Categories include large, mid, small and flexi cap.",
+          "Risk: they're more volatile.",
+          "They suit long horizons."
+        ],
+        "takeaway": "Equity funds suit long horizons and carry higher volatility.",
+        "action": "Check the main holdings of one equity fund.",
+        "reflect": "What horizon suits an equity fund?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Equity mutual funds",
+                "video": "upcoming",
+                "script": "PFG_M03-4_V04_Equity_mutual_funds",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "fund-categories",
+                "name": "Fund categories",
+                "explanation": "Official groups, such as large cap or liquid, that say what a fund may hold."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which is usually more volatile: large or small cap?",
+                "answer": "Small cap.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "debt-mutual-funds",
+        "number": 5,
+        "title": "Debt mutual funds",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "They invest in bonds and money market instruments.",
+          "From liquid to long duration.",
+          "They carry interest rate and credit risk.",
+          "They can suit shorter goals depending on type."
+        ],
+        "takeaway": "Debt funds hold bonds and carry interest rate and credit risk.",
+        "action": "Check the credit quality of holdings in one debt fund.",
+        "reflect": "Why are debt funds not the same as FDs?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Debt mutual funds",
+                "video": "upcoming",
+                "script": "PFG_M03-4_V05_Debt_mutual_funds",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Are debt funds risk-free?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hybrid-mutual-funds",
+        "number": 6,
+        "title": "Hybrid mutual funds",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Hybrids combine equity and debt.",
+          "Types vary from aggressive to conservative.",
+          "They offer balance in one fund.",
+          "Check the actual allocation."
+        ],
+        "takeaway": "Hybrid funds blend equity and debt; check their actual mix.",
+        "action": "Find the equity and debt split of one hybrid fund.",
+        "reflect": "Who might prefer a mix in one fund?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Hybrid mutual funds",
+                "video": "upcoming",
+                "script": "PFG_M03-4_V06_Hybrid_mutual_funds",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What does a hybrid hold?",
+                "answer": "Equity and debt.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "index-funds",
+        "number": 7,
+        "title": "Index funds",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Index funds track an index like Nifty 50.",
+          "They usually have low costs.",
+          "Check how closely they track.",
+          "No need to pick a manager."
+        ],
+        "takeaway": "Index funds copy an index at low cost.",
+        "action": "Look up which index one index fund follows.",
+        "reflect": "Is matching the market good enough?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Index funds",
+                "video": "upcoming",
+                "script": "PFG_M03-4_V07_Index_funds",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "benchmark",
+                "name": "Benchmark",
+                "explanation": "The index a fund is compared with."
+              },
+              {
+                "id": "tracking-error",
+                "name": "Tracking error",
+                "explanation": "How closely an index fund follows its index."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Does an index fund try to beat the index?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "active-vs-passive-funds",
+        "number": 8,
+        "title": "Active vs passive funds",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Active funds rely on manager choices.",
+          "Passive funds follow an index.",
+          "Active funds usually cost more.",
+          "Active funds must beat their costs to add value."
+        ],
+        "takeaway": "Active funds must beat their higher costs; passive funds follow the market cheaply.",
+        "action": "Compare the costs of one active and one passive fund.",
+        "reflect": "What would convince you to pay more?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Active vs passive funds",
+                "video": "upcoming",
+                "script": "PFG_M03-4_V08_Active_vs_passive_funds",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "active-and-passive-management",
+                "name": "Active and passive management",
+                "explanation": "Active managers choose holdings. Passive funds copy an index."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which usually costs more?",
+                "answer": "Active.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "active-vs-passive-comparison",
+                "title": "Active vs passive comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nav",
+        "number": 9,
+        "title": "NAV explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "NAV is value per unit.",
+          "It's net assets divided by units.",
+          "A low NAV doesn't mean cheap.",
+          "Returns, costs and risk matter."
+        ],
+        "takeaway": "NAV is value per unit; its level doesn't make a fund cheap.",
+        "action": "Track one NAV for a week.",
+        "reflect": "Why is a low NAV not a cheap fund?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "NAV explained",
+                "video": "upcoming",
+                "script": "PFG_M03-4_V09_NAV_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "nav",
+                "name": "NAV",
+                "explanation": "Net asset value: the price of one unit of a fund on a given day."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Lower NAV = better value?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "nav-and-unit-calculation",
+                "title": "NAV and unit calculation",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "expense-ratio",
+        "number": 10,
+        "title": "Expense ratio",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "It's the yearly cost as a percentage of assets.",
+          "It's deducted from the fund.",
+          "Over decades, it adds up.",
+          "Compare similar funds."
+        ],
+        "takeaway": "Expense ratios reduce returns every year; compare them.",
+        "action": "Find the expense ratio of a fund you know, direct and regular.",
+        "reflect": "Would you notice this cost if nobody told you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Expense ratio",
+                "video": "upcoming",
+                "script": "PFG_M03-4_V10_Expense_ratio",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "expense-ratio",
+                "name": "Expense ratio",
+                "explanation": "The yearly fee a fund takes from its assets, in percent."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Where is the expense ratio taken from?",
+                "answer": "The fund.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "expense-ratio-impact-simulator",
+                "title": "Expense ratio impact simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "exit-load",
+        "number": 11,
+        "title": "Exit load",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "An exit load is a charge for redeeming early.",
+          "For example, 1% if you sell within a year.",
+          "It discourages short-term exits.",
+          "Check it before investing."
+        ],
+        "takeaway": "Exit loads charge early redemptions; check them before investing.",
+        "action": "Check the exit load rules before you plan any withdrawal.",
+        "reflect": "How should exit load affect your decision?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Exit load",
+                "video": "upcoming",
+                "script": "PFG_M03-4_V11_Exit_load",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "exit-load",
+                "name": "Exit load",
+                "explanation": "A charge for leaving a fund before a set period."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹50,000 redeemed with 1% load?",
+                "answer": "₹500 charge.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "read-mutual-fund-factsheet",
+        "number": 12,
+        "title": "How to read a mutual fund factsheet",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Start with the objective.",
+          "Check the benchmark.",
+          "Look at allocation and top holdings.",
+          "Check the risk-o-meter and costs."
+        ],
+        "takeaway": "Read objective, benchmark, holdings, risk and costs on every factsheet.",
+        "action": "Read one full factsheet and note five facts.",
+        "reflect": "Which part of a factsheet do people skip?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to read a mutual fund factsheet",
+                "video": "upcoming",
+                "script": "PFG_M03-4_V12_How_to_read_a_mutual_fund_factsheet",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name three things on a factsheet.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "mutual-fund-factsheet-reader",
+                "title": "Mutual fund factsheet reader",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Compare three hypothetical mutual fund factsheets and identify their objectives, costs, asset allocation and risks.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a mutual fund professional about how fund management and investor costs work.",
+        "required": false
+      },
+      "assessment": {
+        "id": "mutual-funds-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 233,
+        "title": "How Fees and Expense Ratios Eat Your Returns",
+        "covers": "Fees and expense ratios; how they reduce returns; compare funds",
+        "release": "2028-11-25",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 242,
+        "title": "Debt Mutual Funds for Conservative Investors",
+        "covers": "Debt mutual funds; types and risks; for conservative investors",
+        "release": "2028-12-22",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 243,
+        "title": "Liquid Funds: Better Than a Savings Account?",
+        "covers": "Liquid funds vs savings account; returns, access, tax",
+        "release": "2028-12-25",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 245,
+        "title": "Balanced Advantage and Hybrid Funds Explained",
+        "covers": "Balanced advantage and hybrid funds; how they work; who they suit",
+        "release": "2028-12-31",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 246,
+        "title": "Arbitrage Funds: Low Risk, Tax-Efficient Returns",
+        "covers": "Arbitrage funds; how they earn; tax efficiency and risks",
+        "release": "2029-01-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 356,
+        "title": "Mutual Funds Explained in 5 Minutes",
+        "covers": "Mutual funds in 5 minutes; how they work",
+        "release": "2029-11-28",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 359,
+        "title": "Index Funds vs Actively Managed Funds",
+        "covers": "Index funds vs active funds; costs and results",
+        "release": "2029-12-07",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 360,
+        "title": "ETFs Explained for Beginners",
+        "covers": "ETFs for beginners; how to buy; costs",
+        "release": "2029-12-10",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 361,
+        "title": "Direct vs Regular Mutual Funds",
+        "covers": "Direct vs regular funds; cost difference over time",
+        "release": "2029-12-13",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 362,
+        "title": "ELSS Funds: Save Tax and Build Wealth",
+        "covers": "ELSS funds; tax saving and lock-in",
+        "release": "2029-12-16",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 363,
+        "title": "Large Cap, Mid Cap, Small Cap: What's the Difference?",
+        "covers": "Large, mid and small cap; risk and return",
+        "release": "2029-12-19",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 364,
+        "title": "How to Pick a Good Mutual Fund",
+        "covers": "Pick a good mutual fund; a checklist",
+        "release": "2029-12-22",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 376,
+        "title": "How to Read a Mutual Fund Factsheet",
+        "covers": "Read a mutual fund factsheet",
+        "release": "2030-01-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 377,
+        "title": "NAV Explained: Why a Low NAV Isn't Cheap",
+        "covers": "NAV; why a low NAV isn't cheap",
+        "release": "2030-01-30",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 378,
+        "title": "Expense Ratio, Exit Load and Hidden Costs in Mutual Funds",
+        "covers": "Expense ratio, exit load and hidden fund costs",
+        "release": "2030-02-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 379,
+        "title": "Flexi Cap vs Multi Cap vs Large Cap Funds",
+        "covers": "Flexi cap vs multi cap vs large cap funds",
+        "release": "2030-02-05",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 380,
+        "title": "Mid Cap and Small Cap Funds: Higher Returns, Higher Pain",
+        "covers": "Mid and small cap funds; higher returns, deeper falls",
+        "release": "2030-02-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 381,
+        "title": "Sectoral and Thematic Funds: Should You Chase the Trend?",
+        "covers": "Sectoral and thematic funds; chasing trends",
+        "release": "2030-02-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 382,
+        "title": "Hybrid Funds: Aggressive, Conservative and Balanced Compared",
+        "covers": "Hybrid funds compared; aggressive, conservative, balanced",
+        "release": "2030-02-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 383,
+        "title": "Index Funds: Nifty 50, Next 50 and Midcap Index Compared",
+        "covers": "Index funds compared; Nifty 50, Next 50, Midcap",
+        "release": "2030-02-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 384,
+        "title": "Factor Funds: Momentum, Quality and Low Volatility Explained",
+        "covers": "Factor funds; momentum, quality, low volatility",
+        "release": "2030-02-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 389,
+        "title": "Fund of Funds and International Mutual Funds Explained",
+        "covers": "Fund of funds and international funds",
+        "release": "2030-03-07",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 523,
+        "title": "Global Index Funds: S&P 500 and Nasdaq 100 Compared",
+        "covers": "S&P 500 and Nasdaq 100 index funds compared",
+        "release": "2031-04-12",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

@@ -1,0 +1,535 @@
+{
+  "level": {
+    "id": "home",
+    "number": 1,
+    "name": "Home",
+    "title": "Money Foundations"
+  },
+  "module": {
+    "id": "salary",
+    "number": 2,
+    "title": "Where does your salary go?",
+    "problem": "I receive my salary, but by the end of the month, I have almost nothing left.",
+    "outcome": "You understand your spending behaviour and can create a realistic budget.",
+    "topics": [
+      {
+        "id": "salary-disappear",
+        "number": 1,
+        "title": "Why does salary disappear?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Money leaves in many small, invisible flows.",
+          "Without tracking, people remember big bills and forget frequent small spends."
+        ],
+        "takeaway": "My salary does not disappear; it leaves in ways I am not watching.",
+        "action": "Note your balance on salary day and again ten days later.",
+        "reflect": "On which day of the month does your salary start to feel short?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why does salary disappear?",
+                "video": "upcoming",
+                "script": "PFG_M01-2_V01_Why_does_salary_disappear",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "cash-flow-management",
+                "name": "Cash flow management",
+                "explanation": "Timing bills and spending so the money lasts until the next salary."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which is easier to forget: rent or ₹150 auto rides?",
+                "answer": "Auto rides.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "spending-patterns",
+        "number": 2,
+        "title": "Understanding spending patterns",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Categories, frequency and triggers (time of day, mood, social pressure, payday).",
+          "A pattern matters more than one purchase."
+        ],
+        "takeaway": "I can see my spending patterns once I group my expenses.",
+        "action": "Track every expense for seven days, however small.",
+        "reflect": "Which spending pattern surprised you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding spending patterns",
+                "video": "upcoming",
+                "script": "PFG_M01-2_V02_Understanding_spending_patterns",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "expense-classification",
+                "name": "Expense classification",
+                "explanation": "Sorting spending into groups so you can see where the money goes."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Can you name one of your own spending triggers?",
+                "answer": "Payday, stress, boredom or friends are all common.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "spending-category-analyser",
+                "title": "Spending category analyser",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "needs-vs-wants",
+        "number": 3,
+        "title": "Needs vs wants",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Needs keep life and income running; wants improve comfort or enjoyment.",
+          "Some items are partly both.",
+          "The test is “what happens if I skip this for a month?”"
+        ],
+        "takeaway": "I can separate needs from wants honestly, including the grey areas.",
+        "action": "Mark last month's ten biggest expenses as need or want.",
+        "reflect": "Which item would your family argue about?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Needs vs wants",
+                "video": "upcoming",
+                "script": "PFG_M01-2_V03_Needs_vs_wants",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "expense-prioritisation",
+                "name": "Expense prioritisation",
+                "explanation": "Deciding what gets paid first when money is limited."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is eating out at work every day a need or a want?",
+                "answer": "Mostly a want; a basic meal is a need.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fixed-expenses-vs-lifestyle-expenses",
+        "number": 4,
+        "title": "Fixed expenses vs lifestyle expenses",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Fixed expenses (rent, EMI, fees) are hard to change quickly; lifestyle expenses can change this month.",
+          "Lifestyle inflation is when wants rise with income."
+        ],
+        "takeaway": "I know which expenses I can change now and which need a longer plan.",
+        "action": "Separate the costs you cannot change this month from the ones you can.",
+        "reflect": "Which lifestyle cost has quietly become a fixed one?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Fixed expenses vs lifestyle expenses",
+                "video": "upcoming",
+                "script": "PFG_M01-2_V04_Fixed_expenses_vs_lifestyle_expenses",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "lifestyle-inflation",
+                "name": "Lifestyle inflation",
+                "explanation": "Spending that rises each time your income rises."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Can you cut rent this month?",
+                "answer": "Usually no. “Can you cut eating out?” Answer: yes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "monthly-vs-annual-expense-comparison",
+                "title": "Monthly vs annual expense comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "identify-unnecessary-spending",
+        "number": 5,
+        "title": "How to identify unnecessary spending",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Common leaks: unused subscriptions, convenience fees, late fees, impulse online shopping, frequent food delivery.",
+          "Check annual costs so they stop feeling like emergencies."
+        ],
+        "takeaway": "Small regular leaks add up; I can find and close a few.",
+        "action": "Cancel or pause one subscription or fee you no longer use.",
+        "reflect": "What did you stop paying for and never miss?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to identify unnecessary spending",
+                "video": "upcoming",
+                "script": "PFG_M01-2_V05_How_to_identify_unnecessary_spending",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "spending-triggers",
+                "name": "Spending triggers",
+                "explanation": "The moods, places and offers that make you spend without planning to."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Annual cost ₹18,000. Monthly set-aside?",
+                "answer": "₹1,500.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "expense-leakage-detector",
+                "title": "Expense leakage detector",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "build-first-monthly-budget",
+        "number": 6,
+        "title": "Build your first monthly budget",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Step one: start with your take-home income, not your gross salary. For our example, ₹30,000.",
+          "Step two: list fixed needs. Rent, EMIs and bills: ₹12,800.",
+          "Step three: set variable needs from what you actually spent: groceries and transport, ₹6,500.",
+          "Step four: add a monthly set-aside for annual costs: ₹1,500.",
+          "Step six: what's left goes to wants. ₹6,200, spread across the things you enjoy. Now every rupee has a job.",
+          "At the end of the month, compare what you planned with what happened. Adjust one category. A budget improves with every review."
+        ],
+        "takeaway": "I have a realistic budget I can test next month.",
+        "action": "Write next month's budget before the month begins.",
+        "reflect": "How will you check the budget without blaming anyone?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Build your first monthly budget",
+                "video": "upcoming",
+                "script": "PFG_M01-2_V06_Build_your_first_monthly_budget",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "monthly-and-annual-expenses",
+                "name": "Monthly and annual expenses",
+                "explanation": "Yearly costs such as insurance or school fees, spread over twelve months so they do not surprise you."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What do you budget for first: savings or wants?",
+                "answer": "Savings. Wants get what is left after needs and savings.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "monthly-budget-builder",
+                "title": "Monthly budget builder",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Track every expense for seven days and classify it into categories.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Follow a ₹30,000 monthly salary example and show where money goes. Interview someone who successfully reduced unnecessary spending.",
+        "required": false
+      },
+      "assessment": {
+        "id": "salary-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 18,
+        "title": "How to Make Your First Monthly Budget",
+        "covers": "List income and expenses; pick categories; build a first monthly budget with real numbers",
+        "release": "2027-02-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 19,
+        "title": "Zero-Based Budgeting Explained",
+        "covers": "Give every rupee a job; zero-based method step by step; when it works best",
+        "release": "2027-02-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 20,
+        "title": "The Envelope Method in the Digital Age",
+        "covers": "The envelope method; digital envelopes with UPI and bank accounts; a worked example",
+        "release": "2027-02-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 22,
+        "title": "How to Track Expenses Without Going Crazy",
+        "covers": "Simple ways to track spending; apps vs spreadsheet vs notebook; a 7-day tracking challenge",
+        "release": "2027-03-04",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 23,
+        "title": "Fixed vs Variable Expenses: Know the Difference",
+        "covers": "Fixed vs variable expenses; how to spot each in your statement; which to cut first",
+        "release": "2027-03-07",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 24,
+        "title": "Needs vs Wants: How to Tell Honestly",
+        "covers": "Needs vs wants without guilt; a simple test for each spend; trade-offs with examples",
+        "release": "2027-03-10",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 25,
+        "title": "How to Budget on an Irregular Income",
+        "covers": "Budgeting with irregular income; base-month budget; a buffer account",
+        "release": "2027-03-13",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 28,
+        "title": "How to Budget on a Low Salary",
+        "covers": "Budgeting on a low salary; protect essentials first; small savings that still add up",
+        "release": "2027-03-22",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 29,
+        "title": "Lifestyle Inflation: The Silent Wealth Killer",
+        "covers": "What lifestyle inflation is; how raises disappear; rules to keep a gap",
+        "release": "2027-03-25",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 30,
+        "title": "How to Cut 20% From Your Expenses",
+        "covers": "Find 20% to cut; the biggest leaks; a step-by-step cut plan",
+        "release": "2027-03-28",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 32,
+        "title": "Best Budgeting Apps and Spreadsheets Compared",
+        "covers": "Budgeting apps and spreadsheets compared; features that matter; how to choose",
+        "release": "2027-04-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 45,
+        "title": "How to Save on Groceries, Fuel and Utilities",
+        "covers": "Save on groceries, fuel and utilities; easy switches; monthly savings estimate",
+        "release": "2027-05-12",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 47,
+        "title": "Subscription Audit: Cancel What You Don't Use",
+        "covers": "Audit subscriptions; list and rank them; cancel and redirect the money",
+        "release": "2027-05-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 159,
+        "title": "Can I Afford a Bigger Lifestyle After a Raise?",
+        "covers": "Bigger lifestyle after a raise; split the raise; avoid lifestyle creep",
+        "release": "2028-04-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 344,
+        "title": "The Real Cost of Owning a Pet: Budget and Insurance",
+        "covers": "The real cost of owning a pet; budget and insurance",
+        "release": "2029-10-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 345,
+        "title": "How to Budget for Festivals and Gifting Without Debt",
+        "covers": "Budget for festivals and gifting without debt",
+        "release": "2029-10-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

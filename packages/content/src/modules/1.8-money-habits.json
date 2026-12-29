@@ -1,0 +1,489 @@
+{
+  "level": {
+    "id": "home",
+    "number": 1,
+    "name": "Home",
+    "title": "Money Foundations"
+  },
+  "module": {
+    "id": "money-habits",
+    "number": 8,
+    "title": "Build financial discipline",
+    "problem": "I know what I should do with money, but I struggle to follow my plan.",
+    "outcome": "You can turn financial knowledge into a monthly routine and keep realistic goals.",
+    "topics": [
+      {
+        "id": "financial-habits-matter",
+        "number": 1,
+        "title": "Why financial habits matter",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Willpower runs out. Habits keep going without you having to decide every time.",
+          "Small repeated actions, like saving on salary day, shape your outcomes more than rare big efforts.",
+          "Two people with similar incomes. One follows a simple routine. After five years, the gap between them is large.",
+          "Start with one tiny habit and make it automatic before adding another."
+        ],
+        "takeaway": "Habits do the work that willpower cannot.",
+        "action": "Attach one money habit to something you already do each week.",
+        "reflect": "Which habit has lasted longest for you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why financial habits matter",
+                "video": "upcoming",
+                "script": "PFG_M01-8_V01_Why_financial_habits_matter",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "habit-formation",
+                "name": "Habit formation",
+                "explanation": "Linking an action to a cue until it happens without effort."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What works better long-term: habits or willpower?",
+                "answer": "Habits.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "delayed-gratification-spending-decisions",
+        "number": 2,
+        "title": "Delayed gratification and spending decisions",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Delayed gratification means choosing a later, bigger benefit over an immediate one.",
+          "For non-essential purchases above a set amount, wait 24 hours.",
+          "Compare the price with your goals. ₹4,000 is four months of your saving challenge.",
+          "It's not about never buying. If you still want it after the pause, and it fits your budget, buy it."
+        ],
+        "takeaway": "A short pause improves my decisions.",
+        "action": "Wait 24 hours before your next non-essential purchase.",
+        "reflect": "What did you decide not to buy after waiting?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Delayed gratification and spending decisions",
+                "video": "upcoming",
+                "script": "PFG_M01-8_V02_Delayed_gratification_and_spending_decisions",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "opportunity-cost",
+                "name": "Opportunity cost",
+                "explanation": "What you give up when you choose one use of money over another."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What's the 24 hour rule?",
+                "answer": "Wait a day before buying something non-essential.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "spending-decision-simulator",
+                "title": "Spending decision simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "impulse-buying-emotional-spending",
+        "number": 3,
+        "title": "Impulse buying and emotional spending",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Common triggers are stress, boredom, sales, social media and celebration.",
+          "The pattern: trigger, purchase, brief relief, then regret.",
+          "Simple responses help: unsubscribe from sale emails, remove saved cards, use a wishlist, or take a walk.",
+          "Be kind to yourself. The goal is awareness, not guilt."
+        ],
+        "takeaway": "I know my triggers and how to respond.",
+        "action": "Remove saved cards from one shopping app.",
+        "reflect": "What is your most common spending trigger?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Impulse buying and emotional spending",
+                "video": "upcoming",
+                "script": "PFG_M01-8_V03_Impulse_buying_and_emotional_spending",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "behavioural-finance-basics",
+                "name": "Behavioural finance basics",
+                "explanation": "The study of how feelings and habits shape money choices."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one trigger and one response that works for you.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lifestyle-inflation-happens",
+        "number": 4,
+        "title": "How lifestyle inflation happens",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Lifestyle inflation is when spending rises with every raise.",
+          "Save half of a ₹5,000 raise for three years and you'll have about ₹90,000 more than if you'd spent it all.",
+          "It often hides in upgrades: a better phone, car or flat.",
+          "Decide in advance how much of every raise you'll save."
+        ],
+        "takeaway": "I decide in advance how much of a raise to save.",
+        "action": "Decide in advance how you will split your next raise.",
+        "reflect": "How did your spending change after your last raise?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How lifestyle inflation happens",
+                "video": "upcoming",
+                "script": "PFG_M01-8_V04_How_lifestyle_inflation_happens",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "lifestyle-creep",
+                "name": "Lifestyle creep",
+                "explanation": "Small upgrades that slowly become normal and hard to reverse."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Half of ₹4,000 raise saved for 12 months?",
+                "answer": "₹24,000.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "lifestyle-inflation-calculator",
+                "title": "Lifestyle inflation calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "building-monthly-financial-routine",
+        "number": 5,
+        "title": "Building a monthly financial routine",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "On salary day, automate transfers to savings and your emergency fund, and pay fixed bills.",
+          "Once a week, spend 10 minutes checking spending against your budget.",
+          "At month-end, compare plan and actual, and adjust one category.",
+          "Once a year, check insurance, your credit report and your goals."
+        ],
+        "takeaway": "I have a simple routine that runs every month.",
+        "action": "Put salary day, a weekly check and a month-end review in your calendar.",
+        "reflect": "Who could review the month with you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Building a monthly financial routine",
+                "video": "upcoming",
+                "script": "PFG_M01-8_V05_Building_a_monthly_financial_routine",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "financial-discipline",
+                "name": "Financial discipline",
+                "explanation": "Following your plan on ordinary days, not only when you feel motivated."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What happens on salary day?",
+                "answer": "Saving and bills first.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "monthly-habit-tracker",
+                "title": "Monthly habit tracker",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "set-realistic-money-goals",
+        "number": 6,
+        "title": "How to set realistic money goals",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Make it specific: how much, and for what.",
+          "Make it measurable so you can track progress.",
+          "Give it a deadline.",
+          "For example: save ₹30,000 for an emergency fund by June, at ₹5,000 a month.",
+          "Make sure it fits your budget. Realistic goals are kept."
+        ],
+        "takeaway": "I can set a goal I can actually reach.",
+        "action": "Write one goal with an amount, a date and a monthly step.",
+        "reflect": "What makes a goal realistic and still worth chasing?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to set realistic money goals",
+                "video": "upcoming",
+                "script": "PFG_M01-8_V06_How_to_set_realistic_money_goals",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "goal-setting",
+                "name": "Goal setting",
+                "explanation": "Turning a wish into an amount, a date and a monthly step."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Rewrite “travel more” as a clear goal with an amount and a date.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "financial-goal-progress-dashboard",
+                "title": "Financial goal progress dashboard",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Follow a 30-day financial awareness challenge: one small money action every day.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Compare the financial habits of two people with similar earnings but different financial outcomes.",
+        "required": false
+      },
+      "assessment": {
+        "id": "money-habits-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 31,
+        "title": "The No-Spend Challenge: 30 Days to Reset",
+        "covers": "The no-spend challenge; rules and exceptions; what you learn from 30 days",
+        "release": "2027-03-31",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 33,
+        "title": "How to Do a Monthly Money Review in 30 Minutes",
+        "covers": "A 30-minute monthly money review; what to check; a repeatable checklist",
+        "release": "2027-04-06",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 46,
+        "title": "How to Stop Overspending on Online Shopping",
+        "covers": "Stop impulse online shopping; cart rules and cooling-off; app settings that help",
+        "release": "2027-05-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 96,
+        "title": "Festive Season Spending: Sales, Offers and Traps",
+        "covers": "Festive-season sales; offers vs real savings; a festive budget",
+        "release": "2027-10-12",
+        "repeatsYearly": true,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 135,
+        "title": "How to Build Good Money Habits",
+        "covers": "Build good money habits; small daily actions; a habit tracker",
+        "release": "2028-02-06",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 165,
+        "title": "How to Say No to Spending Without Guilt",
+        "covers": "Say no to spending without guilt; scripts and rules; protect your goals",
+        "release": "2028-05-05",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 350,
+        "title": "Delayed Gratification: The Skill Behind Every Wealthy Person",
+        "covers": "Delayed gratification; how to build the skill",
+        "release": "2029-11-10",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 352,
+        "title": "Decision Fatigue and Money: Automate Your Choices",
+        "covers": "Decision fatigue; automate money choices",
+        "release": "2029-11-16",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 354,
+        "title": "Your First Money Review: A 7-Day Reset Plan",
+        "covers": "A 7-day money reset; daily tasks",
+        "release": "2029-11-22",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 355,
+        "title": "A Weekly Money Routine: 20 Minutes That Changes Everything",
+        "covers": "A 20-minute weekly money routine",
+        "release": "2029-11-25",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

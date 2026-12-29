@@ -1,0 +1,524 @@
+{
+  "level": {
+    "id": "market",
+    "number": 2,
+    "name": "The Market",
+    "title": "Understanding Money"
+  },
+  "module": {
+    "id": "risk-and-return",
+    "number": 7,
+    "title": "Understand risk and return",
+    "problem": "Why do some investments offer higher potential returns but carry more risk?",
+    "outcome": "You can identify investment risks and explain the risk–return trade-off.",
+    "topics": [
+      {
+        "id": "financial-risk",
+        "number": 1,
+        "title": "What is financial risk?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Risk is the chance that outcomes differ from what you expected.",
+          "An investment can do better, as expected, or worse.",
+          "Including losing some of your money.",
+          "Even safe-looking options carry some risk, like inflation."
+        ],
+        "takeaway": "Risk is uncertainty about outcomes.",
+        "action": "List three money risks you face this year.",
+        "reflect": "Which risk do people ignore the most?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is financial risk?",
+                "video": "upcoming",
+                "script": "PFG_M02-7_V01_What_is_financial_risk",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "liquidity-risk",
+                "name": "Liquidity risk",
+                "explanation": "The chance that you cannot sell when you need to, or only at a poor price."
+              },
+              {
+                "id": "credit-risk",
+                "name": "Credit risk",
+                "explanation": "The chance that a borrower does not pay you back."
+              },
+              {
+                "id": "inflation-risk",
+                "name": "Inflation risk",
+                "explanation": "The chance that your money grows more slowly than prices."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is risk only about losing money?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "investment-return",
+        "number": 2,
+        "title": "What is investment return?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Return is income received plus the change in value.",
+          "Buy at 100, it rises to 110, plus a ₹2 dividend. That's 12%.",
+          "Express it as a percentage of what you started with.",
+          "Returns can also be negative."
+        ],
+        "takeaway": "I can calculate a return.",
+        "action": "Write down where your past returns came from: income, growth or both.",
+        "reflect": "What counts as a return beyond money?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is investment return?",
+                "video": "upcoming",
+                "script": "PFG_M02-7_V02_What_is_investment_return",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "return",
+                "name": "Return",
+                "explanation": "What you gain or lose, compared with what you put in."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹200 → ₹210?",
+                "answer": "5%",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "risk-vs-reward",
+        "number": 3,
+        "title": "Risk vs reward",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Investors expect higher returns for taking more risk.",
+          "That extra expected return is called a risk premium.",
+          "Higher expected return doesn't mean guaranteed return.",
+          "Choose risk based on your goal and ability to handle losses."
+        ],
+        "takeaway": "More expected return usually means more risk.",
+        "action": "Rank three things you hold from lowest to highest risk.",
+        "reflect": "What reward would make a risk worth it?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Risk vs reward",
+                "video": "upcoming",
+                "script": "PFG_M02-7_V03_Risk_vs_reward",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "risk-premium",
+                "name": "Risk premium",
+                "explanation": "The extra return people expect for taking extra risk."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Does higher expected return mean guaranteed?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "risk-return-comparison",
+                "title": "Risk-return comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "volatility-vs-permanent-loss",
+        "number": 4,
+        "title": "Volatility vs permanent loss",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Volatility is prices going up and down.",
+          "Permanent loss is when value never recovers, like a company going bankrupt.",
+          "Diversified investments have historically recovered from falls; single companies may not.",
+          "Selling in a panic can turn a temporary fall into a permanent loss."
+        ],
+        "takeaway": "A fall is not always a permanent loss.",
+        "action": "Write what you would do if a holding fell 20% on paper.",
+        "reflect": "How can you tell a dip from a permanent loss?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Volatility vs permanent loss",
+                "video": "upcoming",
+                "script": "PFG_M02-7_V04_Volatility_vs_permanent_loss",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "volatility",
+                "name": "Volatility",
+                "explanation": "How sharply a value moves up and down."
+              },
+              {
+                "id": "drawdown",
+                "name": "Drawdown",
+                "explanation": "The fall from a high point to the next low point."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is every fall a permanent loss?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "drawdown-visualiser",
+                "title": "Drawdown visualiser",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "historical-returns-future-uncertainty",
+        "number": 5,
+        "title": "Historical returns and future uncertainty",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Past returns show what happened, not what will happen.",
+          "Looking at ranges shows how different periods can be.",
+          "Choosing a good period can make anything look great.",
+          "Use history to understand possible ranges."
+        ],
+        "takeaway": "Past returns do not guarantee future returns.",
+        "action": "Look up a long-term chart and find its worst year.",
+        "reflect": "Why do we expect the recent past to repeat?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Historical returns and future uncertainty",
+                "video": "upcoming",
+                "script": "PFG_M02-7_V05_Historical_returns_and_future_uncertainty",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "market-risk",
+                "name": "Market risk",
+                "explanation": "The chance that the whole market falls and takes your holding with it."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Do past returns guarantee future returns?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "hypothetical-market-volatility-simulator",
+                "title": "Hypothetical market volatility simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "guaranteed-high-returns-warning-sign",
+        "number": 6,
+        "title": "Why guaranteed high returns are a warning sign",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Real high returns come with real risk.",
+          "5% a month is about 80% a year. Sustainable, guaranteed returns like that don't exist.",
+          "Watch for guarantees, urgency, secrecy and unregistered sellers.",
+          "Always check registration with the regulator."
+        ],
+        "takeaway": "Guaranteed high returns are a warning sign.",
+        "action": "Save a message that promises guaranteed high returns as a warning example.",
+        "reflect": "How would you warn a relative politely?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why guaranteed high returns are a warning sign",
+                "video": "upcoming",
+                "script": "PFG_M02-7_V06_Why_guaranteed_high_returns_are_a_warning_sign",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Guaranteed 3% a month: safe?",
+                "answer": "Warning sign.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "risk-tolerance-vs-risk-capacity",
+        "number": 7,
+        "title": "Risk tolerance vs risk capacity",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Risk tolerance is how comfortable you feel with ups and downs.",
+          "Risk capacity is your ability to absorb losses given your goals, income and time.",
+          "Someone may feel brave but have no emergency fund. Their capacity is low.",
+          "Use the lower of the two when choosing risk."
+        ],
+        "takeaway": "My ability to take risk matters as much as my comfort.",
+        "action": "Write one sentence on how much loss you could afford, apart from how you feel.",
+        "reflect": "Can someone brave with risk still have low capacity?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Risk tolerance vs risk capacity",
+                "video": "upcoming",
+                "script": "PFG_M02-7_V07_Risk_tolerance_vs_risk_capacity",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which depends on your finances: tolerance or capacity?",
+                "answer": "Capacity.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "risk-tolerance-questionnaire-for-educational-purposes",
+                "title": "Risk tolerance questionnaire for educational purposes",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Compare three hypothetical investment scenarios and explain which risks are involved.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Look at a long-term chart of a broad market index. Find its biggest fall and how long it took to recover.",
+        "required": false
+      },
+      "assessment": {
+        "id": "risk-and-return-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 87,
+        "title": "The 10-5-3 Rule: What Returns Can You Expect From Each Asset?",
+        "covers": "The 10-5-3 rule; typical returns by asset; why they are not promises",
+        "release": "2027-09-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 220,
+        "title": "Risk vs Return: How Much Risk Should You Take?",
+        "covers": "Risk vs return; how they relate; how much risk to take",
+        "release": "2028-10-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 221,
+        "title": "How to Find Your Risk Appetite",
+        "covers": "Find your risk appetite; questionnaire; ability vs willingness",
+        "release": "2028-10-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 236,
+        "title": "Low Risk and High Return: The Reality Check",
+        "covers": "Low risk and high return reality check; why both rarely go together",
+        "release": "2028-12-04",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 237,
+        "title": "Is There Such a Thing as a Risk-Free Return?",
+        "covers": "Is any return risk-free; government securities; what risk remains",
+        "release": "2028-12-07",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 459,
+        "title": "Implied Volatility and India VIX Explained",
+        "covers": "Implied volatility and India VIX",
+        "release": "2030-10-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 479,
+        "title": "How Currency Movements Affect Your Investments",
+        "covers": "How currency moves affect your investments",
+        "release": "2030-12-01",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 540,
+        "title": "Currency Risk in Global Investing: How the Rupee Affects Returns",
+        "covers": "Currency risk in global investing",
+        "release": "2031-06-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

@@ -1,0 +1,505 @@
+{
+  "level": {
+    "id": "market",
+    "number": 2,
+    "name": "The Market",
+    "title": "Understanding Money"
+  },
+  "module": {
+    "id": "inflation",
+    "number": 5,
+    "title": "Understand inflation deeply",
+    "problem": "I am saving money, but will those savings be enough in the future?",
+    "outcome": "You can estimate future costs and evaluate returns in real terms.",
+    "topics": [
+      {
+        "id": "causes-inflation",
+        "number": 1,
+        "title": "What causes inflation?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "When demand grows faster than supply, prices rise. This is demand-pull inflation.",
+          "When costs like fuel, wages or raw materials rise, businesses raise prices. This is cost-push inflation.",
+          "When there's more money in the economy than goods to buy, prices tend to rise.",
+          "Expectations matter too. If people expect prices to rise, they may act in ways that push them up."
+        ],
+        "takeaway": "I know why prices rise.",
+        "action": "Read one recent news report on prices and name the cause it gives.",
+        "reflect": "Which cause do you see in your own market?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What causes inflation?",
+                "video": "upcoming",
+                "script": "PFG_M02-5_V01_What_causes_inflation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "inflation-rate",
+                "name": "Inflation rate",
+                "explanation": "How fast prices rose over a year, in percent."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Fuel price rise raising food prices is…?",
+                "answer": "Cost-push.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "inflation-measured",
+        "number": 2,
+        "title": "How inflation is measured",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "In India, consumer inflation is measured mainly through the Consumer Price Index.",
+          "It tracks prices of a basket of goods and services, each with a weight.",
+          "Inflation is the percentage change in the index over a year.",
+          "Official figures are published regularly by the statistics ministry."
+        ],
+        "takeaway": "I know what the inflation number measures.",
+        "action": "Find the latest official inflation figure and its date.",
+        "reflect": "Why might the official basket differ from yours?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How inflation is measured",
+                "video": "upcoming",
+                "script": "PFG_M02-5_V02_How_inflation_is_measured",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "cpi",
+                "name": "CPI",
+                "explanation": "The Consumer Price Index, India's main measure of retail inflation."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What does CPI track?",
+                "answer": "Prices of a basket of goods and services.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "personal-inflation-vs-reported-inflation",
+        "number": 3,
+        "title": "Personal inflation vs reported inflation",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Your spending is different from the average basket.",
+          "A family with rising school fees and rent may face higher personal inflation.",
+          "Track 10 items you buy regularly and calculate your own rate.",
+          "For personal goals, use a rate that reflects your spending."
+        ],
+        "takeaway": "My inflation may differ from the headline.",
+        "action": "Work out how much your own regular basket rose in a year.",
+        "reflect": "Whose personal inflation is highest at home?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Personal inflation vs reported inflation",
+                "video": "upcoming",
+                "script": "PFG_M02-5_V03_Personal_inflation_vs_reported_inflation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Can personal inflation be higher than CPI?",
+                "answer": "Yes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "inflation-basket-comparison",
+                "title": "Inflation basket comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "inflation-salary-growth",
+        "number": 4,
+        "title": "Inflation and salary growth",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Real salary growth is roughly your raise minus inflation.",
+          "An 8% raise with 6% inflation is about 2% real growth.",
+          "A 5% raise with 7% inflation means you can buy less than last year.",
+          "That's another reason to save part of every raise."
+        ],
+        "takeaway": "A raise is only real if it beats inflation.",
+        "action": "Compare your last raise with inflation for that year.",
+        "reflect": "Was it a real raise?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Inflation and salary growth",
+                "video": "upcoming",
+                "script": "PFG_M02-5_V04_Inflation_and_salary_growth",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "5% raise, 6% inflation?",
+                "answer": "Real loss.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "inflation-adjusted-salary-calculator",
+                "title": "Inflation-adjusted salary calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "inflation-purchasing-power",
+        "number": 5,
+        "title": "Inflation and purchasing power",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Inflation compounds like interest, but in reverse for your purchasing power.",
+          "₹50,000 a month today could be about ₹1,60,000 in 20 years at 6%.",
+          "Goals must be planned in future rupees.",
+          "Use a future cost calculator for every long-term goal."
+        ],
+        "takeaway": "Future costs are much higher than today's.",
+        "action": "Estimate your monthly costs 10 years from now.",
+        "reflect": "Which expense do you expect to rise fastest?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Inflation and purchasing power",
+                "video": "upcoming",
+                "script": "PFG_M02-5_V05_Inflation_and_purchasing_power",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "inflation-adjusted-value",
+                "name": "Inflation-adjusted value",
+                "explanation": "A past or future amount expressed in today's money."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Do future costs rise or fall with inflation?",
+                "answer": "Rise.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "inflation-affects-retirement",
+        "number": 6,
+        "title": "How inflation affects retirement",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Retirement planning spans decades before and during retirement.",
+          "₹40,000 a month today could be about ₹2,30,000 in 30 years at 6%.",
+          "Expenses keep rising during retirement too.",
+          "This means a bigger corpus and some growth even after retiring."
+        ],
+        "takeaway": "Retirement planning must include inflation.",
+        "action": "Estimate the first year of retirement costs in future rupees.",
+        "reflect": "How do older relatives cope with rising prices?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How inflation affects retirement",
+                "video": "upcoming",
+                "script": "PFG_M02-5_V06_How_inflation_affects_retirement",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "inflation-compounding",
+                "name": "Inflation compounding",
+                "explanation": "Prices rise on top of earlier rises, so long periods hit harder."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Does inflation stop at retirement?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "future-cost-calculator",
+                "title": "Future cost calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nominal-returns-vs-real-returns",
+        "number": 7,
+        "title": "Nominal returns vs real returns",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Nominal return is the stated return, like 7% on a deposit.",
+          "Real return is what's left after inflation.",
+          "Real return equals one plus nominal, divided by one plus inflation, minus one.",
+          "7% with 6% inflation is about 0.9% real. After tax, it may be negative."
+        ],
+        "takeaway": "I compare returns after inflation.",
+        "action": "Subtract inflation from the return on one thing you hold.",
+        "reflect": "Why do people celebrate nominal returns?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Nominal returns vs real returns",
+                "video": "upcoming",
+                "script": "PFG_M02-5_V07_Nominal_returns_vs_real_returns",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "real-return",
+                "name": "Real return",
+                "explanation": "Your return after subtracting the effect of inflation."
+              },
+              {
+                "id": "nominal-return",
+                "name": "Nominal return",
+                "explanation": "The return as stated, before inflation."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "10% nominal, 6% inflation?",
+                "answer": "≈ 3.8%",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "real-return-calculator",
+                "title": "Real return calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Estimate the future cost of your current monthly household expenses.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Compare the latest official CPI figure with how much your own family says prices have risen. Discuss why the two differ.",
+        "required": false
+      },
+      "assessment": {
+        "id": "inflation-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 219,
+        "title": "Inflation: Why Idle Money Loses Value",
+        "covers": "Inflation and idle money; real loss over time; what to do",
+        "release": "2028-10-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 230,
+        "title": "Real Return vs Nominal Return",
+        "covers": "Real vs nominal return; adjust for inflation; example",
+        "release": "2028-11-16",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 477,
+        "title": "Why the Rupee Falls: Inflation, Interest Rates and Trade",
+        "covers": "Why the rupee falls; inflation, rates, trade",
+        "release": "2030-11-25",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 500,
+        "title": "Crude Oil and the Economy: Why Oil Prices Reach Your Wallet",
+        "covers": "Crude oil and your wallet",
+        "release": "2031-02-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 501,
+        "title": "Macroeconomics for Investors: GDP, Inflation and Interest Rates",
+        "covers": "Macroeconomics for investors; GDP, inflation, rates",
+        "release": "2031-02-05",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 511,
+        "title": "Stagflation, Deflation and Hyperinflation Explained",
+        "covers": "Stagflation, deflation, hyperinflation",
+        "release": "2031-03-07",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 512,
+        "title": "GDP, CPI and WPI: Economic Numbers You Should Track",
+        "covers": "GDP, CPI and WPI; numbers to track",
+        "release": "2031-03-10",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

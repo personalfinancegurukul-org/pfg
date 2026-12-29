@@ -1,0 +1,597 @@
+{
+  "level": {
+    "id": "home",
+    "number": 1,
+    "name": "Home",
+    "title": "Money Foundations"
+  },
+  "module": {
+    "id": "credit-score",
+    "number": 7,
+    "title": "Understand credit scores and credit reports",
+    "problem": "Why does my loan application get rejected even though I earn regularly?",
+    "outcome": "You understand creditworthiness and responsible borrowing.",
+    "topics": [
+      {
+        "id": "credit-score-credit-score",
+        "number": 1,
+        "title": "What is a credit score?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A credit score summarises your credit behaviour to estimate how likely you are to repay.",
+          "It doesn't measure income or wealth. It measures how you've handled credit.",
+          "Lenders use it, along with income, to decide whether to lend and at what rate.",
+          "Having no credit history can make borrowing harder, because lenders have nothing to judge."
+        ],
+        "takeaway": "My score reflects behaviour, not salary.",
+        "action": "Write what you think your credit score reflects before you check it.",
+        "reflect": "What myths have you heard about credit scores?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is a credit score?",
+                "video": "upcoming",
+                "script": "PFG_M01-7_V01_What_is_a_credit_score",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "creditworthiness",
+                "name": "Creditworthiness",
+                "explanation": "How likely a lender thinks you are to repay."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Does a higher salary mean a higher score?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "credit-bureaus-work-india",
+        "number": 2,
+        "title": "How credit bureaus work in India",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Credit information companies, often called credit bureaus, collect information from lenders.",
+          "They record your loans and cards, balances, repayment history and enquiries.",
+          "You're entitled to view your own report through the bureaus' official channels.",
+          "If something is wrong, you can dispute it."
+        ],
+        "takeaway": "I know who records my credit history.",
+        "action": "Find the official websites of the credit bureaus in India.",
+        "reflect": "Why should you use an official source for your report?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How credit bureaus work in India",
+                "video": "upcoming",
+                "script": "PFG_M01-7_V02_How_credit_bureaus_work_in_India",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "credit-history",
+                "name": "Credit history",
+                "explanation": "The record of the loans and cards you have had."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Who sends data to bureaus?",
+                "answer": "Lenders.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "affects-credit-score",
+        "number": 3,
+        "title": "What affects a credit score?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Repayment history usually matters most: paying on time, every time.",
+          "Credit utilisation: how much of your available card limit you use.",
+          "Length of history: older, well-managed accounts help.",
+          "Credit mix: a combination of different credit types, handled well.",
+          "Recent enquiries: many applications in a short time can concern lenders."
+        ],
+        "takeaway": "I know the behaviours that move my score.",
+        "action": "Pick the one factor you can improve this month.",
+        "reflect": "Which factor surprised you most?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What affects a credit score?",
+                "video": "upcoming",
+                "script": "PFG_M01-7_V03_What_affects_a_credit_score",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "credit-enquiries",
+                "name": "Credit enquiries",
+                "explanation": "Checks made by lenders when you apply. Many in a short time can look risky."
+              },
+              {
+                "id": "credit-mix",
+                "name": "Credit mix",
+                "explanation": "The balance between secured loans, such as a home loan, and unsecured ones, such as a card."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which factor usually matters most?",
+                "answer": "Repayment history.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "credit-score-behaviour-simulator",
+                "title": "Credit score behaviour simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "credit-cards-credit-utilisation",
+        "number": 4,
+        "title": "Credit cards and credit utilisation",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Credit utilisation is your balance divided by your limit.",
+          "₹45,000 on a ₹50,000 limit is 90%. ₹10,000 is 20%.",
+          "High utilisation can signal that you depend on credit.",
+          "Paying only the minimum keeps you current, but the rest attracts high interest.",
+          "Pay the full bill when you can and keep usage well below the limit."
+        ],
+        "takeaway": "I keep card use well below the limit and pay in full when I can.",
+        "action": "Work out your credit card balance as a share of its limit.",
+        "reflect": "Is a higher credit limit a help or a temptation?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Credit cards and credit utilisation",
+                "video": "upcoming",
+                "script": "PFG_M01-7_V04_Credit_cards_and_credit_utilisation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "credit-utilisation",
+                "name": "Credit utilisation",
+                "explanation": "How much of your credit card limit you are using.",
+                "alsoIn": "1.6"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹15,000 on ₹50,000 limit?",
+                "answer": "30%",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "credit-utilisation-experiment",
+                "title": "Credit utilisation experiment",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "late-payments-defaults",
+        "number": 5,
+        "title": "Late payments and defaults",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Reports show how many days past due a payment was.",
+          "Defaults, settlements and write-offs are serious marks. A settlement is not the same as fully repaying.",
+          "These records can remain for years.",
+          "The way back is consistent on-time payments over time."
+        ],
+        "takeaway": "On-time payments matter most.",
+        "action": "Set a reminder or auto-pay for your next due date.",
+        "reflect": "How would you recover after one late payment?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Late payments and defaults",
+                "video": "upcoming",
+                "script": "PFG_M01-7_V05_Late_payments_and_defaults",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "repayment-history",
+                "name": "Repayment history",
+                "explanation": "Whether you paid each instalment on time."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is a settled loan the same as closed?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "repayment-habit-comparison",
+                "title": "Repayment habit comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "read-credit-report",
+        "number": 6,
+        "title": "How to read a credit report",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "First, check your personal details are correct.",
+          "Then the accounts section: each loan and card, its balance and status.",
+          "The payment history shows whether each payment was on time.",
+          "Enquiries show who checked your report when you applied.",
+          "Look for errors, like a loan you never took. Dispute it with the bureau."
+        ],
+        "takeaway": "I can read my report and dispute mistakes.",
+        "action": "Read your own report privately and check each account is yours.",
+        "reflect": "What would you do if you found an error?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to read a credit report",
+                "video": "upcoming",
+                "script": "PFG_M01-7_V06_How_to_read_a_credit_report",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "errors-in-credit-reports",
+                "name": "Errors in credit reports",
+                "explanation": "Wrong accounts or late marks that you can dispute with the bureau."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What do you do with an unknown account?",
+                "answer": "Dispute it.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "sample-credit-report-reading-exercise",
+                "title": "Sample credit report reading exercise",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "build-healthy-credit-behaviour",
+        "number": 7,
+        "title": "How to build healthy credit behaviour",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Pay every bill on time. Automate where possible.",
+          "Keep card usage well below your limit.",
+          "Apply only when you need credit, and space out applications.",
+          "Keep older accounts in good standing.",
+          "Check your report at least once a year."
+        ],
+        "takeaway": "I can build healthy credit step by step.",
+        "action": "Choose one credit habit to keep for the next three billing cycles.",
+        "reflect": "How can someone build credit without overspending?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to build healthy credit behaviour",
+                "video": "upcoming",
+                "script": "PFG_M01-7_V07_How_to_build_healthy_credit_behaviour",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two healthy credit habits.",
+                "answer": "Paying on time and keeping usage low are good answers.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Analyse a fictional credit report and identify five things that could improve the borrower's credit profile.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a credit counsellor or lending professional.",
+        "required": false
+      },
+      "assessment": {
+        "id": "credit-score-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 55,
+        "title": "How to Build a Credit Score From Scratch",
+        "covers": "Build a credit score from zero; first steps; habits that raise it",
+        "release": "2027-06-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 56,
+        "title": "What Is a Good Credit Score and How Do You Improve It?",
+        "covers": "What a good score is; score ranges; how to improve it",
+        "release": "2027-06-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 115,
+        "title": "Credit Cards Explained: How They Really Work",
+        "covers": "How credit cards work; billing, limit, interest; using them well",
+        "release": "2027-12-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 116,
+        "title": "How to Choose the Right Credit Card",
+        "covers": "Choose a credit card; fees, rewards and fit; a checklist",
+        "release": "2027-12-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 117,
+        "title": "Credit Card Billing Cycle, Due Date and Grace Period",
+        "covers": "Billing cycle, due date and grace period; timeline example; avoid interest",
+        "release": "2027-12-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 118,
+        "title": "The Minimum Due Trap: Why Paying the Minimum Costs a Fortune",
+        "covers": "The minimum due trap; how interest builds; what full payment saves",
+        "release": "2027-12-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 120,
+        "title": "Credit Limit and Utilization: The 30% Guideline",
+        "covers": "Credit limit and utilisation; the 30% guideline; impact on your score",
+        "release": "2027-12-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 121,
+        "title": "Travel, Cashback and Lifetime-Free Cards Compared",
+        "covers": "Travel, cashback and lifetime-free cards; who each suits; compare costs",
+        "release": "2027-12-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 122,
+        "title": "Credit Card Rewards: How to Maximize Without Overspending",
+        "covers": "Get more from rewards; redeem well; avoid overspending to earn points",
+        "release": "2027-12-29",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 123,
+        "title": "EMI on Credit Card: Smart Move or Expensive Mistake?",
+        "covers": "EMI on a credit card; interest and fees; when it makes sense",
+        "release": "2028-01-01",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 124,
+        "title": "How to Read Your Credit Report: CIBIL, Experian and Equifax",
+        "covers": "Read your credit report; CIBIL, Experian, Equifax sections; what lenders see",
+        "release": "2028-01-04",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 125,
+        "title": "10 Mistakes That Hurt Your Credit Score",
+        "covers": "10 mistakes that lower your score; how each hurts; fixes",
+        "release": "2028-01-07",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 126,
+        "title": "How to Fix Errors in Your Credit Report",
+        "covers": "Fix errors in a credit report; raise a dispute; follow up",
+        "release": "2028-01-10",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 128,
+        "title": "Secured Credit Cards and Credit Builder Loans",
+        "covers": "Secured cards and credit-builder loans; how they work; who should use them",
+        "release": "2028-01-16",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 129,
+        "title": "Should You Close an Old Credit Card?",
+        "covers": "Closing an old card; effect on history and utilisation; when to close",
+        "release": "2028-01-19",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 592,
+        "title": "Credit Card Traps and Hidden Charges",
+        "covers": "Credit card traps and hidden charges",
+        "release": "2031-11-05",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

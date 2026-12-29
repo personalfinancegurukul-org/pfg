@@ -1,0 +1,673 @@
+{
+  "level": {
+    "id": "hilltop",
+    "number": 6,
+    "name": "The Hilltop",
+    "title": "Financial Decision Making"
+  },
+  "module": {
+    "id": "money-decisions",
+    "number": 5,
+    "title": "Learn to make financial decisions",
+    "problem": "I have several financial choices, but I don't know how to compare them logically.",
+    "outcome": "You can compare financial choices with a structured process.",
+    "topics": [
+      {
+        "id": "make-financial-decision",
+        "number": 1,
+        "title": "How to make a financial decision",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Define the decision.",
+          "List options.",
+          "Compare on criteria.",
+          "Decide and review later."
+        ],
+        "takeaway": "Define, list options, compare and decide.",
+        "action": "Write the real question behind one pending decision.",
+        "reflect": "What makes a money decision feel big?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to make a financial decision",
+                "video": "upcoming",
+                "script": "PFG_M06-5_V01_How_to_make_a_financial_decision",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "decision-criteria",
+                "name": "Decision criteria",
+                "explanation": "The few things you will judge every option by."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name the four steps.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "money-decisions-opportunity-cost",
+        "number": 2,
+        "title": "Opportunity cost",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Opportunity cost is the next best alternative given up.",
+          "A phone versus investing.",
+          "It grows with time.",
+          "Ask: instead of what?"
+        ],
+        "takeaway": "Ask “instead of what?” for every big spend.",
+        "action": "Name the next best use of the money.",
+        "reflect": "What did your last big purchase replace?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Opportunity cost",
+                "video": "upcoming",
+                "script": "PFG_M06-5_V02_Opportunity_cost",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "opportunity-cost",
+                "name": "Opportunity cost",
+                "explanation": "What you give up when you choose one use of money over another.",
+                "alsoIn": "1.8"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Opportunity cost is?",
+                "answer": "Next best alternative.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "opportunity-cost-calculator",
+                "title": "Opportunity cost calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "comparing-alternatives",
+        "number": 3,
+        "title": "Comparing alternatives",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Pick criteria.",
+          "Weight them.",
+          "Score each option.",
+          "Compare totals."
+        ],
+        "takeaway": "Use weighted criteria to compare options.",
+        "action": "Compare three options, including doing nothing.",
+        "reflect": "Which option did you nearly forget?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Comparing alternatives",
+                "video": "upcoming",
+                "script": "PFG_M06-5_V03_Comparing_alternatives",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "decision-matrix",
+                "name": "Decision matrix",
+                "explanation": "A table that scores each option on the things that matter to you."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two criteria.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "financial-decision-comparison-tool",
+                "title": "Financial decision comparison tool",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "trade-offs",
+        "number": 4,
+        "title": "Understanding trade-offs",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Return versus risk.",
+          "Liquidity versus return.",
+          "Now versus later.",
+          "Accept: choose consciously."
+        ],
+        "takeaway": "Every choice has trade-offs; choose them consciously.",
+        "action": "Write what you gain and what you give up.",
+        "reflect": "Which trade-off would you make again?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding trade-offs",
+                "video": "upcoming",
+                "script": "PFG_M06-5_V04_Understanding_tradeoffs",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "risk-adjusted-choices",
+                "name": "Risk-adjusted choices",
+                "explanation": "Choices weighed by both what you gain and what could go wrong."
+              },
+              {
+                "id": "trade-offs",
+                "name": "Trade-offs",
+                "explanation": "What you accept losing to get something else."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one trade-off.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "short-term-vs-long-term",
+        "number": 5,
+        "title": "Short-term vs long-term decisions",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Short-term choices feel immediate.",
+          "Long-term choices compound.",
+          "We favour the present.",
+          "Ask how it looks in 10 years."
+        ],
+        "takeaway": "Check how decisions look in 10 years.",
+        "action": "Ask how you will see this decision in five years.",
+        "reflect": "When is the short-term choice right?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Short-term vs long-term decisions",
+                "video": "upcoming",
+                "script": "PFG_M06-5_V05_Shortterm_vs_longterm_decisions",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Present bias favours?",
+                "answer": "Now.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wait-act",
+        "number": 6,
+        "title": "When to wait and when to act",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Act when delay costs money.",
+          "Wait when information is missing or you're pressured.",
+          "Reversible choices can be quicker.",
+          "Irreversible ones need care."
+        ],
+        "takeaway": "Act when delay costs; wait when pressured or uninformed.",
+        "action": "Set a date to decide, and note what you are waiting for.",
+        "reflect": "How do you tell patience from avoidance?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "When to wait and when to act",
+                "video": "upcoming",
+                "script": "PFG_M06-5_V06_When_to_wait_and_when_to_act",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Pressure to decide now?",
+                "answer": "Wait.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "avoid-decision-paralysis",
+        "number": 7,
+        "title": "How to avoid decision paralysis",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Paralysis comes from overthinking.",
+          "Doing nothing has a cost.",
+          "Simplify: narrow options.",
+          "Good enough beats perfect."
+        ],
+        "takeaway": "Narrow options and start; inaction has costs.",
+        "action": "Limit yourself to three options and three criteria.",
+        "reflect": "What helps you to finally choose?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to avoid decision paralysis",
+                "video": "upcoming",
+                "script": "PFG_M06-5_V07_How_to_avoid_decision_paralysis",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Does doing nothing cost?",
+                "answer": "Yes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "using-data-instead-assumptions",
+        "number": 8,
+        "title": "Using data instead of assumptions",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Assumptions are guesses.",
+          "Use your real numbers.",
+          "Use statements and records.",
+          "Test with calculators."
+        ],
+        "takeaway": "Base decisions on real data.",
+        "action": "Replace one assumption with a real figure.",
+        "reflect": "Which assumption turned out to be wrong?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Using data instead of assumptions",
+                "video": "upcoming",
+                "script": "PFG_M06-5_V08_Using_data_instead_of_assumptions",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "expected-outcomes",
+                "name": "Expected outcomes",
+                "explanation": "What each option is likely to lead to, good and bad."
+              },
+              {
+                "id": "sensitivity-analysis",
+                "name": "Sensitivity analysis",
+                "explanation": "Changing one input to see if the best option still wins."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Better source: memory or statements?",
+                "answer": "Statements.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "scenario-analysis",
+                "title": "Scenario analysis",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "build-personal-decision-framework",
+        "number": 9,
+        "title": "Build your personal decision framework",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Start with values.",
+          "Write simple rules.",
+          "Use a checklist.",
+          "Keep a decision journal."
+        ],
+        "takeaway": "Personal rules and a journal improve decisions.",
+        "action": "Write three personal money rules.",
+        "reflect": "Which rule would you share with others?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Build your personal decision framework",
+                "video": "upcoming",
+                "script": "PFG_M06-5_V09_Build_your_personal_decision_framework",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one personal rule.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "weighted-decision-matrix",
+                "title": "Weighted decision matrix",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Evaluate whether a hypothetical person should buy a vehicle, continue using public transport or delay the purchase.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Ask someone who recently bought a car or a phone on EMI which costs they had not counted before buying.",
+        "required": false
+      },
+      "assessment": {
+        "id": "money-decisions-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 57,
+        "title": "Should You Prepay Your Loan or Invest?",
+        "covers": "Prepay a loan or invest; compare rate vs expected return; tax and peace of mind",
+        "release": "2027-06-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 150,
+        "title": "Can I Afford an iPhone on EMI?",
+        "covers": "iPhone on EMI; no-cost EMI explained; real cost vs saving first",
+        "release": "2028-03-22",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 151,
+        "title": "Can I Afford to Quit My Job?",
+        "covers": "Can I afford to quit my job; runway, expenses, plan B; numbers to check",
+        "release": "2028-03-25",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 156,
+        "title": "Can I Afford a Career Break?",
+        "covers": "Can I afford a career break; months of expenses; protect goals",
+        "release": "2028-04-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 162,
+        "title": "Can I Afford a Luxury Purchase? A 3-Question Test",
+        "covers": "Luxury purchase test; 3 questions; decide without regret",
+        "release": "2028-04-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 163,
+        "title": "Cost Per Use: Is That Expensive Thing Really Worth It?",
+        "covers": "Cost per use; how to calculate; when expensive is worth it",
+        "release": "2028-04-29",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 302,
+        "title": "How to Manage a Windfall: Bonus, Inheritance, Gift",
+        "covers": "Manage a windfall; bonus, inheritance or gift; a step plan",
+        "release": "2029-06-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 430,
+        "title": "Swing Trading vs Positional Trading vs Long-Term Investing",
+        "covers": "Swing vs positional trading vs long-term investing",
+        "release": "2030-07-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 438,
+        "title": "Building a Trading Plan: Entry, Exit and Risk",
+        "covers": "Build a trading plan; entry, exit, risk",
+        "release": "2030-08-01",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 445,
+        "title": "How Much Capital Do You Need to Start Trading?",
+        "covers": "Capital needed to start trading",
+        "release": "2030-08-22",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 461,
+        "title": "Bull Call Spread and Bear Put Spread Explained",
+        "covers": "Bull call and bear put spreads",
+        "release": "2030-10-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 462,
+        "title": "Straddle: Long and Short Explained",
+        "covers": "Straddles; long and short",
+        "release": "2030-10-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 463,
+        "title": "Strangle and Iron Condor Explained",
+        "covers": "Strangles and iron condors",
+        "release": "2030-10-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 464,
+        "title": "Cash-Secured Puts and the Wheel Strategy",
+        "covers": "Cash-secured puts and the wheel strategy",
+        "release": "2030-10-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 471,
+        "title": "Futures vs Options: Which Is Better for You?",
+        "covers": "Futures vs options; which suits you",
+        "release": "2030-11-07",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

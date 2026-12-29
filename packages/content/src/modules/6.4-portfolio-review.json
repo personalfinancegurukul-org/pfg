@@ -1,0 +1,599 @@
+{
+  "level": {
+    "id": "hilltop",
+    "number": 6,
+    "name": "The Hilltop",
+    "title": "Financial Decision Making"
+  },
+  "module": {
+    "id": "portfolio-review",
+    "number": 4,
+    "title": "Understand portfolio monitoring and rebalancing",
+    "problem": "I created an investment portfolio, but how do I know whether it is still aligned with my goals?",
+    "outcome": "You can monitor and rebalance a portfolio by rule.",
+    "topics": [
+      {
+        "id": "portfolio-monitoring-matters",
+        "number": 1,
+        "title": "Why portfolio monitoring matters",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Portfolios drift.",
+          "Goals change.",
+          "Costs creep.",
+          "Regular reviews catch issues."
+        ],
+        "takeaway": "Monitor to catch drift, goal changes and costs.",
+        "action": "Decide how often you will look at your portfolio.",
+        "reflect": "Does checking daily help you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why portfolio monitoring matters",
+                "video": "upcoming",
+                "script": "PFG_M06-4_V01_Why_portfolio_monitoring_matters",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Why monitor?",
+                "answer": "Drift and changes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "portfolio-performance-dashboard",
+                "title": "Portfolio performance dashboard",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "should-track",
+        "number": 2,
+        "title": "What should you track?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Asset allocation.",
+          "Goal progress.",
+          "Costs.",
+          "Risk: concentration."
+        ],
+        "takeaway": "Track allocation, goal progress, costs and concentration.",
+        "action": "Choose the three or four numbers you will track.",
+        "reflect": "Which number did you stop tracking, and why?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What should you track?",
+                "video": "upcoming",
+                "script": "PFG_M06-4_V02_What_should_you_track",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "portfolio-tracking",
+                "name": "Portfolio tracking",
+                "explanation": "Keeping one updated view of everything you hold."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name three things to track.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "portfolio-tracker",
+                "title": "Portfolio tracker",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "portfolio-performance",
+        "number": 3,
+        "title": "Understanding portfolio performance",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Use annualised returns.",
+          "Compare with a suitable benchmark.",
+          "Is it on track for goals?",
+          "Ignore short-term noise."
+        ],
+        "takeaway": "Judge performance against benchmarks and goals.",
+        "action": "Compare your return with a suitable benchmark.",
+        "reflect": "What is a fair comparison?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding portfolio performance",
+                "video": "upcoming",
+                "script": "PFG_M06-4_V03_Understanding_portfolio_performance",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "performance-attribution",
+                "name": "Performance attribution",
+                "explanation": "Finding out which holdings helped and which hurt."
+              },
+              {
+                "id": "benchmark-comparison",
+                "name": "Benchmark comparison",
+                "explanation": "Judging your result against a fair yardstick."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Main test of performance?",
+                "answer": "Whether you are on track for your goals.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "benchmark-comparison",
+                "title": "Benchmark comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "asset-allocation-drift",
+        "number": 4,
+        "title": "Asset allocation drift",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Market moves change your mix.",
+          "Drift can raise risk.",
+          "Set a drift band.",
+          "Act: rebalance when outside."
+        ],
+        "takeaway": "Drift changes risk; set a band and rebalance.",
+        "action": "Compare your current allocation with your target.",
+        "reflect": "How did it move without you doing anything?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Asset allocation drift",
+                "video": "upcoming",
+                "script": "PFG_M06-4_V04_Asset_allocation_drift",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "allocation-drift",
+                "name": "Allocation drift",
+                "explanation": "Your mix moving away from its target as prices change."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What causes drift?",
+                "answer": "Market moves.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "asset-allocation-drift-calculator",
+                "title": "Asset allocation drift calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "portfolio-rebalancing",
+        "number": 5,
+        "title": "Portfolio rebalancing",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Restore your target mix.",
+          "Rebalance by calendar or band.",
+          "Use new money first.",
+          "Consider tax and fees."
+        ],
+        "takeaway": "Rebalance by calendar or band, using new money first.",
+        "action": "Write your rebalancing rule in one line.",
+        "reflect": "Would you follow it after a big rise?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Portfolio rebalancing",
+                "video": "upcoming",
+                "script": "PFG_M06-4_V05_Portfolio_rebalancing",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "rebalancing",
+                "name": "Rebalancing",
+                "explanation": "Bringing your mix back to its target after markets move it.",
+                "alsoIn": "3.8"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Cheapest way to rebalance?",
+                "answer": "New money.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "rebalancing-simulator",
+                "title": "Rebalancing simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rebalancing-vs-frequent-trading",
+        "number": 6,
+        "title": "Rebalancing vs frequent trading",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Rebalancing is rule-based and occasional.",
+          "Trading is frequent and often emotional.",
+          "Frequent trading costs more.",
+          "Discipline: use rules."
+        ],
+        "takeaway": "Rebalancing is rule-based; frequent trading costs more.",
+        "action": "Count your transactions last year and why you made them.",
+        "reflect": "When does activity become a cost?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Rebalancing vs frequent trading",
+                "video": "upcoming",
+                "script": "PFG_M06-4_V06_Rebalancing_vs_frequent_trading",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "transaction-costs",
+                "name": "Transaction costs",
+                "explanation": "Brokerage, duty, registration and other costs of buying or selling.",
+                "alsoIn": "3.7"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which is rule-based?",
+                "answer": "Rebalancing.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reviewing-investment-costs",
+        "number": 7,
+        "title": "Reviewing investment costs",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Ongoing expense ratios.",
+          "Transaction costs.",
+          "Tax on selling.",
+          "Compare alternatives."
+        ],
+        "takeaway": "Review expense, transaction and tax costs every year.",
+        "action": "Add up what your investments cost you last year.",
+        "reflect": "Which cost could you lower?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Reviewing investment costs",
+                "video": "upcoming",
+                "script": "PFG_M06-4_V07_Reviewing_investment_costs",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two investment costs.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "financial-goals-change",
+        "number": 8,
+        "title": "When financial goals change",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Closer goals need more safety.",
+          "Further goals allow growth.",
+          "Add new goals.",
+          "Update the plan."
+        ],
+        "takeaway": "Change allocation as goals move.",
+        "action": "Check that each investment still matches its goal.",
+        "reflect": "What would you do when a goal is reached early?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "When financial goals change",
+                "video": "upcoming",
+                "script": "PFG_M06-4_V08_When_financial_goals_change",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Goal closer: more growth or safety?",
+                "answer": "Safety.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "building-portfolio-review-routine",
+        "number": 9,
+        "title": "Building a portfolio review routine",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A quick quarterly look.",
+          "A full yearly review.",
+          "Use the same checklist.",
+          "Record decisions."
+        ],
+        "takeaway": "Quick quarterly checks and a full yearly review.",
+        "action": "Set a review date with a fixed agenda.",
+        "reflect": "How do you keep a review calm and short?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Building a portfolio review routine",
+                "video": "upcoming",
+                "script": "PFG_M06-4_V09_Building_a_portfolio_review_routine",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "review-frequency",
+                "name": "Review frequency",
+                "explanation": "How often you check. Too often can lead to needless changes."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "How often full review?",
+                "answer": "Yearly.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Review a fictional portfolio and identify whether rebalancing is required under a predefined policy.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Read the asset allocation section in a balanced or multi-asset fund's documents, and see the limits its manager must stay within.",
+        "required": false
+      },
+      "assessment": {
+        "id": "portfolio-review-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 63,
+        "title": "Mid-Year Portfolio Review: What to Check and Fix",
+        "covers": "Mid-year portfolio check; allocation and goals; what to fix",
+        "release": "2027-07-05",
+        "repeatsYearly": true,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 224,
+        "title": "Rebalancing Your Portfolio: When and How",
+        "covers": "Rebalancing; when and how; a worked example",
+        "release": "2028-10-29",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 391,
+        "title": "Portfolio Overlap: Why Five Funds May Be the Same Fund",
+        "covers": "Portfolio overlap; check and reduce it",
+        "release": "2030-03-13",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 392,
+        "title": "When to Sell a Mutual Fund: 7 Valid Reasons",
+        "covers": "When to sell a mutual fund; 7 valid reasons",
+        "release": "2030-03-16",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 414,
+        "title": "When to Sell a Stock: A Clear Framework",
+        "covers": "When to sell a stock; a clear framework",
+        "release": "2030-05-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

@@ -1,0 +1,528 @@
+{
+  "level": {
+    "id": "shelter",
+    "number": 4,
+    "name": "The Shelter",
+    "title": "Financial Protection"
+  },
+  "module": {
+    "id": "insurance-claims",
+    "number": 6,
+    "title": "Understand insurance claims and policy management",
+    "problem": "I have insurance, but I don't know what to do when I need to make a claim.",
+    "outcome": "You can manage insurance policies and claims effectively.",
+    "topics": [
+      {
+        "id": "insurance-claims-work",
+        "number": 1,
+        "title": "How insurance claims work",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Notify the insurer.",
+          "Collect documents.",
+          "The insurer assesses.",
+          "The claim is settled."
+        ],
+        "takeaway": "Claims follow four steps: notify, document, assess, settle.",
+        "action": "Write the claim steps for one policy you own.",
+        "reflect": "What makes claims stressful for families?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How insurance claims work",
+                "video": "upcoming",
+                "script": "PFG_M04-6_V01_How_insurance_claims_work",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "policy-conditions",
+                "name": "Policy conditions",
+                "explanation": "The rules you must follow for the cover to hold."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "First step?",
+                "answer": "Notify.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "claim-intimation",
+        "number": 2,
+        "title": "Claim intimation",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Intimation is formally telling the insurer.",
+          "Policies set time limits.",
+          "How: use official channels.",
+          "Note the claim number."
+        ],
+        "takeaway": "Intimate claims quickly through official channels and keep the claim number.",
+        "action": "Note the time limit for informing your insurer.",
+        "reflect": "Who at home could make this call?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Claim intimation",
+                "video": "upcoming",
+                "script": "PFG_M04-6_V02_Claim_intimation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Why intimate early?",
+                "answer": "Time limits.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "mock-claim-submission-exercise",
+                "title": "Mock claim submission exercise",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "documentation",
+        "number": 3,
+        "title": "Documentation",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A complete claim form.",
+          "Identity proofs.",
+          "Bills, reports and FIR where relevant.",
+          "Keep copies of everything."
+        ],
+        "takeaway": "Complete documents speed claims; keep copies.",
+        "action": "Make a folder with the documents a claim would need.",
+        "reflect": "Which document is hardest to replace?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Documentation",
+                "video": "upcoming",
+                "script": "PFG_M04-6_V03_Documentation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "claim-documentation",
+                "name": "Claim documentation",
+                "explanation": "The bills, reports and forms that prove a claim."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name three claim documents.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "document-checklist",
+                "title": "Document checklist",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cashless-reimbursement-processes",
+        "number": 4,
+        "title": "Cashless and reimbursement processes",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Cashless needs pre-authorisation at a network provider.",
+          "Reimbursement means paying first and claiming.",
+          "Submit within time limits.",
+          "Choose based on availability."
+        ],
+        "takeaway": "Cashless needs pre-authorisation; reimbursement needs timely submission.",
+        "action": "Write when you would use each process.",
+        "reflect": "How would you arrange money while you wait?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Cashless and reimbursement processes",
+                "video": "upcoming",
+                "script": "PFG_M04-6_V04_Cashless_and_reimbursement_processes",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which needs pre-authorisation?",
+                "answer": "Cashless.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "claim-rejection-common-reasons",
+        "number": 5,
+        "title": "Claim rejection and common reasons",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Non-disclosure.",
+          "Exclusions.",
+          "Waiting periods.",
+          "Lapses and missing documents."
+        ],
+        "takeaway": "Most rejections come from non-disclosure, exclusions, waits, lapses or missing papers.",
+        "action": "Check your past forms for a mistake that could cause trouble.",
+        "reflect": "What would you do if a claim was rejected?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Claim rejection and common reasons",
+                "video": "upcoming",
+                "script": "PFG_M04-6_V05_Claim_rejection_and_common_reasons",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "disclosure-requirements",
+                "name": "Disclosure requirements",
+                "explanation": "Your duty to tell the insurer the truth about health and other facts."
+              },
+              {
+                "id": "claim-admissibility",
+                "name": "Claim admissibility",
+                "explanation": "Whether a claim falls within the policy at all."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two rejection reasons.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "claim-scenario-decision-tree",
+                "title": "Claim scenario decision tree",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "grievance-resolution",
+        "number": 6,
+        "title": "Grievance resolution basics",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Start with the insurer's grievance cell.",
+          "Use the regulator's complaint channels.",
+          "Approach the Insurance Ombudsman.",
+          "Keep records of everything."
+        ],
+        "takeaway": "Escalate from insurer to regulator channels to the Ombudsman, with records.",
+        "action": "Save your insurer's official grievance contact.",
+        "reflect": "How do you keep a complaint clear and calm?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Grievance resolution basics",
+                "video": "upcoming",
+                "script": "PFG_M04-6_V06_Grievance_resolution_basics",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "grievance-procedures",
+                "name": "Grievance procedures",
+                "explanation": "The steps for challenging a decision, from the insurer up to the ombudsman."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "First escalation step?",
+                "answer": "Insurer's grievance cell.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "renewal-policy-review",
+        "number": 7,
+        "title": "Renewal and policy review",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Renew on time.",
+          "Grace period rules vary.",
+          "Review cover yearly.",
+          "Update after life changes."
+        ],
+        "takeaway": "Renew on time and review cover every year.",
+        "action": "Put every renewal date in your calendar.",
+        "reflect": "What life change should trigger a policy review?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Renewal and policy review",
+                "video": "upcoming",
+                "script": "PFG_M04-6_V07_Renewal_and_policy_review",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "renewal",
+                "name": "Renewal",
+                "explanation": "Continuing the policy before it expires, so you do not lose benefits."
+              },
+              {
+                "id": "policy-portability-where-applicable",
+                "name": "Policy portability where applicable",
+                "explanation": "Moving to another insurer while keeping credit for waiting periods served."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "How often review?",
+                "answer": "Yearly.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "policy-document-reading-exercise",
+                "title": "Policy document reading exercise",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "organise-insurance-documents",
+        "number": 8,
+        "title": "How to organise insurance documents",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Create a policy register.",
+          "Include key fields.",
+          "Share it with family.",
+          "Store copies safely."
+        ],
+        "takeaway": "Keep a shared policy register with all key details.",
+        "action": "Tell one trusted person where your policies are kept.",
+        "reflect": "Could your family find everything without you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to organise insurance documents",
+                "video": "upcoming",
+                "script": "PFG_M04-6_V08_How_to_organise_insurance_documents",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name three register fields.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Complete a fictional insurance claim using sample documents.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Talk to someone who has been through an insurance claim. Ask which document or step caused the longest delay.",
+        "required": false
+      },
+      "assessment": {
+        "id": "insurance-claims-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 85,
+        "title": "Insurance Renewal Season Checklist",
+        "covers": "Insurance renewal checklist; review cover and premiums; avoid lapses",
+        "release": "2027-09-09",
+        "repeatsYearly": true,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 262,
+        "title": "Claim Settlement Ratio: What It Really Tells You",
+        "covers": "Claim settlement ratio; what it shows; what it doesn't",
+        "release": "2029-02-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 265,
+        "title": "Portability: How to Switch Health Insurance Without Losing Benefits",
+        "covers": "Health insurance portability; switch without losing benefits; steps",
+        "release": "2029-03-01",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 266,
+        "title": "How to Claim Health Insurance: Cashless vs Reimbursement",
+        "covers": "Claim health insurance; cashless vs reimbursement; documents",
+        "release": "2029-03-04",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

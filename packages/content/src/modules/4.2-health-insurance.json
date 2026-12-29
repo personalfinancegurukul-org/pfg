@@ -1,0 +1,684 @@
+{
+  "level": {
+    "id": "shelter",
+    "number": 4,
+    "name": "The Shelter",
+    "title": "Financial Protection"
+  },
+  "module": {
+    "id": "health-insurance",
+    "number": 2,
+    "title": "Understand health insurance",
+    "problem": "A hospital bill could consume my savings. How does health insurance actually protect me?",
+    "outcome": "You understand health insurance terms and can estimate what a policy covers.",
+    "topics": [
+      {
+        "id": "health-insurance-matters",
+        "number": 1,
+        "title": "Why health insurance matters",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Medical costs are rising.",
+          "Insurance pays covered costs.",
+          "It reduces financial stress.",
+          "It's easier to buy when young and healthy."
+        ],
+        "takeaway": "Health insurance protects savings from medical costs.",
+        "action": "Check whether everyone at home has health cover.",
+        "reflect": "Is employer cover enough on its own?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why health insurance matters",
+                "video": "upcoming",
+                "script": "PFG_M04-2_V01_Why_health_insurance_matters",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What does health insurance protect?",
+                "answer": "Savings.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "individual-vs-family-floater-policies",
+        "number": 2,
+        "title": "Individual vs family floater policies",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Individual policies give each person their own cover.",
+          "A floater shares one sum insured.",
+          "One big claim can use up a floater.",
+          "Choose based on ages and health."
+        ],
+        "takeaway": "Floaters share one cover; individual policies don't.",
+        "action": "Write which policy type suits your family's ages.",
+        "reflect": "When does a shared cover fall short?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Individual vs family floater policies",
+                "video": "upcoming",
+                "script": "PFG_M04-2_V02_Individual_vs_family_floater_policies",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which shares cover?",
+                "answer": "Floater.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sum-insured",
+        "number": 3,
+        "title": "Sum insured explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Sum insured is the maximum payout in a policy year.",
+          "You pay anything above it.",
+          "Top-up and super top-up plans extend cover.",
+          "Choose cover that matches likely costs."
+        ],
+        "takeaway": "Sum insured caps payouts; choose enough cover.",
+        "action": "Compare your sum insured with a local hospital estimate.",
+        "reflect": "How would you choose a number for your city?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Sum insured explained",
+                "video": "upcoming",
+                "script": "PFG_M04-2_V03_Sum_insured_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "sum-insured",
+                "name": "Sum insured",
+                "explanation": "The most a health or property policy pays in a policy year."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹8 lakh bill, ₹5 lakh cover. You pay?",
+                "answer": "₹3 lakh+.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "coverage-gap-analyser",
+                "title": "Coverage gap analyser",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "premium",
+        "number": 4,
+        "title": "Premium explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Age, cover, health and add-ons.",
+          "Premiums rise with age.",
+          "The cheapest isn't always best.",
+          "Compare features, not just price."
+        ],
+        "takeaway": "Premium depends on age, cover and health; compare features too.",
+        "action": "Find what changed your premium at the last renewal.",
+        "reflect": "Is the lowest premium the best deal?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Premium explained",
+                "video": "upcoming",
+                "script": "PFG_M04-2_V04_Premium_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "premium",
+                "name": "Premium",
+                "explanation": "The price you pay to keep a policy active."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Does premium rise with age?",
+                "answer": "Yes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "deductibles-co-payments",
+        "number": 5,
+        "title": "Deductibles and co-payments",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A deductible is a fixed amount you pay first.",
+          "Co-pay is a percentage you pay.",
+          "20% co-pay on ₹2 lakh is ₹40,000.",
+          "They lower premiums but raise your share."
+        ],
+        "takeaway": "Deductibles and co-pays lower premiums but raise what you pay.",
+        "action": "Check your policy for a deductible or co-pay.",
+        "reflect": "When is a co-pay acceptable?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Deductibles and co-payments",
+                "video": "upcoming",
+                "script": "PFG_M04-2_V05_Deductibles_and_copayments",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "deductible",
+                "name": "Deductible",
+                "explanation": "The first part of a claim that you pay yourself."
+              },
+              {
+                "id": "co-payment",
+                "name": "Co-payment",
+                "explanation": "A fixed share of every claim that you pay."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "10% co-pay on ₹1 lakh?",
+                "answer": "₹10,000.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "out-of-pocket-expense-calculator",
+                "title": "Out-of-pocket expense calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "waiting-periods",
+        "number": 6,
+        "title": "Waiting periods",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "An initial waiting period for most illnesses.",
+          "Specific illnesses have longer waits.",
+          "Pre-existing diseases wait longest.",
+          "Plan: buying early helps."
+        ],
+        "takeaway": "Waiting periods delay some cover; buy early.",
+        "action": "Note every waiting period and the date it ends.",
+        "reflect": "Why should people buy cover while healthy?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Waiting periods",
+                "video": "upcoming",
+                "script": "PFG_M04-2_V06_Waiting_periods",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "waiting-period",
+                "name": "Waiting period",
+                "explanation": "The time before certain illnesses are covered."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Covered from day one for everything?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "exclusions-sub-limits",
+        "number": 7,
+        "title": "Exclusions and sub-limits",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Exclusions aren't covered.",
+          "Sub-limits cap specific items.",
+          "Room rent caps can reduce the whole claim.",
+          "Read the wording."
+        ],
+        "takeaway": "Exclusions and sub-limits can shrink claims; read the wording.",
+        "action": "Check your room-rent limit and list of exclusions.",
+        "reflect": "Which exclusion surprised you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Exclusions and sub-limits",
+                "video": "upcoming",
+                "script": "PFG_M04-2_V07_Exclusions_and_sublimits",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "exclusions",
+                "name": "Exclusions",
+                "explanation": "What the policy will not pay for."
+              },
+              {
+                "id": "room-rent-limits",
+                "name": "Room rent limits",
+                "explanation": "A cap on room charges that can also reduce other parts of the claim."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Can room rent caps cut the whole claim?",
+                "answer": "Yes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "hospital-bill-simulator",
+                "title": "Hospital bill simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cashless-vs-reimbursement-claims",
+        "number": 8,
+        "title": "Cashless vs reimbursement claims",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Cashless: insurer pays a network hospital directly.",
+          "It needs pre-authorisation.",
+          "Reimbursement: you pay and claim later.",
+          "Keep all documents."
+        ],
+        "takeaway": "Cashless needs network hospitals and approval; reimbursement needs documents.",
+        "action": "Save the cashless helpline and the claim steps.",
+        "reflect": "What would you need ready at the hospital desk?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Cashless vs reimbursement claims",
+                "video": "upcoming",
+                "script": "PFG_M04-2_V08_Cashless_vs_reimbursement_claims",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "claim-settlement",
+                "name": "Claim settlement",
+                "explanation": "The insurer checking and paying your claim."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which needs a network hospital?",
+                "answer": "Cashless.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "network-hospitals",
+        "number": 9,
+        "title": "Network hospitals",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Network hospitals have tie-ups with insurers.",
+          "They enable cashless claims.",
+          "Check the list.",
+          "Update: lists change; recheck."
+        ],
+        "takeaway": "Check network hospitals near you for cashless claims.",
+        "action": "Look up two network hospitals near your home.",
+        "reflect": "What if the nearest hospital is not on the list?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Network hospitals",
+                "video": "upcoming",
+                "script": "PFG_M04-2_V09_Network_hospitals",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "network-hospital",
+                "name": "Network hospital",
+                "explanation": "A hospital where your insurer can pay the bill directly."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Why check network?",
+                "answer": "Cashless.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "read-health-insurance-policy",
+        "number": 10,
+        "title": "How to read a health insurance policy",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "The schedule shows cover.",
+          "The wording defines terms.",
+          "Exclusions list what's not covered.",
+          "The claims section explains how."
+        ],
+        "takeaway": "Read the schedule, wording, exclusions and claim process.",
+        "action": "Read your policy summary and mark five key terms.",
+        "reflect": "What would you ask the insurer to explain?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to read a health insurance policy",
+                "video": "upcoming",
+                "script": "PFG_M04-2_V10_How_to_read_a_health_insurance_policy",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two sections to read.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "health-insurance-policy-comparison",
+                "title": "Health insurance policy comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "common-health-insurance-mistakes",
+        "number": 11,
+        "title": "Common health insurance mistakes",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Non-disclosure: hiding health history.",
+          "Under-insuring: too little cover.",
+          "Ignoring sub-limits.",
+          "Letting it lapse."
+        ],
+        "takeaway": "Disclose fully, insure enough, read limits and renew on time.",
+        "action": "Fix one gap you found in your own cover.",
+        "reflect": "Which mistake have you seen in your family?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Common health insurance mistakes",
+                "video": "upcoming",
+                "script": "PFG_M04-2_V11_Common_health_insurance_mistakes",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one mistake.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Review two fictional health insurance policies and calculate how much the customer may have to pay in different hospital scenarios.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview an insurance professional and a hospital billing specialist.",
+        "required": false
+      },
+      "assessment": {
+        "id": "health-insurance-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 253,
+        "title": "Health Insurance: How Much Cover Is Enough?",
+        "covers": "How much health cover; city, family, medical inflation",
+        "release": "2029-01-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 254,
+        "title": "Family Floater vs Individual Health Plans",
+        "covers": "Family floater vs individual plans; costs and coverage",
+        "release": "2029-01-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 255,
+        "title": "Super Top-Up Health Insurance Explained",
+        "covers": "Super top-up; how deductibles work; cheap extra cover",
+        "release": "2029-01-30",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 264,
+        "title": "Waiting Periods, Co-Pay and Room Rent Limits in Health Insurance",
+        "covers": "Waiting periods, co-pay, room rent limits; how they affect claims",
+        "release": "2029-02-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 267,
+        "title": "Parents' Health Insurance: What to Check",
+        "covers": "Health insurance for parents; age, pre-existing diseases, cost",
+        "release": "2029-03-07",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

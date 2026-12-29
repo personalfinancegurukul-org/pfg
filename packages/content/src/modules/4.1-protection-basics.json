@@ -1,0 +1,536 @@
+{
+  "level": {
+    "id": "shelter",
+    "number": 4,
+    "name": "The Shelter",
+    "title": "Financial Protection"
+  },
+  "module": {
+    "id": "protection-basics",
+    "number": 1,
+    "title": "Understand financial risk and protection",
+    "problem": "One unexpected event can destroy years of savings. How do I protect myself?",
+    "outcome": "You can identify household financial risks and plan broad protection responses.",
+    "topics": [
+      {
+        "id": "protection-basics-financial-risk",
+        "number": 1,
+        "title": "What is financial risk?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Financial risk is any event that cuts income or suddenly raises costs.",
+          "Illness, job loss, accidents and property damage.",
+          "Without protection, savings vanish and debt follows.",
+          "Protection is part of financial planning."
+        ],
+        "takeaway": "Financial risk is anything that cuts income or raises costs suddenly.",
+        "action": "Write the one event that would hurt your finances most.",
+        "reflect": "Which risk does your family never talk about?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is financial risk?",
+                "video": "upcoming",
+                "script": "PFG_M04-1_V01_What_is_financial_risk",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "risk-probability",
+                "name": "Risk probability",
+                "explanation": "How likely the event is."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one financial risk.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "types-personal-financial-risks",
+        "number": 2,
+        "title": "Types of personal financial risks",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Income risk.",
+          "Health, disability and death of an earner.",
+          "Property damage and liability to others.",
+          "Fraud and market risk."
+        ],
+        "takeaway": "Households face income, health, life, property, liability, fraud and market risks.",
+        "action": "List five risks that apply to your household.",
+        "reflect": "Which one is more likely than people think?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Types of personal financial risks",
+                "video": "upcoming",
+                "script": "PFG_M04-1_V02_Types_of_personal_financial_risks",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "risk-exposure",
+                "name": "Risk exposure",
+                "explanation": "What you stand to lose if something goes wrong."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Harm to others is which risk?",
+                "answer": "Liability.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "risk-exposure-assessment",
+                "title": "Risk exposure assessment",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "income-risk",
+        "number": 3,
+        "title": "Income risk",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Jobs can end unexpectedly.",
+          "Businesses have slow periods.",
+          "Freelance income is irregular.",
+          "Emergency funds, skills and extra income sources help."
+        ],
+        "takeaway": "Income can stop; buffers and skills reduce the damage.",
+        "action": "Count the incomes your home depends on.",
+        "reflect": "What would you do in the first month without one?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Income risk",
+                "video": "upcoming",
+                "script": "PFG_M04-1_V03_Income_risk",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "financial-impact",
+                "name": "Financial impact",
+                "explanation": "How much it would cost you if it happened."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Who has more income risk?",
+                "answer": "Usually irregular earners.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "financial-shock-simulator",
+                "title": "Financial shock simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "medical-risk",
+        "number": 4,
+        "title": "Medical risk",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Medical costs are high and rising.",
+          "A common procedure can cost lakhs.",
+          "Without cover, savings can vanish.",
+          "Health insurance transfers this risk."
+        ],
+        "takeaway": "Medical costs can wipe out savings; health insurance transfers that risk.",
+        "action": "Note the nearest hospital and how you would pay on admission.",
+        "reflect": "What has a medical bill taught your family?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Medical risk",
+                "video": "upcoming",
+                "script": "PFG_M04-1_V04_Medical_risk",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What transfers medical risk?",
+                "answer": "Health insurance.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "disability-loss-earning-capacity",
+        "number": 5,
+        "title": "Disability and loss of earning capacity",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Your future earnings are worth a lot.",
+          "₹40,000 a month for 30 years is a large sum.",
+          "Disability can stop it.",
+          "Accident and disability cover protect it."
+        ],
+        "takeaway": "Your earning ability is a huge asset worth protecting.",
+        "action": "Check whether any cover pays if you cannot work.",
+        "reflect": "Why is this risk so often forgotten?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Disability and loss of earning capacity",
+                "video": "upcoming",
+                "script": "PFG_M04-1_V05_Disability_and_loss_of_earning_capacity",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What's often your biggest asset?",
+                "answer": "Earning ability.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "property-liability-risk",
+        "number": 6,
+        "title": "Property and liability risk",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Property risk is damage to your things.",
+          "Liability is harm you cause to others.",
+          "A road accident can create both.",
+          "Motor and home insurance help."
+        ],
+        "takeaway": "Property and liability risks can be large; insurance helps.",
+        "action": "List what you own that could cost others money if something goes wrong.",
+        "reflect": "What does liability mean for a tenant?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Property and liability risk",
+                "video": "upcoming",
+                "script": "PFG_M04-1_V06_Property_and_liability_risk",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Third-party damage is…?",
+                "answer": "Liability.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "risk-prevention-vs-risk-transfer",
+        "number": 7,
+        "title": "Risk prevention vs risk transfer",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Prevent: reduce the chance, like wearing a helmet.",
+          "Retain: pay from savings for small risks.",
+          "Transfer: insurance for large, rare risks.",
+          "Use likelihood and impact to decide."
+        ],
+        "takeaway": "Prevent where you can, retain small risks, transfer large rare ones.",
+        "action": "Mark each risk as avoid, reduce, accept or insure.",
+        "reflect": "Which risks are not worth insuring?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Risk prevention vs risk transfer",
+                "video": "upcoming",
+                "script": "PFG_M04-1_V07_Risk_prevention_vs_risk_transfer",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "risk-mitigation",
+                "name": "Risk mitigation",
+                "explanation": "Steps that make a loss smaller or less likely."
+              },
+              {
+                "id": "risk-transfer",
+                "name": "Risk transfer",
+                "explanation": "Paying someone else, usually an insurer, to carry a loss."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Large, rare risk: retain or transfer?",
+                "answer": "Transfer.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "financial-protection-fits-into-wealth",
+        "number": 8,
+        "title": "How financial protection fits into wealth planning",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Protection is the foundation.",
+          "One shock can undo an unprotected investor.",
+          "Buffer, then cover, then invest.",
+          "This level covers each protection."
+        ],
+        "takeaway": "Protection keeps your wealth plan on track; put it first.",
+        "action": "Put protection before investing on your priority list.",
+        "reflect": "Is protection a cost or part of wealth?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How financial protection fits into wealth planning",
+                "video": "upcoming",
+                "script": "PFG_M04-1_V08_How_financial_protection_fits_into_wealth_planning",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "contingency-planning",
+                "name": "Contingency planning",
+                "explanation": "Deciding in advance what you will do if things go wrong."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Protection before or after investing?",
+                "answer": "Before.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "household-financial-vulnerability-dashboard",
+                "title": "Household financial vulnerability dashboard",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Identify five risks that could affect a fictional household and classify them by impact and possible protection.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a family that experienced an unexpected financial event, with their permission and without exposing private details.",
+        "required": false
+      },
+      "assessment": {
+        "id": "protection-basics-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 248,
+        "title": "Capital Protection: How to Protect What You Already Have",
+        "covers": "Protect what you have; capital protection basics; safe allocation",
+        "release": "2029-01-09",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 259,
+        "title": "Insurance Is Not Investment: Why Mixing Them Costs You",
+        "covers": "Why insurance is not investment; costs of mixing; better approach",
+        "release": "2029-02-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 449,
+        "title": "Hedging With Futures: Protect Your Portfolio",
+        "covers": "Hedging a portfolio with futures",
+        "release": "2030-09-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 454,
+        "title": "Covered Calls and Protective Puts: Beginner-Safe Strategies",
+        "covers": "Covered calls and protective puts",
+        "release": "2030-09-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 467,
+        "title": "Hedging a Stock Portfolio With Index Options",
+        "covers": "Hedge a stock portfolio with index options",
+        "release": "2030-10-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 468,
+        "title": "Why Option Sellers Need Large Margin and Strict Risk Rules",
+        "covers": "Why option sellers need big margins and strict rules",
+        "release": "2030-10-29",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 504,
+        "title": "Position Sizing and Stop-Loss: Risk Management for Traders",
+        "covers": "Position sizing and stop-loss",
+        "release": "2031-02-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

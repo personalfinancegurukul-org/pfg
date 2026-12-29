@@ -1,0 +1,827 @@
+{
+  "level": {
+    "id": "bank-street",
+    "number": 3,
+    "name": "Bank Street",
+    "title": "Investment Fundamentals"
+  },
+  "module": {
+    "id": "gold-and-alternatives",
+    "number": 7,
+    "title": "Understand gold and alternative investments",
+    "problem": "Everyone talks about gold, real estate and alternative assets. What role do they play in financial planning?",
+    "outcome": "You understand gold, real estate and alternatives and their costs and risks.",
+    "topics": [
+      {
+        "id": "people-invest-gold",
+        "number": 1,
+        "title": "Why do people invest in gold?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Gold is part of culture.",
+          "It has a long history as a store of value.",
+          "It often holds up in crises.",
+          "It pays no income."
+        ],
+        "takeaway": "Gold is cultural and can protect in crises, but pays no income.",
+        "action": "Write the role gold plays in your family: use, tradition or investment.",
+        "reflect": "How do different generations at home see gold?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why do people invest in gold?",
+                "video": "upcoming",
+                "script": "PFG_M03-7_V01_Why_do_people_invest_in_gold",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Does gold pay income?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "gold-price-historical-visualiser",
+                "title": "Gold price historical visualiser",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "physical-gold-vs-digital-gold",
+        "number": 2,
+        "title": "Physical gold vs digital gold",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Jewellery has making charges.",
+          "Coins need storage and purity checks.",
+          "Check digital gold's regulatory status.",
+          "Compare total costs."
+        ],
+        "takeaway": "Form changes cost and safety; jewellery has making charges.",
+        "action": "Compare making charges, storage and purity for one purchase.",
+        "reflect": "Would you buy gold without holding it?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Physical gold vs digital gold",
+                "video": "upcoming",
+                "script": "PFG_M03-7_V02_Physical_gold_vs_digital_gold",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "physical-vs-financial-ownership",
+                "name": "Physical vs financial ownership",
+                "explanation": "Holding the item itself, or holding a paper or digital claim on it."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which has making charges?",
+                "answer": "Jewellery.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gold-etfs-gold-mutual-funds",
+        "number": 3,
+        "title": "Gold ETFs and gold mutual funds",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Gold ETFs trade on exchanges.",
+          "Gold funds invest in ETFs.",
+          "Costs are usually low.",
+          "They're SEBI-regulated."
+        ],
+        "takeaway": "Gold ETFs and funds give gold exposure without storage.",
+        "action": "Compare the costs of a gold ETF and a gold fund.",
+        "reflect": "Which is simpler for a first-time buyer?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Gold ETFs and gold mutual funds",
+                "video": "upcoming",
+                "script": "PFG_M03-7_V03_Gold_ETFs_and_gold_mutual_funds",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Need a locker for an ETF?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "gold-investment-comparison",
+                "title": "Gold investment comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sovereign-gold-bonds-terms-available",
+        "number": 4,
+        "title": "Sovereign gold bonds and their terms, where available",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "SGBs are government securities linked to gold.",
+          "They've paid fixed interest.",
+          "They have specific terms.",
+          "Check current issuance and terms."
+        ],
+        "takeaway": "SGBs are government gold bonds; check current terms and availability.",
+        "action": "Check the current availability and terms on an official source.",
+        "reflect": "What trade-off comes with a fixed holding period?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Sovereign gold bonds and their terms, where available",
+                "video": "upcoming",
+                "script": "PFG_M03-7_V04_Sovereign_gold_bonds_and_their_terms_where_available",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Who issues SGBs?",
+                "answer": "The government.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "real-estate-as-asset",
+        "number": 5,
+        "title": "Understanding real estate as an asset",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Returns come from rent and price growth.",
+          "Costs include stamp duty, maintenance and tax.",
+          "It's slow to sell.",
+          "It can concentrate wealth in one asset."
+        ],
+        "takeaway": "Real estate offers rent and growth but is costly and illiquid.",
+        "action": "List all the yearly costs of one property you know.",
+        "reflect": "Is your own home an investment?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding real estate as an asset",
+                "video": "upcoming",
+                "script": "PFG_M03-7_V05_Understanding_real_estate_as_an_asset",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "market-valuation",
+                "name": "Market valuation",
+                "explanation": "What an asset would fetch if you sold it today."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is property quick to sell?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "real-estate-ownership-cost-calculator",
+                "title": "Real estate ownership cost calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reits",
+        "number": 6,
+        "title": "REITs explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A REIT owns income-producing property.",
+          "Units trade on exchanges.",
+          "They distribute rental income.",
+          "Risks include occupancy and rates."
+        ],
+        "takeaway": "REITs give listed, small-ticket property exposure.",
+        "action": "Read one REIT's basic facts and how it earns income.",
+        "reflect": "How does it differ from buying a flat?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "REITs explained",
+                "video": "upcoming",
+                "script": "PFG_M03-7_V06_REITs_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "reit",
+                "name": "REIT",
+                "explanation": "A real estate investment trust: a listed way to own a share of rent-earning property."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What does a REIT own?",
+                "answer": "Rental property.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "reit-vs-direct-property-comparison",
+                "title": "REIT vs direct property comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "commodities-alternative-investments",
+        "number": 7,
+        "title": "Commodities and alternative investments",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Commodities include silver and other metals.",
+          "Others include P2P lending and collectibles.",
+          "They can be complex.",
+          "Beginners should be cautious."
+        ],
+        "takeaway": "Alternatives are diverse and complex; approach with caution.",
+        "action": "Write what drives the price of one commodity.",
+        "reflect": "What makes an investment \"alternative\"?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Commodities and alternative investments",
+                "video": "upcoming",
+                "script": "PFG_M03-7_V07_Commodities_and_alternative_investments",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "commodity-exposure",
+                "name": "Commodity exposure",
+                "explanation": "Having some money linked to goods such as gold, silver or oil."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one alternative investment.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "liquidity-ownership-costs",
+        "number": 8,
+        "title": "Liquidity and ownership costs",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Liquidity is how quickly you can get cash.",
+          "Ownership has ongoing costs.",
+          "Transactions cost money too.",
+          "Compare all-in costs."
+        ],
+        "takeaway": "Count liquidity and all ownership costs.",
+        "action": "Estimate how long it would take to sell each asset you own.",
+        "reflect": "When has slow access to money hurt someone you know?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Liquidity and ownership costs",
+                "video": "upcoming",
+                "script": "PFG_M03-7_V08_Liquidity_and_ownership_costs",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "liquidity",
+                "name": "Liquidity",
+                "explanation": "How quickly you can turn something into cash without losing value.",
+                "alsoIn": "1.4"
+              },
+              {
+                "id": "storage-costs",
+                "name": "Storage costs",
+                "explanation": "What you pay to keep something safe, such as a bank locker."
+              },
+              {
+                "id": "transaction-costs",
+                "name": "Transaction costs",
+                "explanation": "Brokerage, duty, registration and other costs of buying or selling."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which is more liquid: ETF or flat?",
+                "answer": "ETF.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "risks-speculative-assets",
+        "number": 9,
+        "title": "Risks of speculative assets",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Speculative assets swing wildly.",
+          "Their value is hard to judge.",
+          "Regulation may be limited.",
+          "Scams are common."
+        ],
+        "takeaway": "Speculative assets can lose most of their value; avoid money you can't afford to lose.",
+        "action": "Set a personal limit on money for speculative assets, even if it is zero.",
+        "reflect": "How do you spot speculation in yourself?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Risks of speculative assets",
+                "video": "upcoming",
+                "script": "PFG_M03-7_V09_Risks_of_speculative_assets",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Can speculative assets lose most value?",
+                "answer": "Yes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "diversification-through-different-assets",
+        "number": 10,
+        "title": "Diversification through different assets",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Idea: diversification spreads risk.",
+          "Some assets rise when others fall.",
+          "This can smooth your portfolio."
+        ],
+        "takeaway": "Combining assets that behave differently spreads risk.",
+        "action": "Check whether your assets would all fall together.",
+        "reflect": "When does adding one more asset stop helping?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Diversification through different assets",
+                "video": "upcoming",
+                "script": "PFG_M03-7_V10_Diversification_through_different_assets",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "concentration-risk",
+                "name": "Concentration risk",
+                "explanation": "The danger of having too much in one place."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Why diversify?",
+                "answer": "Spread risk.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "asset-class-comparison-tool",
+                "title": "Asset class comparison tool",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Compare the full costs and risks of owning physical gold, a gold ETF and a hypothetical real estate investment.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a jeweller, property professional and regulated investment professional to explain their respective markets.",
+        "required": false
+      },
+      "assessment": {
+        "id": "gold-and-alternatives-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 192,
+        "title": "Is Real Estate Still a Good Investment?",
+        "covers": "Is real estate still a good investment; returns, costs, liquidity",
+        "release": "2028-07-25",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 193,
+        "title": "REITs: Invest in Real Estate Without Buying a House",
+        "covers": "REITs; how they work; returns, risks, tax",
+        "release": "2028-07-28",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 204,
+        "title": "Land vs Flat vs Villa as an Investment",
+        "covers": "Land vs flat vs villa; returns, risks, liquidity",
+        "release": "2028-08-30",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 211,
+        "title": "Fractional Ownership and Real Estate Crowdfunding Explained",
+        "covers": "Fractional ownership and crowdfunding; how they work; risks",
+        "release": "2028-09-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 212,
+        "title": "Commercial vs Residential Property Investment",
+        "covers": "Commercial vs residential property; yields, risks, entry cost",
+        "release": "2028-09-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 244,
+        "title": "Gold: Physical vs ETF vs Sovereign Bonds",
+        "covers": "Physical gold vs ETF vs Sovereign Gold Bonds; costs and tax",
+        "release": "2028-12-28",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 372,
+        "title": "Cryptocurrency: Risks, Rewards and How Much to Allocate",
+        "covers": "Crypto risks and how much to allocate, if any",
+        "release": "2030-01-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 373,
+        "title": "Gold, Silver or Crypto: Which Deserves a Place in Your Portfolio?",
+        "covers": "Gold, silver or crypto; role in a portfolio",
+        "release": "2030-01-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 374,
+        "title": "International Investing: Diversify Beyond Your Country",
+        "covers": "International investing; diversify beyond India",
+        "release": "2030-01-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 472,
+        "title": "Commodity Futures: How Gold, Crude and Silver Contracts Work",
+        "covers": "Commodity futures; gold, crude, silver contracts",
+        "release": "2030-11-10",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 478,
+        "title": "Currency Derivatives: USD/INR Futures and Options Basics",
+        "covers": "Currency derivatives; USD/INR basics",
+        "release": "2030-11-28",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 484,
+        "title": "Commodity Markets: Gold, Silver, Crude and Agri Explained",
+        "covers": "Commodity markets; gold, silver, crude, agri",
+        "release": "2030-12-16",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 493,
+        "title": "Gold as an Investment: How It Behaves Over Decades",
+        "covers": "Gold over decades; how it behaves",
+        "release": "2031-01-12",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 495,
+        "title": "Silver as an Investment: Industrial Demand and Price Drivers",
+        "covers": "Silver; demand and price drivers",
+        "release": "2031-01-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 496,
+        "title": "Forex Basics: Currency Pairs, Pips and Lots",
+        "covers": "Forex basics; pairs, pips, lots",
+        "release": "2031-01-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 499,
+        "title": "Should You Hold Foreign Currency? Pros and Cons",
+        "covers": "Holding foreign currency; pros and cons",
+        "release": "2031-01-30",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 521,
+        "title": "Investing in US Stocks From India: How It Works",
+        "covers": "Investing in US stocks from India",
+        "release": "2031-04-06",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 525,
+        "title": "Farmland and Agricultural Land: Rules, Returns and Risks",
+        "covers": "Farmland; rules, returns, risks",
+        "release": "2031-04-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 527,
+        "title": "Angel Investing and Startup Investing: Risks Explained",
+        "covers": "Angel and startup investing; risks",
+        "release": "2031-04-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 528,
+        "title": "Unlisted Shares and Pre-IPO Investing: What to Know",
+        "covers": "Unlisted and pre-IPO shares",
+        "release": "2031-04-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 529,
+        "title": "Art, Collectibles and Wine as Investments",
+        "covers": "Art, collectibles and wine as investments",
+        "release": "2031-04-30",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 530,
+        "title": "Commodities for Beginners: Agri, Metals and Energy",
+        "covers": "Commodities for beginners",
+        "release": "2031-05-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 531,
+        "title": "Alternative Assets: Should They Be Part of Your Portfolio?",
+        "covers": "Alternative assets in a portfolio",
+        "release": "2031-05-06",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 533,
+        "title": "Bitcoin vs Gold: A Fair Comparison",
+        "covers": "Bitcoin vs gold; a fair comparison",
+        "release": "2031-05-12",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 534,
+        "title": "Stablecoins, DeFi and Web3: Explained Without Hype",
+        "covers": "Stablecoins, DeFi and Web3 without hype",
+        "release": "2031-05-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

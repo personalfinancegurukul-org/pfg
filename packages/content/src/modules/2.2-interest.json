@@ -1,0 +1,458 @@
+{
+  "level": {
+    "id": "market",
+    "number": 2,
+    "name": "The Market",
+    "title": "Understanding Money"
+  },
+  "module": {
+    "id": "interest",
+    "number": 2,
+    "title": "Understand interest",
+    "problem": "Why does a bank pay me interest, and why do I pay interest on a loan?",
+    "outcome": "You can calculate simple and compound interest and compare offers by effective rate.",
+    "topics": [
+      {
+        "id": "interest-interest",
+        "number": 1,
+        "title": "What is interest?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Interest is the price of using someone else's money for a period of time.",
+          "When you deposit, the bank pays you. When you borrow, you pay the bank.",
+          "Interest compensates for time, risk and inflation.",
+          "It's usually expressed as a percentage per year."
+        ],
+        "takeaway": "Interest is the price of using money over time.",
+        "action": "Find one place where you earn interest and one where you pay it.",
+        "reflect": "Is interest a reward, a cost or both?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is interest?",
+                "video": "upcoming",
+                "script": "PFG_M02-2_V01_What_is_interest",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "rate-of-interest",
+                "name": "Rate of interest",
+                "explanation": "The percentage applied to the principal for each period, usually a year."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Who pays interest on a loan?",
+                "answer": "The borrower.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "simple-interest",
+        "number": 2,
+        "title": "Simple interest explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Simple interest equals principal times rate times time, divided by 100.",
+          "₹10,000 at 8% for three years earns ₹2,400.",
+          "Interest is calculated only on the original principal.",
+          "Total after three years: ₹12,400."
+        ],
+        "takeaway": "I can calculate simple interest.",
+        "action": "Work out one year of simple interest on an amount you hold.",
+        "reflect": "Where is simple interest still used around you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Simple interest explained",
+                "video": "upcoming",
+                "script": "PFG_M02-2_V02_Simple_interest_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "principal",
+                "name": "Principal",
+                "explanation": "The original amount borrowed or invested, before any interest.",
+                "alsoIn": "1.6"
+              },
+              {
+                "id": "time-period",
+                "name": "Time period",
+                "explanation": "How long the money stays borrowed or invested."
+              },
+              {
+                "id": "simple-interest-formula",
+                "name": "Simple interest formula",
+                "explanation": "Principal × rate × years ÷ 100. Interest is counted on the original amount only."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹5,000 at 6% for 2 years?",
+                "answer": "₹600.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "simple-interest-calculator",
+                "title": "Simple interest calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "compound-interest",
+        "number": 3,
+        "title": "Compound interest explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "With compounding, interest is added to the principal, and next time you earn interest on the larger amount.",
+          "₹10,000 at 8% compounded yearly for three years becomes ₹12,597.",
+          "Compared with simple interest, that's an extra ₹197. Over longer periods, the gap grows a lot.",
+          "The formula is A equals P times one plus r over n, to the power n t."
+        ],
+        "takeaway": "Compounding adds interest on interest.",
+        "action": "Calculate three years of compound interest by hand, once.",
+        "reflect": "When did compounding first make sense to you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Compound interest explained",
+                "video": "upcoming",
+                "script": "PFG_M02-2_V03_Compound_interest_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "compound-interest-formula",
+                "name": "Compound interest formula",
+                "explanation": "Principal × (1 + rate) to the power of years. Interest also earns interest."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹10,000 at 10% for 2 years compounded yearly?",
+                "answer": "₹12,100.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "compound-interest-calculator",
+                "title": "Compound interest calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "annual-vs-monthly-compounding",
+        "number": 4,
+        "title": "Annual vs monthly compounding",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "More frequent compounding gives a slightly higher effective rate."
+        ],
+        "takeaway": "I check how often interest compounds.",
+        "action": "Check how often your deposit compounds.",
+        "reflect": "Does more frequent compounding make a big difference?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Annual vs monthly compounding",
+                "video": "upcoming",
+                "script": "PFG_M02-2_V04_Annual_vs_monthly_compounding",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "compounding-frequency",
+                "name": "Compounding frequency",
+                "explanation": "How often interest is added: yearly, quarterly or monthly."
+              },
+              {
+                "id": "effective-annual-rate",
+                "name": "Effective annual rate",
+                "explanation": "The true yearly rate once compounding within the year is counted."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "More frequent compounding: more or less?",
+                "answer": "More.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "compounding-frequency-comparison",
+                "title": "Compounding frequency comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "interest-rates-affect-borrowing",
+        "number": 5,
+        "title": "How interest rates affect borrowing",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Higher rates raise EMIs and total cost; small rate changes matter on large loans."
+        ],
+        "takeaway": "Rate changes have a large effect on loans.",
+        "action": "Check whether any loan you have is on a floating rate.",
+        "reflect": "How would a rate rise change your monthly plan?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How interest rates affect borrowing",
+                "video": "upcoming",
+                "script": "PFG_M02-2_V05_How_interest_rates_affect_borrowing",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Why do small rate changes matter on home loans?",
+                "answer": "Large amount and long time.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "loan-vs-deposit-interest-experiment",
+                "title": "Loan vs deposit interest experiment",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "compounding-changes-savings-over-time",
+        "number": 6,
+        "title": "How compounding changes savings over time",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "If you withdraw the interest every year, your principal stays the same.",
+          "If you reinvest it, ₹1 lakh at 7% grows to about ₹1,96,700 in 10 years.",
+          "Reinvesting is what makes compounding powerful."
+        ],
+        "takeaway": "Reinvesting interest helps savings grow.",
+        "action": "Project one savings balance over 10 years at a cautious rate.",
+        "reflect": "What would make you withdraw early?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How compounding changes savings over time",
+                "video": "upcoming",
+                "script": "PFG_M02-2_V06_How_compounding_changes_savings_over_time",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which grows more: withdrawn or reinvested?",
+                "answer": "Reinvested.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Calculate the value of ₹10,000 under different interest assumptions.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Ask at a bank branch for one deposit rate and one loan rate. Ask how often interest is added to each, and note the gap between the two.",
+        "required": false
+      },
+      "assessment": {
+        "id": "interest-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 11,
+        "title": "Nominal vs Effective Interest Rate: The APR Trap",
+        "covers": "Nominal vs effective rate; how APR hides cost; compare two loan offers",
+        "release": "2027-01-30",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 61,
+        "title": "Fixed vs Floating Interest Rates",
+        "covers": "Fixed vs floating rates; how each changes your EMI; which fits you",
+        "release": "2027-06-29",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 86,
+        "title": "Flat vs Reducing Interest Rate: Why Your Loan Costs More Than It Looks",
+        "covers": "Flat vs reducing rate; true cost of a loan; side-by-side example",
+        "release": "2027-09-12",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 210,
+        "title": "Property Prices and Interest Rates: How They Connect",
+        "covers": "Property prices and interest rates; how they connect; what to watch",
+        "release": "2028-09-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 481,
+        "title": "Bond Prices and Interest Rates: Why They Move Opposite Ways",
+        "covers": "Bond prices vs interest rates",
+        "release": "2030-12-07",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 498,
+        "title": "How Interest Rate Differences Move Currencies",
+        "covers": "Interest rate differences and currencies",
+        "release": "2031-01-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 502,
+        "title": "How RBI Policy and the Repo Rate Affect Your Money",
+        "covers": "RBI policy and the repo rate; effect on your money",
+        "release": "2031-02-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

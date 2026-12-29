@@ -1,0 +1,735 @@
+{
+  "level": {
+    "id": "hilltop",
+    "number": 6,
+    "name": "The Hilltop",
+    "title": "Financial Decision Making"
+  },
+  "module": {
+    "id": "evaluating-investments",
+    "number": 3,
+    "title": "Learn to evaluate investment opportunities",
+    "problem": "Everyone is recommending a different investment. How do I decide what deserves my attention?",
+    "outcome": "You can evaluate investment opportunities systematically.",
+    "topics": [
+      {
+        "id": "evaluate-investment-opportunity",
+        "number": 1,
+        "title": "How to evaluate an investment opportunity",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "What is it?",
+          "Who offers it?",
+          "What are the risks?",
+          "What does it cost and how do you exit?"
+        ],
+        "takeaway": "Ask what, who, which risks, what costs and how to exit.",
+        "action": "Write the questions you will ask about every offer.",
+        "reflect": "Which question do sellers dislike?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to evaluate an investment opportunity",
+                "video": "upcoming",
+                "script": "PFG_M06-3_V01_How_to_evaluate_an_investment_opportunity",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "due-diligence",
+                "name": "Due diligence",
+                "explanation": "Checking the facts yourself before you commit money."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name four questions.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "investment-opportunity-evaluation-tool",
+                "title": "Investment opportunity evaluation tool",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "product",
+        "number": 2,
+        "title": "Understanding the product",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Understand how it works.",
+          "Know where returns come from.",
+          "Complexity can hide risk.",
+          "Explain it to a friend."
+        ],
+        "takeaway": "Only invest in what you can explain simply.",
+        "action": "Explain one product in two sentences, or decide not to buy it.",
+        "reflect": "What do you own that you cannot explain?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding the product",
+                "video": "upcoming",
+                "script": "PFG_M06-3_V02_Understanding_the_product",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "product-structure",
+                "name": "Product structure",
+                "explanation": "How the product works and where your money really goes."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Don't understand it?",
+                "answer": "Don't buy.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "provider",
+        "number": 3,
+        "title": "Understanding the provider",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Check registration.",
+          "Track record: check history.",
+          "Check complaints.",
+          "Transparency: check disclosures."
+        ],
+        "takeaway": "Verify registration, history and transparency.",
+        "action": "Check the registration of one provider.",
+        "reflect": "Is a famous name enough?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding the provider",
+                "video": "upcoming",
+                "script": "PFG_M06-3_V03_Understanding_the_provider",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "regulatory-status",
+                "name": "Regulatory status",
+                "explanation": "Whether the product and the seller are registered, and with whom."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "First check?",
+                "answer": "Registration.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "underlying-risks",
+        "number": 4,
+        "title": "Understanding the underlying risks",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Market risk.",
+          "Credit risk.",
+          "Liquidity risk.",
+          "Concentration risk."
+        ],
+        "takeaway": "Identify market, credit, liquidity and concentration risks.",
+        "action": "List three ways one product could lose money.",
+        "reflect": "Which risk was not mentioned to you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding the underlying risks",
+                "video": "upcoming",
+                "script": "PFG_M06-3_V04_Understanding_the_underlying_risks",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "risk-adjusted-return",
+                "name": "Risk-adjusted return",
+                "explanation": "How much return you got for the risk you took."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name three risks.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "risk-checklist",
+                "title": "Risk checklist",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "costs-fees",
+        "number": 5,
+        "title": "Understanding costs and fees",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Fees can be entry, ongoing or exit.",
+          "They compound over time.",
+          "1% over 20 years makes a big difference.",
+          "Compare total costs."
+        ],
+        "takeaway": "Fees compound; compare total costs.",
+        "action": "Total the yearly cost of one product in rupees.",
+        "reflect": "Would you pay that amount by cheque?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding costs and fees",
+                "video": "upcoming",
+                "script": "PFG_M06-3_V05_Understanding_costs_and_fees",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "costs",
+                "name": "Costs",
+                "explanation": "Every fee between your money and your return."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Do small fees matter long-term?",
+                "answer": "Yes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "fee-comparison-calculator",
+                "title": "Fee comparison calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "liquidity-exit-conditions",
+        "number": 6,
+        "title": "Liquidity and exit conditions",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Liquidity is how easily you can sell.",
+          "Some have lock-ins.",
+          "Some have exit penalties.",
+          "Match to your goal timing."
+        ],
+        "takeaway": "Check lock-ins and exit costs before investing.",
+        "action": "Find out how and when you could exit one product.",
+        "reflect": "What would make you want to leave early?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Liquidity and exit conditions",
+                "video": "upcoming",
+                "script": "PFG_M06-3_V06_Liquidity_and_exit_conditions",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "liquidity",
+                "name": "Liquidity",
+                "explanation": "How quickly you can turn something into cash without losing value.",
+                "alsoIn": "1.4"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Emergency money in a lock-in?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "historical-performance-vs-future-potential",
+        "number": 7,
+        "title": "Historical performance vs future potential",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Past returns are history.",
+          "The period chosen matters.",
+          "The future is uncertain.",
+          "Look at consistency and risk."
+        ],
+        "takeaway": "Use past performance for context, not prediction.",
+        "action": "Look at one product's worst period, not only its best.",
+        "reflect": "Why do adverts show only the good years?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Historical performance vs future potential",
+                "video": "upcoming",
+                "script": "PFG_M06-3_V07_Historical_performance_vs_future_potential",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Do past returns guarantee future?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "detecting-misleading-return-claims",
+        "number": 8,
+        "title": "Detecting misleading return claims",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Cherry-picked periods.",
+          "Total versus annual returns.",
+          "Guaranteed high returns.",
+          "Returns before costs."
+        ],
+        "takeaway": "Watch for cherry-picking, total-vs-annual tricks, guarantees and missing costs.",
+        "action": "Check one return claim for its period, costs and risk.",
+        "reflect": "What wording made you doubt it?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Detecting misleading return claims",
+                "video": "upcoming",
+                "script": "PFG_M06-3_V08_Detecting_misleading_return_claims",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "disclosure",
+                "name": "Disclosure",
+                "explanation": "What the seller must tell you in writing."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "‘Doubled in 8 years’ annual?",
+                "answer": "About 9%",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "investment-advertisement-verification-challenge",
+                "title": "Investment advertisement verification challenge",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "investment-suitability",
+        "number": 9,
+        "title": "Investment suitability",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Does it fit your goal?",
+          "Does it fit your horizon?",
+          "Does it fit your risk tolerance?",
+          "Does it fit your portfolio?"
+        ],
+        "takeaway": "Check goal, horizon, risk and portfolio fit.",
+        "action": "Compare one product with your goal, horizon and risk capacity.",
+        "reflect": "Can a good product be wrong for you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Investment suitability",
+                "video": "upcoming",
+                "script": "PFG_M06-3_V09_Investment_suitability",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "investment-suitability",
+                "name": "Investment suitability",
+                "explanation": "Whether it fits your goal, time and ability to take loss."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name three suitability checks.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "building-investment-checklist",
+        "number": 10,
+        "title": "Building an investment checklist",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Collect questions from this module.",
+          "Score each opportunity.",
+          "Any red flag means no.",
+          "Use it every time."
+        ],
+        "takeaway": "A personal checklist protects every decision.",
+        "action": "Complete your checklist and keep it on your phone.",
+        "reflect": "What did your friends add to it?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Building an investment checklist",
+                "video": "upcoming",
+                "script": "PFG_M06-3_V10_Building_an_investment_checklist",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "One red flag?",
+                "answer": "Pause or skip.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Evaluate three fictional investment opportunities using a standard checklist.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a qualified investment professional about due diligence.",
+        "required": false
+      },
+      "assessment": {
+        "id": "evaluating-investments-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 17,
+        "title": "Financial Planner vs Advisor vs Distributor: Who Should You Trust?",
+        "covers": "Planner vs advisor vs distributor; how each is paid; SEBI registration and conflicts of interest",
+        "release": "2027-02-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 317,
+        "title": "How to Value a Small Business Before Buying One",
+        "covers": "Value a small business before buying; simple methods",
+        "release": "2029-08-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 320,
+        "title": "Franchise Investing: Costs, Risks and Returns",
+        "covers": "Franchise investing; costs, risks, returns",
+        "release": "2029-08-12",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 388,
+        "title": "NFO: Should You Invest in a New Fund Offer?",
+        "covers": "NFOs; should you invest in a new fund offer",
+        "release": "2030-03-04",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 410,
+        "title": "Small Cap Stocks: How to Avoid Value Traps",
+        "covers": "Small caps and value traps; how to avoid them",
+        "release": "2030-05-09",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 411,
+        "title": "Penny Stocks: Opportunity or Gamble?",
+        "covers": "Penny stocks; opportunity or gamble",
+        "release": "2030-05-12",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 412,
+        "title": "How to Build a Watchlist and a Research Process",
+        "covers": "A watchlist and research process",
+        "release": "2030-05-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 437,
+        "title": "Backtesting a Trading Strategy Step by Step",
+        "covers": "Backtest a trading strategy",
+        "release": "2030-07-29",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 443,
+        "title": "Algo Trading and Auto-Trading Platforms: What Retail Traders Should Know",
+        "covers": "Algo and auto-trading platforms; what to know",
+        "release": "2030-08-16",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 453,
+        "title": "Option Buying vs Option Selling: Who Really Wins?",
+        "covers": "Option buying vs selling; who wins",
+        "release": "2030-09-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 518,
+        "title": "Demographics and Growth: Why India's Story Matters for Investors",
+        "covers": "India's demographics and growth story",
+        "release": "2031-03-28",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 532,
+        "title": "Green Bonds and ESG Investing: Does It Really Work?",
+        "covers": "Green bonds and ESG investing",
+        "release": "2031-05-09",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 535,
+        "title": "Robo-Advisors and Smart Portfolios: Do They Work?",
+        "covers": "Robo-advisors; do they work",
+        "release": "2031-05-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 536,
+        "title": "Sector ETFs and Thematic Investing: AI, EV and Clean Energy",
+        "covers": "Thematic ETFs; AI, EV, clean energy",
+        "release": "2031-05-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 537,
+        "title": "How to Judge a New Investment Trend Before You Join",
+        "covers": "Judge a new investment trend before joining",
+        "release": "2031-05-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 549,
+        "title": "How Stock Trading Apps Make Money",
+        "covers": "How trading apps make money",
+        "release": "2031-06-29",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

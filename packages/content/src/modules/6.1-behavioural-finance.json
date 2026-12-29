@@ -1,0 +1,764 @@
+{
+  "level": {
+    "id": "hilltop",
+    "number": 6,
+    "name": "The Hilltop",
+    "title": "Financial Decision Making"
+  },
+  "module": {
+    "id": "behavioural-finance",
+    "number": 1,
+    "title": "Understand behavioural finance",
+    "problem": "Why do I make financial decisions that I know may not be good for me?",
+    "outcome": "You can recognise behavioural biases and use a decision process to reduce them.",
+    "topics": [
+      {
+        "id": "behavioural-finance-behavioural-finance",
+        "number": 1,
+        "title": "What is behavioural finance?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Behavioural finance studies how psychology affects money choices.",
+          "Biases are mental shortcuts that can mislead.",
+          "Emotions push decisions.",
+          "Fix: systems beat willpower."
+        ],
+        "takeaway": "Behavioural finance explains why we act against our own plans.",
+        "action": "Describe a money decision you regret, without blame.",
+        "reflect": "Why do smart people make poor money choices?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is behavioural finance?",
+                "video": "upcoming",
+                "script": "PFG_M06-1_V01_What_is_behavioural_finance",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "cognitive-biases",
+                "name": "Cognitive biases",
+                "explanation": "Mental shortcuts that can lead you to the wrong choice."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What is a bias?",
+                "answer": "A mental shortcut that misleads.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "behavioural-finance-quiz",
+                "title": "Behavioural finance quiz",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fear-greed-investing",
+        "number": 2,
+        "title": "Fear and greed in investing",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Greed grows when markets rise.",
+          "Fear grows when they fall.",
+          "Together they lead to buying high and selling low.",
+          "A plan and automation counter both."
+        ],
+        "takeaway": "Fear and greed push us to buy high and sell low.",
+        "action": "Note how you felt during the last big market move.",
+        "reflect": "Which is stronger in you, fear or greed?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Fear and greed in investing",
+                "video": "upcoming",
+                "script": "PFG_M06-1_V02_Fear_and_greed_in_investing",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Greed peaks when?",
+                "answer": "Markets are high.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "investor-psychology-simulator",
+                "title": "Investor psychology simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "herd-mentality",
+        "number": 3,
+        "title": "Herd mentality",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Herd mentality is following the crowd.",
+          "Why: it feels safe.",
+          "It can create bubbles.",
+          "Have your own reasons."
+        ],
+        "takeaway": "Don't follow the crowd without your own reasons.",
+        "action": "Find one purchase you made because others did.",
+        "reflect": "When is following others sensible?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Herd mentality",
+                "video": "upcoming",
+                "script": "PFG_M06-1_V03_Herd_mentality",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "herd-behaviour",
+                "name": "Herd behaviour",
+                "explanation": "Doing something because everyone else is."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is popular always right?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "loss-aversion",
+        "number": 4,
+        "title": "Loss aversion",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Losses feel stronger than gains.",
+          "We hold losers too long.",
+          "We sell winners too early.",
+          "Use rules, not feelings."
+        ],
+        "takeaway": "Losses feel bigger than gains; use rules to decide.",
+        "action": "Check whether you are holding something only to avoid a loss.",
+        "reflect": "Why does losing ₹100 hurt more than gaining it pleases?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Loss aversion",
+                "video": "upcoming",
+                "script": "PFG_M06-1_V04_Loss_aversion",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "loss-aversion",
+                "name": "Loss aversion",
+                "explanation": "Feeling a loss more strongly than an equal gain."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Loss aversion makes us hold what?",
+                "answer": "Losers.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "confirmation-bias",
+        "number": 5,
+        "title": "Confirmation bias",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "We seek information that confirms beliefs.",
+          "Effect: we miss risks.",
+          "Only reading positive news about a holding.",
+          "Seek the opposite case."
+        ],
+        "takeaway": "Seek out the opposite view to counter confirmation bias.",
+        "action": "Read one good argument against something you own.",
+        "reflect": "How did it feel to look for the other side?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Confirmation bias",
+                "video": "upcoming",
+                "script": "PFG_M06-1_V05_Confirmation_bias",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "confirmation-bias",
+                "name": "Confirmation bias",
+                "explanation": "Noticing only what supports what you already believe."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "How to counter?",
+                "answer": "Seek the opposite view.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "overconfidence-bias",
+        "number": 6,
+        "title": "Overconfidence bias",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "We overrate our skill.",
+          "It leads to over-trading.",
+          "Trading adds costs.",
+          "Track your real results."
+        ],
+        "takeaway": "Track real results to counter overconfidence.",
+        "action": "Compare one past prediction of yours with what happened.",
+        "reflect": "How often are experts right?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Overconfidence bias",
+                "video": "upcoming",
+                "script": "PFG_M06-1_V06_Overconfidence_bias",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "overconfidence",
+                "name": "Overconfidence",
+                "explanation": "Trusting your own judgement more than the evidence allows."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Overconfidence leads to?",
+                "answer": "Over-trading.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fomo-financial-decisions",
+        "number": 7,
+        "title": "FOMO in financial decisions",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "FOMO is the fear of missing out.",
+          "It causes rushed decisions.",
+          "Social media amplifies it.",
+          "Counter: wait before acting."
+        ],
+        "takeaway": "Pause before acting on FOMO.",
+        "action": "Wait 48 hours before you act on the next hot trend.",
+        "reflect": "What did you miss, and did it matter?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "FOMO in financial decisions",
+                "video": "upcoming",
+                "script": "PFG_M06-1_V07_FOMO_in_financial_decisions",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Good FOMO rule?",
+                "answer": "Wait before acting.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "anchoring-bias",
+        "number": 8,
+        "title": "Anchoring bias",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "We anchor to the first number.",
+          "We wait to “get back” to purchase price.",
+          "Effect: it distorts decisions.",
+          "Judge on future prospects."
+        ],
+        "takeaway": "Judge decisions on the future, not past anchors.",
+        "action": "Ignore your purchase price and judge one holding on its future.",
+        "reflect": "Where do shops use anchors on you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Anchoring bias",
+                "video": "upcoming",
+                "script": "PFG_M06-1_V08_Anchoring_bias",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "anchoring",
+                "name": "Anchoring",
+                "explanation": "Holding on to the first number you saw, such as your purchase price."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is purchase price relevant to future returns?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "emotions-influence-buying-selling",
+        "number": 9,
+        "title": "How emotions influence buying and selling",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "News and prices trigger emotions.",
+          "Emotions trigger impulse trades.",
+          "Impulse trades cost returns.",
+          "A pause and rules help."
+        ],
+        "takeaway": "Emotions trigger impulse trades; rules and pauses help.",
+        "action": "Write your mood beside your next money decision.",
+        "reflect": "Which mood costs you the most?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How emotions influence buying and selling",
+                "video": "upcoming",
+                "script": "PFG_M06-1_V09_How_emotions_influence_buying_and_selling",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "emotional-decision-making",
+                "name": "Emotional decision-making",
+                "explanation": "Letting fear, excitement or pride decide."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one emotional trigger.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "market-panic-scenario",
+                "title": "Market panic scenario",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "building-rational-decision-making-process",
+        "number": 10,
+        "title": "Building a rational decision-making process",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Start with the goal.",
+          "Gather facts.",
+          "Compare options.",
+          "Pause before acting."
+        ],
+        "takeaway": "Goal, facts, options, pause: a simple rational process.",
+        "action": "Turn your lessons into a four-step checklist.",
+        "reflect": "Who could be your second opinion?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Building a rational decision-making process",
+                "video": "upcoming",
+                "script": "PFG_M06-1_V10_Building_a_rational_decisionmaking_process",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name the four steps.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "investment-decision-reflection-tool",
+                "title": "Investment decision reflection tool",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Read five hypothetical investment decisions and name the bias behind each one.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview an investor who has made a significant emotional financial decision and discuss the lessons.",
+        "required": false
+      },
+      "assessment": {
+        "id": "behavioural-finance-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 6,
+        "title": "10 Money Myths You Learned From Your Family",
+        "covers": "10 common family money beliefs; where each comes from; what to do instead",
+        "release": "2027-01-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 7,
+        "title": "\"Gold Never Falls\" and Other Investing Myths",
+        "covers": "Gold, property and other \"safe\" myths; what history shows; how to judge any claim",
+        "release": "2027-01-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 8,
+        "title": "Why Rich People Think About Money Differently",
+        "covers": "Mindset differences around money; spending vs owning assets; habits you can copy",
+        "release": "2027-01-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 13,
+        "title": "Your Money Personality: Spender, Saver or Investor?",
+        "covers": "Spender, saver and investor types; a quick self-check; how each type can improve",
+        "release": "2027-02-05",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 101,
+        "title": "Diwali and Muhurat Trading: Tradition vs Reality",
+        "covers": "Diwali and Muhurat trading; tradition vs reality; what investors should know",
+        "release": "2027-10-27",
+        "repeatsYearly": true,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 112,
+        "title": "Cashback, Reward Points and Offers: Real Savings or Spending Traps?",
+        "covers": "Cashback and reward points; real value vs extra spending; a quick test",
+        "release": "2027-11-29",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 131,
+        "title": "Why Smart People Make Bad Money Decisions",
+        "covers": "Why smart people make bad money choices; common traps; simple guardrails",
+        "release": "2028-01-25",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 132,
+        "title": "Behavioral Biases That Hurt Your Wealth",
+        "covers": "Biases that cost money; anchoring, herding, loss aversion; examples",
+        "release": "2028-01-28",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 133,
+        "title": "FOMO Investing: How to Avoid It",
+        "covers": "FOMO investing; how it starts; a pause-and-check routine",
+        "release": "2028-01-31",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 134,
+        "title": "Needs, Wants and Social Pressure",
+        "covers": "Social pressure and spending; needs vs wants vs showing off; how to say no",
+        "release": "2028-02-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 140,
+        "title": "How to Stop Comparing Your Finances With Others",
+        "covers": "Stop comparing finances; why it misleads; focus on your own plan",
+        "release": "2028-02-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 347,
+        "title": "Loss Aversion: Why Losses Hurt Twice as Much as Gains",
+        "covers": "Loss aversion; why losses hurt more; better decisions",
+        "release": "2029-11-01",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 348,
+        "title": "Overconfidence: Why Beginner's Luck Becomes Expensive",
+        "covers": "Overconfidence; beginner's luck; how to stay humble",
+        "release": "2029-11-04",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 349,
+        "title": "Dopamine and Trading: How Apps Keep You Hooked",
+        "covers": "How trading apps keep you hooked; dopamine and design",
+        "release": "2029-11-07",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 351,
+        "title": "Money Scripts: The Beliefs That Control Your Finances",
+        "covers": "Money scripts; hidden beliefs; rewrite them",
+        "release": "2029-11-13",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 353,
+        "title": "How to Handle Financial Stress and Money Anxiety",
+        "covers": "Financial stress and anxiety; practical steps",
+        "release": "2029-11-19",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 370,
+        "title": "Stock Market Myths Beginners Believe",
+        "covers": "Stock market myths beginners believe",
+        "release": "2030-01-09",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 441,
+        "title": "Revenge Trading, FOMO and Overtrading: Psychology Traps",
+        "covers": "Revenge trading, FOMO and overtrading",
+        "release": "2030-08-10",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 520,
+        "title": "Market Sentiment: Fear and Greed Explained",
+        "covers": "Fear and greed; market sentiment",
+        "release": "2031-04-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 591,
+        "title": "Why You Shouldn't Take Stock Tips From Social Media",
+        "covers": "Why not to take stock tips from social media",
+        "release": "2031-11-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

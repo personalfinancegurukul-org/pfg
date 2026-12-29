@@ -1,0 +1,738 @@
+{
+  "level": {
+    "id": "bank-street",
+    "number": 3,
+    "name": "Bank Street",
+    "title": "Investment Fundamentals"
+  },
+  "module": {
+    "id": "debt-investments",
+    "number": 6,
+    "title": "Understand debt investments",
+    "problem": "I want to understand investments that are different from stocks and may provide interest income.",
+    "outcome": "You understand debt investments and their risks.",
+    "topics": [
+      {
+        "id": "debt-investing",
+        "number": 1,
+        "title": "What is debt investing?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "You lend money to a government or company.",
+          "You get interest and your principal back.",
+          "Examples include bonds and debt funds.",
+          "It's not risk-free."
+        ],
+        "takeaway": "Debt investing is lending for interest, with some risk.",
+        "action": "List who you have lent money to, including banks through deposits.",
+        "reflect": "How does being a lender feel different from being an owner?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is debt investing?",
+                "video": "upcoming",
+                "script": "PFG_M03-6_V01_What_is_debt_investing",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "In debt investing, you are the…?",
+                "answer": "Lender.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bond",
+        "number": 2,
+        "title": "What is a bond?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Face value is the amount repaid at maturity.",
+          "The coupon is the interest paid.",
+          "Maturity is when it's repaid.",
+          "Bonds can be traded."
+        ],
+        "takeaway": "A bond has face value, coupon and maturity.",
+        "action": "Read the terms of one bond: issuer, coupon and maturity.",
+        "reflect": "What would you ask before you lend to a company?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is a bond?",
+                "video": "upcoming",
+                "script": "PFG_M03-6_V02_What_is_a_bond",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "principal",
+                "name": "Principal",
+                "explanation": "The original amount borrowed or invested, before any interest.",
+                "alsoIn": "1.6"
+              },
+              {
+                "id": "coupon",
+                "name": "Coupon",
+                "explanation": "The interest a bond pays, as a percentage of its face value."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "8% on ₹1,000?",
+                "answer": "₹80.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "government-vs-corporate-bonds",
+        "number": 3,
+        "title": "Government vs corporate bonds",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Government bonds carry very low credit risk.",
+          "Corporate bonds pay more but carry more risk.",
+          "Ratings show credit quality.",
+          "It's a trade-off between yield and safety."
+        ],
+        "takeaway": "Corporate bonds pay more than government bonds for more credit risk.",
+        "action": "Compare the yields of one government and one corporate bond.",
+        "reflect": "Why does the corporate bond pay more?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Government vs corporate bonds",
+                "video": "upcoming",
+                "script": "PFG_M03-6_V03_Government_vs_corporate_bonds",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which usually yields more?",
+                "answer": "Corporate.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bond-prices-work",
+        "number": 4,
+        "title": "How bond prices work",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "An old bond's coupon becomes less attractive when new rates are higher.",
+          "Its price falls to compensate.",
+          "An 8% bond falls in price when new bonds pay nine.",
+          "The reverse happens when rates fall."
+        ],
+        "takeaway": "Bond prices move opposite to interest rates.",
+        "action": "Work out what happens to a sample bond when rates rise.",
+        "reflect": "Why do price and rate move in opposite directions?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How bond prices work",
+                "video": "upcoming",
+                "script": "PFG_M03-6_V04_How_bond_prices_work",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "bond-price",
+                "name": "Bond price",
+                "explanation": "What a bond sells for now. It moves opposite to interest rates."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Rates rise: prices?",
+                "answer": "Fall.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "bond-price-and-yield-simulator",
+                "title": "Bond price and yield simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bond-yields",
+        "number": 5,
+        "title": "Bond yields explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Current yield is coupon divided by price.",
+          "80 on nine fifty is about 8.4%.",
+          "Yield to maturity includes price gain or loss.",
+          "Use yields to compare bonds."
+        ],
+        "takeaway": "Yield depends on the price paid; use it to compare bonds.",
+        "action": "Tell the coupon apart from the yield on one bond.",
+        "reflect": "Which number should a buyer look at?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Bond yields explained",
+                "video": "upcoming",
+                "script": "PFG_M03-6_V05_Bond_yields_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "yield-to-maturity",
+                "name": "Yield to maturity",
+                "explanation": "The yearly return if you buy a bond today and hold it until the end."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹80 coupon, ₹1,000 price?",
+                "answer": "8%",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "interest-rate-risk",
+        "number": 6,
+        "title": "Interest rate risk",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Interest rate risk is price change from rate moves.",
+          "Longer bonds are more sensitive.",
+          "A 1% rise hurts a ten-year bond much more.",
+          "If held to maturity, price swings matter less."
+        ],
+        "takeaway": "Longer bonds carry more interest rate risk.",
+        "action": "Check when your deposits mature and could be renewed at new rates.",
+        "reflect": "Who gains when rates fall?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Interest rate risk",
+                "video": "upcoming",
+                "script": "PFG_M03-6_V06_Interest_rate_risk",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "interest-rate-sensitivity",
+                "name": "Interest rate sensitivity",
+                "explanation": "Longer bonds react more when rates change."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which moves more: short or long bond?",
+                "answer": "Long.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "interest-rate-movement-experiment",
+                "title": "Interest rate movement experiment",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "credit-risk",
+        "number": 7,
+        "title": "Credit risk",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Credit risk is the chance of default.",
+          "Agencies rate credit quality.",
+          "Downgrades push prices down.",
+          "Very high yields can signal higher risk."
+        ],
+        "takeaway": "Credit risk is default risk; ratings and yields signal it.",
+        "action": "Look up the credit rating of one issuer.",
+        "reflect": "How much should you rely on a rating?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Credit risk",
+                "video": "upcoming",
+                "script": "PFG_M03-6_V07_Credit_risk",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "credit-rating",
+                "name": "Credit rating",
+                "explanation": "An agency's opinion on how likely an issuer is to repay."
+              },
+              {
+                "id": "default-risk",
+                "name": "Default risk",
+                "explanation": "The chance that the issuer misses interest or repayment."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What does a downgrade do to price?",
+                "answer": "Lowers it.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "credit-risk-scenario-explorer",
+                "title": "Credit risk scenario explorer",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "duration-maturity",
+        "number": 8,
+        "title": "Duration and maturity",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Maturity is when the bond is repaid.",
+          "Duration measures sensitivity to rates.",
+          "Price change is roughly minus duration times rate change.",
+          "Duration five and a 1% rise means about 5% fall."
+        ],
+        "takeaway": "Duration estimates how much a bond's price moves with rates.",
+        "action": "Match the maturity of one deposit to a goal date.",
+        "reflect": "What happens when they do not match?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Duration and maturity",
+                "video": "upcoming",
+                "script": "PFG_M03-6_V08_Duration_and_maturity",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "duration",
+                "name": "Duration",
+                "explanation": "A measure of how much a bond's price reacts to a change in rates."
+              },
+              {
+                "id": "maturity",
+                "name": "Maturity",
+                "explanation": "The date a bond or deposit ends and your money is due back."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Duration 3, rates +1%?",
+                "answer": "≈ −3%",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "debt-investments-debt-mutual-funds",
+        "number": 9,
+        "title": "Debt mutual funds",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Types range from liquid to long-duration and credit risk.",
+          "Each has different rate and credit risk.",
+          "Match fund type to your horizon.",
+          "Check holdings and ratings."
+        ],
+        "takeaway": "Match debt fund type to your horizon and check credit quality.",
+        "action": "Find the duration and credit quality of one debt fund.",
+        "reflect": "Which matters more to you, and why?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Debt mutual funds",
+                "video": "upcoming",
+                "script": "PFG_M03-6_V09_Debt_mutual_funds",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Short goal: liquid or long duration?",
+                "answer": "Liquid.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "comparing-deposits-debt-securities",
+        "number": 10,
+        "title": "Comparing deposits and debt securities",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "FDs offer fixed rates and insurance up to a limit.",
+          "Bonds can be traded and their prices change.",
+          "Debt funds are diversified and market-linked.",
+          "Choose based on liquidity, risk and tax."
+        ],
+        "takeaway": "Deposits, bonds and debt funds differ in protection, liquidity and price risk.",
+        "action": "Compare a deposit and a bond on safety, access and tax.",
+        "reflect": "Which one would you explain to a beginner first?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Comparing deposits and debt securities",
+                "video": "upcoming",
+                "script": "PFG_M03-6_V10_Comparing_deposits_and_debt_securities",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which has deposit insurance?",
+                "answer": "Bank FD.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "debt-instrument-comparison",
+                "title": "Debt instrument comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Compare three hypothetical debt instruments with different maturities, yields and credit risks.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a fixed-income professional or bond market educator.",
+        "required": false
+      },
+      "assessment": {
+        "id": "debt-investments-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 40,
+        "title": "Savings Account vs Liquid Fund vs Fixed Deposit",
+        "covers": "Savings account vs liquid fund vs FD; returns, liquidity, tax; which fits which goal",
+        "release": "2027-04-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 98,
+        "title": "FD Ladder Strategy: Higher Returns Without Locking Everything",
+        "covers": "FD ladder; split money across tenures; higher returns with access",
+        "release": "2027-10-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 100,
+        "title": "Small Finance Banks vs Large Banks: Are Higher Rates Safe?",
+        "covers": "Small finance banks vs large banks; higher rates and risk; deposit insurance",
+        "release": "2027-10-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 238,
+        "title": "Best Low-Risk Investments Compared",
+        "covers": "Low-risk investments compared; returns, liquidity, tax",
+        "release": "2028-12-10",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 239,
+        "title": "Fixed Deposits: Are They Still Worth It?",
+        "covers": "Are FDs still worth it; real return after tax; where they fit",
+        "release": "2028-12-13",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 240,
+        "title": "PPF: Safe, Tax-Free and Long-Term",
+        "covers": "PPF; rules, tax-free returns, lock-in; how to use it",
+        "release": "2028-12-16",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 241,
+        "title": "Government Bonds and T-Bills Explained",
+        "covers": "Government bonds and T-bills; how to buy; risks",
+        "release": "2028-12-19",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 247,
+        "title": "Corporate Bonds and Company FDs: Hidden Risks",
+        "covers": "Corporate bonds and company FDs; credit risk; how to check safety",
+        "release": "2029-01-06",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 480,
+        "title": "Bonds Explained: Coupon, Yield and Maturity",
+        "covers": "Bonds; coupon, yield, maturity",
+        "release": "2030-12-04",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 482,
+        "title": "Government Securities and Corporate Bonds: How to Buy Online",
+        "covers": "Buy government and corporate bonds online",
+        "release": "2030-12-10",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 483,
+        "title": "Credit Ratings: How to Judge Bond and FD Safety",
+        "covers": "Credit ratings; judge bond and FD safety",
+        "release": "2030-12-13",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 487,
+        "title": "Floating Rate and Inflation-Indexed Bonds Explained",
+        "covers": "Floating rate and inflation-indexed bonds",
+        "release": "2030-12-25",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 488,
+        "title": "Callable, Perpetual and AT1 Bonds: What Risks Hide in the Fine Print",
+        "covers": "Callable, perpetual and AT1 bonds; hidden risks",
+        "release": "2030-12-28",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 489,
+        "title": "Bond Ladder Strategy: Steady Income With Less Interest Rate Risk",
+        "covers": "Bond ladder; steady income, less rate risk",
+        "release": "2030-12-31",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 490,
+        "title": "Tax-Free Bonds, Sovereign Gold Bonds and Savings Bonds Compared",
+        "covers": "Tax-free bonds, SGBs and savings bonds compared",
+        "release": "2031-01-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 492,
+        "title": "Bond Funds vs Direct Bonds: Which Should You Pick?",
+        "covers": "Bond funds vs direct bonds",
+        "release": "2031-01-09",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

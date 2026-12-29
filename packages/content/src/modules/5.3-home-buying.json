@@ -1,0 +1,885 @@
+{
+  "level": {
+    "id": "family-house",
+    "number": 5,
+    "name": "Family House",
+    "title": "Financial Planning"
+  },
+  "module": {
+    "id": "home-buying",
+    "number": 3,
+    "title": "Understand home ownership and property planning",
+    "problem": "Should I buy a house or continue renting?",
+    "outcome": "You can evaluate rent vs buy with complete costs.",
+    "topics": [
+      {
+        "id": "rent-vs-buy",
+        "number": 1,
+        "title": "Rent vs buy",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Renting gives flexibility and needs less upfront.",
+          "Buying gives ownership and stability.",
+          "Compare full costs, not rent versus EMI.",
+          "The answer depends on your life."
+        ],
+        "takeaway": "Compare full costs and your life stage, not just rent vs EMI.",
+        "action": "Compare your rent with the full monthly cost of a similar home.",
+        "reflect": "Is rent really money wasted?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Rent vs buy",
+                "video": "upcoming",
+                "script": "PFG_M05-3_V01_Rent_vs_buy",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is rent always wasted?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "rent-vs-buy-simulator",
+                "title": "Rent vs buy simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "home-loan-eligibility",
+        "number": 2,
+        "title": "Understanding home loan eligibility",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Stable income.",
+          "Existing EMIs reduce eligibility.",
+          "Your credit score.",
+          "Age affects tenure."
+        ],
+        "takeaway": "Eligibility depends on income, existing EMIs, credit score and age.",
+        "action": "Estimate the loan you could repay, not just the one you could get.",
+        "reflect": "Why might a bank offer more than you should take?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding home loan eligibility",
+                "video": "upcoming",
+                "script": "PFG_M05-3_V02_Understanding_home_loan_eligibility",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "loan-to-value-ratio",
+                "name": "Loan-to-value ratio",
+                "explanation": "The share of the property's value that the bank will lend."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Do existing EMIs reduce eligibility?",
+                "answer": "Yes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "down-payment",
+        "number": 3,
+        "title": "Down payment explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "The down payment is your share.",
+          "Lenders fund only part of the price.",
+          "A bigger down payment lowers EMI and interest.",
+          "Plan it as a goal."
+        ],
+        "takeaway": "A bigger down payment means lower EMI and interest.",
+        "action": "Set a down payment target that leaves your emergency fund untouched.",
+        "reflect": "Is it wise to borrow for a down payment?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Down payment explained",
+                "video": "upcoming",
+                "script": "PFG_M05-3_V03_Down_payment_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "down-payment",
+                "name": "Down payment",
+                "explanation": "The part of the price you pay from your own savings."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Larger down payment means?",
+                "answer": "Lower EMI.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "down-payment-planner",
+                "title": "Down payment planner",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "emi-loan-tenure",
+        "number": 4,
+        "title": "EMI and loan tenure",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "EMI is your monthly payment.",
+          "Tenure is the loan length.",
+          "Longer tenure: lower EMI, more interest.",
+          "₹40 lakh at 9%: about ₹40,600 over 15 years, ₹33,600 over 25."
+        ],
+        "takeaway": "Longer tenure lowers EMI but raises total interest.",
+        "action": "Compare total interest over 15 and 20 years.",
+        "reflect": "Lower EMI or lower total cost?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "EMI and loan tenure",
+                "video": "upcoming",
+                "script": "PFG_M05-3_V04_EMI_and_loan_tenure",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "emi",
+                "name": "EMI",
+                "explanation": "The equal monthly instalment that repays a loan. It holds both interest and principal.",
+                "alsoIn": "1.6"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Longer tenure: more or less interest?",
+                "answer": "More.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "home-loan-emi-calculator",
+                "title": "Home loan EMI calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fixed-vs-floating-interest-rates",
+        "number": 5,
+        "title": "Fixed vs floating interest rates",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Fixed rates stay the same for a period.",
+          "Floating rates move with a benchmark.",
+          "Floating carries rate change risk.",
+          "Check reset terms."
+        ],
+        "takeaway": "Fixed rates stay set; floating rates move.",
+        "action": "Check how a 1% rate rise would change a sample EMI.",
+        "reflect": "Which type would help you sleep better?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Fixed vs floating interest rates",
+                "video": "upcoming",
+                "script": "PFG_M05-3_V05_Fixed_vs_floating_interest_rates",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "interest",
+                "name": "Interest",
+                "explanation": "The cost of using someone else's money, or the reward for lending yours.",
+                "alsoIn": "1.6"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which can change?",
+                "answer": "Floating.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "total-cost-buying-house",
+        "number": 6,
+        "title": "Total cost of buying a house",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "The price.",
+          "Stamp duty and registration.",
+          "Loan costs and interest.",
+          "Interiors and moving."
+        ],
+        "takeaway": "Add stamp duty, registration, loan and interior costs to the price.",
+        "action": "Add registration, interiors and moving to the price.",
+        "reflect": "Which cost surprises first-time buyers?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Total cost of buying a house",
+                "video": "upcoming",
+                "script": "PFG_M05-3_V06_Total_cost_of_buying_a_house",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two extra costs.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "total-ownership-cost-calculator",
+                "title": "Total ownership cost calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maintenance-taxes-transaction-costs",
+        "number": 7,
+        "title": "Maintenance, taxes and transaction costs",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Maintenance and repairs.",
+          "Property tax.",
+          "Home insurance.",
+          "Costs when you sell."
+        ],
+        "takeaway": "Owning has ongoing costs; include them.",
+        "action": "Ask a home owner about their yearly costs.",
+        "reflect": "What do owners wish they had known?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Maintenance, taxes and transaction costs",
+                "video": "upcoming",
+                "script": "PFG_M05-3_V07_Maintenance_taxes_and_transaction_costs",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "maintenance",
+                "name": "Maintenance",
+                "explanation": "Repairs, society charges and upkeep, every year you own."
+              },
+              {
+                "id": "registration-and-transaction-costs",
+                "name": "Registration and transaction costs",
+                "explanation": "Stamp duty, registration, brokerage and legal fees on top of the price."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one yearly ownership cost.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "property-appreciation",
+        "number": 8,
+        "title": "Understanding property appreciation",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Appreciation varies by location and time.",
+          "Look at returns after costs.",
+          "Property is slow to sell.",
+          "Keep expectations realistic."
+        ],
+        "takeaway": "Property appreciation varies and is illiquid; judge it after costs.",
+        "action": "Compare a local price change with inflation over the same years.",
+        "reflect": "Why do we hear only the success stories?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding property appreciation",
+                "video": "upcoming",
+                "script": "PFG_M05-3_V08_Understanding_property_appreciation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "property-appreciation",
+                "name": "Property appreciation",
+                "explanation": "A rise in the property's price. It is possible, not certain."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Does property always rise?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "property-appreciation-scenario",
+                "title": "Property appreciation scenario",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "renting-may-make-more-sense",
+        "number": 9,
+        "title": "When renting may make more sense",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "When you may move.",
+          "Early career: when building savings.",
+          "When prices are high relative to rent.",
+          "When you invest the difference."
+        ],
+        "takeaway": "Renting can suit mobility, early careers or high prices.",
+        "action": "Write two situations in which you would keep renting.",
+        "reflect": "How do you handle family pressure to buy?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "When renting may make more sense",
+                "video": "upcoming",
+                "script": "PFG_M05-3_V09_When_renting_may_make_more_sense",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "opportunity-cost",
+                "name": "Opportunity cost",
+                "explanation": "What you give up when you choose one use of money over another.",
+                "alsoIn": "1.8"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one case for renting.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "plan-home-purchase",
+        "number": 10,
+        "title": "How to plan for a home purchase",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Set an affordable price.",
+          "Save the down payment.",
+          "Build your credit score.",
+          "Keep an emergency fund and cost buffer."
+        ],
+        "takeaway": "Set a budget, save the down payment, build credit and keep buffers.",
+        "action": "Write your home plan with a date, budget and savings step.",
+        "reflect": "What must be true before you buy?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to plan for a home purchase",
+                "video": "upcoming",
+                "script": "PFG_M05-3_V10_How_to_plan_for_a_home_purchase",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name three steps.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Compare buying a hypothetical ₹50 lakh home with renting a similar property. Include transaction and maintenance costs.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a home buyer, a tenant, a bank loan specialist and a property professional.",
+        "required": false
+      },
+      "assessment": {
+        "id": "home-buying-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 146,
+        "title": "Can I Afford This House? The Complete Checklist",
+        "covers": "Can I afford this house; income, savings, EMI and costs checklist; a worked example",
+        "release": "2028-03-10",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 147,
+        "title": "How Much Home Loan Can You Get?",
+        "covers": "Home loan eligibility amount; income, EMI ratio, tenure; estimate yours",
+        "release": "2028-03-13",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 148,
+        "title": "How Much Down Payment Do You Need for a House?",
+        "covers": "Down payment needed; loan-to-value rules; saving plan",
+        "release": "2028-03-16",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 149,
+        "title": "Hidden Costs of Buying a House",
+        "covers": "Hidden costs of buying a house; stamp duty, registration, interiors; budget for them",
+        "release": "2028-03-19",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 160,
+        "title": "Can I Afford a Second Home or Investment Property?",
+        "covers": "Second home or investment property; cash flow, loan, returns; risks",
+        "release": "2028-04-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 181,
+        "title": "Rent vs Buy: How to Decide With Numbers",
+        "covers": "Rent vs buy; total cost both ways; decide with numbers",
+        "release": "2028-06-22",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 182,
+        "title": "Price-to-Rent Ratio: Is Your City Better for Renting?",
+        "covers": "Price-to-rent ratio; what it says about your city; worked example",
+        "release": "2028-06-25",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 183,
+        "title": "Break-Even Point: How Long Before Buying Beats Renting?",
+        "covers": "Break-even point for buying; years until buying wins; inputs that change it",
+        "release": "2028-06-28",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 184,
+        "title": "Rent and Invest the Difference: Does It Win?",
+        "covers": "Rent and invest the difference; when it wins; assumptions",
+        "release": "2028-07-01",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 185,
+        "title": "When Renting Is the Smarter Choice",
+        "covers": "When renting is smarter; mobility, prices, career stage",
+        "release": "2028-07-04",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 186,
+        "title": "When Buying a House Makes Sense",
+        "covers": "When buying makes sense; stability, prices, family needs",
+        "release": "2028-07-07",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 187,
+        "title": "Rental Yield: Is Your Property Earning Enough?",
+        "covers": "Rental yield; calculate it; compare with other returns",
+        "release": "2028-07-10",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 189,
+        "title": "Home Loan vs Rent Plus SIP: A Side-by-Side Comparison",
+        "covers": "Home loan vs rent plus SIP; 20-year comparison; what decides it",
+        "release": "2028-07-16",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 190,
+        "title": "How to Choose Between Two Homes",
+        "covers": "Choose between two homes; location, cost, resale; a scorecard",
+        "release": "2028-07-19",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 191,
+        "title": "Ready-to-Move vs Under-Construction Property",
+        "covers": "Ready-to-move vs under-construction; price, risk, GST; which suits you",
+        "release": "2028-07-22",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 194,
+        "title": "How to Pay Off Your Home Loan Faster",
+        "covers": "Pay off a home loan faster; prepayment strategies; interest saved",
+        "release": "2028-07-31",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 195,
+        "title": "Home Loan Balance Transfer: Is It Worth It?",
+        "covers": "Home loan balance transfer; savings vs costs; when it is worth it",
+        "release": "2028-08-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 196,
+        "title": "How to Check a Property Before Buying: Legal Documents Checklist",
+        "covers": "Legal checks before buying; title, approvals, documents",
+        "release": "2028-08-06",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 197,
+        "title": "RERA Explained: How It Protects Home Buyers",
+        "covers": "RERA; how it protects buyers; how to check a project",
+        "release": "2028-08-09",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 198,
+        "title": "Stamp Duty and Registration: Costs by State Explained",
+        "covers": "Stamp duty and registration; how they are calculated; state differences",
+        "release": "2028-08-12",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 199,
+        "title": "Carpet, Built-Up and Super Built-Up Area: Don't Get Cheated",
+        "covers": "Carpet, built-up and super built-up area; compare prices fairly",
+        "release": "2028-08-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 200,
+        "title": "Builder Flat vs Resale Flat: Pros and Cons",
+        "covers": "Builder flat vs resale; pros, cons, checks",
+        "release": "2028-08-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 201,
+        "title": "How to Negotiate a Property Price",
+        "covers": "Negotiate a property price; research and timing; what to ask",
+        "release": "2028-08-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 202,
+        "title": "Joint Home Loan With a Spouse: Tax and Ownership Benefits",
+        "covers": "Joint home loan with a spouse; tax and ownership benefits",
+        "release": "2028-08-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 203,
+        "title": "Property in a Wife's Name: What Really Changes?",
+        "covers": "Property in a wife's name; stamp duty, tax, ownership facts",
+        "release": "2028-08-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 205,
+        "title": "Plot Purchase Mistakes That Cost Lakhs",
+        "covers": "Plot purchase mistakes; legal and zoning checks; costly errors",
+        "release": "2028-09-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 206,
+        "title": "Rental Agreement Essentials: What to Check Before Signing",
+        "covers": "Rental agreement essentials; clauses to check; deposit rules",
+        "release": "2028-09-05",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 207,
+        "title": "How to Become a Landlord: Costs, Taxes and Risks",
+        "covers": "Becoming a landlord; costs, taxes, risks; real net return",
+        "release": "2028-09-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 209,
+        "title": "Renovation vs Moving: Which Gives Better Value?",
+        "covers": "Renovate or move; costs vs value; decide with numbers",
+        "release": "2028-09-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 213,
+        "title": "Maintenance, Society Charges and Property Tax: The Ongoing Costs",
+        "covers": "Ongoing property costs; maintenance, society charges, property tax",
+        "release": "2028-09-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 215,
+        "title": "How to Sell Your House: Pricing, Taxes and Timing",
+        "covers": "Sell your house; pricing, tax, timing",
+        "release": "2028-10-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

@@ -1,0 +1,507 @@
+{
+  "level": {
+    "id": "family-house",
+    "number": 5,
+    "name": "Family House",
+    "title": "Financial Planning"
+  },
+  "module": {
+    "id": "family-goals",
+    "number": 4,
+    "title": "Plan for children's education and family goals",
+    "problem": "Education costs are increasing. How do I prepare without disturbing my other financial goals?",
+    "outcome": "You can estimate and fund education and family goals.",
+    "topics": [
+      {
+        "id": "future-education-costs",
+        "number": 1,
+        "title": "Understanding future education costs",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Start with today's cost.",
+          "Count years to the goal.",
+          "Inflate it.",
+          "₹10 lakh at 8% for 15 years is about ₹31.7 lakh."
+        ],
+        "takeaway": "Inflate today's fees to find the future cost.",
+        "action": "Find the current fee for one course you are considering.",
+        "reflect": "How much should cost shape the choice of course?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding future education costs",
+                "video": "upcoming",
+                "script": "PFG_M05-4_V01_Understanding_future_education_costs",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Why estimate future cost?",
+                "answer": "Fees rise.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "inflation-education",
+        "number": 2,
+        "title": "Inflation in education",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Education inflation is often higher.",
+          "Costs can double quickly.",
+          "Use the Rule of 72.",
+          "Plan with a realistic rate."
+        ],
+        "takeaway": "Education inflation can be high; plan with a realistic rate.",
+        "action": "Compare a school fee today with five years ago.",
+        "reflect": "Why does education rise faster than other costs?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Inflation in education",
+                "video": "upcoming",
+                "script": "PFG_M05-4_V02_Inflation_in_education",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "education-inflation",
+                "name": "Education inflation",
+                "explanation": "The yearly rise in fees, often faster than other prices."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "At 8%, cost doubles in?",
+                "answer": "About 9 years.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "education-cost-inflation-calculator",
+                "title": "Education cost inflation calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "estimating-future-education-expenses",
+        "number": 3,
+        "title": "Estimating future education expenses",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Tuition fees.",
+          "Living costs.",
+          "Books, travel and devices.",
+          "Inflate the total."
+        ],
+        "takeaway": "Include fees, living and other costs, then inflate.",
+        "action": "Add hostel, travel and books to your estimate.",
+        "reflect": "Which cost is easiest to miss?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Estimating future education expenses",
+                "video": "upcoming",
+                "script": "PFG_M05-4_V03_Estimating_future_education_expenses",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "future-value",
+                "name": "Future value",
+                "explanation": "What today's amount could become by a later date.",
+                "alsoIn": "2.6"
+              },
+              {
+                "id": "contribution-requirement",
+                "name": "Contribution requirement",
+                "explanation": "What you need to save each month to close the gap."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two non-fee costs.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "education-funding-simulator",
+                "title": "Education funding simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "planning-multiple-family-goals",
+        "number": 4,
+        "title": "Planning multiple family goals",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "List all goals.",
+          "Put them on a timeline.",
+          "Watch overlapping years.",
+          "Fund each separately."
+        ],
+        "takeaway": "Map family goals on a timeline and fund each separately.",
+        "action": "List your family goals with dates on one line.",
+        "reflect": "Which two goals clash?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Planning multiple family goals",
+                "video": "upcoming",
+                "script": "PFG_M05-4_V04_Planning_multiple_family_goals",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "goal-prioritisation",
+                "name": "Goal prioritisation",
+                "explanation": "Choosing which goal gets money first when you cannot fund them all.",
+                "alsoIn": "5.1"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Why separate goals?",
+                "answer": "Clarity.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "multiple-goal-allocation-planner",
+                "title": "Multiple goal allocation planner",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "time-horizon-asset-allocation",
+        "number": 5,
+        "title": "Time horizon and asset allocation",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Long horizons can take more growth.",
+          "Near goals need safety.",
+          "Shift to safety as the date nears.",
+          "A glide path shows the shift."
+        ],
+        "takeaway": "Shift from growth to safety as the goal approaches.",
+        "action": "Match each education goal to its number of years.",
+        "reflect": "What should change as the date gets close?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Time horizon and asset allocation",
+                "video": "upcoming",
+                "script": "PFG_M05-4_V05_Time_horizon_and_asset_allocation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "goal-horizon",
+                "name": "Goal horizon",
+                "explanation": "The years left before the first fee is due."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Goal in 2 years: growth or safety?",
+                "answer": "Safety.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "education-funding-vs-other-priorities",
+        "number": 6,
+        "title": "Education funding vs other priorities",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Education can be partly funded by loans.",
+          "Retirement can't be borrowed.",
+          "Fund both in balance.",
+          "Talk: discuss with family."
+        ],
+        "takeaway": "Balance education with retirement, which can't be borrowed.",
+        "action": "Check that education saving does not empty your retirement plan.",
+        "reflect": "Whose goal comes first, and why is that hard?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Education funding vs other priorities",
+                "video": "upcoming",
+                "script": "PFG_M05-4_V06_Education_funding_vs_other_priorities",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Can you borrow for retirement?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "happens-if-target-amount-changes",
+        "number": 7,
+        "title": "What happens if the target amount changes?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Re-estimate the cost.",
+          "Check if you're ahead or behind.",
+          "Adjust contributions.",
+          "Review yearly."
+        ],
+        "takeaway": "Re-estimate, check the gap and adjust contributions.",
+        "action": "Recalculate the goal with a cost 20% higher.",
+        "reflect": "What would your plan B be?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What happens if the target amount changes?",
+                "video": "upcoming",
+                "script": "PFG_M05-4_V07_What_happens_if_the_target_amount_changes",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "funding-gap",
+                "name": "Funding gap",
+                "explanation": "Future cost minus what your savings are on track to reach."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "First step when target changes?",
+                "answer": "Re-estimate.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "funding-gap-visualiser",
+                "title": "Funding gap visualiser",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Estimate the future cost of a hypothetical degree and create a funding plan.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a parent who has funded higher education and discuss their planning experience.",
+        "required": false
+      },
+      "assessment": {
+        "id": "family-goals-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 152,
+        "title": "Can I Afford to Have a Child?",
+        "covers": "Can I afford a child; first years' costs; insurance and savings plan",
+        "release": "2028-03-28",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 153,
+        "title": "Can I Afford to Get Married?",
+        "covers": "Can I afford to marry; wedding and setup costs; merging finances",
+        "release": "2028-03-31",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 154,
+        "title": "Can I Afford to Study Abroad?",
+        "covers": "Can I afford to study abroad; total cost, loans, return on investment; decision checklist",
+        "release": "2028-04-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 161,
+        "title": "Can I Afford Private School for My Kids?",
+        "covers": "Private school costs; yearly total; plan alongside other goals",
+        "release": "2028-04-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 170,
+        "title": "Education Loan Guide: Rates, Tax Benefit and Repayment",
+        "covers": "Education loan; rates, Section 80E benefit, repayment",
+        "release": "2028-05-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 325,
+        "title": "Saving for Your Child's Education",
+        "covers": "Save for a child's education; cost, inflation, plan",
+        "release": "2029-08-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 330,
+        "title": "Planning Finances for a Baby: The First Year",
+        "covers": "Plan for a baby's first year; costs and insurance",
+        "release": "2029-09-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "level": {
+    "id": "family-house",
+    "number": 5,
+    "name": "Family House",
+    "title": "Financial Planning"
+  },
+  "module": {
+    "id": "financial-goals",
+    "number": 1,
+    "title": "Set financial goals",
+    "problem": "I want to buy a house, travel, educate my children and retire comfortably. How do I plan for all these goals?",
+    "outcome": "You can set, price and prioritise financial goals.",
+    "topics": [
+      {
+        "id": "financial-goal-planning",
+        "number": 1,
+        "title": "What is financial goal planning?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A goal has a purpose, an amount and a date.",
+          "Planning helps many goals share one income.",
+          "List, cost, prioritise, fund and review.",
+          "Meena wants a bike, a trip and a fund for her parents."
+        ],
+        "takeaway": "A goal has a purpose, amount and date; planning makes goals share income.",
+        "action": "Write three goals that matter to you.",
+        "reflect": "Which goal is really someone else's?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is financial goal planning?",
+                "video": "upcoming",
+                "script": "PFG_M05-1_V01_What_is_financial_goal_planning",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is ‘be rich’ a goal?",
+                "answer": "No, it's a wish.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "short-term-medium-term-long",
+        "number": 2,
+        "title": "Short-term, medium-term and long-term goals",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Short-term: under about three years.",
+          "Medium-term: three to seven years.",
+          "Long-term: over seven years.",
+          "Short goals need safety; long goals can use growth."
+        ],
+        "takeaway": "Time horizon guides how you save for each goal.",
+        "action": "Sort your goals by years to go.",
+        "reflect": "How did the time frame change your plan?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Short-term, medium-term and long-term goals",
+                "video": "upcoming",
+                "script": "PFG_M05-1_V02_Shortterm_mediumterm_and_longterm_goals",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "time-horizon",
+                "name": "Time horizon",
+                "explanation": "The number of years before you need the money.",
+                "alsoIn": "2.3"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Retirement in 25 years?",
+                "answer": "Long-term.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "make-financial-goals-measurable",
+        "number": 3,
+        "title": "How to make financial goals measurable",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Name the amount.",
+          "Name the date.",
+          "Adjust for inflation.",
+          "Track progress monthly."
+        ],
+        "takeaway": "Measurable goals have an amount, a date and inflation adjustment.",
+        "action": "Add an amount and a date to one vague goal.",
+        "reflect": "Which part was hardest to pin down?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to make financial goals measurable",
+                "video": "upcoming",
+                "script": "PFG_M05-1_V03_How_to_make_financial_goals_measurable",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "smart-goals",
+                "name": "SMART goals",
+                "explanation": "Goals that are specific, measurable, achievable, relevant and time-bound."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Rewrite “save more” as a measurable goal.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "financial-goal-planner",
+                "title": "Financial goal planner",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prioritising-multiple-financial-goals",
+        "number": 4,
+        "title": "Prioritising multiple financial goals",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Safety goals come first.",
+          "Then non-negotiable goals.",
+          "Then flexible goals.",
+          "Delay or shrink lower priorities."
+        ],
+        "takeaway": "Fund safety first, then essentials, then flexible goals.",
+        "action": "Rank your goals and accept what can wait.",
+        "reflect": "How would a couple settle different priorities?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Prioritising multiple financial goals",
+                "video": "upcoming",
+                "script": "PFG_M05-1_V04_Prioritising_multiple_financial_goals",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "goal-prioritisation",
+                "name": "Goal prioritisation",
+                "explanation": "Choosing which goal gets money first when you cannot fund them all."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Emergency fund or holiday first?",
+                "answer": "Emergency fund.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "multiple-goal-prioritisation-tool",
+                "title": "Multiple goal prioritisation tool",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "goal-cost-vs-available-resources",
+        "number": 5,
+        "title": "Goal cost vs available resources",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Add up monthly savings needed.",
+          "Compare with your surplus.",
+          "Find the gap.",
+          "Extend dates, reduce amounts or earn more."
+        ],
+        "takeaway": "If goals exceed resources, adjust dates, amounts or income.",
+        "action": "Compare one goal's future cost with what you already have.",
+        "reflect": "Reduce, delay or save more: which would you choose?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Goal cost vs available resources",
+                "video": "upcoming",
+                "script": "PFG_M05-1_V05_Goal_cost_vs_available_resources",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "target-amount",
+                "name": "Target amount",
+                "explanation": "What the goal will cost when you reach it."
+              },
+              {
+                "id": "inflation-adjusted-goals",
+                "name": "Inflation-adjusted goals",
+                "explanation": "Goals priced in future rupees, not today's."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two ways to close a goal gap.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "monthly-savings-required",
+        "number": 6,
+        "title": "How to calculate the monthly savings required",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "First inflate the cost.",
+          "Without returns: divide by months.",
+          "With returns, you need less.",
+          "₹3 lakh over 36 months is about ₹8,300 without returns."
+        ],
+        "takeaway": "Monthly savings = future cost spread over months, less with returns.",
+        "action": "Work out the monthly amount for your first goal.",
+        "reflect": "Does it fit your budget today?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to calculate the monthly savings required",
+                "video": "upcoming",
+                "script": "PFG_M05-1_V06_How_to_calculate_the_monthly_savings_required",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "required-contribution",
+                "name": "Required contribution",
+                "explanation": "The monthly amount that gets you to the target on time."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹1.2L in 12 months, no returns?",
+                "answer": "₹10,000.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "goal-based-savings-calculator",
+                "title": "Goal-based savings calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "happens-goals-change",
+        "number": 7,
+        "title": "What happens when your goals change?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Life events change goals.",
+          "Review goals yearly.",
+          "Reallocate savings carefully.",
+          "Keep core: protect essential goals."
+        ],
+        "takeaway": "Review goals yearly and adjust while protecting essentials.",
+        "action": "Choose when you will next review your goals.",
+        "reflect": "How do you let go of an old goal?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What happens when your goals change?",
+                "video": "upcoming",
+                "script": "PFG_M05-1_V07_What_happens_when_your_goals_change",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "goal-probability",
+                "name": "Goal probability",
+                "explanation": "How likely you are to reach the goal if returns are lower than hoped."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "How often review goals?",
+                "answer": "Yearly.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "target-vs-actual-progress-tracker",
+                "title": "Target vs actual progress tracker",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Choose three financial goals and create a hypothetical funding plan for each.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a family planning for a home, education and retirement simultaneously.",
+        "required": false
+      },
+      "assessment": {
+        "id": "financial-goals-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 2,
+        "title": "New Year Money Reset: Your Financial Goals for the Year",
+        "covers": "Review last year's money; set 3 clear goals; turn each goal into a monthly number",
+        "release": "2027-01-03",
+        "repeatsYearly": true,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 14,
+        "title": "The 5 Stages of Financial Life",
+        "covers": "The 5 life stages; money priorities at each; what to set up now for the next",
+        "release": "2027-02-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 137,
+        "title": "How to Set SMART Financial Goals",
+        "covers": "SMART goals; specific, measurable, timed; turn one goal into a plan",
+        "release": "2028-02-12",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 141,
+        "title": "Can I Afford This Car? A Simple Test",
+        "covers": "Can I afford this car; a simple test; total cost vs income",
+        "release": "2028-02-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 142,
+        "title": "New Car vs Used Car: Which Saves More?",
+        "covers": "New vs used car; depreciation and running costs; which saves more",
+        "release": "2028-02-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 143,
+        "title": "Buy vs Lease vs Subscribe: Getting a Car",
+        "covers": "Buy, lease or subscribe a car; costs compared; who each suits",
+        "release": "2028-03-01",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 144,
+        "title": "The True Cost of Owning a Car",
+        "covers": "True cost of owning a car; fuel, insurance, upkeep, depreciation; yearly total",
+        "release": "2028-03-04",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 225,
+        "title": "Time Horizon: Matching Investments to Goals",
+        "covers": "Match investments to time horizon; short, medium, long goals",
+        "release": "2028-11-01",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 226,
+        "title": "Goal-Based Investing: A Step-by-Step Plan",
+        "covers": "Goal-based investing; step-by-step plan; track progress",
+        "release": "2028-11-04",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 235,
+        "title": "Investing in Your 20s, 30s, 40s and 50s",
+        "covers": "Investing in your 20s, 30s, 40s and 50s; priorities by decade",
+        "release": "2028-12-01",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 322,
+        "title": "Money Lessons for Your 30s",
+        "covers": "Money lessons for your 30s; goals, family, protection",
+        "release": "2029-08-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 323,
+        "title": "Money Lessons for Your 40s",
+        "covers": "Money lessons for your 40s; catch-up and balance",
+        "release": "2029-08-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

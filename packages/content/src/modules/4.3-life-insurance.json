@@ -1,0 +1,652 @@
+{
+  "level": {
+    "id": "shelter",
+    "number": 4,
+    "name": "The Shelter",
+    "title": "Financial Protection"
+  },
+  "module": {
+    "id": "life-insurance",
+    "number": 3,
+    "title": "Understand life insurance",
+    "problem": "If I am no longer around, how will my family manage financially?",
+    "outcome": "You understand life insurance types and can estimate a family's cover need.",
+    "topics": [
+      {
+        "id": "life-insurance-exists",
+        "number": 1,
+        "title": "Why life insurance exists",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "It gives your family money to live on if your income stops.",
+          "You need it if someone depends on you or you have debts.",
+          "The risk it covers is a family losing its earner.",
+          "Its main job is protection."
+        ],
+        "takeaway": "Life insurance replaces income for dependants.",
+        "action": "List who depends on your income.",
+        "reflect": "Who does not need life insurance?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why life insurance exists",
+                "video": "upcoming",
+                "script": "PFG_M04-3_V01_Why_life_insurance_exists",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "insurable-interest",
+                "name": "Insurable interest",
+                "explanation": "You can insure a life only if its loss would hurt you financially."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Main job of life insurance?",
+                "answer": "Protect dependants.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "family-income-replacement-calculator",
+                "title": "Family income replacement calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "term-insurance",
+        "number": 2,
+        "title": "Term insurance explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Term pays only on death within the term.",
+          "High cover for low premium.",
+          "Nothing is paid if you survive.",
+          "Suits most families' protection needs."
+        ],
+        "takeaway": "Term insurance gives high cover for low premium; it's pure protection.",
+        "action": "Write the years your family would need support.",
+        "reflect": "Why do people dislike a policy that pays nothing back?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Term insurance explained",
+                "video": "upcoming",
+                "script": "PFG_M04-3_V02_Term_insurance_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "policyholder",
+                "name": "Policyholder",
+                "explanation": "The person who owns the policy and pays for it."
+              },
+              {
+                "id": "life-assured",
+                "name": "Life assured",
+                "explanation": "The person whose life is covered."
+              },
+              {
+                "id": "death-benefit",
+                "name": "Death benefit",
+                "explanation": "The money paid if the life assured dies during the term."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Does term pay on survival?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "whole-life-endowment-policies",
+        "number": 3,
+        "title": "Whole life and endowment policies",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Endowments combine cover and savings.",
+          "Cover is usually lower.",
+          "Returns are often modest.",
+          "Whole life covers lifelong."
+        ],
+        "takeaway": "Endowments mix savings with lower cover; returns are often modest.",
+        "action": "Read the benefits page of one such policy.",
+        "reflect": "What makes these policies attractive to buyers?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Whole life and endowment policies",
+                "video": "upcoming",
+                "script": "PFG_M04-3_V03_Whole_life_and_endowment_policies",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "surrender-value",
+                "name": "Surrender value",
+                "explanation": "What you get back if you end certain policies early. It can be much less than you paid."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Higher cover per rupee: term or endowment?",
+                "answer": "Term.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "policy-comparison-tool",
+                "title": "Policy comparison tool",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ulips",
+        "number": 4,
+        "title": "ULIPs explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "ULIPs combine cover and market-linked funds.",
+          "They carry several charges.",
+          "There's a lock-in.",
+          "Compare with separate cover and investing."
+        ],
+        "takeaway": "ULIPs mix cover and investing with charges and lock-ins.",
+        "action": "List all the charges in one sample ULIP.",
+        "reflect": "Is it helpful to combine two goals in one product?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "ULIPs explained",
+                "video": "upcoming",
+                "script": "PFG_M04-3_V04_ULIPs_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Are ULIP returns market-linked?",
+                "answer": "Yes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "insurance-vs-investment",
+        "number": 5,
+        "title": "Insurance vs investment",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "They do different jobs.",
+          "Bundling can mean lower cover and higher costs.",
+          "Separating gives flexibility.",
+          "Judge each on its merits."
+        ],
+        "takeaway": "Judge protection and investing separately.",
+        "action": "Separate your cover from your investments on paper.",
+        "reflect": "How would you explain this to a parent?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Insurance vs investment",
+                "video": "upcoming",
+                "script": "PFG_M04-3_V05_Insurance_vs_investment",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Two jobs?",
+                "answer": "Protect and grow.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "insurance-vs-investment-scenario-comparison",
+                "title": "Insurance vs investment scenario comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sum-assured",
+        "number": 6,
+        "title": "Sum assured",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Sum assured is the payout.",
+          "Expenses times years, plus debts and goals, minus assets.",
+          "Review after life changes."
+        ],
+        "takeaway": "Cover should match expenses, debts and goals minus assets.",
+        "action": "Estimate the cover your family would need after your savings and loans.",
+        "reflect": "What do people leave out of this estimate?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Sum assured",
+                "video": "upcoming",
+                "script": "PFG_M04-3_V06_Sum_assured",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "sum-assured",
+                "name": "Sum assured",
+                "explanation": "The amount a life policy promises to pay."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What reduces cover needed?",
+                "answer": "Existing assets.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "life-insurance-needs-estimator",
+                "title": "Life insurance needs estimator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "premium-policy-tenure",
+        "number": 7,
+        "title": "Premium and policy tenure",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Premiums depend on age, health and habits.",
+          "Cover until responsibilities end.",
+          "Buying early is cheaper.",
+          "Disclose smoking and health honestly."
+        ],
+        "takeaway": "Match tenure to responsibilities; disclose honestly.",
+        "action": "Match your cover's end date with your last major responsibility.",
+        "reflect": "Until what age would you need cover?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Premium and policy tenure",
+                "video": "upcoming",
+                "script": "PFG_M04-3_V07_Premium_and_policy_tenure",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "premium",
+                "name": "Premium",
+                "explanation": "The price you pay to keep a policy active.",
+                "alsoIn": "4.2"
+              },
+              {
+                "id": "policy-term",
+                "name": "Policy term",
+                "explanation": "The number of years the cover lasts."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "When should cover end?",
+                "answer": "When dependants are independent.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nominee-beneficiary",
+        "number": 8,
+        "title": "Nominee and beneficiary",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "The nominee receives the payout.",
+          "Update after life events.",
+          "You can split among nominees.",
+          "Legal heirs may differ; see Module 5.6."
+        ],
+        "takeaway": "Keep nominees updated.",
+        "action": "Check that every policy has an up-to-date nominee.",
+        "reflect": "Have you told your nominee?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Nominee and beneficiary",
+                "video": "upcoming",
+                "script": "PFG_M04-3_V08_Nominee_and_beneficiary",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "nominee",
+                "name": "Nominee",
+                "explanation": "The person named to receive the claim money."
+              },
+              {
+                "id": "beneficiary",
+                "name": "Beneficiary",
+                "explanation": "The person who is meant to benefit from the money in the end."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Why update nominees?",
+                "answer": "Life changes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "exclusions-claim-process",
+        "number": 9,
+        "title": "Exclusions and claim process",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Common exclusions include the suicide clause period and non-disclosure.",
+          "Claims need key documents.",
+          "Insurers settle within set timelines.",
+          "Tell your family about the policy."
+        ],
+        "takeaway": "Know exclusions, keep documents ready and inform family.",
+        "action": "Check that your proposal form disclosed everything honestly.",
+        "reflect": "Why does disclosure matter so much?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Exclusions and claim process",
+                "video": "upcoming",
+                "script": "PFG_M04-3_V09_Exclusions_and_claim_process",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Main rejection reason?",
+                "answer": "Non-disclosure.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "common-life-insurance-mistakes",
+        "number": 10,
+        "title": "Common life insurance mistakes",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Choosing cover far below what your family would need.",
+          "Buying for returns.",
+          "Hiding facts.",
+          "Letting policies lapse."
+        ],
+        "takeaway": "Insure enough, buy for protection, disclose fully and keep policies active.",
+        "action": "Review one policy you own and write why you bought it.",
+        "reflect": "Which mistake is hardest to undo?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Common life insurance mistakes",
+                "video": "upcoming",
+                "script": "PFG_M04-3_V10_Common_life_insurance_mistakes",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one mistake.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Estimate the financial protection requirement for a hypothetical family with income, dependants and outstanding loans.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a qualified insurance adviser about how to assess coverage requirements.",
+        "required": false
+      },
+      "assessment": {
+        "id": "life-insurance-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 91,
+        "title": "The 10x Income Rule: How Much Life Cover Do You Need?",
+        "covers": "The 10x income rule; how much life cover; better ways to calculate it",
+        "release": "2027-09-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 180,
+        "title": "Loan Insurance: Is It Worth Buying?",
+        "covers": "Loan insurance; what it covers; compare with term cover",
+        "release": "2028-06-19",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 251,
+        "title": "How Much Life Insurance Do You Really Need?",
+        "covers": "How much life cover; needs-based calculation; worked example",
+        "release": "2029-01-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 252,
+        "title": "Term Insurance vs Endowment vs ULIP",
+        "covers": "Term vs endowment vs ULIP; cost and cover compared; which to buy",
+        "release": "2029-01-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 261,
+        "title": "How to Read a Term Insurance Policy: Exclusions and Claims",
+        "covers": "Read a term policy; exclusions and claim conditions",
+        "release": "2029-02-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 263,
+        "title": "Riders: Which Add-Ons Are Worth Buying?",
+        "covers": "Riders; which add-ons are worth it; costs",
+        "release": "2029-02-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

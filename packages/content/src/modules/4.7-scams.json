@@ -1,0 +1,644 @@
+{
+  "level": {
+    "id": "shelter",
+    "number": 4,
+    "name": "The Shelter",
+    "title": "Financial Protection"
+  },
+  "module": {
+    "id": "scams",
+    "number": 7,
+    "title": "Protect against fraud and financial scams",
+    "problem": "I see people promising guaranteed returns, easy loans and quick wealth. How do I identify scams?",
+    "outcome": "You can recognise financial scams and respond appropriately.",
+    "topics": [
+      {
+        "id": "common-financial-scams-india",
+        "number": 1,
+        "title": "Common financial scams in India",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Fake investment groups.",
+          "Illegal loan apps.",
+          "Fake KYC and job scams.",
+          "Lottery and prize scams."
+        ],
+        "takeaway": "Know the common scam patterns.",
+        "action": "Talk to one older relative about a current scam.",
+        "reflect": "What scam has reached your phone lately?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Common financial scams in India",
+                "video": "upcoming",
+                "script": "PFG_M04-7_V01_Common_financial_scams_in_India",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two common scams.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "scam-identification-quiz",
+                "title": "Scam identification quiz",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ponzi-schemes",
+        "number": 2,
+        "title": "Ponzi schemes explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "New investors' money pays old investors.",
+          "Steady, unusually high returns.",
+          "Collapse is inevitable.",
+          "Later investors lose most."
+        ],
+        "takeaway": "Ponzi schemes pay old investors with new money and always collapse.",
+        "action": "Write why early investors in such a scheme get paid.",
+        "reflect": "Why do sensible people still fall for it?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Ponzi schemes explained",
+                "video": "upcoming",
+                "script": "PFG_M04-7_V02_Ponzi_schemes_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "ponzi-scheme",
+                "name": "Ponzi scheme",
+                "explanation": "Old investors are paid with new investors' money until it collapses."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Where do Ponzi returns come from?",
+                "answer": "New investors.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pyramid-schemes",
+        "number": 3,
+        "title": "Pyramid schemes explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Earnings come from recruiting.",
+          "It runs out of people quickly.",
+          "Products are often token.",
+          "Loss: most participants lose."
+        ],
+        "takeaway": "Pyramid schemes reward recruiting and most people lose.",
+        "action": "Check one \"business opportunity\" for real products and customers.",
+        "reflect": "How would you refuse a friend who is recruiting?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Pyramid schemes explained",
+                "video": "upcoming",
+                "script": "PFG_M04-7_V03_Pyramid_schemes_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "pyramid-scheme",
+                "name": "Pyramid scheme",
+                "explanation": "Income depends on recruiting people, not on selling something real."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Main income from recruiting?",
+                "answer": "Pyramid sign.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fake-investment-opportunities",
+        "number": 4,
+        "title": "Fake investment opportunities",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Guaranteed high returns.",
+          "Pressure to act now.",
+          "Secret groups and screenshots.",
+          "Unregistered: no regulator registration."
+        ],
+        "takeaway": "Guarantees, urgency, secrecy and no registration are red flags.",
+        "action": "Verify one investment offer on the regulator's official site.",
+        "reflect": "What pressure tactics did you notice?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Fake investment opportunities",
+                "video": "upcoming",
+                "script": "PFG_M04-7_V04_Fake_investment_opportunities",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "guaranteed-return-red-flags",
+                "name": "Guaranteed return red flags",
+                "explanation": "Promises of high, certain and quick gains. Real investments do not work that way."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two red flags.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "suspicious-investment-offer-analyser",
+                "title": "Suspicious investment offer analyser",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "digital-payment-fraud",
+        "number": 5,
+        "title": "Digital payment fraud",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Collect requests need your PIN to send money.",
+          "Screen-sharing apps give control.",
+          "Fake customer care numbers.",
+          "Never share OTP or PIN."
+        ],
+        "takeaway": "Never approve unknown requests, install remote apps or share OTPs.",
+        "action": "Set lower limits on the payment apps you rarely use.",
+        "reflect": "Why do you never need a PIN to receive money?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Digital payment fraud",
+                "video": "upcoming",
+                "script": "PFG_M04-7_V05_Digital_payment_fraud",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "social-engineering",
+                "name": "Social engineering",
+                "explanation": "Tricking people through fear, trust or urgency."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Does entering PIN receive money?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "digital-payment-safety-challenge",
+                "title": "Digital payment safety challenge",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "phishing-impersonation",
+        "number": 6,
+        "title": "Phishing and impersonation",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Phishing uses fake links and sites.",
+          "Impersonators pose as officials.",
+          "Check URLs and call official numbers.",
+          "Pause: slow down."
+        ],
+        "takeaway": "Verify links and callers through official channels.",
+        "action": "Check the sender and address of one suspicious message.",
+        "reflect": "What gives a fake message away?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Phishing and impersonation",
+                "video": "upcoming",
+                "script": "PFG_M04-7_V06_Phishing_and_impersonation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "phishing",
+                "name": "Phishing",
+                "explanation": "Fake messages or sites built to steal your details."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "A message links to your bank with one letter changed in the address. Is it safe?",
+                "answer": "No. Open the bank's app or type the official address yourself.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "fraud-scenario-simulator",
+                "title": "Fraud scenario simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "social-media-financial-influencers",
+        "number": 7,
+        "title": "Social media financial influencers",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Check if they're registered.",
+          "Ask how they're paid.",
+          "Look for evidence, not screenshots.",
+          "Do they mention risks?"
+        ],
+        "takeaway": "Check registration, incentives, evidence and balance before trusting advice online.",
+        "action": "Check whether one creator you follow discloses paid promotions.",
+        "reflect": "What makes an online teacher trustworthy?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Social media financial influencers",
+                "video": "upcoming",
+                "script": "PFG_M04-7_V07_Social_media_financial_influencers",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "unauthorised-solicitation",
+                "name": "Unauthorised solicitation",
+                "explanation": "Someone selling financial products without the required registration."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one question to ask a finfluencer.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "verify-financial-intermediary",
+        "number": 8,
+        "title": "How to verify a financial intermediary",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Use official registries.",
+          "Search by name or number.",
+          "Check details match.",
+          "If in doubt, don't proceed."
+        ],
+        "takeaway": "Verify any intermediary on official registries.",
+        "action": "Look up one adviser's registration number.",
+        "reflect": "What will you ask before you share any details?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to verify a financial intermediary",
+                "video": "upcoming",
+                "script": "PFG_M04-7_V08_How_to_verify_a_financial_intermediary",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "regulatory-verification",
+                "name": "Regulatory verification",
+                "explanation": "Checking a name or licence on the regulator's own website."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Where to verify a mutual fund distributor?",
+                "answer": "AMFI.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "after-suspected-fraud",
+        "number": 9,
+        "title": "What to do after suspected fraud",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Call your bank to block.",
+          "Report on the national cybercrime helpline or portal.",
+          "Keep evidence.",
+          "File complaints."
+        ],
+        "takeaway": "Act fast: call the bank, report officially and keep evidence.",
+        "action": "Save the national cybercrime helpline 1930 and your bank's number.",
+        "reflect": "Why does acting in the first hour matter?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What to do after suspected fraud",
+                "video": "upcoming",
+                "script": "PFG_M04-7_V09_What_to_do_after_suspected_fraud",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "complaint-reporting",
+                "name": "Complaint reporting",
+                "explanation": "Telling your bank, the cybercrime portal and the regulator quickly."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "First step?",
+                "answer": "Call bank.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Analyse ten fictional financial advertisements and identify warning signs.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a cybersecurity professional or financial fraud investigator.",
+        "required": false
+      },
+      "assessment": {
+        "id": "scams-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 104,
+        "title": "Net Banking Safety: 12 Habits That Protect Your Account",
+        "covers": "Net banking safety; 12 protective habits; what to do if something looks wrong",
+        "release": "2027-11-05",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 130,
+        "title": "Credit Card Fraud: What to Do in the First 24 Hours",
+        "covers": "Card fraud; first 24 hours; block, report and claim",
+        "release": "2028-01-22",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 249,
+        "title": "How to Spot Investments Promising Guaranteed High Returns",
+        "covers": "Spot \"guaranteed high return\" offers; red flags; how to verify",
+        "release": "2029-01-12",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 260,
+        "title": "How to Avoid Insurance Mis-Selling",
+        "covers": "Insurance mis-selling; common tricks; how to protect yourself",
+        "release": "2029-02-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 543,
+        "title": "Account Aggregator and Open Banking: Who Sees Your Data?",
+        "covers": "Account Aggregator and open banking; your data",
+        "release": "2031-06-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 545,
+        "title": "Fintech Lending Apps: What to Check Before You Borrow",
+        "covers": "Fintech lending apps; checks before borrowing",
+        "release": "2031-06-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 546,
+        "title": "How to Spot Fake Trading and Loan Apps",
+        "covers": "Spot fake trading and loan apps",
+        "release": "2031-06-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 587,
+        "title": "Common Investment Scams to Watch Out For",
+        "covers": "Common investment scams",
+        "release": "2031-10-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 588,
+        "title": "Ponzi Schemes and Get-Rich-Quick Traps",
+        "covers": "Ponzi schemes and get-rich-quick traps",
+        "release": "2031-10-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 589,
+        "title": "How to Spot a Fake Investment Advisor",
+        "covers": "Spot a fake investment advisor",
+        "release": "2031-10-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 590,
+        "title": "Online Fraud: UPI, Phishing and Card Safety",
+        "covers": "Online fraud; UPI, phishing, card safety",
+        "release": "2031-10-30",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

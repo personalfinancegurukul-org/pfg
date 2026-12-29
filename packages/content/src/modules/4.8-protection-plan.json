@@ -1,0 +1,416 @@
+{
+  "level": {
+    "id": "shelter",
+    "number": 4,
+    "name": "The Shelter",
+    "title": "Financial Protection"
+  },
+  "module": {
+    "id": "protection-plan",
+    "number": 8,
+    "title": "Build a complete protection plan",
+    "problem": "I have savings and investments, but how do I know whether my family is financially protected?",
+    "outcome": "You can build and review a complete household protection plan.",
+    "topics": [
+      {
+        "id": "build-financial-protection-checklist",
+        "number": 1,
+        "title": "Build your financial protection checklist",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Buffer: emergency fund.",
+          "Health, life, accident and property cover.",
+          "Documents and nominees.",
+          "Debts covered."
+        ],
+        "takeaway": "Check buffer, cover, documents, nominees and debts.",
+        "action": "Fill in the checklist for your own household.",
+        "reflect": "Which box was empty?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Build your financial protection checklist",
+                "video": "upcoming",
+                "script": "PFG_M04-8_V01_Build_your_financial_protection_checklist",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "protection-gap",
+                "name": "Protection gap",
+                "explanation": "The difference between the cover you need and the cover you have."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name five checklist items.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "household-protection-dashboard",
+                "title": "Household protection dashboard",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "emergency-fund-vs-insurance",
+        "number": 2,
+        "title": "Emergency fund vs insurance",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Savings handle small and medium shocks.",
+          "Insurance handles large ones.",
+          "They work in layers.",
+          "Gaps: you need both."
+        ],
+        "takeaway": "Savings cover small shocks; insurance covers large ones.",
+        "action": "Write which events your fund covers and which your insurance covers.",
+        "reflect": "Can one replace the other?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Emergency fund vs insurance",
+                "video": "upcoming",
+                "script": "PFG_M04-8_V02_Emergency_fund_vs_insurance",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "emergency-liquidity",
+                "name": "Emergency liquidity",
+                "explanation": "Cash you can reach at once, before any claim is paid."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹5 lakh surgery: savings or insurance?",
+                "answer": "Insurance.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "emergency-vs-insurance-scenario-comparison",
+                "title": "Emergency vs insurance scenario comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "life-health-protection-together",
+        "number": 3,
+        "title": "Life and health protection together",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Health covers bills.",
+          "Life covers income loss.",
+          "With dependants, you need both.",
+          "Coordinate: review them together."
+        ],
+        "takeaway": "Health and life cover do different jobs; families need both.",
+        "action": "Check life and health cover side by side.",
+        "reflect": "Which one would your family notice first?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Life and health protection together",
+                "video": "upcoming",
+                "script": "PFG_M04-8_V03_Life_and_health_protection_together",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "insurance-needs",
+                "name": "Insurance needs",
+                "explanation": "The types and amounts of cover that suit your family."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which covers income loss on death?",
+                "answer": "Life.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "insurance-gap-estimator",
+                "title": "Insurance gap estimator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "outstanding-debt-dependants",
+        "number": 4,
+        "title": "Outstanding debt and dependants",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Debts: list outstanding loans.",
+          "List dependants' needs.",
+          "Cover should handle both.",
+          "Review as loans reduce."
+        ],
+        "takeaway": "Cover should match debts and dependants' needs.",
+        "action": "Add your loans and dependants to your cover estimate.",
+        "reflect": "Who would repay your loans?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Outstanding debt and dependants",
+                "video": "upcoming",
+                "script": "PFG_M04-8_V04_Outstanding_debt_and_dependants",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "household-financial-obligations",
+                "name": "Household financial obligations",
+                "explanation": "Everything your family must keep paying: loans, rent, fees and care."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Should life cover consider loans?",
+                "answer": "Yes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "financial-documents-nominees",
+        "number": 5,
+        "title": "Financial documents and nominees",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Keep a register.",
+          "Update nominees.",
+          "Consider a will.",
+          "Share where things are."
+        ],
+        "takeaway": "Keep documents organised, nominees updated and family informed.",
+        "action": "List accounts, policies and nominees in one place.",
+        "reflect": "Who should know where this list is?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Financial documents and nominees",
+                "video": "upcoming",
+                "script": "PFG_M04-8_V05_Financial_documents_and_nominees",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "nomination",
+                "name": "Nomination",
+                "explanation": "Naming the person who can receive the money if you die.",
+                "alsoIn": "1.5"
+              },
+              {
+                "id": "financial-continuity",
+                "name": "Financial continuity",
+                "explanation": "Your family being able to run its money without you."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Why share the register?",
+                "answer": "Family can act.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "family-financial-continuity-planner",
+                "title": "Family financial continuity planner",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "review-protection-every-year",
+        "number": 6,
+        "title": "Review protection every year",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Review yearly.",
+          "Review after big life events.",
+          "Adjust cover and nominees.",
+          "Record changes."
+        ],
+        "takeaway": "Review protection yearly and after major life events.",
+        "action": "Fix a protection review date for every year.",
+        "reflect": "What changed this year that your cover does not reflect?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Review protection every year",
+                "video": "upcoming",
+                "script": "PFG_M04-8_V06_Review_protection_every_year",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two triggers for a review.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Build a hypothetical household protection checklist.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Sit with your family and walk through one evening of “what if”. Note which papers, passwords or phone numbers nobody could find.",
+        "required": false
+      },
+      "assessment": {
+        "id": "protection-plan-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 339,
+        "title": "Financial Planning for a Medical Emergency",
+        "covers": "Plan for a medical emergency; cover, fund, steps",
+        "release": "2029-10-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 593,
+        "title": "Mistakes to Avoid When Buying Insurance",
+        "covers": "Mistakes when buying insurance",
+        "release": "2031-11-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

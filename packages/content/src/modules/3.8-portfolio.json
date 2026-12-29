@@ -1,0 +1,694 @@
+{
+  "level": {
+    "id": "bank-street",
+    "number": 3,
+    "name": "Bank Street",
+    "title": "Investment Fundamentals"
+  },
+  "module": {
+    "id": "portfolio",
+    "number": 8,
+    "title": "Build and understand a portfolio",
+    "problem": "I understand different investment products, but how do I bring them together?",
+    "outcome": "You can build and review a diversified portfolio.",
+    "topics": [
+      {
+        "id": "portfolio-portfolio",
+        "number": 1,
+        "title": "What is a portfolio?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A portfolio is all your investments together.",
+          "Look at it as one picture.",
+          "It should serve your goals.",
+          "Track allocation, not just items."
+        ],
+        "takeaway": "Look at all your investments together as one portfolio.",
+        "action": "List everything you hold on one page.",
+        "reflect": "Is it a plan or a collection?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is a portfolio?",
+                "video": "upcoming",
+                "script": "PFG_M03-8_V01_What_is_a_portfolio",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What's a portfolio?",
+                "answer": "All your investments together.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "portfolio-builder",
+                "title": "Portfolio builder",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "asset-allocation",
+        "number": 2,
+        "title": "Asset allocation explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Allocation is how money is split across asset classes.",
+          "It drives most of your risk and return.",
+          "For example 60:40 or 80:20.",
+          "Choose by goals and capacity."
+        ],
+        "takeaway": "Asset allocation drives most of your risk and return.",
+        "action": "Calculate the share of each asset class you hold.",
+        "reflect": "Did the real split match your guess?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Asset allocation explained",
+                "video": "upcoming",
+                "script": "PFG_M03-8_V02_Asset_allocation_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "asset-allocation",
+                "name": "Asset allocation",
+                "explanation": "How your money is divided between asset classes."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What drives most risk?",
+                "answer": "Allocation.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "asset-allocation-simulator",
+                "title": "Asset allocation simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "equity-debt-allocation",
+        "number": 3,
+        "title": "Equity and debt allocation",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Equity provides growth.",
+          "Debt provides stability.",
+          "Longer horizons can hold more equity.",
+          "Reduce equity as goals approach."
+        ],
+        "takeaway": "Use horizon to set equity and debt, reducing equity near the goal.",
+        "action": "Write what equity and debt each do for you.",
+        "reflect": "How would the split change for a goal two years away?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Equity and debt allocation",
+                "video": "upcoming",
+                "script": "PFG_M03-8_V03_Equity_and_debt_allocation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "investment-horizon",
+                "name": "Investment horizon",
+                "explanation": "How long you plan to stay invested before using the money.",
+                "alsoIn": "3.1"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "3-year goal: mostly equity?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "diversification-vs-over-diversification",
+        "number": 4,
+        "title": "Diversification vs over-diversification",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Diversification means different, less-correlated assets.",
+          "Similar funds hold the same stocks.",
+          "Too many similar funds adds complexity, not safety.",
+          "Fewer distinct holdings often work better."
+        ],
+        "takeaway": "Diversify across distinct assets; avoid overlapping funds.",
+        "action": "Look for holdings that do the same job.",
+        "reflect": "How many funds are too many?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Diversification vs over-diversification",
+                "video": "upcoming",
+                "script": "PFG_M03-8_V04_Diversification_vs_overdiversification",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "diversification",
+                "name": "Diversification",
+                "explanation": "Spreading money so that one bad result does not sink everything."
+              },
+              {
+                "id": "correlation",
+                "name": "Correlation",
+                "explanation": "Whether two investments tend to move together."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "More funds always means more diversification?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "risk-tolerance-asset-allocation",
+        "number": 5,
+        "title": "Risk tolerance and asset allocation",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Tolerance is comfort with swings.",
+          "Capacity is ability to absorb losses.",
+          "Horizon matters too.",
+          "Use the lower of tolerance and capacity."
+        ],
+        "takeaway": "Allocation should reflect tolerance, capacity and horizon together.",
+        "action": "Compare your allocation with your risk capacity.",
+        "reflect": "What if two partners have different comfort levels?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Risk tolerance and asset allocation",
+                "video": "upcoming",
+                "script": "PFG_M03-8_V05_Risk_tolerance_and_asset_allocation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "risk-tolerance",
+                "name": "Risk tolerance",
+                "explanation": "How much ups and downs you can live with emotionally.",
+                "alsoIn": "2.4"
+              },
+              {
+                "id": "risk-capacity",
+                "name": "Risk capacity",
+                "explanation": "How much loss your finances can absorb, whatever your feelings."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Should age alone set allocation?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "100-minus-age-rule-limitations",
+        "number": 6,
+        "title": "The 100 minus age rule and its limitations",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Equity equals 100 minus age.",
+          "It's a simple start.",
+          "It ignores goals and capacity.",
+          "Adjust it to your situation."
+        ],
+        "takeaway": "100 minus age is a starting point; adjust for your goals and capacity.",
+        "action": "Compare the rule's split with your own situation.",
+        "reflect": "Whom does this rule suit badly?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "The 100 minus age rule and its limitations",
+                "video": "upcoming",
+                "script": "PFG_M03-8_V06_The_100_minus_age_rule_and_its_limitations",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "100 − 35?",
+                "answer": "65%",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rebalancing",
+        "number": 7,
+        "title": "Rebalancing explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Weights drift as markets move.",
+          "Rebalancing restores targets.",
+          "Use a calendar or threshold rule.",
+          "Consider tax and exit loads."
+        ],
+        "takeaway": "Rebalancing restores your target mix and controls risk.",
+        "action": "Choose a date or a drift limit for rebalancing.",
+        "reflect": "Why is it hard to sell what did well?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Rebalancing explained",
+                "video": "upcoming",
+                "script": "PFG_M03-8_V07_Rebalancing_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "rebalancing",
+                "name": "Rebalancing",
+                "explanation": "Bringing your mix back to its target after markets move it."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Why rebalance?",
+                "answer": "Control risk.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "portfolio-rebalancing-simulator",
+                "title": "Portfolio rebalancing simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "happens-one-asset-class-falls",
+        "number": 8,
+        "title": "What happens when one asset class falls?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Other assets may hold steady.",
+          "The portfolio falls less than equity alone.",
+          "In our example, about minus 16 and a half percent.",
+          "Rebalancing buys equity back to target."
+        ],
+        "takeaway": "Diversification softens falls; rebalancing restores the plan.",
+        "action": "Test your sample portfolio with a 30% fall in equity.",
+        "reflect": "What would you feel, and what would you do?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What happens when one asset class falls?",
+                "video": "upcoming",
+                "script": "PFG_M03-8_V08_What_happens_when_one_asset_class_falls",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "portfolio-volatility",
+                "name": "Portfolio volatility",
+                "explanation": "How much your whole portfolio swings, not just one holding."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Does a 60/40 portfolio fall as much as equity?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "market-crash-scenario",
+                "title": "Market crash scenario",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "portfolio-concentration-risk",
+        "number": 9,
+        "title": "Portfolio concentration risk",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Concentration risk is too much in one stock, sector or property.",
+          "Holding mostly your employer's shares links job and savings risk.",
+          "Cap any single holding.",
+          "Review concentration yearly."
+        ],
+        "takeaway": "Avoid putting too much in one holding, sector or property.",
+        "action": "Find your single largest holding and its share.",
+        "reflect": "How much employer stock is too much?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Portfolio concentration risk",
+                "video": "upcoming",
+                "script": "PFG_M03-8_V09_Portfolio_concentration_risk",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Why is employer stock risky?",
+                "answer": "Job and savings tied.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "portfolio-concentration-analyser",
+                "title": "Portfolio concentration analyser",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "review-investment-portfolio",
+        "number": 10,
+        "title": "How to review an investment portfolio",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Check your goals.",
+          "Check allocation drift.",
+          "Check costs.",
+          "Check overlap and concentration."
+        ],
+        "takeaway": "Review goals, allocation, costs and overlap every year.",
+        "action": "Set one yearly review date and write what you will check.",
+        "reflect": "Who could review your thinking with you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to review an investment portfolio",
+                "video": "upcoming",
+                "script": "PFG_M03-8_V10_How_to_review_an_investment_portfolio",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name three review items.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Create a hypothetical ₹10,000 portfolio using different asset allocations. Simulate a market correction and observe how the portfolio changes.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Ask two people of different ages how their money is split between deposits, property, gold and equity, and why. Percentages are enough; nobody needs to share amounts.",
+        "required": false
+      },
+      "assessment": {
+        "id": "portfolio-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 119,
+        "title": "Best and Worst Asset Classes of the Year: Annual Review",
+        "covers": "Best and worst asset classes this year; why they moved; lessons for allocation",
+        "release": "2027-12-20",
+        "repeatsYearly": true,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 222,
+        "title": "Asset Allocation: The Most Important Investing Decision",
+        "covers": "Asset allocation; why it matters most; a simple model",
+        "release": "2028-10-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 223,
+        "title": "Diversification: Why Not to Put All Eggs in One Basket",
+        "covers": "Diversification; across and within assets; examples",
+        "release": "2028-10-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 250,
+        "title": "Build a Conservative Portfolio Step by Step",
+        "covers": "Build a conservative portfolio; asset mix; step by step",
+        "release": "2029-01-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 375,
+        "title": "How to Build a Simple 3-Fund Portfolio",
+        "covers": "A simple 3-fund portfolio; setup and rebalancing",
+        "release": "2030-01-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 390,
+        "title": "How Many Mutual Funds Should You Own?",
+        "covers": "How many mutual funds to own",
+        "release": "2030-03-10",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 395,
+        "title": "How to Build a Mutual Fund Portfolio for Each Goal",
+        "covers": "A mutual fund portfolio for each goal",
+        "release": "2030-03-25",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 413,
+        "title": "How Many Stocks Should You Own?",
+        "covers": "How many stocks to own",
+        "release": "2030-05-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 485,
+        "title": "Mutual Funds vs Direct Stocks vs ETFs: Where Should You Invest?",
+        "covers": "Mutual funds vs stocks vs ETFs; where to invest",
+        "release": "2030-12-19",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 524,
+        "title": "Emerging vs Developed Markets: Where to Invest?",
+        "covers": "Emerging vs developed markets",
+        "release": "2031-04-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

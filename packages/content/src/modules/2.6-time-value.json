@@ -1,0 +1,415 @@
+{
+  "level": {
+    "id": "market",
+    "number": 2,
+    "name": "The Market",
+    "title": "Understanding Money"
+  },
+  "module": {
+    "id": "time-value",
+    "number": 6,
+    "title": "Understand time value of money",
+    "problem": "Should I receive ₹1 lakh today or ₹1 lakh after five years?",
+    "outcome": "You can use present and future value to compare financial choices.",
+    "topics": [
+      {
+        "id": "time-value-money",
+        "number": 1,
+        "title": "What is the time value of money?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Money today is worth more than the same amount later.",
+          "Because money today can earn interest, prices rise over time, and the future is uncertain.",
+          "To compare amounts at different times, bring them to the same point in time.",
+          "This idea is behind loans, investments and every offer with different timings."
+        ],
+        "takeaway": "Timing changes value.",
+        "action": "Think of one payment you would rather receive today, and say why.",
+        "reflect": "₹1 lakh today or ₹1.2 lakh in three years?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is the time value of money?",
+                "video": "upcoming",
+                "script": "PFG_M02-6_V01_What_is_the_time_value_of_money",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which is worth more: ₹1 lakh now or later?",
+                "answer": "Now.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "payment-timing-comparison",
+                "title": "Payment timing comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "present-value",
+        "number": 2,
+        "title": "Present value explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Present value is today's value of money you'll receive later.",
+          "Present value equals future value divided by one plus rate, to the power of years.",
+          "₹1 lakh in five years at 7% is worth about ₹71,300 today.",
+          "A higher rate gives a lower present value."
+        ],
+        "takeaway": "I can find today's value of future money.",
+        "action": "Work out what a future amount you expect is worth today.",
+        "reflect": "How did you choose your discount rate?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Present value explained",
+                "video": "upcoming",
+                "script": "PFG_M02-6_V02_Present_value_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "present-value",
+                "name": "Present value",
+                "explanation": "What a future amount is worth today."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "PV of ₹1,10,000 in 1 year at 10%?",
+                "answer": "₹1,00,000.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "present-value-calculator",
+                "title": "Present value calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "future-value",
+        "number": 3,
+        "title": "Future value explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Future value is what today's money grows to.",
+          "Future value equals present value times one plus rate, to the power of years.",
+          "₹50,000 at 8% for 10 years becomes about ₹1,07,900.",
+          "It's compound interest from Module 2.2."
+        ],
+        "takeaway": "I can find future value.",
+        "action": "Project what today's savings could become by a goal date.",
+        "reflect": "Which assumption changes the answer most?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Future value explained",
+                "video": "upcoming",
+                "script": "PFG_M02-6_V03_Future_value_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "future-value",
+                "name": "Future value",
+                "explanation": "What today's amount could become by a later date."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹10,000 at 10% for 2 years?",
+                "answer": "₹12,100.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "future-value-calculator",
+                "title": "Future value calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "discounting-compounding",
+        "number": 4,
+        "title": "Discounting and compounding",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Compounding moves money forward; discounting brings it back to today.",
+          "It's the same formula, rearranged.",
+          "₹71,300 today and ₹1 lakh in five years are equal at 7%.",
+          "Use either direction to compare amounts at the same time."
+        ],
+        "takeaway": "Discounting is compounding in reverse.",
+        "action": "Move one amount forward and back in time to check your method.",
+        "reflect": "Which direction is harder to explain?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Discounting and compounding",
+                "video": "upcoming",
+                "script": "PFG_M02-6_V04_Discounting_and_compounding",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "discount-rate",
+                "name": "Discount rate",
+                "explanation": "The yearly rate used to bring future money back to today."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which moves money back to today?",
+                "answer": "Discounting.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "discount-rate-sensitivity-tool",
+                "title": "Discount rate sensitivity tool",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "opportunity-cost",
+        "number": 5,
+        "title": "Opportunity cost",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Opportunity cost is the value of the next best thing you gave up.",
+          "Spending ₹60,000 on a phone means giving up, say, ₹4,200 a year in interest.",
+          "It applies to time and choices too.",
+          "Before big spends, ask what else this money could do."
+        ],
+        "takeaway": "Every choice has an opportunity cost.",
+        "action": "Name what you gave up in your last big purchase.",
+        "reflect": "What is an opportunity cost no calculator can show?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Opportunity cost",
+                "video": "upcoming",
+                "script": "PFG_M02-6_V05_Opportunity_cost",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "opportunity-cost",
+                "name": "Opportunity cost",
+                "explanation": "What you give up when you choose one use of money over another.",
+                "alsoIn": "1.8"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What's opportunity cost?",
+                "answer": "The value of the best alternative you gave up.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "time-value-applies-loans-investments",
+        "number": 6,
+        "title": "How time value applies to loans and investments",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Money has a time value, so ₹66,000 paid in instalments is not the same as ₹66,000 paid today.",
+          "At 8%, those instalments are worth about ₹63,300 today. Paying ₹60,000 now would be cheaper, if it leaves your emergency fund untouched.",
+          "For zero-cost EMIs, check the discount you give up and the processing fee."
+        ],
+        "takeaway": "I can compare offers with different timings.",
+        "action": "Compare paying in full with a \"no-cost\" EMI offer you have seen.",
+        "reflect": "When does paying later make sense?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How time value applies to loans and investments",
+                "video": "upcoming",
+                "script": "PFG_M02-6_V06_How_time_value_applies_to_loans_and_investments",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "cash-flow",
+                "name": "Cash flow",
+                "explanation": "A payment in or out at a particular time. The timing matters as much as the amount."
+              },
+              {
+                "id": "discounted-cash-flow-basics",
+                "name": "Discounted cash flow basics",
+                "explanation": "Adding up the present values of several future payments."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "How should offers with different timings be compared?",
+                "answer": "By present value.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Compare receiving a hypothetical payment today with receiving the same amount in five years.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Collect a real offer that gives a choice between paying now and paying later, such as an annual or monthly plan. Work out which costs less in today's money.",
+        "required": false
+      },
+      "assessment": {
+        "id": "time-value-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 9,
+        "title": "Time Value of Money: Why 1 Lakh Today Beats 1 Lakh Tomorrow",
+        "covers": "Why money today is worth more; present and future value; a simple ₹1 lakh worked example",
+        "release": "2027-01-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 164,
+        "title": "Opportunity Cost: What That Purchase Really Costs You",
+        "covers": "Opportunity cost; what a purchase gives up; future value example",
+        "release": "2028-05-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

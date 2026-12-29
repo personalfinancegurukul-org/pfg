@@ -1,0 +1,878 @@
+{
+  "level": {
+    "id": "home",
+    "number": 1,
+    "name": "Home",
+    "title": "Money Foundations"
+  },
+  "module": {
+    "id": "financial-situation",
+    "number": 1,
+    "title": "Understand your financial situation",
+    "problem": "I earn money every month, but I don’t know how much I actually have, spend or save.",
+    "outcome": "You can explain your financial position.",
+    "topics": [
+      {
+        "id": "financial-health",
+        "number": 1,
+        "title": "What does being financially healthy actually mean?",
+        "shortTitle": "Are you financially healthy?",
+        "durationMinutes": 8,
+        "keyPoints": [
+          "Financial health is wider than income. It also covers cash flow, savings, debts and how well you can handle a shock.",
+          "Someone who earns ₹35,000 and saves can be healthier than someone who earns ₹80,000 and runs short every month.",
+          "It describes your position today. It does not judge you."
+        ],
+        "takeaway": "I need to understand my whole financial picture, not just my salary.",
+        "action": "Write down one money worry and one thing that is already going well.",
+        "reflect": "What does \"doing well with money\" mean in your family?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What does being financially healthy actually mean?",
+                "video": "upcoming",
+                "script": "PFG_M01-1_V01_Financial_Health",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "health-vs-income",
+                "name": "Financial health vs income level",
+                "explanation": "A high income with high debt can be weaker than a modest income with savings."
+              }
+            ],
+            "items": [
+              {
+                "id": "sort-1",
+                "type": "sort",
+                "question": "Good sign or warning sign?",
+                "hint": "Look past the salary.",
+                "choices": [
+                  "Good sign",
+                  "Warning sign"
+                ],
+                "items": [
+                  {
+                    "text": "Money is left at the end of every month",
+                    "answer": 0,
+                    "why": "More comes in than goes out."
+                  },
+                  {
+                    "text": "A credit card pays for the last week of the month",
+                    "answer": 1,
+                    "why": "The month costs more than it brings in."
+                  },
+                  {
+                    "text": "Money is set aside for emergencies",
+                    "answer": 0,
+                    "why": "A sudden bill won’t need a loan."
+                  },
+                  {
+                    "text": "A new loan pays off an old one",
+                    "answer": 1,
+                    "why": "The debt moves, but it doesn’t go away."
+                  }
+                ],
+                "concept": "health-vs-income",
+                "required": true,
+                "status": "draft",
+                "source": "script"
+              },
+              {
+                "id": "q1",
+                "type": "choice",
+                "question": "A higher income always means better financial health.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "Cash flow, savings, debts and your ability to handle a shock matter just as much.",
+                "concept": "health-vs-income",
+                "required": true,
+                "status": "ready",
+                "source": "roadmap"
+              },
+              {
+                "id": "q2",
+                "type": "choice",
+                "question": "Rohan earns ₹80,000 and runs short every month. Meena earns ₹35,000 and saves ₹6,000. Who is in better shape today?",
+                "options": [
+                  "Rohan, he earns more",
+                  "Meena, she has money left"
+                ],
+                "answer": 1,
+                "why": "Meena’s month ends with money left. Rohan’s ends with more borrowing.",
+                "concept": "health-vs-income",
+                "required": true,
+                "status": "draft",
+                "source": "script"
+              },
+              {
+                "id": "q3",
+                "type": "choice",
+                "question": "Your salary is ₹80,000. How much can you freely spend?",
+                "options": [
+                  "All ₹80,000",
+                  "What’s left after rent, EMIs and bills"
+                ],
+                "answer": 1,
+                "why": "Part of your salary is already promised to someone else.",
+                "concept": "health-vs-income",
+                "required": true,
+                "status": "draft",
+                "source": "script"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "four-buckets",
+        "number": 2,
+        "title": "Understanding income, expenses, assets and liabilities",
+        "shortTitle": "Your four money buckets",
+        "durationMinutes": 10,
+        "keyPoints": [
+          "Income is what comes in. Gross pay is before deductions, take-home pay is what reaches you.",
+          "Expenses are what goes out. Some are fixed, some change every month.",
+          "Assets are what you own. Liabilities are what you owe."
+        ],
+        "takeaway": "I can sort my financial information into the right buckets.",
+        "action": "List your own income, monthly expenses, assets and liabilities under four headings.",
+        "reflect": "Which item was hardest to place, and why?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding income, expenses, assets and liabilities",
+                "video": "upcoming",
+                "script": "PFG_M01-1_V02_Income_Expenses_Assets_Liabilities",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "gross-vs-take-home",
+                "name": "Gross salary vs take-home salary",
+                "explanation": "Gross is the figure before deductions such as PF and tax. Take-home is what reaches your account."
+              },
+              {
+                "id": "fixed-vs-variable-income",
+                "name": "Fixed vs variable income",
+                "explanation": "A salary is roughly the same every month. Freelance, commission or business income goes up and down."
+              },
+              {
+                "id": "fixed-vs-variable-expenses",
+                "name": "Fixed vs variable expenses",
+                "explanation": "Rent and EMIs stay the same. Food, travel and shopping change with your choices."
+              },
+              {
+                "id": "assets-vs-liabilities",
+                "name": "Assets vs liabilities",
+                "explanation": "Assets are things you own that have value. Liabilities are amounts you still have to repay."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "choice",
+                "question": "Your gross salary is ₹42,000, but ₹36,400 reaches your bank. Which one do you plan your month with?",
+                "options": [
+                  "₹42,000",
+                  "₹36,400"
+                ],
+                "answer": 1,
+                "why": "₹36,400 is your take-home pay. PF and tax came out first.",
+                "concept": "gross-vs-take-home",
+                "required": true,
+                "status": "draft",
+                "source": "script"
+              },
+              {
+                "id": "q2",
+                "type": "choice",
+                "question": "Which income is variable?",
+                "options": [
+                  "The same salary every month",
+                  "Freelance work"
+                ],
+                "answer": 1,
+                "why": "Freelance income goes up and down from month to month.",
+                "concept": "fixed-vs-variable-income",
+                "required": true,
+                "status": "draft",
+                "source": "roadmap"
+              },
+              {
+                "id": "q3",
+                "type": "choice",
+                "question": "Which cost can you change most easily this month?",
+                "options": [
+                  "Rent",
+                  "A loan EMI",
+                  "Eating out"
+                ],
+                "answer": 2,
+                "why": "Rent and EMIs are fixed. Eating out changes with your choices.",
+                "concept": "fixed-vs-variable-expenses",
+                "required": true,
+                "status": "draft",
+                "source": "roadmap"
+              },
+              {
+                "id": "q4",
+                "type": "choice",
+                "question": "Your credit card balance is…",
+                "options": [
+                  "Income",
+                  "An expense",
+                  "An asset",
+                  "A liability"
+                ],
+                "answer": 3,
+                "why": "It is money you still have to repay.",
+                "concept": "assets-vs-liabilities",
+                "required": true,
+                "status": "draft",
+                "source": "roadmap"
+              },
+              {
+                "id": "q5",
+                "type": "choice",
+                "question": "You pay a ₹9,000 EMI and still owe ₹1,00,000 on the loan. Which one is the liability?",
+                "options": [
+                  "The ₹9,000 EMI",
+                  "The ₹1,00,000 still owed"
+                ],
+                "answer": 1,
+                "why": "The EMI is a monthly expense. The amount you still owe is the liability.",
+                "concept": "assets-vs-liabilities",
+                "required": true,
+                "status": "draft",
+                "source": "script"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "income-expense-tracker",
+                "title": "Income and expense tracker",
+                "goal": "Put each item into the right bucket: income, expense, asset or liability.",
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "net-worth",
+        "number": 3,
+        "title": "Calculate your personal net worth",
+        "shortTitle": "What are you worth?",
+        "durationMinutes": 8,
+        "keyPoints": [
+          "Net worth = total assets − total liabilities.",
+          "It is a picture of one day, so always note the date.",
+          "It can be negative, for example early in a loan. That is a starting point, not a failure."
+        ],
+        "takeaway": "I can estimate what I own, what I owe and the difference.",
+        "action": "Add up what you own, subtract what you owe, and note the date beside the answer.",
+        "reflect": "Why is a negative net worth a starting point and not a failure?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Calculate your personal net worth",
+                "video": "upcoming",
+                "script": "PFG_M01-1_V03_Net_Worth",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "net-worth",
+                "name": "Net worth = Assets − Liabilities",
+                "explanation": "One number that shows your overall position on a given day."
+              }
+            ],
+            "items": [
+              {
+                "id": "sort-1",
+                "type": "sort",
+                "question": "Does Rohan own it, or owe it?",
+                "hint": "Things you own add to net worth. Money you owe takes away.",
+                "choices": [
+                  "Own",
+                  "Owe"
+                ],
+                "items": [
+                  {
+                    "text": "Fixed deposit",
+                    "answer": 0,
+                    "why": "It’s his money, kept in the bank."
+                  },
+                  {
+                    "text": "Car loan left to pay",
+                    "answer": 1,
+                    "why": "He still has to pay this back."
+                  },
+                  {
+                    "text": "Gold",
+                    "answer": 0,
+                    "why": "Count what it’s worth today, not what he paid."
+                  },
+                  {
+                    "text": "Credit card balance",
+                    "answer": 1,
+                    "why": "Small debts count too."
+                  },
+                  {
+                    "text": "Provident fund (PF)",
+                    "answer": 0,
+                    "why": "It’s his, even if he can’t use it all today."
+                  },
+                  {
+                    "text": "Money borrowed from an uncle",
+                    "answer": 1,
+                    "why": "Family loans are easy to forget."
+                  }
+                ],
+                "concept": "net-worth",
+                "required": true,
+                "status": "draft",
+                "source": "claude"
+              },
+              {
+                "id": "q1",
+                "type": "choice",
+                "question": "Assets are ₹1,20,000 and liabilities are ₹85,000. What is the net worth?",
+                "options": [
+                  "₹2,05,000",
+                  "₹35,000",
+                  "−₹35,000"
+                ],
+                "answer": 1,
+                "why": "₹1,20,000 − ₹85,000 = ₹35,000.",
+                "concept": "net-worth",
+                "required": true,
+                "status": "ready",
+                "source": "roadmap"
+              },
+              {
+                "id": "q2",
+                "type": "choice",
+                "question": "Rohan’s net worth is −₹90,000. What does that tell us?",
+                "options": [
+                  "He failed with money",
+                  "Today he owes more than he owns",
+                  "He has no salary"
+                ],
+                "answer": 1,
+                "why": "It’s a starting point, not a verdict. Watch which way the number moves.",
+                "concept": "net-worth",
+                "required": true,
+                "status": "draft",
+                "source": "script"
+              },
+              {
+                "id": "q3",
+                "type": "choice",
+                "question": "Someone has a high net worth. Can they always pay this month’s bills?",
+                "options": [
+                  "Yes, always",
+                  "Not always"
+                ],
+                "answer": 1,
+                "why": "Their money may be in a house or gold, which take time to sell.",
+                "concept": "net-worth",
+                "required": true,
+                "status": "draft",
+                "source": "script"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "net-worth-calculator",
+                "title": "Net worth calculator",
+                "goal": "Change what Rohan owns and owes. Watch when his net worth goes above zero.",
+                "required": true,
+                "status": "sample built",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cash-flow",
+        "number": 4,
+        "title": "Understand your monthly cash flow",
+        "shortTitle": "Where does the month go?",
+        "durationMinutes": 8,
+        "keyPoints": [
+          "Cash flow = money coming in − money going out.",
+          "A surplus means money is left over. A deficit means you are using savings or borrowing.",
+          "Cash flow covers a month. Net worth covers everything up to today. You need both."
+        ],
+        "takeaway": "I can tell whether my monthly money flow is positive, zero or negative.",
+        "action": "Subtract last month's spending from the money you received.",
+        "reflect": "Which months of your year are the tightest?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understand your monthly cash flow",
+                "video": "upcoming",
+                "script": "PFG_M01-1_V04_Cash_Flow",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "cash-flow",
+                "name": "Cash flow = Money coming in − Money going out",
+                "explanation": "Shows whether a month leaves you with extra or runs short."
+              }
+            ],
+            "items": [
+              {
+                "id": "sort-1",
+                "type": "sort",
+                "question": "Every month, or only sometimes?",
+                "hint": "Costs that come only sometimes are the easiest to forget.",
+                "choices": [
+                  "Every month",
+                  "Only sometimes"
+                ],
+                "items": [
+                  {
+                    "text": "Rent",
+                    "answer": 0,
+                    "why": "It’s due every month."
+                  },
+                  {
+                    "text": "Yearly insurance premium",
+                    "answer": 1,
+                    "why": "It comes once a year, so save for it early."
+                  },
+                  {
+                    "text": "Car EMI",
+                    "answer": 0,
+                    "why": "It’s due on a fixed date each month."
+                  },
+                  {
+                    "text": "Festival spending",
+                    "answer": 1,
+                    "why": "It comes at certain times of the year."
+                  }
+                ],
+                "concept": "cash-flow",
+                "required": true,
+                "status": "draft",
+                "source": "script"
+              },
+              {
+                "id": "q1",
+                "type": "choice",
+                "question": "Income is ₹42,000 and expenses are ₹39,500. What is the cash flow?",
+                "options": [
+                  "+₹2,500",
+                  "−₹2,500",
+                  "₹81,500"
+                ],
+                "answer": 0,
+                "why": "₹42,000 − ₹39,500 = ₹2,500 left over.",
+                "concept": "cash-flow",
+                "required": true,
+                "status": "ready",
+                "source": "roadmap"
+              },
+              {
+                "id": "q2",
+                "type": "choice",
+                "question": "Can net worth be positive while cash flow is negative?",
+                "options": [
+                  "Yes",
+                  "No"
+                ],
+                "answer": 0,
+                "why": "You can own a lot and still spend more than you earn this month.",
+                "concept": "cash-flow",
+                "required": true,
+                "status": "ready",
+                "source": "roadmap"
+              },
+              {
+                "id": "q3",
+                "type": "choice",
+                "question": "Your bank balance ends lower every month than it started. What does that tell you?",
+                "options": [
+                  "All is fine, there’s still money",
+                  "Cash flow is negative"
+                ],
+                "answer": 1,
+                "why": "More is going out than coming in. Watch the direction, not just the number.",
+                "concept": "cash-flow",
+                "required": true,
+                "status": "draft",
+                "source": "script"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "cash-flow-calculator",
+                "title": "Monthly cash flow calculator",
+                "goal": "Rohan runs short every month. Change one cost and bring him back above zero.",
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "where-you-stand",
+        "number": 5,
+        "title": "Financial health: Where do you stand today?",
+        "shortTitle": "Where do you stand today?",
+        "durationMinutes": 9,
+        "keyPoints": [
+          "Read your snapshot in order: cash flow, savings, debts, then net worth.",
+          "Separate the facts you have from the guesses you made.",
+          "There is no universal score. Look for the one thing to work on next."
+        ],
+        "takeaway": "I have a starting snapshot and know what I need to understand next.",
+        "action": "Put your net worth and cash flow on one page and circle the first thing to improve.",
+        "reflect": "What would you ask a friend who shared this page with you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Financial health: Where do you stand today?",
+                "video": "upcoming",
+                "script": "PFG_M01-1_V05_Where_Do_You_Stand",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "sort-1",
+                "type": "sort",
+                "question": "Fact or estimate?",
+                "hint": "Facts come from a statement. Estimates are careful guesses.",
+                "choices": [
+                  "Fact",
+                  "Estimate"
+                ],
+                "items": [
+                  {
+                    "text": "Your bank balance",
+                    "answer": 0,
+                    "why": "The bank shows the exact amount."
+                  },
+                  {
+                    "text": "What your gold is worth",
+                    "answer": 1,
+                    "why": "The price changes, so this is a guess."
+                  },
+                  {
+                    "text": "The loan amount on your statement",
+                    "answer": 0,
+                    "why": "The lender has given you the exact amount."
+                  },
+                  {
+                    "text": "What your bike would sell for",
+                    "answer": 1,
+                    "why": "You only know when someone buys it."
+                  }
+                ],
+                "required": true,
+                "status": "draft",
+                "source": "script"
+              },
+              {
+                "id": "q1",
+                "type": "choice",
+                "question": "Which number tells you if you can pay this month’s bills?",
+                "options": [
+                  "Net worth",
+                  "Cash flow"
+                ],
+                "answer": 1,
+                "why": "Cash flow is about this month. Net worth is everything up to today.",
+                "required": true,
+                "status": "ready",
+                "source": "roadmap"
+              },
+              {
+                "id": "q2",
+                "type": "choice",
+                "question": "You forgot a small family loan in your money snapshot. What now?",
+                "options": [
+                  "Add it and update the snapshot",
+                  "Leave it out, it’s small"
+                ],
+                "answer": 0,
+                "why": "Most first snapshots have gaps. Finding one means you’re doing it properly.",
+                "required": true,
+                "status": "draft",
+                "source": "script"
+              },
+              {
+                "id": "q3",
+                "type": "choice",
+                "question": "How often should you update your snapshot?",
+                "options": [
+                  "Once is enough",
+                  "Every few months"
+                ],
+                "answer": 1,
+                "why": "Then you can see which way things are moving.",
+                "required": true,
+                "status": "draft",
+                "source": "script"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "health-dashboard",
+                "title": "Personal financial health dashboard",
+                "goal": "See cash flow and net worth together. Which one would you work on first?",
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Create a financial snapshot using your actual numbers or sample data.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a salaried employee and a self-employed person. Compare how their income and expenses behave.",
+        "required": false
+      },
+      "assessment": {
+        "id": "financial-situation-test",
+        "passPercent": 70,
+        "questions": [
+          {
+            "id": "t1",
+            "type": "choice",
+            "question": "Is take-home salary the same as gross salary?",
+            "options": [
+              "Yes, always",
+              "No, deductions come out first"
+            ],
+            "answer": 1,
+            "why": "PF, tax and other deductions come out before the money reaches you.",
+            "required": true,
+            "status": "draft",
+            "source": "plan"
+          },
+          {
+            "id": "t2",
+            "type": "choice",
+            "question": "An outstanding personal loan balance is…",
+            "options": [
+              "An asset",
+              "Income",
+              "A liability"
+            ],
+            "answer": 2,
+            "why": "You still have to repay it.",
+            "required": true,
+            "status": "draft",
+            "source": "plan"
+          },
+          {
+            "id": "t3",
+            "type": "choice",
+            "question": "Assets are ₹2,00,000 and liabilities are ₹2,40,000. What is the net worth?",
+            "options": [
+              "₹40,000",
+              "−₹40,000",
+              "₹4,40,000"
+            ],
+            "answer": 1,
+            "why": "₹2,00,000 − ₹2,40,000 = −₹40,000. It is a starting point, not a failure.",
+            "required": true,
+            "status": "draft",
+            "source": "plan"
+          },
+          {
+            "id": "t4",
+            "type": "choice",
+            "question": "Income is ₹30,000 and expenses are ₹33,000. What is the cash flow?",
+            "options": [
+              "+₹3,000",
+              "₹63,000",
+              "−₹3,000"
+            ],
+            "answer": 2,
+            "why": "₹3,000 more goes out than comes in.",
+            "required": true,
+            "status": "draft",
+            "source": "plan"
+          },
+          {
+            "id": "t5",
+            "type": "choice",
+            "question": "Someone owns a house but can’t pay this month’s bills. What is the problem?",
+            "options": [
+              "Cash flow",
+              "Gross salary",
+              "Nothing, they own a house"
+            ],
+            "answer": 0,
+            "why": "A house adds to net worth, but it doesn’t pay this month’s bills.",
+            "required": true,
+            "status": "draft",
+            "source": "plan"
+          },
+          {
+            "id": "t6",
+            "type": "choice",
+            "question": "Why is income alone not enough to judge financial health?",
+            "options": [
+              "Income is always wrong",
+              "It leaves out spending, savings and debts"
+            ],
+            "answer": 1,
+            "why": "Two people with the same income can be in very different positions.",
+            "required": true,
+            "status": "draft",
+            "source": "plan"
+          }
+        ]
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 3,
+        "title": "Financial Literacy 101: 25 Money Terms Everyone Should Know",
+        "covers": "25 core terms in plain words; assets, liabilities, income, expenses; terms you will hear in every later lesson",
+        "release": "2027-01-06",
+        "repeatsYearly": false,
+        "topic": "four-buckets",
+        "video": "upcoming"
+      },
+      {
+        "number": 4,
+        "title": "Active, Passive and Portfolio Income: Know the Difference",
+        "covers": "Active vs passive vs portfolio income; examples for an Indian earner; why more income streams matter",
+        "release": "2027-01-09",
+        "repeatsYearly": false,
+        "topic": "four-buckets",
+        "video": "upcoming"
+      },
+      {
+        "number": 5,
+        "title": "Assets vs Liabilities: Is Your House Really an Asset?",
+        "covers": "Assets vs liabilities; does your house earn or cost; how this changes your net worth",
+        "release": "2027-01-12",
+        "repeatsYearly": false,
+        "topic": "four-buckets",
+        "video": "upcoming"
+      },
+      {
+        "number": 92,
+        "title": "Rule of Thumb for Net Worth by Age",
+        "covers": "Net worth by age; benchmarks and their limits; how to track yours",
+        "release": "2027-09-30",
+        "repeatsYearly": false,
+        "topic": "net-worth",
+        "video": "upcoming"
+      },
+      {
+        "number": 139,
+        "title": "Why Net Worth Matters More Than Income",
+        "covers": "Why net worth beats income; calculate it; track it yearly",
+        "release": "2028-02-18",
+        "repeatsYearly": false,
+        "topic": "net-worth",
+        "video": "upcoming"
+      },
+      {
+        "number": 303,
+        "title": "Understanding Your Salary Slip: CTC vs In-Hand",
+        "covers": "Read your salary slip; CTC vs in-hand; each component",
+        "release": "2029-06-23",
+        "repeatsYearly": false,
+        "topic": "four-buckets",
+        "video": "upcoming"
+      },
+      {
+        "number": 596,
+        "title": "Net Worth Tracker: How to Calculate and Track It",
+        "covers": "Net worth tracker; calculate and track it",
+        "release": "2031-11-17",
+        "repeatsYearly": false,
+        "topic": "net-worth",
+        "video": "upcoming"
+      },
+      {
+        "number": 597,
+        "title": "Financial Health Checklist: Where Do You Stand?",
+        "covers": "Financial health checklist; where you stand",
+        "release": "2031-11-20",
+        "repeatsYearly": false,
+        "topic": "where-you-stand",
+        "video": "upcoming"
+      }
+    ]
+  }
+}

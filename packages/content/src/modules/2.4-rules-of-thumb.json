@@ -1,0 +1,757 @@
+{
+  "level": {
+    "id": "market",
+    "number": 2,
+    "name": "The Market",
+    "title": "Understanding Money"
+  },
+  "module": {
+    "id": "rules-of-thumb",
+    "number": 4,
+    "title": "Financial rules of thumb and formulas",
+    "problem": "How can I quickly estimate financial outcomes without doing complicated calculations?",
+    "outcome": "You can apply common financial rules of thumb and recognise when they mislead.",
+    "topics": [
+      {
+        "id": "rule-72-estimate-doubling-time",
+        "number": 1,
+        "title": "Rule of 72: Estimate doubling time",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Years to double are about 72 divided by the annual rate.",
+          "At 6%, about 12 years. 9%, eight. 12%, six.",
+          "At moderate rates, it's very close to the exact answer.",
+          "It's useful for quick comparisons."
+        ],
+        "takeaway": "I can estimate doubling time.",
+        "action": "Estimate how long your deposit would take to double.",
+        "reflect": "When is a quick estimate good enough?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Rule of 72: Estimate doubling time",
+                "video": "upcoming",
+                "script": "PFG_M02-4_V01_Rule_of_72_Estimate_doubling_time",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "approximation",
+                "name": "Approximation",
+                "explanation": "A quick answer that is close enough to think with, not to sign with."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "At 8%?",
+                "answer": "9 years.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "rule-of-72-vs-exact-calculation",
+                "title": "Rule of 72 vs exact calculation",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rule-70-inflations-impact",
+        "number": 2,
+        "title": "Rule of 70: Understand inflation's impact",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Years for prices to double are about 70 divided by the inflation rate.",
+          "At 6% inflation, prices double in about 12 years.",
+          "Monthly expenses of ₹30,000 could become ₹60,000.",
+          "That's why long-term plans must include inflation."
+        ],
+        "takeaway": "I can estimate how fast prices double.",
+        "action": "Estimate when your monthly costs could double.",
+        "reflect": "What inflation rate feels true for your home?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Rule of 70: Understand inflation's impact",
+                "video": "upcoming",
+                "script": "PFG_M02-4_V02_Rule_of_70_Understand_inflations_impact",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "inflation",
+                "name": "Inflation",
+                "explanation": "The general rise in prices over time.",
+                "alsoIn": "2.1"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "At 7%?",
+                "answer": "10 years.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rule-114-estimate-tripling-time",
+        "number": 3,
+        "title": "Rule of 114: Estimate tripling time",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Years to triple are about 114 divided by the rate.",
+          "At 9%, about 12.7 years.",
+          "Close to the exact answer.",
+          "Useful for long goals."
+        ],
+        "takeaway": "I can estimate tripling time.",
+        "action": "Estimate the tripling time for one savings rate.",
+        "reflect": "Would you wait that long? What for?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Rule of 114: Estimate tripling time",
+                "video": "upcoming",
+                "script": "PFG_M02-4_V03_Rule_of_114_Estimate_tripling_time",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "growth-rate",
+                "name": "Growth rate",
+                "explanation": "How fast an amount rises each year, in percent."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "At 12%?",
+                "answer": "~9.5 years.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "financial-rules-calculator",
+                "title": "Financial rules calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rule-144-estimate-quadrupling-time",
+        "number": 4,
+        "title": "Rule of 144: Estimate quadrupling time",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Years to quadruple are about 144 divided by the rate.",
+          "At 12%, about 12 years.",
+          "Quadrupling is just doubling twice, so it's twice the Rule of 72.",
+          "A quick sense check for long-term plans."
+        ],
+        "takeaway": "I can estimate quadrupling time.",
+        "action": "Compare the quadrupling estimate with an exact calculation.",
+        "reflect": "How close was the shortcut?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Rule of 144: Estimate quadrupling time",
+                "video": "upcoming",
+                "script": "PFG_M02-4_V04_Rule_of_144_Estimate_quadrupling_time",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "time-horizon",
+                "name": "Time horizon",
+                "explanation": "The number of years before you need the money.",
+                "alsoIn": "2.3"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "At 8%?",
+                "answer": "18 years.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "100-minus-age-introduction-asset",
+        "number": 5,
+        "title": "100 Minus Age: An introduction to asset allocation and its limitations",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "It suggests equity at 100 minus your age.",
+          "The idea: younger people have more time to recover from falls.",
+          "But it ignores risk capacity, goals, dependants and income stability.",
+          "Two thirty-year-olds may need very different allocations."
+        ],
+        "takeaway": "Age alone cannot set my allocation.",
+        "action": "Write two reasons this rule may not fit you.",
+        "reflect": "Should age alone decide how someone invests?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "100 Minus Age: An introduction to asset allocation and its limitations",
+                "video": "upcoming",
+                "script": "PFG_M02-4_V05_100_Minus_Age_An_introduction_to_asset_allocation_and_its_li",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "risk-tolerance",
+                "name": "Risk tolerance",
+                "explanation": "How much ups and downs you can live with emotionally."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Does age alone decide allocation?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rule-4-retirement-withdrawal-assumptions",
+        "number": 6,
+        "title": "Rule of 4%: Understand retirement withdrawal assumptions and limitations",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "The 4% rule comes from studies of past markets outside India.",
+          "From ₹1 crore, withdraw ₹4 lakh in the first year and adjust for inflation.",
+          "Indian inflation, taxes and markets differ, so it may not hold.",
+          "Many planners use a lower rate for safety."
+        ],
+        "takeaway": "The 4% rule is an assumption, not a promise.",
+        "action": "Note which assumptions behind the rule differ for India.",
+        "reflect": "What could go wrong for someone who follows it blindly?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Rule of 4%: Understand retirement withdrawal assumptions and limitations",
+                "video": "upcoming",
+                "script": "PFG_M02-4_V06_Rule_of_4_Understand_retirement_withdrawal_assumptions_and_l",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "withdrawal-rates",
+                "name": "Withdrawal rates",
+                "explanation": "The share of a retirement fund taken out each year."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is the 4% rule a guarantee?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "50-30-20-budget-allocation",
+        "number": 7,
+        "title": "50/30/20: Budget allocation",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Use the 50/30/20 split you met in Stage 1 as a rule of thumb.",
+          "On ₹50,000 that is ₹25,000, ₹15,000 and ₹10,000.",
+          "Adjust when needs are higher.",
+          "Use it as a check."
+        ],
+        "takeaway": "I can use 50/30/20 as a quick check.",
+        "action": "Adjust the three percentages to suit your real rent and income.",
+        "reflect": "What split works in your city?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "50/30/20: Budget allocation",
+                "video": "upcoming",
+                "script": "PFG_M02-4_V07_503020_Budget_allocation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "20% of ₹50,000?",
+                "answer": "₹10,000.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rule-6-months-emergency-fund",
+        "number": 8,
+        "title": "Rule of 6 months: Emergency fund estimation",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "About six months of essential expenses.",
+          "₹20,000 a month gives ₹1,20,000.",
+          "More if income is unstable or you have dependants.",
+          "We covered this in Module 1.4."
+        ],
+        "takeaway": "I can estimate an emergency target quickly.",
+        "action": "Decide whether you need more or less than six months, and why.",
+        "reflect": "Who needs a bigger cushion?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Rule of 6 months: Emergency fund estimation",
+                "video": "upcoming",
+                "script": "PFG_M02-4_V08_Rule_of_6_months_Emergency_fund_estimation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹15,000 × 6?",
+                "answer": "₹90,000.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rule-25-retirement-corpus-estimation",
+        "number": 9,
+        "title": "Rule of 25: Retirement corpus estimation",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Corpus is about 25 times annual expenses at retirement.",
+          "It's the flip side of the 4% rule.",
+          "₹6 lakh a year means about one and a half crore.",
+          "It ignores inflation before retirement, taxes and long lifespans."
+        ],
+        "takeaway": "I can make a first rough corpus estimate.",
+        "action": "Multiply your yearly expenses by 25 and treat it as a rough guide only.",
+        "reflect": "What does this number leave out?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Rule of 25: Retirement corpus estimation",
+                "video": "upcoming",
+                "script": "PFG_M02-4_V09_Rule_of_25_Retirement_corpus_estimation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹4.8 lakh × 25?",
+                "answer": "₹1.2 crore.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "retirement-corpus-approximation-tool",
+                "title": "Retirement corpus approximation tool",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "financial-rules-thumb-mislead",
+        "number": 10,
+        "title": "When financial rules of thumb can mislead you",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "At very low or very high rates, the Rule of 72 drifts from the exact answer.",
+          "Rules ignore taxes, fees and variable returns.",
+          "Allocation and retirement rules ignore your personal situation.",
+          "For big decisions, check with exact calculations."
+        ],
+        "takeaway": "I check rules against real numbers for big decisions.",
+        "action": "Pick one rule you use and check it with a full calculation.",
+        "reflect": "Which rule of thumb have you seen misused?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "When financial rules of thumb can mislead you",
+                "video": "upcoming",
+                "script": "PFG_M02-4_V10_When_financial_rules_of_thumb_can_mislead_you",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "assumption-sensitivity",
+                "name": "Assumption sensitivity",
+                "explanation": "How much an answer changes when you change one input."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "When should you use exact maths?",
+                "answer": "For big decisions.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "formula-comparison-tool",
+                "title": "Formula comparison tool",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Estimate the doubling time of three hypothetical investments and compare estimates with calculated results.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Find a rule of thumb quoted in an article or video. Check which country and which years it was based on.",
+        "required": false
+      },
+      "assessment": {
+        "id": "rules-of-thumb-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 67,
+        "title": "Rule of 72: How Fast Will Your Money Double?",
+        "covers": "Rule of 72; years to double; quick worked examples",
+        "release": "2027-07-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 68,
+        "title": "Rule of 114: How Fast Will Your Money Triple?",
+        "covers": "Rule of 114; years to triple; when to use it",
+        "release": "2027-07-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 69,
+        "title": "Rule of 144: How Fast Will Your Money Quadruple?",
+        "covers": "Rule of 144; years to quadruple; long-term goal maths",
+        "release": "2027-07-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 70,
+        "title": "The 4% Rule: How Much Do You Need to Retire?",
+        "covers": "The 4% rule; corpus from yearly spending; Indian caveats",
+        "release": "2027-07-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 71,
+        "title": "The 50/30/20 Rule: A Simple Budget That Works",
+        "covers": "The 50/30/20 rule; split your take-home; adjust for your city",
+        "release": "2027-07-29",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 72,
+        "title": "The 70/20/10 Rule: Budgeting on a Lower Income",
+        "covers": "The 70/20/10 rule; when income is lower; a worked budget",
+        "release": "2027-08-01",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 73,
+        "title": "The 60/20/20 Rule: When 50/30/20 Doesn't Fit",
+        "covers": "The 60/20/20 rule; when 50/30/20 doesn't fit; examples",
+        "release": "2027-08-04",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 74,
+        "title": "The 80/20 Rule for Money: The 20% of Habits That Drive 80% of Results",
+        "covers": "The 80/20 rule for money; the few habits that matter most; how to find yours",
+        "release": "2027-08-07",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 75,
+        "title": "Rule of 100 (or 120 minus Age): How Much to Put in Equity",
+        "covers": "Rule of 100 or 120 minus age; equity share by age; its limits",
+        "release": "2027-08-10",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 76,
+        "title": "Rule of 70: How Fast Does Inflation Halve Your Money?",
+        "covers": "Rule of 70; inflation halving your money; what it means for savings",
+        "release": "2027-08-13",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 77,
+        "title": "The 28/36 Rule: How Much House Can You Afford?",
+        "covers": "The 28/36 rule; home affordability from income; an Indian example",
+        "release": "2027-08-16",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 78,
+        "title": "The 20/4/10 Rule: How Much Car Can You Afford?",
+        "covers": "The 20/4/10 rule; car down payment, tenure, cost; worked example",
+        "release": "2027-08-19",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 79,
+        "title": "The 1% Rule for Rental Property",
+        "covers": "The 1% rental rule; quick property screen; why it rarely fits India",
+        "release": "2027-08-22",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 80,
+        "title": "The 50% Rule for Rental Expenses",
+        "covers": "The 50% rule for rental expenses; real net rent; example",
+        "release": "2027-08-25",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 81,
+        "title": "The 5% Rule: Rent vs Buy in One Formula",
+        "covers": "The 5% rule; rent vs buy in one formula; worked example",
+        "release": "2027-08-28",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 82,
+        "title": "The 6-Month Rule: Sizing Your Emergency Fund",
+        "covers": "The 6-month rule; sizing your emergency fund; when to hold more",
+        "release": "2027-08-31",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 83,
+        "title": "The 10% Rule: Why You Should Save at Least a Tenth",
+        "covers": "The 10% rule; saving at least a tenth; why it is a starting point",
+        "release": "2027-09-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 84,
+        "title": "The 30-Day Rule: Beat Impulse Buying",
+        "covers": "The 30-day rule; wait before buying; how it beats impulse spends",
+        "release": "2027-09-06",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 90,
+        "title": "The 30% Rule: How Much Rent Is Too Much?",
+        "covers": "The 30% rent rule; how much rent fits your income; city adjustments",
+        "release": "2027-09-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

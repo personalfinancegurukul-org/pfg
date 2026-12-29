@@ -1,0 +1,549 @@
+{
+  "level": {
+    "id": "market",
+    "number": 2,
+    "name": "The Market",
+    "title": "Understanding Money"
+  },
+  "module": {
+    "id": "money-maths",
+    "number": 8,
+    "title": "Understand financial mathematics",
+    "problem": "I see financial percentages everywhere, but I don't know how to compare them properly.",
+    "outcome": "You can compare investments using CAGR, XIRR and net, real returns.",
+    "topics": [
+      {
+        "id": "percentage-percentage-change",
+        "number": 1,
+        "title": "Percentage and percentage change",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A percentage is a part per hundred.",
+          "Percentage change is new minus old, divided by old.",
+          "Percentage points are the simple difference between 2%ages.",
+          "Six to 7% is 1%age point, but a 16.7% increase."
+        ],
+        "takeaway": "I can read percentages correctly.",
+        "action": "Work out the percentage change in one household bill.",
+        "reflect": "Why does a 50% fall need a 100% rise to recover?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Percentage and percentage change",
+                "video": "upcoming",
+                "script": "PFG_M02-8_V01_Percentage_and_percentage_change",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "percentages",
+                "name": "Percentages",
+                "explanation": "Parts out of a hundred, the common language of every rate and return."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "8% to 9%?",
+                "answer": "1 point, 12.5%",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cagr",
+        "number": 2,
+        "title": "CAGR explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "CAGR is the compound annual growth rate.",
+          "End divided by start, to the power one over years, minus one.",
+          "Doubling in six years is about 12.2% a year.",
+          "Use CAGR for lump-sum investments."
+        ],
+        "takeaway": "I can calculate CAGR.",
+        "action": "Calculate the CAGR of something you have held for years.",
+        "reflect": "What does CAGR hide about the journey?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "CAGR explained",
+                "video": "upcoming",
+                "script": "PFG_M02-8_V02_CAGR_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "cagr",
+                "name": "CAGR",
+                "explanation": "The steady yearly rate that would take you from the start value to the end value."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Doubling in 8 years?",
+                "answer": "≈ 9%",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "cagr-calculator",
+                "title": "CAGR calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "xirr",
+        "number": 3,
+        "title": "XIRR explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "SIPs have many investments on different dates, so CAGR doesn't fit.",
+          "XIRR finds the annual return that accounts for each cash flow's date.",
+          "Your statement's XIRR shows your annualised return.",
+          "You can calculate it with the XIRR function in a spreadsheet."
+        ],
+        "takeaway": "I understand my SIP's XIRR.",
+        "action": "List the dates and amounts you would need for an XIRR.",
+        "reflect": "When is XIRR fairer than CAGR?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "XIRR explained",
+                "video": "upcoming",
+                "script": "PFG_M02-8_V03_XIRR_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "xirr",
+                "name": "XIRR",
+                "explanation": "A yearly return that handles several investments made on different dates."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which suits SIPs: CAGR or XIRR?",
+                "answer": "XIRR.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "xirr-calculator",
+                "title": "XIRR calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "absolute-return-vs-annualised-return",
+        "number": 4,
+        "title": "Absolute return vs annualised return",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Absolute return is the total gain, ignoring time.",
+          "Annualised return is per year.",
+          "50% over five years is about 8.4% a year. 25% over two years is about 11.8.",
+          "Always compare annualised returns."
+        ],
+        "takeaway": "I compare annualised returns.",
+        "action": "Check whether a return you were quoted is absolute or annualised.",
+        "reflect": "Where have you seen this confusion used to sell?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Absolute return vs annualised return",
+                "video": "upcoming",
+                "script": "PFG_M02-8_V04_Absolute_return_vs_annualised_return",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "annualisation",
+                "name": "Annualisation",
+                "explanation": "Converting a return over any period into a yearly figure."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which is higher per year?",
+                "answer": "25% over 2 years.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "real-return-vs-nominal-return",
+        "number": 5,
+        "title": "Real return vs nominal return",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Nominal return is the stated return.",
+          "Real return is after inflation.",
+          "10% with 6% inflation is about 3.8% real.",
+          "We covered this in Module 2.5."
+        ],
+        "takeaway": "I look at real returns too.",
+        "action": "Convert one return into a real return.",
+        "reflect": "What does \"beating inflation\" mean to you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Real return vs nominal return",
+                "video": "upcoming",
+                "script": "PFG_M02-8_V05_Real_return_vs_nominal_return",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "real-returns",
+                "name": "Real returns",
+                "explanation": "Returns compared after inflation, so different years become comparable."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "8% nominal, 8% inflation?",
+                "answer": "≈ 0%",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tax-fee-impact-returns",
+        "number": 6,
+        "title": "Tax and fee impact on returns",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Fees like expense ratios are taken every year.",
+          "On ₹1 lakh at 10%, a 1% fee can cost over ₹1 lakh in 20 years.",
+          "Taxes reduce net returns too.",
+          "Always look at net return after fees and taxes."
+        ],
+        "takeaway": "Fees and tax matter over time.",
+        "action": "List every fee on one product you hold.",
+        "reflect": "How would you explain a 1% fee to a friend?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Tax and fee impact on returns",
+                "video": "upcoming",
+                "script": "PFG_M02-8_V06_Tax_and_fee_impact_on_returns",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "net-returns",
+                "name": "Net returns",
+                "explanation": "What is left after fees and taxes."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Do fees compound?",
+                "answer": "Yes, in effect.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "fee-and-tax-impact-calculator",
+                "title": "Fee and tax impact calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "compare-two-investments-correctly",
+        "number": 7,
+        "title": "How to compare two investments correctly",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Compare over the same time period.",
+          "Use annualised returns: CAGR or XIRR.",
+          "Use returns after fees and taxes.",
+          "Consider risk, not just return.",
+          "Same period, annualised, net, and risk-aware."
+        ],
+        "takeaway": "I can compare investments fairly.",
+        "action": "Compare two products over the same period, after costs.",
+        "reflect": "What makes a comparison unfair?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to compare two investments correctly",
+                "video": "upcoming",
+                "script": "PFG_M02-8_V07_How_to_compare_two_investments_correctly",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "weighted-averages",
+                "name": "Weighted averages",
+                "explanation": "Averages where bigger amounts count for more."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two rules for a fair comparison.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "investment-return-comparison",
+                "title": "Investment return comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Compare two hypothetical investments with different contribution dates and holding periods.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Open the public factsheet of any mutual fund and see how its returns are shown for less than one year and for more than one year.",
+        "required": false
+      },
+      "assessment": {
+        "id": "money-maths-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 231,
+        "title": "CAGR vs XIRR vs Absolute Return",
+        "covers": "CAGR vs XIRR vs absolute return; when to use each; calculate them",
+        "release": "2028-11-19",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 439,
+        "title": "Risk-Reward Ratio and Win Rate: The Math of Trading",
+        "covers": "Risk-reward and win rate; the maths of trading",
+        "release": "2030-08-04",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 448,
+        "title": "How Futures Pricing and Rollover Work",
+        "covers": "Futures pricing and rollover",
+        "release": "2030-08-31",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 452,
+        "title": "Option Greeks: Delta, Theta, Vega and Gamma Simplified",
+        "covers": "Option Greeks simplified",
+        "release": "2030-09-12",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 456,
+        "title": "Futures Margin: SPAN, Exposure and Mark-to-Market Explained",
+        "covers": "Futures margin; SPAN, exposure, mark-to-market",
+        "release": "2030-09-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 465,
+        "title": "Theta Decay: How Time Kills Option Buyers",
+        "covers": "Theta decay; how time hurts option buyers",
+        "release": "2030-10-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 473,
+        "title": "Cash-Futures Arbitrage: How It Really Works",
+        "covers": "Cash-futures arbitrage",
+        "release": "2030-11-13",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 486,
+        "title": "Yield to Maturity and Duration Explained",
+        "covers": "Yield to maturity and duration",
+        "release": "2030-12-22",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 548,
+        "title": "SIP, SWP, Lump Sum and Goal Calculators: Which to Use When",
+        "covers": "SIP, SWP, lump sum and goal calculators; when to use which",
+        "release": "2031-06-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 598,
+        "title": "Compound Interest and SIP Calculator Guide",
+        "covers": "Compound interest and SIP calculators guide",
+        "release": "2031-11-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 599,
+        "title": "EMI, Home Loan and Affordability Calculators",
+        "covers": "EMI, home loan and affordability calculators",
+        "release": "2031-11-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

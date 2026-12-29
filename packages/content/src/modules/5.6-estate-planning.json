@@ -1,0 +1,564 @@
+{
+  "level": {
+    "id": "family-house",
+    "number": 5,
+    "name": "Family House",
+    "title": "Financial Planning"
+  },
+  "module": {
+    "id": "estate-planning",
+    "number": 6,
+    "title": "Understand estate and succession planning",
+    "problem": "What happens to my money, assets and responsibilities if something happens to me?",
+    "outcome": "You can organise assets and documents for succession.",
+    "topics": [
+      {
+        "id": "estate-planning-estate-planning",
+        "number": 1,
+        "title": "What is estate planning?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "It's planning what happens to your assets.",
+          "Anyone with assets or dependants.",
+          "Wills, nominees and documents.",
+          "It reduces confusion for family."
+        ],
+        "takeaway": "Estate planning helps everyone with assets or dependants.",
+        "action": "List who would need to handle your money if you could not.",
+        "reflect": "Why do families avoid this conversation?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is estate planning?",
+                "video": "upcoming",
+                "script": "PFG_M05-6_V01_What_is_estate_planning",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "estate",
+                "name": "Estate",
+                "explanation": "Everything a person owns and owes."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Only for the rich?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "estate-planning-readiness-assessment",
+                "title": "Estate planning readiness assessment",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "making-will-matters",
+        "number": 2,
+        "title": "Why making a will matters",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A will states your wishes.",
+          "Without one, succession laws apply.",
+          "An executor carries it out.",
+          "Rewrite it after a marriage, a birth or a big purchase."
+        ],
+        "takeaway": "A will reduces delays and disputes.",
+        "action": "Write a rough list of what you would want in a will.",
+        "reflect": "Is a will only for wealthy people?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why making a will matters",
+                "video": "upcoming",
+                "script": "PFG_M05-6_V02_Why_making_a_will_matters",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "will",
+                "name": "Will",
+                "explanation": "A signed, witnessed document that says who gets what."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What applies without a will?",
+                "answer": "Succession laws.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nominees",
+        "number": 3,
+        "title": "Understanding nominees",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "The nominee receives assets.",
+          "Add nominees to accounts and policies.",
+          "Update after changes.",
+          "Check: review all nominees."
+        ],
+        "takeaway": "Name and update nominees everywhere.",
+        "action": "Check the nominee on your bank accounts and investments.",
+        "reflect": "When did you last update one?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding nominees",
+                "video": "upcoming",
+                "script": "PFG_M05-6_V03_Understanding_nominees",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "nomination",
+                "name": "Nomination",
+                "explanation": "Naming the person who can receive the money if you die.",
+                "alsoIn": "1.5"
+              },
+              {
+                "id": "beneficiary",
+                "name": "Beneficiary",
+                "explanation": "The person who is meant to benefit from the money in the end.",
+                "alsoIn": "4.3"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two places to add nominees.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "nomination-checklist",
+                "title": "Nomination checklist",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nominee-vs-legal-heir",
+        "number": 4,
+        "title": "Nominee vs legal heir",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "The nominee often receives assets.",
+          "Legal heirs may be the rightful owners.",
+          "Rules vary by asset.",
+          "A will clarifies intent."
+        ],
+        "takeaway": "Nominees receive; heirs may own; a will clarifies.",
+        "action": "Note where your nominee and your legal heirs differ.",
+        "reflect": "Why does this difference cause disputes?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Nominee vs legal heir",
+                "video": "upcoming",
+                "script": "PFG_M05-6_V04_Nominee_vs_legal_heir",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "legal-heir",
+                "name": "Legal heir",
+                "explanation": "A person the law recognises as having a right to inherit."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is a nominee always the owner?",
+                "answer": "Not always.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "asset-documentation",
+        "number": 5,
+        "title": "Asset documentation",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "List all assets.",
+          "Add numbers and contacts.",
+          "Liabilities: include loans.",
+          "Update yearly."
+        ],
+        "takeaway": "Keep an updated register of assets and liabilities.",
+        "action": "Record five assets with their account or folio references.",
+        "reflect": "What would be hardest for your family to find?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Asset documentation",
+                "video": "upcoming",
+                "script": "PFG_M05-6_V05_Asset_documentation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "asset-register",
+                "name": "Asset register",
+                "explanation": "One list of what you own and where the papers are."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Include loans?",
+                "answer": "Yes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "family-asset-inventory",
+                "title": "Family asset inventory",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "succession",
+        "number": 6,
+        "title": "Understanding succession basics",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Key documents are gathered.",
+          "Claims are made at each institution.",
+          "Assets transfer to nominees or heirs.",
+          "It can take time."
+        ],
+        "takeaway": "Succession involves documents, claims and transfers; preparation speeds it.",
+        "action": "Read a basic overview and note one question for a lawyer.",
+        "reflect": "What happens when there is no will?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding succession basics",
+                "video": "upcoming",
+                "script": "PFG_M05-6_V06_Understanding_succession_basics",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "succession",
+                "name": "Succession",
+                "explanation": "The process of passing assets on after a death."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Key document?",
+                "answer": "Death certificate.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "digital-asset-documentation",
+        "number": 7,
+        "title": "Digital asset documentation",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Digital accounts.",
+          "Subscriptions.",
+          "Leave safe access instructions.",
+          "Never write passwords openly."
+        ],
+        "takeaway": "List digital assets and leave secure access instructions.",
+        "action": "List your digital accounts without writing passwords in the list.",
+        "reflect": "Which online account has real value?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Digital asset documentation",
+                "video": "upcoming",
+                "script": "PFG_M05-6_V07_Digital_asset_documentation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Write passwords on paper list?",
+                "answer": "No, use secure methods.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "organise-family-financial-information",
+        "number": 8,
+        "title": "How to organise family financial information",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Keep a family file.",
+          "Contents: include key details.",
+          "Share with a trusted person.",
+          "Review yearly."
+        ],
+        "takeaway": "Keep a shared, updated family financial file.",
+        "action": "Tell one trusted person where the family file is kept.",
+        "reflect": "How do you share enough without oversharing?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to organise family financial information",
+                "video": "upcoming",
+                "script": "PFG_M05-6_V08_How_to_organise_family_financial_information",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "documentation",
+                "name": "Documentation",
+                "explanation": "The papers that prove ownership, loans and wishes."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name three items for the family file.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "financial-document-organiser",
+                "title": "Financial document organiser",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Create a fictional family asset inventory and identify missing documentation.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview an estate planning lawyer.",
+        "required": false
+      },
+      "assessment": {
+        "id": "estate-planning-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 291,
+        "title": "Gift Tax and Inheritance Rules: What's Taxable?",
+        "covers": "Gift and inheritance tax rules; what is taxable",
+        "release": "2029-05-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 340,
+        "title": "Money Plan for a Dependent Parent or Special-Needs Child",
+        "covers": "Plan for a dependent parent or special-needs child; trusts and care",
+        "release": "2029-10-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 567,
+        "title": "Estate Planning Basics: Wills and Nominees",
+        "covers": "Estate planning basics; wills and nominees",
+        "release": "2031-08-22",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 570,
+        "title": "Legacy Planning: Passing Wealth to the Next Generation",
+        "covers": "Legacy planning; passing wealth on",
+        "release": "2031-08-31",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 577,
+        "title": "Family Trust and Gifting: Pass Wealth Without Disputes",
+        "covers": "Family trusts and gifting without disputes",
+        "release": "2031-09-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 578,
+        "title": "Digital Estate Planning: Passwords, Accounts and Assets",
+        "covers": "Digital estate planning; accounts and passwords",
+        "release": "2031-09-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 582,
+        "title": "Handling Inheritance and Family Property Division",
+        "covers": "Inheritance and property division",
+        "release": "2031-10-06",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

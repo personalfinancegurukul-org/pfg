@@ -1,0 +1,584 @@
+{
+  "level": {
+    "id": "family-house",
+    "number": 5,
+    "name": "Family House",
+    "title": "Financial Planning"
+  },
+  "module": {
+    "id": "financial-independence",
+    "number": 7,
+    "title": "Understand financial independence",
+    "problem": "How much money do I need so that I am not completely dependent on my salary?",
+    "outcome": "You understand financial independence and can estimate your FI target.",
+    "topics": [
+      {
+        "id": "financial-independence-financial-independence",
+        "number": 1,
+        "title": "What is financial independence?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Financial independence means assets can cover your expenses.",
+          "It's about enough, not luxury.",
+          "It's a spectrum.",
+          "Saving, investing and time get you there."
+        ],
+        "takeaway": "FI means your assets can cover your expenses.",
+        "action": "Describe an ordinary day if work was optional.",
+        "reflect": "Is independence about money or about choice?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is financial independence?",
+                "video": "upcoming",
+                "script": "PFG_M05-7_V01_What_is_financial_independence",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "financial-independence",
+                "name": "Financial independence",
+                "explanation": "Having enough assets to cover your living costs without a salary."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "FI means never working?",
+                "answer": "Not necessarily.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "financial-independence-vs-early-retirement",
+        "number": 2,
+        "title": "Financial independence vs early retirement",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "FI: FI gives choice.",
+          "Early retirement means stopping work.",
+          "Many FI people keep working.",
+          "Each needs different planning."
+        ],
+        "takeaway": "FI is choice; early retirement is one use of it.",
+        "action": "Decide whether you want to stop work or change it.",
+        "reflect": "What would you do with the time?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Financial independence vs early retirement",
+                "video": "upcoming",
+                "script": "PFG_M05-7_V02_Financial_independence_vs_early_retirement",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Can you be FI and keep working?",
+                "answer": "Yes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "financial-freedom",
+        "number": 3,
+        "title": "Understanding financial freedom",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Stage one: no bad debt.",
+          "Stage two: an emergency fund.",
+          "Stage three: partial independence.",
+          "Stage four: full independence."
+        ],
+        "takeaway": "Freedom comes in stages; celebrate each one.",
+        "action": "Write what \"enough\" means for you in monthly expenses.",
+        "reflect": "How has your idea of enough changed?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding financial freedom",
+                "video": "upcoming",
+                "script": "PFG_M05-7_V03_Understanding_financial_freedom",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "financial-resilience",
+                "name": "Financial resilience",
+                "explanation": "The ability to take a hit and recover."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "First stage?",
+                "answer": "No bad debt.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "financial-independence-number",
+        "number": 4,
+        "title": "Calculate your financial independence number",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Start with annual expenses.",
+          "Multiply by a sensible multiple.",
+          "₹6 lakh a year times 25 is ₹1.5 crore.",
+          "Inflate to the target date."
+        ],
+        "takeaway": "FI number ≈ annual expenses × a multiple, inflated to your date.",
+        "action": "Calculate your number at two expense levels.",
+        "reflect": "Which expense changes the number most?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Calculate your financial independence number",
+                "video": "upcoming",
+                "script": "PFG_M05-7_V04_Calculate_your_financial_independence_number",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "financial-independence-number",
+                "name": "Financial independence number",
+                "explanation": "The corpus that could support your yearly expenses."
+              },
+              {
+                "id": "investment-corpus",
+                "name": "Investment corpus",
+                "explanation": "The money you have already invested towards independence."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹4L × 25?",
+                "answer": "₹1 crore.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "financial-independence-calculator",
+                "title": "Financial independence calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "passive-income-vs-portfolio-withdrawals",
+        "number": 5,
+        "title": "Passive income vs portfolio withdrawals",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Passive income comes from rent or interest.",
+          "Withdrawals sell part of a portfolio.",
+          "Each has risks.",
+          "Mix: many combine both."
+        ],
+        "takeaway": "Passive income and withdrawals both fund FI; each has risks.",
+        "action": "List any income you have that needs no daily work.",
+        "reflect": "Is passive income ever truly passive?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Passive income vs portfolio withdrawals",
+                "video": "upcoming",
+                "script": "PFG_M05-7_V05_Passive_income_vs_portfolio_withdrawals",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "passive-income",
+                "name": "Passive income",
+                "explanation": "Money that arrives with little daily work, such as rent or interest."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Selling units is?",
+                "answer": "Withdrawal.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rule-25-limitations",
+        "number": 6,
+        "title": "The Rule of 25 and its limitations",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Save 25 times annual expenses.",
+          "It comes from withdrawal research elsewhere.",
+          "Inflation, long lives and markets may differ.",
+          "Many use a larger multiple."
+        ],
+        "takeaway": "The Rule of 25 is a starting point, not a guarantee.",
+        "action": "Recalculate your number with a more cautious multiple.",
+        "reflect": "What if retirement lasts 40 years?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "The Rule of 25 and its limitations",
+                "video": "upcoming",
+                "script": "PFG_M05-7_V06_The_Rule_of_25_and_its_limitations",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "withdrawal-assumptions",
+                "name": "Withdrawal assumptions",
+                "explanation": "The yearly share you expect to take out, and for how long."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is 25× a guarantee?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "expense-reduction-experiment",
+                "title": "Expense reduction experiment",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "savings-rate-changes-journey",
+        "number": 7,
+        "title": "How savings rate changes your journey",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Savings rate is saved divided by income.",
+          "Higher rates shorten the journey.",
+          "It raises savings and lowers needs.",
+          "The chart shows years to FI."
+        ],
+        "takeaway": "A higher savings rate shortens the path to FI.",
+        "action": "Find your savings rate and test it 5% higher.",
+        "reflect": "Earn more or spend less: which is realistic for you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How savings rate changes your journey",
+                "video": "upcoming",
+                "script": "PFG_M05-7_V07_How_savings_rate_changes_your_journey",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "savings-rate",
+                "name": "Savings rate",
+                "explanation": "The share of take-home income you save: savings divided by income.",
+                "alsoIn": "1.3"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Higher savings rate means?",
+                "answer": "Fewer years.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "savings-rate-vs-retirement-timeline",
+                "title": "Savings rate vs retirement timeline",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "financial-independence-scenarios",
+        "number": 8,
+        "title": "Financial independence scenarios",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Low cost: a frugal path.",
+          "A high-income saver.",
+          "A balanced path.",
+          "There are many ways."
+        ],
+        "takeaway": "There are many paths to FI; choose yours.",
+        "action": "Compare a cautious, a middle and a hopeful scenario.",
+        "reflect": "Which one would you plan your life around?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Financial independence scenarios",
+                "video": "upcoming",
+                "script": "PFG_M05-7_V08_Financial_independence_scenarios",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "One right path?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "financial-freedom-scenario-planner",
+                "title": "Financial freedom scenario planner",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Calculate three hypothetical financial independence targets using different monthly expense assumptions.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview someone who has reached financial independence or gained more financial flexibility. Ask which numbers and assumptions stand behind it.",
+        "required": false
+      },
+      "assessment": {
+        "id": "financial-independence-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 136,
+        "title": "Rich vs Wealthy: What's the Difference?",
+        "covers": "Rich vs wealthy; income vs assets; what builds lasting wealth",
+        "release": "2028-02-09",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 138,
+        "title": "Financial Independence vs Financial Freedom",
+        "covers": "Financial independence vs freedom; definitions; how to measure progress",
+        "release": "2028-02-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 155,
+        "title": "Can I Afford to Retire Early?",
+        "covers": "Can I retire early; FIRE number; gaps to close",
+        "release": "2028-04-05",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 553,
+        "title": "FIRE Explained: Financial Independence, Retire Early",
+        "covers": "FIRE explained",
+        "release": "2031-07-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 554,
+        "title": "Lean FIRE, Fat FIRE and Coast FIRE",
+        "covers": "Lean, fat and coast FIRE",
+        "release": "2031-07-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 555,
+        "title": "Your FIRE Number: How to Calculate It",
+        "covers": "Calculate your FIRE number",
+        "release": "2031-07-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 557,
+        "title": "Safe Withdrawal Rate: Beyond the 4% Rule",
+        "covers": "Safe withdrawal rate beyond 4%",
+        "release": "2031-07-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 559,
+        "title": "How to Create Passive Income",
+        "covers": "Create passive income; realistic options",
+        "release": "2031-07-29",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 566,
+        "title": "Part-Time Work and Semi-Retirement",
+        "covers": "Part-time work and semi-retirement",
+        "release": "2031-08-19",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 569,
+        "title": "Retire Abroad: Cost of Living Comparison",
+        "covers": "Retire abroad; cost of living compared",
+        "release": "2031-08-28",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

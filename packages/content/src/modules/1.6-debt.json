@@ -1,0 +1,724 @@
+{
+  "level": {
+    "id": "home",
+    "number": 1,
+    "name": "Home",
+    "title": "Money Foundations"
+  },
+  "module": {
+    "id": "debt",
+    "number": 6,
+    "title": "Understand debt and borrowing",
+    "problem": "I have EMIs and loans. How do I know whether I am borrowing too much?",
+    "outcome": "You can understand loan terms and identify borrowing risks.",
+    "topics": [
+      {
+        "id": "debt-debt",
+        "number": 1,
+        "title": "What is debt?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Debt means borrowing money now and repaying it later, usually with interest.",
+          "A ₹1 lakh loan repaid over two years takes a slice of your income every month for 24 months.",
+          "Every loan has a cost, interest and fees, and a commitment, a payment you must make even in a bad month.",
+          "You can borrow from banks, finance companies, credit cards, apps or family. Each has different costs and rules. Only borrow from regulated lenders."
+        ],
+        "takeaway": "Every loan is a claim on my future income.",
+        "action": "List everything you owe, including money borrowed from friends.",
+        "reflect": "Why do people avoid talking about debt?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is debt?",
+                "video": "upcoming",
+                "script": "PFG_M01-6_V01_What_is_debt",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is an EMI optional in a bad month?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "good-debt-vs-bad-debt",
+        "number": 2,
+        "title": "Good debt vs bad debt: Understanding the limitations of this distinction",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Purpose, cost, affordability and risk matter more than labels.",
+          "An education loan can be unaffordable; a short loan can be sensible."
+        ],
+        "takeaway": "I judge debt by cost, purpose and affordability, not labels.",
+        "action": "Write why you took each loan and whether it still helps you.",
+        "reflect": "Can a \"good\" loan turn bad?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Good debt vs bad debt: Understanding the limitations of this distinction",
+                "video": "upcoming",
+                "script": "PFG_M01-6_V02_Good_debt_vs_bad_debt_Understanding_the_limitations_of_this_",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "debt-to-income-ratio",
+                "name": "Debt-to-income ratio",
+                "explanation": "The share of your monthly income that goes to loan payments."
+              },
+              {
+                "id": "credit-utilisation",
+                "name": "Credit utilisation",
+                "explanation": "How much of your credit card limit you are using."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is a home loan always good debt?",
+                "answer": "Not if it's unaffordable.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "personal-loans-education-loans-home",
+        "number": 3,
+        "title": "Personal loans, education loans and home loans",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Personal loans are usually unsecured, which means no collateral. Rates tend to be higher and tenures shorter.",
+          "Education loans fund studies, often with repayment starting after the course. Terms vary by lender.",
+          "Home loans are secured by the property, with long tenures and usually lower rates. The amounts are large, so small rate changes matter.",
+          "Compare loans by security, tenure, rate, fees and the risk to you if you can't pay."
+        ],
+        "takeaway": "I understand the main loan types.",
+        "action": "Note the rate, tenure and purpose of each loan you have.",
+        "reflect": "Which loan type is most often misunderstood?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Personal loans, education loans and home loans",
+                "video": "upcoming",
+                "script": "PFG_M01-6_V03_Personal_loans_education_loans_and_home_loans",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which loan is usually unsecured?",
+                "answer": "Personal loan.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "loan-cost-comparison",
+                "title": "Loan cost comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "interest-loans-works",
+        "number": 4,
+        "title": "How interest on loans works",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Reducing balance vs flat rate; why the same quoted number can mean different costs."
+        ],
+        "takeaway": "I ask how interest is calculated, not just the rate.",
+        "action": "Find the interest rate on your costliest borrowing.",
+        "reflect": "What does a \"low monthly payment\" hide?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How interest on loans works",
+                "video": "upcoming",
+                "script": "PFG_M01-6_V04_How_interest_on_loans_works",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "interest",
+                "name": "Interest",
+                "explanation": "The cost of using someone else's money, or the reward for lending yours."
+              },
+              {
+                "id": "reducing-balance-vs-flat-interest",
+                "name": "Reducing balance vs flat interest",
+                "explanation": "Reducing balance charges interest on what you still owe. Flat charges it on the full amount throughout."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which costs more at the same quoted rate?",
+                "answer": "Flat.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "emi",
+        "number": 5,
+        "title": "Understanding EMI",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "EMI combines interest and principal; it stays fixed while the mix changes."
+        ],
+        "takeaway": "I can calculate and understand an EMI.",
+        "action": "Work out what share of your take-home pay goes to EMIs.",
+        "reflect": "How much EMI would let you sleep well?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding EMI",
+                "video": "upcoming",
+                "script": "PFG_M01-6_V05_Understanding_EMI",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "emi",
+                "name": "EMI",
+                "explanation": "The equal monthly instalment that repays a loan. It holds both interest and principal."
+              },
+              {
+                "id": "tenure",
+                "name": "Tenure",
+                "explanation": "How long you take to repay. Longer means a smaller EMI but more interest overall."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What two parts make up an EMI?",
+                "answer": "Interest and principal.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "emi-calculator",
+                "title": "EMI calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "principal-vs-interest",
+        "number": 6,
+        "title": "Principal vs interest",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "In the early months, most of each EMI goes to interest, because the balance is high.",
+          "In later months, more goes to principal as the balance falls.",
+          "A longer tenure lowers your EMI but increases total interest, sometimes dramatically.",
+          "Prepaying in the early years saves the most interest. Check any prepayment charges first."
+        ],
+        "takeaway": "Longer tenure lowers EMI but raises total cost.",
+        "action": "Look at a loan statement and split one EMI into principal and interest.",
+        "reflect": "Why does the balance fall slowly in the early years?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Principal vs interest",
+                "video": "upcoming",
+                "script": "PFG_M01-6_V06_Principal_vs_interest",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "principal",
+                "name": "Principal",
+                "explanation": "The original amount borrowed or invested, before any interest."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Longer tenure: more or less total interest?",
+                "answer": "More.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "short-vs-long-tenure-comparison",
+                "title": "Short vs long tenure comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "happens-miss-emi",
+        "number": 7,
+        "title": "What happens when you miss an EMI?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "First, late fees and penal charges are added.",
+          "Next, the missed payment can be reported to credit bureaus, affecting your credit history.",
+          "Repeated misses can lead to collection calls, legal steps, and for secured loans, recovery of the asset.",
+          "If you might miss an EMI, contact your lender before the due date and ask about options."
+        ],
+        "takeaway": "If I might miss an EMI, I act early.",
+        "action": "Check that your EMI dates fall after your salary date.",
+        "reflect": "What should you say to a lender before you miss a payment?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What happens when you miss an EMI?",
+                "video": "upcoming",
+                "script": "PFG_M01-6_V07_What_happens_when_you_miss_an_EMI",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "When should you call the lender?",
+                "answer": "Before the due date.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prioritise-debt-repayment",
+        "number": 8,
+        "title": "How to prioritise debt repayment",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "List every debt with its balance, interest rate and EMI.",
+          "Always pay at least the minimum on every debt to avoid penalties.",
+          "One approach: put extra money towards the highest-interest debt first. This saves the most interest.",
+          "Another: clear the smallest balance first for a quick win. It costs a bit more but can help motivation.",
+          "Most important: stop adding new debt while you repay."
+        ],
+        "takeaway": "I can make a repayment plan.",
+        "action": "Rank your debts by interest rate and by size.",
+        "reflect": "Highest rate first or smallest balance first: which would you stick with?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to prioritise debt repayment",
+                "video": "upcoming",
+                "script": "PFG_M01-6_V08_How_to_prioritise_debt_repayment",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "prepayment-and-foreclosure",
+                "name": "Prepayment and foreclosure",
+                "explanation": "Paying part or all of a loan early. It can save interest, but check for charges."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which debt first under the avalanche method?",
+                "answer": "Highest interest.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "debt-repayment-planner",
+                "title": "Debt repayment planner",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              },
+              {
+                "id": "play-2",
+                "tool": "loan-prepayment-simulator",
+                "title": "Loan prepayment simulator",
+                "goal": null,
+                "required": false,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Compare two hypothetical loans with different interest rates and tenures. Calculate their total costs.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a borrower and a loan professional. Explain the difference between the advertised interest rate and the overall borrowing cost.",
+        "required": false
+      },
+      "assessment": {
+        "id": "debt-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 50,
+        "title": "Good Debt vs Bad Debt",
+        "covers": "Good debt vs bad debt; when borrowing builds value; warning signs",
+        "release": "2027-05-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 51,
+        "title": "Debt Snowball vs Debt Avalanche",
+        "covers": "Snowball vs avalanche; how each works with numbers; which to choose",
+        "release": "2027-05-30",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 52,
+        "title": "How to Get Out of Credit Card Debt",
+        "covers": "Get out of credit card debt; stop the growth; a payoff plan",
+        "release": "2027-06-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 54,
+        "title": "How Credit Card Interest Really Works",
+        "covers": "How card interest is charged; interest-free period; what one missed payment costs",
+        "release": "2027-06-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 58,
+        "title": "Debt-to-Income Ratio: What Lenders Check",
+        "covers": "Debt-to-income ratio; how lenders use it; how to calculate yours",
+        "release": "2027-06-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 59,
+        "title": "How to Choose a Personal Loan",
+        "covers": "Choose a personal loan; rate, fees and tenure; questions to ask",
+        "release": "2027-06-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 60,
+        "title": "EMI Explained: Principal vs Interest",
+        "covers": "How an EMI is made up; principal vs interest over time; amortisation table",
+        "release": "2027-06-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 62,
+        "title": "Debt Consolidation: When It Helps and When It Hurts",
+        "covers": "Debt consolidation; when it lowers cost; when it makes things worse",
+        "release": "2027-07-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 64,
+        "title": "How to Negotiate With Lenders",
+        "covers": "Talk to lenders; ask for lower rates or new terms; what to prepare",
+        "release": "2027-07-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 65,
+        "title": "Buy Now Pay Later: Convenient or Dangerous?",
+        "covers": "How BNPL works; hidden costs; when to avoid it",
+        "release": "2027-07-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 145,
+        "title": "Car Loan: Down Payment, Tenure and EMI Explained",
+        "covers": "Car loan basics; down payment, tenure and EMI; total interest",
+        "release": "2028-03-07",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 166,
+        "title": "Home Loan Step by Step: From Application to Disbursement",
+        "covers": "Home loan step by step; application to disbursement; documents",
+        "release": "2028-05-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 167,
+        "title": "Home Loan Eligibility: What Banks Actually Check",
+        "covers": "What banks check for a home loan; income, score, property; improve your chances",
+        "release": "2028-05-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 168,
+        "title": "Choosing a Home Loan Tenure: 15, 20 or 30 Years?",
+        "covers": "Home loan tenure 15, 20 or 30 years; EMI vs total interest; how to choose",
+        "release": "2028-05-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 169,
+        "title": "Part-Prepayment vs Longer Tenure: Which Saves More?",
+        "covers": "Part-prepayment vs longer tenure; interest saved; best approach",
+        "release": "2028-05-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 171,
+        "title": "Gold Loan: When It Makes Sense and When It Doesn't",
+        "covers": "Gold loan; how it works; when it fits and when it doesn't",
+        "release": "2028-05-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 172,
+        "title": "Loan Against Property and Loan Against Securities Explained",
+        "covers": "Loan against property or securities; costs and risks; uses",
+        "release": "2028-05-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 173,
+        "title": "Two-Wheeler and Car Loan Tricks Dealers Don't Tell You",
+        "covers": "Vehicle loan tricks; add-ons and hidden fees; what to ask dealers",
+        "release": "2028-05-29",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 174,
+        "title": "Personal Loan vs Credit Card vs Overdraft: Cheapest Way to Borrow",
+        "covers": "Cheapest way to borrow; personal loan vs card vs overdraft; compare costs",
+        "release": "2028-06-01",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 175,
+        "title": "Processing Fees, Foreclosure and Other Hidden Loan Charges",
+        "covers": "Processing fees, foreclosure and hidden charges; how to compare loans",
+        "release": "2028-06-04",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 176,
+        "title": "Moratorium and Loan Restructuring: What You Need to Know",
+        "covers": "Moratorium and restructuring; how they work; effect on cost and score",
+        "release": "2028-06-07",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 177,
+        "title": "Loan Against Mutual Funds: Borrow Without Selling",
+        "covers": "Loan against mutual funds; how it works; risks",
+        "release": "2028-06-10",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 179,
+        "title": "How to Close a Loan Properly: Documents and NOC",
+        "covers": "Close a loan properly; documents, NOC, lien removal; checklist",
+        "release": "2028-06-16",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 594,
+        "title": "Co-Signing a Loan: The Risks",
+        "covers": "Co-signing a loan; the risks",
+        "release": "2031-11-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 595,
+        "title": "Lending Money to Friends and Family",
+        "covers": "Lending money to friends and family",
+        "release": "2031-11-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

@@ -1,0 +1,606 @@
+{
+  "level": {
+    "id": "home",
+    "number": 1,
+    "name": "Home",
+    "title": "Money Foundations"
+  },
+  "module": {
+    "id": "banking",
+    "number": 5,
+    "title": "Understand bank accounts and banking",
+    "problem": "I use a bank account, UPI and cards, but don't really understand how banking works.",
+    "outcome": "You understand everyday banking and can compare basic deposit products.",
+    "topics": [
+      {
+        "id": "bank-work",
+        "number": 1,
+        "title": "How does a bank work?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Banks collect deposits from many people.",
+          "They lend that money to people and businesses, and charge interest on the loans.",
+          "Banks earn more interest on loans than they pay on deposits. That difference helps pay their costs and profits.",
+          "Banks are regulated, and deposits are insured up to a limit. Check the current limit on the official deposit insurance site."
+        ],
+        "takeaway": "I understand where my deposit goes and why I earn interest.",
+        "action": "Find out how your bank deposits are insured and up to what limit.",
+        "reflect": "What did you believe about banks before this lesson?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How does a bank work?",
+                "video": "upcoming",
+                "script": "PFG_M01-5_V01_How_does_a_bank_work",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "deposits-and-withdrawals",
+                "name": "Deposits and withdrawals",
+                "explanation": "Money you put into the bank and money you take out, each recorded on your statement."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "How does a bank earn?",
+                "answer": "Lending at higher interest than it pays.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "savings-account-vs-current-account",
+        "number": 2,
+        "title": "Savings account vs current account",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A savings account is for individuals keeping money safe and earning some interest.",
+          "A current account is for businesses with many transactions. It usually pays little or no interest.",
+          "Check minimum balance rules and charges on both. Falling below a minimum can cost you.",
+          "A salaried person usually needs a savings account. A shop owner may need a current account too."
+        ],
+        "takeaway": "I can choose the right account type for my needs.",
+        "action": "Check which type of account you hold and its minimum balance.",
+        "reflect": "When does a small business need a current account?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Savings account vs current account",
+                "video": "upcoming",
+                "script": "PFG_M01-5_V02_Savings_account_vs_current_account",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "account-charges",
+                "name": "Account charges",
+                "explanation": "Fees for things like low balance, extra ATM use or a duplicate card."
+              },
+              {
+                "id": "nomination",
+                "name": "Nomination",
+                "explanation": "Naming the person who can receive the money if you die."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which suits a shop with many daily payments?",
+                "answer": "Current account.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "bank-account-comparison-exercise",
+                "title": "Bank account comparison exercise",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fixed-deposits-vs-recurring-deposits",
+        "number": 3,
+        "title": "Fixed deposits vs recurring deposits",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Lump sum vs monthly deposits, tenure, premature withdrawal penalties and liquidity."
+        ],
+        "takeaway": "I know when a fixed or recurring deposit fits.",
+        "action": "Compare the current FD and RD terms at your own bank.",
+        "reflect": "When is an RD easier to keep than an FD?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Fixed deposits vs recurring deposits",
+                "video": "upcoming",
+                "script": "PFG_M01-5_V03_Fixed_deposits_vs_recurring_deposits",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "liquidity",
+                "name": "Liquidity",
+                "explanation": "How quickly you can turn something into cash without losing value.",
+                "alsoIn": "1.4"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "You have ₹2,000 to save monthly. FD or RD?",
+                "answer": "RD.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "fd-and-rd-maturity-calculator",
+                "title": "FD and RD maturity calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bank-interest",
+        "number": 4,
+        "title": "Understanding bank interest",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Simple interest is principal times rate times time. ₹10,000 at 7% for one year earns ₹700.",
+          "Many deposits compound, which means interest earns interest. With quarterly compounding, interest is added every three months.",
+          "₹1 lakh at 7% compounded quarterly grows to about ₹1,07,186 in a year.",
+          "Interest is usually taxable. We'll cover tax in Module 5.5."
+        ],
+        "takeaway": "I can estimate what a deposit will pay.",
+        "action": "Find the last interest credit on your statement.",
+        "reflect": "Why might the interest be lower than you expected?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding bank interest",
+                "video": "upcoming",
+                "script": "PFG_M01-5_V04_Understanding_bank_interest",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "interest-rates",
+                "name": "Interest rates",
+                "explanation": "The yearly percentage a bank pays on deposits or charges on loans."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹20,000 at 6% simple interest for 1 year?",
+                "answer": "₹1,200.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "interest-calculation-simulator",
+                "title": "Interest calculation simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "upi-debit-cards-credit-cards",
+        "number": 5,
+        "title": "UPI, debit cards, credit cards and digital payments",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "UPI moves money directly from your bank account. Your UPI PIN authorises each payment.",
+          "A debit card also takes money from your bank account.",
+          "A credit card borrows money you repay later. If you don't pay the full bill, interest is charged.",
+          "Net banking lets you transfer from your account online.",
+          "Each method has limits and possible charges. Check them."
+        ],
+        "takeaway": "I know how each payment method affects my money.",
+        "action": "Review the daily limits on your UPI and cards.",
+        "reflect": "Which payment method makes you spend more?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "UPI, debit cards, credit cards and digital payments",
+                "video": "upcoming",
+                "script": "PFG_M01-5_V05_UPI_debit_cards_credit_cards_and_digital_payments",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "digital-payment-security",
+                "name": "Digital payment security",
+                "explanation": "Habits that keep UPI and cards safe, such as never sharing an OTP or PIN."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which method is borrowing?",
+                "answer": "Credit card.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bank-statements-transaction-reconciliation",
+        "number": 6,
+        "title": "Bank statements and transaction reconciliation",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A statement shows date, description, debits, credits and the running balance.",
+          "Look for salary credits, UPI and card debits, ATM withdrawals, bank charges and interest credits.",
+          "Check charges carefully. You can query any charge you don't understand.",
+          "Reconciling means matching your own records with the statement. Any mismatch is worth checking."
+        ],
+        "takeaway": "I can read and check my bank statement.",
+        "action": "Match one week of your statement with what you remember spending.",
+        "reflect": "What was the most puzzling entry you found?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Bank statements and transaction reconciliation",
+                "video": "upcoming",
+                "script": "PFG_M01-5_V06_Bank_statements_and_transaction_reconciliation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What should you look for first on a bank statement?",
+                "answer": "Charges and entries you do not recognise.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "sample-bank-statement-analyser",
+                "title": "Sample bank statement analyser",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "banking-safety-fraud-awareness",
+        "number": 7,
+        "title": "Banking safety and fraud awareness",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Never share your OTP, PIN, password or card CVV with anyone, including someone claiming to be from your bank.",
+          "If you get a UPI collect request, remember: entering your PIN sends money out, it doesn't receive it.",
+          "Never install screen-sharing apps at a caller's request.",
+          "Verify through official channels only.",
+          "If fraud happens, call your bank immediately to block, and report it on the national cybercrime helpline or portal."
+        ],
+        "takeaway": "I can spot common banking fraud and know what to do.",
+        "action": "Turn on transaction alerts and save your bank's official helpline.",
+        "reflect": "How would you explain OTP safety to your parents?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Banking safety and fraud awareness",
+                "video": "upcoming",
+                "script": "PFG_M01-5_V07_Banking_safety_and_fraud_awareness",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "deposit-protection-basics-and-applicable-limits",
+                "name": "Deposit protection basics and applicable limits",
+                "explanation": "Bank deposits are insured up to a set limit per depositor per bank. Check the current limit with DICGC."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Bank staff asks for your OTP. Fraud?",
+                "answer": "Yes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "fraud-identification-quiz",
+                "title": "Fraud identification quiz",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Read a sample bank statement and identify deposits, withdrawals, charges and interest.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a bank employee about common customer mistakes and banking products.",
+        "required": false
+      },
+      "assessment": {
+        "id": "banking-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 1,
+        "title": "How Money Works: Banks, Interest and the Economy in Plain English",
+        "covers": "What banks do with deposits; how interest is earned and paid; how money moves through the economy",
+        "release": "2027-01-01",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 93,
+        "title": "Types of Bank Accounts: Savings, Salary, Current and Zero-Balance",
+        "covers": "Types of bank accounts; savings, salary, current, zero-balance; which you need",
+        "release": "2027-10-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 94,
+        "title": "How to Choose the Best Bank Account",
+        "covers": "Choose a bank account; fees, service and features; a checklist",
+        "release": "2027-10-06",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 95,
+        "title": "Savings Account Interest: How It's Calculated and Taxed",
+        "covers": "How savings interest is calculated; daily balance method; how it is taxed",
+        "release": "2027-10-09",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 97,
+        "title": "Sweep-In FDs: Make Idle Cash Earn More",
+        "covers": "Sweep-in FDs; how auto-sweep works; when it helps",
+        "release": "2027-10-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 102,
+        "title": "Deposit Insurance Explained: How Much of Your Bank Money Is Protected?",
+        "covers": "Deposit insurance; ₹5 lakh cover per bank; how to spread money",
+        "release": "2027-10-30",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 103,
+        "title": "UPI Explained: How It Works and How to Use It Safely",
+        "covers": "How UPI works; using it safely; common mistakes",
+        "release": "2027-11-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 105,
+        "title": "Hidden Bank Charges and How to Avoid Them",
+        "covers": "Hidden bank charges; where they appear; how to avoid them",
+        "release": "2027-11-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 107,
+        "title": "Minimum Balance Penalties: How to Avoid Them",
+        "covers": "Minimum balance penalties; how they are charged; how to avoid them",
+        "release": "2027-11-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 108,
+        "title": "The Bucket Method: Use Multiple Bank Accounts for Budgeting",
+        "covers": "The bucket method; several accounts for budgeting; a simple setup",
+        "release": "2027-11-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 109,
+        "title": "Cheque, NEFT, RTGS and IMPS: Which to Use When",
+        "covers": "Cheque, NEFT, RTGS and IMPS; limits, speed and cost; which to use when",
+        "release": "2027-11-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 110,
+        "title": "Digital Wallets and Prepaid Cards: Convenience vs Risk",
+        "covers": "Wallets and prepaid cards; convenience vs risk; safe use",
+        "release": "2027-11-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 111,
+        "title": "How to Read Your Bank Statement Like a Pro",
+        "covers": "Read a bank statement; entries and codes; spot errors and charges",
+        "release": "2027-11-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 113,
+        "title": "How to Send and Receive Money Abroad Cheaply",
+        "covers": "Send and receive money abroad; fees and exchange rates; cheaper options",
+        "release": "2027-12-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 114,
+        "title": "Dormant Accounts and Unclaimed Money: How to Recover Yours",
+        "covers": "Dormant accounts and unclaimed money; how to check; how to claim",
+        "release": "2027-12-05",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 544,
+        "title": "CBDC and the Digital Rupee Explained",
+        "covers": "CBDC and the digital rupee",
+        "release": "2031-06-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

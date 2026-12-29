@@ -38,6 +38,10 @@ Last updated 27 December 2026. The design (now `docs/design/v9`) is approved and
 
 - [ ] **Learning journey and personal plan**: the high-level design is in `docs/learning-journey/HLD.md` (29 December 2026), waiting for the user's yes. Its build order is in section 8; step 1 is permanent IDs and the Learn page with the standard road.
 
+- [x] **Lesson content, the structure** (29 December 2026): all 48 modules as JSON in `packages/content/src/modules`, and the same in `packages/content/all-modules.csv`. One roadmap video = one lesson = Watch → Quiz → Play (if there is one) → Next. Add video links in either file, then run `python3 packages/content/sync.py`.
+- [ ] Lesson content, still to do: video links, quiz choices for modules 1.2 to 6.8 (first 1.2 to 1.4), module tests except 1.1, a check of which lesson each concept and playground was matched to, and a finance expert's check.
+- [ ] Change the sample pages `docs/design/v9/21-module-situation.html` and `22-lesson-net-worth.html` (made by `source/situation.py`) from four steps to Watch → Quiz → Play, and the HLD to levels, modules, lessons and items, with one progress row for each item.
+
 ### Placeholders: not now
 - [ ] **Choose what people must verify**, in auth's settings (`apps/backend/src/modules/auth/index.ts`): `mustVerify: ['email']` now, `['email', 'mobile']` later. Build it with the first of Google login or SMS. Google already checks the email, so those people skip the email code, but still verify a mobile if the list has it.
 - [ ] Before real people sign up: choose an email service, update the privacy page, and tell auth the visitor's real IP once hosting is chosen (`apps/backend/src/modules/auth`).

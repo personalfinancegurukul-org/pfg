@@ -1,0 +1,459 @@
+{
+  "level": {
+    "id": "home",
+    "number": 1,
+    "name": "Home",
+    "title": "Money Foundations"
+  },
+  "module": {
+    "id": "first-savings",
+    "number": 3,
+    "title": "Learn to save your first ₹1,000",
+    "problem": "I want to save money, but I don't know where to start.",
+    "outcome": "You can build a practical savings habit.",
+    "topics": [
+      {
+        "id": "saving-first-financial-habit",
+        "number": 1,
+        "title": "Why saving is the first financial habit",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Saving creates choices and a buffer.",
+          "The habit matters more than the first amount."
+        ],
+        "takeaway": "Starting small is still starting.",
+        "action": "Choose the date you will save your first amount, even if it is ₹100.",
+        "reflect": "What stopped you from saving earlier?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why saving is the first financial habit",
+                "video": "upcoming",
+                "script": "PFG_M01-3_V01_Why_saving_is_the_first_financial_habit",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "savings-consistency",
+                "name": "Savings consistency",
+                "explanation": "A small amount every month, which builds the habit better than a large one now and then."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What matters more at the start: amount or habit?",
+                "answer": "Habit.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "saving-before-spending",
+        "number": 2,
+        "title": "Saving before spending",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Most people try to save what's left at the end of the month. But by then, there's usually nothing left.",
+          "Paying yourself first flips the order. On salary day, move your saving amount first. Then spend from what remains.",
+          "It works because spending tends to adjust to what's available. If the saving is already done, you naturally plan around the rest.",
+          "Keep your savings in a separate account, so it doesn't mix with spending money.",
+          "If a month is tight, save a smaller amount rather than skipping. Keeping the habit alive matters."
+        ],
+        "takeaway": "I save first and spend the rest.",
+        "action": "Move a small amount to savings on salary day, before you spend.",
+        "reflect": "How does saving first feel compared with saving what is left?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Saving before spending",
+                "video": "upcoming",
+                "script": "PFG_M01-3_V02_Saving_before_spending",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "pay-yourself-first",
+                "name": "Pay yourself first",
+                "explanation": "Moving money to savings on salary day, before you start spending."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "When do you save in pay-yourself-first?",
+                "answer": "On salary day, first.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "much-income-should-save",
+        "number": 3,
+        "title": "How much of your income should you save?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Savings rate = savings ÷ take-home income.",
+          "There is no single correct rate; start where possible and raise it over time."
+        ],
+        "takeaway": "I know my savings rate and how to raise it gradually.",
+        "action": "Work out your current savings rate from last month's figures.",
+        "reflect": "What rate feels realistic for your income today?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How much of your income should you save?",
+                "video": "upcoming",
+                "script": "PFG_M01-3_V03_How_much_of_your_income_should_you_save",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "savings-rate",
+                "name": "Savings rate",
+                "explanation": "The share of take-home income you save: savings divided by income."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹25,000 income, ₹2,500 saved. Rate?",
+                "answer": "10%",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "savings-percentage-calculator",
+                "title": "Savings percentage calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "50-30-20-budgeting-rule",
+        "number": 4,
+        "title": "The 50/30/20 budgeting rule",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "50% needs, 30% wants, 20% savings.",
+          "In high-rent cities or with EMIs it may not fit; adjust and keep a savings line."
+        ],
+        "takeaway": "I can use 50/30/20 as a guide and adapt it.",
+        "action": "Compare your own spending with the 50/30/20 split.",
+        "reflect": "Where does this rule not fit life in your city?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "The 50/30/20 budgeting rule",
+                "video": "upcoming",
+                "script": "PFG_M01-3_V04_The_503020_budgeting_rule",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "budget-allocation",
+                "name": "Budget allocation",
+                "explanation": "Giving every part of your income a job, such as needs, wants or savings."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Savings at 20% of ₹40,000?",
+                "answer": "₹8,000.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "50-30-20-budget-simulator",
+                "title": "50/30/20 budget simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "different-ways-build-savings-habit",
+        "number": 5,
+        "title": "Different ways to build a savings habit",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Round-ups, a ₹100/₹500 challenge, goal jars, saving windfalls.",
+          "Separate savings from spending money."
+        ],
+        "takeaway": "There is a saving method that fits me.",
+        "action": "Pick one saving method and follow it for 30 days.",
+        "reflect": "Which method suits an irregular income?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Different ways to build a savings habit",
+                "video": "upcoming",
+                "script": "PFG_M01-3_V05_Different_ways_to_build_a_savings_habit",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "goal-based-savings",
+                "name": "Goal-based savings",
+                "explanation": "Saving for a named purpose with an amount and a date."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹250 a week for 4 weeks?",
+                "answer": "₹1,000.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "100-500-1000-monthly-savings-challenge",
+                "title": "₹100 / ₹500 / ₹1,000 monthly savings challenge",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              },
+              {
+                "id": "play-2",
+                "tool": "savings-goal-tracker",
+                "title": "Savings goal tracker",
+                "goal": null,
+                "required": false,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "automate-savings",
+        "number": 6,
+        "title": "How to automate your savings",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Automation removes the daily decision. Once it's set up, saving happens without you having to remember or resist temptation.",
+          "You can set up a standing instruction with your bank, a recurring deposit, or a scheduled transfer to a separate savings account.",
+          "Set it for the day after your salary arrives, so the money moves before you start spending.",
+          "Start with an amount you can sustain. It's better to save ₹1,000 every month than to save ₹3,000 once and then cancel.",
+          "If a month is tight, reduce the amount instead of cancelling. Keep the system running."
+        ],
+        "takeaway": "Automation keeps me saving even when I forget.",
+        "action": "Set up one automatic transfer for the day after your salary arrives.",
+        "reflect": "What should you check before automating a transfer?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to automate your savings",
+                "video": "upcoming",
+                "script": "PFG_M01-3_V06_How_to_automate_your_savings",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "automatic-transfers",
+                "name": "Automatic transfers",
+                "explanation": "Bank instructions that move the money without you having to remember."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Best day for an automatic transfer?",
+                "answer": "Right after salary day.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Find a realistic way to save ₹1,000 over 30 days. Use a simulated budget first; a real savings action is optional.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Compare two people with the same income but different savings habits.",
+        "required": false
+      },
+      "assessment": {
+        "id": "first-savings-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 21,
+        "title": "Pay Yourself First: Automate Your Savings",
+        "covers": "Pay yourself first; automatic transfers on salary day; how much to start with",
+        "release": "2027-03-01",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 38,
+        "title": "Sinking Funds: Save for Expenses You Know Are Coming",
+        "covers": "Sinking funds for known costs; insurance, fees, festivals; a simple monthly formula",
+        "release": "2027-04-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 39,
+        "title": "How to Save for a Short-Term Goal",
+        "covers": "Save for a short-term goal; time, amount and monthly saving; where to park it",
+        "release": "2027-04-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 41,
+        "title": "How to Save Your First 1 Lakh",
+        "covers": "Save your first ₹1 lakh; monthly target; habits and tools that get you there",
+        "release": "2027-04-30",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 42,
+        "title": "How to Save 50% of Your Income",
+        "covers": "What a 50% savings rate needs; income vs lifestyle; a realistic path",
+        "release": "2027-05-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 43,
+        "title": "Automating Your Money: The Set-and-Forget System",
+        "covers": "Automate your money; standing instructions and SIPs; a set-and-forget system",
+        "release": "2027-05-06",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 49,
+        "title": "How to Save for a Vacation Without Debt",
+        "covers": "Save for a trip without debt; trip fund maths; booking and spending tips",
+        "release": "2027-05-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 157,
+        "title": "Can I Afford a Vacation This Year?",
+        "covers": "Can I afford a vacation; trip fund; pay without debt",
+        "release": "2028-04-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

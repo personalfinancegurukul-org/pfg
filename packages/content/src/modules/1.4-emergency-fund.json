@@ -1,0 +1,420 @@
+{
+  "level": {
+    "id": "home",
+    "number": 1,
+    "name": "Home",
+    "title": "Money Foundations"
+  },
+  "module": {
+    "id": "emergency-fund",
+    "number": 4,
+    "title": "Build your emergency fund",
+    "problem": "What happens if I lose my job or suddenly need money for an emergency?",
+    "outcome": "You understand emergency preparedness and can establish an appropriate target.",
+    "topics": [
+      {
+        "id": "emergency-fund-emergency-fund",
+        "number": 1,
+        "title": "What is an emergency fund?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Money set aside only for unexpected events that threaten income or essential needs."
+        ],
+        "takeaway": "An emergency fund protects my plan when life goes wrong.",
+        "action": "List three events that would count as a real emergency for you.",
+        "reflect": "Share an expense that felt urgent but was not an emergency.",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is an emergency fund?",
+                "video": "upcoming",
+                "script": "PFG_M01-4_V01_What_is_an_emergency_fund",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is a sale an emergency?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "job-loss-duration-simulator",
+                "title": "Job-loss duration simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "emergency-fund-different-regular-savings",
+        "number": 2,
+        "title": "Why is an emergency fund different from regular savings?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Regular savings are for planned spending: a trip, a gadget, a festival. An emergency fund has one job only: protecting you from the unexpected.",
+          "When the two are mixed, planned spending slowly uses up your emergency money. Then, when an emergency arrives, the money is gone.",
+          "Keep emergency money in its own account or clearly labelled deposit, so you always know it's there.",
+          "Set two rules: use it only for real emergencies, and refill it after you use it."
+        ],
+        "takeaway": "My emergency money has one job.",
+        "action": "Give your emergency money its own account or label.",
+        "reflect": "Why is it tempting to mix the two?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why is an emergency fund different from regular savings?",
+                "video": "upcoming",
+                "script": "PFG_M01-4_V02_Why_is_an_emergency_fund_different_from_regular_savings",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "emergency-vs-planned-expenses",
+                "name": "Emergency vs planned expenses",
+                "explanation": "A hospital bill is an emergency. A festival or a holiday can be planned."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Should emergency money pay for a planned trip?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "medical-expense-scenario-simulator",
+                "title": "Medical expense scenario simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "much-emergency-money-need",
+        "number": 3,
+        "title": "How much emergency money do you need?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Start with essential monthly expenses only: rent, food, EMIs and insurance, transport, bills and medicine. In our example, ₹20,000.",
+          "Then choose a number of months. Common guides suggest three to six months, sometimes more.",
+          "If you have dependants, an unstable job, irregular income or health concerns, aim higher.",
+          "20,000 times six months gives a target of ₹1,20,000.",
+          "Also check how many months you're covered today. If you have ₹20,000 saved, that's one month."
+        ],
+        "takeaway": "I can calculate a target that fits my situation.",
+        "action": "Add up one month of essential expenses only.",
+        "reflect": "How does the right number of months change for a freelancer?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How much emergency money do you need?",
+                "video": "upcoming",
+                "script": "PFG_M01-4_V03_How_much_emergency_money_do_you_need",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "essential-monthly-expenses",
+                "name": "Essential monthly expenses",
+                "explanation": "The costs you must pay even with no income: food, rent, bills, medicines and EMIs."
+              },
+              {
+                "id": "emergency-fund-target",
+                "name": "Emergency fund target",
+                "explanation": "Essential monthly expenses multiplied by the months you want covered."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹18,000 essentials × 6?",
+                "answer": "₹1,08,000.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "emergency-fund-calculator",
+                "title": "Emergency fund calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "build-emergency-fund-gradually",
+        "number": 4,
+        "title": "How to build an emergency fund gradually",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Start with one month of essential expenses. That alone protects you from many common shocks.",
+          "Then aim for three months, and then six. Each stage is a real achievement.",
+          "With a gap of ₹1 lakh and ₹3,000 a month, you'd reach the target in about 34 months. That's fine. Steady progress counts.",
+          "You can speed it up with bonuses, gifts and money saved from closing leaks in Module 1.2.",
+          "Automate a fixed transfer each month, as we learned in Module 1.3."
+        ],
+        "takeaway": "I can build my fund step by step.",
+        "action": "Set a one-month target and the amount you will add each month.",
+        "reflect": "What helped you keep going when progress was slow?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to build an emergency fund gradually",
+                "video": "upcoming",
+                "script": "PFG_M01-4_V04_How_to_build_an_emergency_fund_gradually",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What's the first stage?",
+                "answer": "One month of essentials.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "emergency-savings-progress-planner",
+                "title": "Emergency savings progress planner",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "should-emergency-money-be-kept",
+        "number": 5,
+        "title": "Where should emergency money be kept?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Safety and quick access come before returns.",
+          "Common options include a separate savings account and short deposits; check access time, penalties and deposit insurance limits."
+        ],
+        "takeaway": "My emergency fund should be safe and easy to reach.",
+        "action": "Check how quickly you could withdraw your emergency money today.",
+        "reflect": "Safety, access or interest: which matters most here, and why?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Where should emergency money be kept?",
+                "video": "upcoming",
+                "script": "PFG_M01-4_V05_Where_should_emergency_money_be_kept",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "liquidity",
+                "name": "Liquidity",
+                "explanation": "How quickly you can turn something into cash without losing value."
+              },
+              {
+                "id": "accessibility",
+                "name": "Accessibility",
+                "explanation": "Whether you can reach the money at night, on a holiday or from another city."
+              },
+              {
+                "id": "safety-vs-returns",
+                "name": "Safety vs returns",
+                "explanation": "For emergency money, keeping the amount safe matters more than earning extra."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Most important feature for emergency money?",
+                "answer": "Safety and access.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "common-emergency-fund-mistakes",
+        "number": 6,
+        "title": "Common emergency fund mistakes",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Mistake one: using it for wants, like a sale or a gadget.",
+          "Mistake two: investing it for higher returns. If markets fall just as an emergency arrives, you'll have less than you need.",
+          "Mistake three: using it and never refilling it.",
+          "Mistake four: keeping it somewhere too hard to reach quickly.",
+          "Mistake five: not updating the target when your expenses grow."
+        ],
+        "takeaway": "I know what counts as an emergency and to refill the fund.",
+        "action": "Write one rule for when the fund may be used and how you will refill it.",
+        "reflect": "Which mistake is the easiest to make?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Common emergency fund mistakes",
+                "video": "upcoming",
+                "script": "PFG_M01-4_V06_Common_emergency_fund_mistakes",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Emergency or not: a medical bill, a wedding gift, a job loss, a new phone?",
+                "answer": "The medical bill and the job loss are emergencies. The gift and the phone are not.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Calculate how many months you could manage if your income stopped tomorrow.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview someone who experienced an income interruption and discuss what financial preparation helped.",
+        "required": false
+      },
+      "assessment": {
+        "id": "emergency-fund-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 34,
+        "title": "How Big Should Your Emergency Fund Be?",
+        "covers": "How big your emergency fund should be; essential expenses times months; adjust for job type",
+        "release": "2027-04-09",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 36,
+        "title": "Where to Keep Your Emergency Fund",
+        "covers": "Where to keep emergency money; savings, sweep FD, liquid fund; safety and access vs return",
+        "release": "2027-04-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 37,
+        "title": "How to Build an Emergency Fund From Zero",
+        "covers": "Build an emergency fund from zero; a monthly target; milestones to celebrate",
+        "release": "2027-04-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

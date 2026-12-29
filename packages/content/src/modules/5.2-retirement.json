@@ -1,0 +1,748 @@
+{
+  "level": {
+    "id": "family-house",
+    "number": 5,
+    "name": "Family House",
+    "title": "Financial Planning"
+  },
+  "module": {
+    "id": "retirement",
+    "number": 2,
+    "title": "Understand retirement planning",
+    "problem": "I am earning today, but how will I support myself when I stop working?",
+    "outcome": "You can estimate retirement needs and plan contributions.",
+    "topics": [
+      {
+        "id": "retirement-planning-should-start-early",
+        "number": 1,
+        "title": "Why retirement planning should start early",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Compounding needs time.",
+          "Starting at 25 versus 35 makes a big difference.",
+          "Starting early needs less per month.",
+          "Build the habit early."
+        ],
+        "takeaway": "Starting early lets time do the heavy lifting.",
+        "action": "Write the age at which you would like work to be optional.",
+        "reflect": "What does retirement mean to you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why retirement planning should start early",
+                "video": "upcoming",
+                "script": "PFG_M05-2_V01_Why_retirement_planning_should_start_early",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "retirement-age",
+                "name": "Retirement age",
+                "explanation": "When work income stops or becomes optional."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Biggest advantage of starting early?",
+                "answer": "Time.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "retirement-age-comparison",
+                "title": "Retirement age comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "retirement-actually-cost",
+        "number": 2,
+        "title": "What does retirement actually cost?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Daily living continues.",
+          "Health costs rise.",
+          "Some costs like commuting end.",
+          "It may last 20 to 30 years."
+        ],
+        "takeaway": "Retirement can last decades and health costs rise.",
+        "action": "Ask a retired relative which costs surprised them.",
+        "reflect": "What do people underestimate most?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What does retirement actually cost?",
+                "video": "upcoming",
+                "script": "PFG_M05-2_V02_What_does_retirement_actually_cost",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one cost that rises in retirement.",
+                "answer": "Health.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "estimate-retirement-expenses",
+        "number": 3,
+        "title": "How to estimate retirement expenses",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Start with today's expenses.",
+          "Remove and add items.",
+          "Inflate to retirement.",
+          "₹40,000 at 6% for 25 years is about ₹1.7 lakh a month."
+        ],
+        "takeaway": "Inflate today's adjusted expenses to retirement.",
+        "action": "Split your current expenses into continue, stop and increase.",
+        "reflect": "Which costs would disappear?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to estimate retirement expenses",
+                "video": "upcoming",
+                "script": "PFG_M05-2_V03_How_to_estimate_retirement_expenses",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Why inflate expenses?",
+                "answer": "Prices rise.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "retirement-corpus",
+        "number": 4,
+        "title": "Understanding retirement corpus",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "The corpus is the money you need at retirement.",
+          "It depends on expenses, years and returns.",
+          "The calculator shows the size.",
+          "Then find the monthly saving."
+        ],
+        "takeaway": "Corpus depends on expenses, years in retirement and returns.",
+        "action": "Estimate a corpus using two sets of assumptions.",
+        "reflect": "How wide was the gap between the two?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding retirement corpus",
+                "video": "upcoming",
+                "script": "PFG_M05-2_V04_Understanding_retirement_corpus",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "retirement-corpus",
+                "name": "Retirement corpus",
+                "explanation": "The total savings needed to pay for life after work."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two corpus drivers.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "retirement-corpus-calculator",
+                "title": "Retirement corpus calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "inflation-retirement",
+        "number": 5,
+        "title": "Inflation and retirement",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Inflation raises expenses before retirement.",
+          "It continues during retirement.",
+          "Fixed income loses value.",
+          "Plan: some growth helps."
+        ],
+        "takeaway": "Inflation keeps working during retirement; plan for it.",
+        "action": "Convert today's monthly expenses into retirement-year rupees.",
+        "reflect": "How did that number make you feel?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Inflation and retirement",
+                "video": "upcoming",
+                "script": "PFG_M05-2_V05_Inflation_and_retirement",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "inflation",
+                "name": "Inflation",
+                "explanation": "The general rise in prices over time.",
+                "alsoIn": "2.1"
+              },
+              {
+                "id": "real-return",
+                "name": "Real return",
+                "explanation": "Your return after subtracting the effect of inflation.",
+                "alsoIn": "2.5"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which loses value faster after you retire: a fixed pension or one that rises with prices?",
+                "answer": "A fixed pension.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "retirement-expense-inflation-simulator",
+                "title": "Retirement expense inflation simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "long-should-retirement-savings-last",
+        "number": 6,
+        "title": "How long should retirement savings last?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "People are living longer.",
+          "Plan to a later age.",
+          "Couples need a longer horizon.",
+          "Add a buffer."
+        ],
+        "takeaway": "Plan for a long life, with a buffer.",
+        "action": "Plan for a longer life than you expect.",
+        "reflect": "Is living long a financial risk?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How long should retirement savings last?",
+                "video": "upcoming",
+                "script": "PFG_M05-2_V06_How_long_should_retirement_savings_last",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "life-expectancy-assumptions",
+                "name": "Life expectancy assumptions",
+                "explanation": "How long you plan for the money to last."
+              },
+              {
+                "id": "longevity-risk",
+                "name": "Longevity risk",
+                "explanation": "The chance of outliving your money."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Plan to average age or longer?",
+                "answer": "Longer.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "retirement-income-sources",
+        "number": 7,
+        "title": "Retirement income sources",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Provident funds.",
+          "Pension schemes.",
+          "Your own investments.",
+          "Rent or part-time work."
+        ],
+        "takeaway": "Retirement income can come from several sources.",
+        "action": "List every income source you may have in retirement.",
+        "reflect": "Which of these is guaranteed, and by whom?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Retirement income sources",
+                "video": "upcoming",
+                "script": "PFG_M05-2_V07_Retirement_income_sources",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name three retirement income sources.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "retirement-income-planner",
+                "title": "Retirement income planner",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "withdrawal-strategies",
+        "number": 8,
+        "title": "Understanding withdrawal strategies",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Choose a sensible withdrawal rate.",
+          "Bucket money by when it's needed.",
+          "Refill near-term buckets.",
+          "Review yearly."
+        ],
+        "takeaway": "Withdraw at a sensible rate and use buckets.",
+        "action": "Test a sample withdrawal rate for 30 years.",
+        "reflect": "Fixed amount or flexible: which is easier to live with?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding withdrawal strategies",
+                "video": "upcoming",
+                "script": "PFG_M05-2_V08_Understanding_withdrawal_strategies",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "withdrawal-rate",
+                "name": "Withdrawal rate",
+                "explanation": "How much of the corpus you take out each year."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Near-term bucket holds what?",
+                "answer": "Safer money.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "withdrawal-sustainability-simulator",
+                "title": "Withdrawal sustainability simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sequence-returns-risk",
+        "number": 9,
+        "title": "Sequence of returns risk",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "The order of returns matters.",
+          "Early losses with withdrawals hurt most.",
+          "Two retirees, same average, different order.",
+          "Protection: safe buckets help."
+        ],
+        "takeaway": "Early losses during withdrawals hurt most; buffers help.",
+        "action": "Test a market fall in the first two years of retirement.",
+        "reflect": "How could someone prepare for a bad start?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Sequence of returns risk",
+                "video": "upcoming",
+                "script": "PFG_M05-2_V09_Sequence_of_returns_risk",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "sequence-risk",
+                "name": "Sequence risk",
+                "explanation": "The harm done by poor returns in the first years of retirement."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "When do losses hurt most?",
+                "answer": "Early in retirement.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "common-retirement-planning-mistakes",
+        "number": 10,
+        "title": "Common retirement planning mistakes",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Starting late.",
+          "Ignoring inflation.",
+          "Withdrawing retirement money early.",
+          "No health plan."
+        ],
+        "takeaway": "Start early, include inflation, protect savings and plan for health.",
+        "action": "Check whether EPF, NPS or other savings are already part of your plan.",
+        "reflect": "Which mistake is common in your family?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Common retirement planning mistakes",
+                "video": "upcoming",
+                "script": "PFG_M05-2_V10_Common_retirement_planning_mistakes",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one mistake.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Calculate a hypothetical retirement corpus using three different inflation and return assumptions.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a retired person about actual expenses and a retirement planning professional about planning assumptions.",
+        "required": false
+      },
+      "assessment": {
+        "id": "retirement-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 214,
+        "title": "Reverse Mortgage: A Retirement Option or a Trap?",
+        "covers": "Reverse mortgage; how it works; pros and cons for retirees",
+        "release": "2028-09-29",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 385,
+        "title": "SWP: How to Create Monthly Income From Mutual Funds",
+        "covers": "SWP; monthly income from mutual funds",
+        "release": "2030-02-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 551,
+        "title": "Retirement Expenses: How Much Will You Actually Spend?",
+        "covers": "Retirement expenses; estimate them",
+        "release": "2031-07-05",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 552,
+        "title": "Retirement Planning in Your 20s, 30s, 40s and 50s",
+        "covers": "Retirement planning by decade",
+        "release": "2031-07-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 556,
+        "title": "NPS vs PPF vs EPF: Which Retirement Option Wins?",
+        "covers": "NPS vs PPF vs EPF",
+        "release": "2031-07-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 558,
+        "title": "Sequence of Returns Risk Explained",
+        "covers": "Sequence of returns risk",
+        "release": "2031-07-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 561,
+        "title": "Retirement Corpus With Inflation Built In",
+        "covers": "Retirement corpus with inflation built in",
+        "release": "2031-08-04",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 562,
+        "title": "How to Make Your Retirement Money Last",
+        "covers": "Make retirement money last",
+        "release": "2031-08-07",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 563,
+        "title": "Annuities: Are They Worth It?",
+        "covers": "Annuities; are they worth it",
+        "release": "2031-08-10",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 565,
+        "title": "Started Saving Late? Here's What to Do",
+        "covers": "Started saving late; what to do",
+        "release": "2031-08-16",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 571,
+        "title": "Retirement Bucket Strategy: Cash, Income and Growth",
+        "covers": "Retirement bucket strategy",
+        "release": "2031-09-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 573,
+        "title": "Reverse Planning: How to Retire in 10 Years",
+        "covers": "Retire in 10 years; reverse planning",
+        "release": "2031-09-09",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 574,
+        "title": "Pension vs Lump Sum: How to Choose",
+        "covers": "Pension vs lump sum",
+        "release": "2031-09-12",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 575,
+        "title": "How to Plan Retirement Income From Multiple Sources",
+        "covers": "Retirement income from several sources",
+        "release": "2031-09-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 581,
+        "title": "Retirement Withdrawal Order: Which Account to Use First?",
+        "covers": "Withdrawal order in retirement",
+        "release": "2031-10-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 584,
+        "title": "Annual Retirement Health Check: Is Your Plan on Track?",
+        "covers": "Annual retirement health check",
+        "release": "2031-10-12",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

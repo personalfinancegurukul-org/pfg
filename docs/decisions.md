@@ -2,6 +2,14 @@
 
 Where Claude disagreed or saw a risk, what it suggested, and what was decided. Newest first. **Open** means the user hasn't decided yet.
 
+## 29 December 2026
+
+| Topic | Asked for | Claude's concern or suggestion | Outcome |
+|---|---|---|---|
+| Steps in a lesson | Watch, then quiz, then playground, then next | Agrees, it is simpler than the four steps Claude had suggested (See, Sort, Try, Check) | Data built this way; the two sample pages still have four steps |
+| Lesson data | One JSON with levels, modules, topics and stages | Same shape, but one file for each module, because one file would be very long and two people would clash in it. IDs are names, not numbers | Built, with one CSV of everything |
+| Supporting videos | The channel videos listed under a module are extras | Agrees: optional, and not counted in progress | In the data as `supportingVideos` |
+
 ## 28 December 2026
 
 | Topic | Asked for | Claude's concern or suggestion | Outcome |

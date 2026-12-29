@@ -1,0 +1,634 @@
+{
+  "level": {
+    "id": "hilltop",
+    "number": 6,
+    "name": "The Hilltop",
+    "title": "Financial Decision Making"
+  },
+  "module": {
+    "id": "mistakes-and-recovery",
+    "number": 7,
+    "title": "Understand financial mistakes and recovery",
+    "problem": "I made a poor financial decision. How do I recover without making things worse?",
+    "outcome": "You can recognise financial mistakes and plan recovery.",
+    "topics": [
+      {
+        "id": "common-personal-finance-mistakes",
+        "number": 1,
+        "title": "Common personal finance mistakes",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Spending: no budget.",
+          "Debt: over-borrowing.",
+          "Investing without understanding.",
+          "Protection: no insurance."
+        ],
+        "takeaway": "Most money mistakes are common and avoidable.",
+        "action": "Name one money mistake you made and what it taught you.",
+        "reflect": "Why is it hard to talk about?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Common personal finance mistakes",
+                "video": "upcoming",
+                "script": "PFG_M06-7_V01_Common_personal_finance_mistakes",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two common mistakes.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "financial-mistake-scenario-simulator",
+                "title": "Financial mistake scenario simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "over-borrowing",
+        "number": 2,
+        "title": "Over-borrowing",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A high EMI-to-income ratio.",
+          "Causes: lifestyle loans.",
+          "Fix: stop new debt.",
+          "Make a payoff plan."
+        ],
+        "takeaway": "Stop new debt and make a payoff plan.",
+        "action": "Check your total EMIs against your take-home pay.",
+        "reflect": "What are the early signs of over-borrowing?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Over-borrowing",
+                "video": "upcoming",
+                "script": "PFG_M06-7_V02_Overborrowing",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "debt-restructuring-concepts",
+                "name": "Debt restructuring concepts",
+                "explanation": "Changing a loan's terms with the lender when repayment gets hard."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "First fix?",
+                "answer": "Stop new debt.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "debt-recovery-planner",
+                "title": "Debt recovery planner",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "investing-without",
+        "number": 3,
+        "title": "Investing without understanding",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Problem: unknown risks.",
+          "You can't explain it.",
+          "Learn about it or exit carefully.",
+          "Use a checklist next time."
+        ],
+        "takeaway": "Understand what you own or exit carefully.",
+        "action": "Read about one thing you own but never understood.",
+        "reflect": "What will you do before you buy next time?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Investing without understanding",
+                "video": "upcoming",
+                "script": "PFG_M06-7_V03_Investing_without_understanding",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Can't explain it?",
+                "answer": "Learn or exit.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "following-tips-blindly",
+        "number": 4,
+        "title": "Following tips blindly",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Problem: no research.",
+          "Tip-givers may have motives.",
+          "Fix: verify everything.",
+          "Rule: use your checklist."
+        ],
+        "takeaway": "Never act on unverified tips.",
+        "action": "Write why you acted on your last tip.",
+        "reflect": "How do you say no to a well-meaning friend?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Following tips blindly",
+                "video": "upcoming",
+                "script": "PFG_M06-7_V04_Following_tips_blindly",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Act on unverified tips?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ignoring-insurance",
+        "number": 5,
+        "title": "Ignoring insurance",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Risk: large shocks.",
+          "Cost: savings wiped out.",
+          "Fix: get basic cover.",
+          "Review yearly."
+        ],
+        "takeaway": "Get basic cover before investing heavily.",
+        "action": "List the covers your household lacks.",
+        "reflect": "What makes people postpone insurance?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Ignoring insurance",
+                "video": "upcoming",
+                "script": "PFG_M06-7_V05_Ignoring_insurance",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "risk-management",
+                "name": "Risk management",
+                "explanation": "Spotting what could go wrong and preparing for it.",
+                "alsoIn": "6.6"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Minimum covers?",
+                "answer": "Health and life if dependants.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "panic-selling",
+        "number": 6,
+        "title": "Panic selling",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Fear triggers selling.",
+          "Selling locks in losses.",
+          "A plan and buffer prevent it.",
+          "Response: pause before selling."
+        ],
+        "takeaway": "Pause and follow the plan instead of panic selling.",
+        "action": "Write a cooling-off rule for falling markets.",
+        "reflect": "What would you say to your past self?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Panic selling",
+                "video": "upcoming",
+                "script": "PFG_M06-7_V06_Panic_selling",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "behavioural-bias",
+                "name": "Behavioural bias",
+                "explanation": "The habit of mind behind a mistake, so you can catch it next time."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Panic selling locks in?",
+                "answer": "Losses.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "investment-loss-scenario",
+                "title": "Investment loss scenario",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chasing-unrealistic-returns",
+        "number": 7,
+        "title": "Chasing unrealistic returns",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "High returns lure people.",
+          "They often hide scams.",
+          "Know realistic ranges.",
+          "Rule: verify before investing."
+        ],
+        "takeaway": "Unrealistic returns signal danger.",
+        "action": "Compare one promised return with a bank deposit rate.",
+        "reflect": "What should a very high number make you ask?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Chasing unrealistic returns",
+                "video": "upcoming",
+                "script": "PFG_M06-7_V07_Chasing_unrealistic_returns",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "opportunity-cost",
+                "name": "Opportunity cost",
+                "explanation": "What you give up when you choose one use of money over another.",
+                "alsoIn": "1.8"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "30% a month: real?",
+                "answer": "Almost certainly not.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "recovering-financial-setbacks",
+        "number": 8,
+        "title": "Recovering from financial setbacks",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Stop the damage.",
+          "Assess the situation.",
+          "Make a recovery plan.",
+          "Get help if needed."
+        ],
+        "takeaway": "Stop, assess, plan and get support.",
+        "action": "Write the first two steps you would take after a setback.",
+        "reflect": "Who helped you recover, and how?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Recovering from financial setbacks",
+                "video": "upcoming",
+                "script": "PFG_M06-7_V08_Recovering_from_financial_setbacks",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "financial-resilience",
+                "name": "Financial resilience",
+                "explanation": "The ability to take a hit and recover.",
+                "alsoIn": "5.7"
+              },
+              {
+                "id": "recovery-planning",
+                "name": "Recovery planning",
+                "explanation": "Stopping the damage first, then repairing it in order."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name the four steps.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "financial-resilience-assessment",
+                "title": "Financial resilience assessment",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "learning-financial-mistakes",
+        "number": 9,
+        "title": "Learning from financial mistakes",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Record what happened.",
+          "Why: find the cause.",
+          "Write a new rule.",
+          "Share the lesson."
+        ],
+        "takeaway": "Turn every mistake into a rule.",
+        "action": "Turn one mistake into a written rule.",
+        "reflect": "Which lesson would you pass on?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Learning from financial mistakes",
+                "video": "upcoming",
+                "script": "PFG_M06-7_V09_Learning_from_financial_mistakes",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Mistake becomes?",
+                "answer": "A rule.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Take a fictional situation with three money mistakes and put the corrective actions in order.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Talk to someone who recovered from a debt or investment mistake, with their permission. Ask which first step made the biggest difference.",
+        "required": false
+      },
+      "assessment": {
+        "id": "mistakes-and-recovery-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 66,
+        "title": "What to Do When You Can't Repay a Loan",
+        "covers": "Can't repay a loan; your options and rights; first steps to recover",
+        "release": "2027-07-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 301,
+        "title": "How to Plan Your Money After a Job Loss",
+        "covers": "Money plan after a job loss; first 30 days; protect essentials",
+        "release": "2029-06-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 337,
+        "title": "Money After Divorce or Separation",
+        "covers": "Money after divorce or separation; rebuild plan",
+        "release": "2029-10-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 343,
+        "title": "How to Rebuild Your Finances After a Business Failure",
+        "covers": "Rebuild finances after a business failure",
+        "release": "2029-10-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 371,
+        "title": "Why Most Day Traders Lose Money",
+        "covers": "Why most day traders lose money; evidence",
+        "release": "2030-01-12",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 394,
+        "title": "Mutual Fund Mistakes Beginners Make",
+        "covers": "Mutual fund mistakes beginners make",
+        "release": "2030-03-22",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 442,
+        "title": "Intraday Trading for Beginners: Rules and Reality",
+        "covers": "Intraday trading for beginners; rules and reality",
+        "release": "2030-08-13",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 455,
+        "title": "Why Most Option Traders Lose Money",
+        "covers": "Why most option traders lose money",
+        "release": "2030-09-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 466,
+        "title": "Expiry Day Trading: Opportunity or Casino?",
+        "covers": "Expiry day trading; opportunity or casino",
+        "release": "2030-10-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 475,
+        "title": "What SEBI Studies Say About Retail F&O Profits and Losses",
+        "covers": "What SEBI studies show about retail F&O losses",
+        "release": "2030-11-19",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 586,
+        "title": "Top 15 Money Mistakes and How to Avoid Them",
+        "covers": "Top 15 money mistakes and fixes",
+        "release": "2031-10-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

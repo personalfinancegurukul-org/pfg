@@ -1,0 +1,655 @@
+{
+  "level": {
+    "id": "bank-street",
+    "number": 3,
+    "name": "Bank Street",
+    "title": "Investment Fundamentals"
+  },
+  "module": {
+    "id": "sip",
+    "number": 5,
+    "title": "Understand SIP and systematic investing",
+    "problem": "I cannot invest a large amount at once. Can I start with small amounts?",
+    "outcome": "You understand SIPs and rupee cost averaging and can plan a sustainable SIP.",
+    "topics": [
+      {
+        "id": "sip-sip",
+        "number": 1,
+        "title": "What is a SIP?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A SIP invests a fixed amount at regular intervals.",
+          "It's a way to invest, not a product.",
+          "You can start with small amounts.",
+          "It builds discipline automatically."
+        ],
+        "takeaway": "A SIP is a method of investing a fixed amount regularly.",
+        "action": "Write what an SIP is, and what it is not.",
+        "reflect": "What was your first impression of SIPs?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is a SIP?",
+                "video": "upcoming",
+                "script": "PFG_M03-5_V01_What_is_a_SIP",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "systematic-investment-plan",
+                "name": "Systematic investment plan",
+                "explanation": "An instruction to invest a fixed amount at regular intervals."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is a SIP a product?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "monthly-investing-works",
+        "number": 2,
+        "title": "How monthly investing works",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Money is auto-debited.",
+          "Units are bought at the NAV.",
+          "Units appear in your statement.",
+          "It repeats every month."
+        ],
+        "takeaway": "Each SIP instalment buys units at that day's NAV.",
+        "action": "Choose a date after salary day that would suit an instalment.",
+        "reflect": "What makes a monthly amount sustainable?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How monthly investing works",
+                "video": "upcoming",
+                "script": "PFG_M03-5_V02_How_monthly_investing_works",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "contribution-frequency",
+                "name": "Contribution frequency",
+                "explanation": "How often you add money, such as monthly or yearly.",
+                "alsoIn": "2.3"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "At what price are units bought?",
+                "answer": "NAV.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "sip-calculator",
+                "title": "SIP calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sip-vs-lump-sum",
+        "number": 3,
+        "title": "SIP vs lump sum",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A lump sum invests everything at once.",
+          "A SIP spreads it over time.",
+          "SIPs reduce timing risk.",
+          "The choice often depends on when you have the money."
+        ],
+        "takeaway": "SIPs spread timing risk; lump sums put all money to work at once.",
+        "action": "Write which approach fits your cash flow and why.",
+        "reflect": "What would you do with a large bonus?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "SIP vs lump sum",
+                "video": "upcoming",
+                "script": "PFG_M03-5_V03_SIP_vs_lump_sum",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which reduces timing risk?",
+                "answer": "SIP.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "lump-sum-vs-sip-simulator",
+                "title": "Lump sum vs SIP simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rupee-cost-averaging",
+        "number": 4,
+        "title": "Rupee cost averaging",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A fixed amount buys more units when prices are low.",
+          "₹1,000 at 20 buys 50 units; at 25, 40.",
+          "Your average cost can be below the average price.",
+          "It doesn't prevent losses."
+        ],
+        "takeaway": "Rupee cost averaging buys more units when prices fall.",
+        "action": "Work out the average cost of units over six sample months.",
+        "reflect": "Does averaging remove risk?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Rupee cost averaging",
+                "video": "upcoming",
+                "script": "PFG_M03-5_V04_Rupee_cost_averaging",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "average-purchase-cost",
+                "name": "Average purchase cost",
+                "explanation": "Total money invested divided by the units you hold."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "More units when price is low or high?",
+                "answer": "Low.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "happens-markets-fall-during-sip",
+        "number": 5,
+        "title": "What happens when markets fall during a SIP?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "In falls, NAV drops.",
+          "Your SIP buys more units.",
+          "Stopping misses buying at lower prices.",
+          "Decide your response in advance."
+        ],
+        "takeaway": "Falls let SIPs buy more units; stopping misses that.",
+        "action": "Write your plan for a falling market before it happens.",
+        "reflect": "How would you stay calm in a long fall?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What happens when markets fall during a SIP?",
+                "video": "upcoming",
+                "script": "PFG_M03-5_V05_What_happens_when_markets_fall_during_a_SIP",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "volatility",
+                "name": "Volatility",
+                "explanation": "How sharply a value moves up and down.",
+                "alsoIn": "2.7"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Does a fall help a long-term SIP?",
+                "answer": "It can.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "market-volatility-and-sip-simulator",
+                "title": "Market volatility and SIP simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "happens-markets-rise",
+        "number": 6,
+        "title": "What happens when markets rise?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "You buy fewer units.",
+          "Existing units grow in value.",
+          "Avoid increasing only because markets are up.",
+          "Stay consistent."
+        ],
+        "takeaway": "In rising markets, SIPs buy fewer units while existing units grow.",
+        "action": "Check that rising values have not made you overconfident.",
+        "reflect": "Why do people invest more after prices rise?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What happens when markets rise?",
+                "video": "upcoming",
+                "script": "PFG_M03-5_V06_What_happens_when_markets_rise",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "More or fewer units when prices rise?",
+                "answer": "Fewer.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "step-up-sip",
+        "number": 7,
+        "title": "Step-up SIP",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A step-up SIP increases your SIP each year.",
+          "₹2,000 growing 10% a year.",
+          "This can build a much larger corpus.",
+          "It's a good use of raises."
+        ],
+        "takeaway": "Step-up SIPs grow with your income.",
+        "action": "Decide a small yearly step-up you could afford.",
+        "reflect": "What if your salary does not rise that year?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Step-up SIP",
+                "video": "upcoming",
+                "script": "PFG_M03-5_V07_Stepup_SIP",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "step-up-contribution",
+                "name": "Step-up contribution",
+                "explanation": "Raising your monthly amount every year, often with your salary."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What is a step-up?",
+                "answer": "Increasing SIP over time.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "step-up-sip-calculator",
+                "title": "Step-up SIP calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sip-interruptions-missed-contributions",
+        "number": 8,
+        "title": "SIP interruptions and missed contributions",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "You lose those contributions.",
+          "And their future growth.",
+          "Many funds allow pauses; check terms.",
+          "Restart as soon as possible."
+        ],
+        "takeaway": "Missed SIPs cost contributions and growth; restart quickly.",
+        "action": "Keep a buffer so that one bad month does not stop your plan.",
+        "reflect": "When is pausing the right decision?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "SIP interruptions and missed contributions",
+                "video": "upcoming",
+                "script": "PFG_M03-5_V08_SIP_interruptions_and_missed_contributions",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "investment-discipline",
+                "name": "Investment discipline",
+                "explanation": "Staying with the plan in both good and bad markets."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What two things do missed SIPs cost?",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "missed-contribution-scenario",
+                "title": "Missed contribution scenario",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sip-return-calculations",
+        "number": 9,
+        "title": "SIP return calculations",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Use XIRR.",
+          "Most statements show it.",
+          "Judge over several years.",
+          "Compare with a benchmark."
+        ],
+        "takeaway": "Use XIRR over several years to judge a SIP.",
+        "action": "Use XIRR to check a sample SIP return.",
+        "reflect": "Why does total gain look bigger than the yearly return?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "SIP return calculations",
+                "video": "upcoming",
+                "script": "PFG_M03-5_V09_SIP_return_calculations",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "xirr",
+                "name": "XIRR",
+                "explanation": "A yearly return that handles several investments made on different dates.",
+                "alsoIn": "2.8"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which measure for SIP returns?",
+                "answer": "XIRR.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "common-sip-misconceptions",
+        "number": 10,
+        "title": "Common SIP misconceptions",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "SIPs don't guarantee returns.",
+          "A SIP is a method, not a product.",
+          "Stopping in falls is often a mistake.",
+          "Small SIPs matter over time."
+        ],
+        "takeaway": "SIPs are a method, not a guarantee; stay consistent.",
+        "action": "Correct one SIP myth you used to believe.",
+        "reflect": "Which myth do you hear most often?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Common SIP misconceptions",
+                "video": "upcoming",
+                "script": "PFG_M03-5_V10_Common_SIP_misconceptions",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "SIPs guarantee returns. True?",
+                "answer": "False.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Simulate a monthly contribution of ₹500 under three hypothetical market conditions.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview an investor who has experienced both rising and falling markets while following a systematic investing plan.",
+        "required": false
+      },
+      "assessment": {
+        "id": "sip-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 99,
+        "title": "Recurring Deposits vs SIP: Which Suits Your Goal?",
+        "covers": "RD vs SIP; how each works; which suits which goal",
+        "release": "2027-10-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 228,
+        "title": "Lump Sum vs SIP: Which Is Better?",
+        "covers": "Lump sum vs SIP; when each works; simulation",
+        "release": "2028-11-10",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 229,
+        "title": "Rupee Cost Averaging Explained",
+        "covers": "Rupee cost averaging; how SIPs average cost; limits",
+        "release": "2028-11-13",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 357,
+        "title": "How to Start a SIP",
+        "covers": "Start a SIP; step by step",
+        "release": "2029-12-01",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 358,
+        "title": "How Much SIP Do You Need for Your Goal?",
+        "covers": "SIP needed for your goal; calculate it",
+        "release": "2029-12-04",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 386,
+        "title": "STP: Move Money From Debt to Equity Safely",
+        "covers": "STP; move money from debt to equity safely",
+        "release": "2030-02-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

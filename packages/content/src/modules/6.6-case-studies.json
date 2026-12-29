@@ -1,0 +1,578 @@
+{
+  "level": {
+    "id": "hilltop",
+    "number": 6,
+    "name": "The Hilltop",
+    "title": "Financial Decision Making"
+  },
+  "module": {
+    "id": "case-studies",
+    "number": 6,
+    "title": "Understand real-world financial case studies",
+    "problem": "Financial concepts make sense in theory, but how do they work in real households and businesses?",
+    "outcome": "You can apply concepts across levels to real household situations.",
+    "topics": [
+      {
+        "id": "case-study-first-salary-first",
+        "number": 1,
+        "title": "Case study: First salary and first budget",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Priya earns ₹30,000.",
+          "She splits it into needs, wants and savings.",
+          "She avoids lifestyle creep.",
+          "Lesson: start simple."
+        ],
+        "takeaway": "A simple first budget sets good habits.",
+        "action": "Write a first budget for the case and compare it with your own.",
+        "reflect": "What would you change in this person's plan?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Case study: First salary and first budget",
+                "video": "upcoming",
+                "script": "PFG_M06-6_V01_Case_study_First_salary_and_first_budget",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "household-cash-flow",
+                "name": "Household cash flow",
+                "explanation": "Money moving through a whole family, not one person."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "First step with first salary?",
+                "answer": "Budget.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "interactive-financial-case-studies",
+                "title": "Interactive financial case studies",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "case-study-building-savings-zero",
+        "number": 2,
+        "title": "Case study: Building savings from zero",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Situation: paycheck to paycheck.",
+          "Step 1: he tracked spending.",
+          "He automated a small saving.",
+          "He built an emergency fund."
+        ],
+        "takeaway": "Track, automate and grow savings from zero.",
+        "action": "Plan the first 90 days of saving for this case.",
+        "reflect": "What is the smallest useful first step?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Case study: Building savings from zero",
+                "video": "upcoming",
+                "script": "PFG_M06-6_V02_Case_study_Building_savings_from_zero",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "First step?",
+                "answer": "Track spending.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "case-study-managing-multiple-loans",
+        "number": 3,
+        "title": "Case study: Managing multiple loans",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Situation: three loans.",
+          "They listed rates and balances.",
+          "They paid the highest rate first.",
+          "They built a debt-free plan."
+        ],
+        "takeaway": "List loans and pay strategically.",
+        "action": "Decide a repayment order and give your reasons.",
+        "reflect": "Would you choose the same order for yourself?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Case study: Managing multiple loans",
+                "video": "upcoming",
+                "script": "PFG_M06-6_V03_Case_study_Managing_multiple_loans",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "financial-priorities",
+                "name": "Financial priorities",
+                "explanation": "The order in which a household's needs get funded."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Avalanche pays which first?",
+                "answer": "Highest rate.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "case-study-starting-family",
+        "number": 4,
+        "title": "Case study: Starting a family",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Costs: new expenses.",
+          "More protection.",
+          "New goals.",
+          "Updated nominees."
+        ],
+        "takeaway": "Family changes need new budgets, protection and goals.",
+        "action": "List five money changes a new child brings.",
+        "reflect": "What did parents around you not expect?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Case study: Starting a family",
+                "video": "upcoming",
+                "script": "PFG_M06-6_V04_Case_study_Starting_a_family",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "risk-management",
+                "name": "Risk management",
+                "explanation": "Spotting what could go wrong and preparing for it."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two financial changes.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "household-financial-scenario-builder",
+                "title": "Household financial scenario builder",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "case-study-buying-home",
+        "number": 5,
+        "title": "Case study: Buying a home",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "They set an affordable budget.",
+          "They saved a down payment.",
+          "They compared loans.",
+          "They kept a buffer."
+        ],
+        "takeaway": "Budget, down payment, loan comparison and buffers.",
+        "action": "Check whether the family in the case is ready to buy.",
+        "reflect": "Buy, wait or rent: what decided it for you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Case study: Buying a home",
+                "video": "upcoming",
+                "script": "PFG_M06-6_V05_Case_study_Buying_a_home",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "financial-trade-offs",
+                "name": "Financial trade-offs",
+                "explanation": "Choosing between good uses of the same rupee, such as a loan or a goal."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one key step.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "multiple-outcome-comparisons",
+                "title": "Multiple outcome comparisons",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "case-study-planning-retirement",
+        "number": 6,
+        "title": "Case study: Planning for retirement",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "They calculated the corpus.",
+          "They set monthly savings.",
+          "They adjusted options.",
+          "They review yearly."
+        ],
+        "takeaway": "Even a later start can work with adjustments.",
+        "action": "Find the biggest gap in this retirement plan.",
+        "reflect": "What advice would you give 10 years earlier?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Case study: Planning for retirement",
+                "video": "upcoming",
+                "script": "PFG_M06-6_V06_Case_study_Planning_for_retirement",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "goal-planning",
+                "name": "Goal planning",
+                "explanation": "Fitting several family goals into one income."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Started late: two options?",
+                "answer": "Save more or retire later.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "case-study-recovering-financial-mistake",
+        "number": 7,
+        "title": "Case study: Recovering from a financial mistake",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "They followed a tip.",
+          "They stopped further losses.",
+          "They rebuilt with a plan.",
+          "They now use a checklist."
+        ],
+        "takeaway": "Stop the damage, rebuild and learn.",
+        "action": "Write a step-by-step recovery for the case.",
+        "reflect": "How would you support a friend in this position?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Case study: Recovering from a financial mistake",
+                "video": "upcoming",
+                "script": "PFG_M06-6_V07_Case_study_Recovering_from_a_financial_mistake",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "decision-making",
+                "name": "Decision-making",
+                "explanation": "Choosing with the facts you have and explaining why."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "First step after a mistake?",
+                "answer": "Stop the damage.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "what-would-you-do-decision-challenges",
+                "title": "What-would-you-do decision challenges",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "case-study-financial-independence-journey",
+        "number": 8,
+        "title": "Case study: Financial independence journey",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "They raised their savings rate.",
+          "They invested consistently.",
+          "They handled setbacks.",
+          "Result: they gained choice."
+        ],
+        "takeaway": "Savings rate and consistency drive the FI journey.",
+        "action": "Name the choices that made the biggest difference.",
+        "reflect": "Which part of this journey would you want?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Case study: Financial independence journey",
+                "video": "upcoming",
+                "script": "PFG_M06-6_V08_Case_study_Financial_independence_journey",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Biggest lever?",
+                "answer": "Savings rate.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Solve a complete household financial case study with a fixed monthly income and multiple obligations.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Talk to people from different financial backgrounds about one money decision. Keep names private, and treat what they say as experience, not advice.",
+        "required": false
+      },
+      "assessment": {
+        "id": "case-studies-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 601,
+        "title": "Monthly Salary 30,000: A Complete Money Plan",
+        "covers": "Salary ₹30,000: a complete money plan",
+        "release": "2031-12-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 602,
+        "title": "Monthly Salary 50,000: Budget, Savings and Investments",
+        "covers": "Salary ₹50,000: budget, savings, investments",
+        "release": "2031-12-05",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 603,
+        "title": "Monthly Salary 1 Lakh: How to Build Wealth Faster",
+        "covers": "Salary ₹1 lakh: build wealth faster",
+        "release": "2031-12-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 604,
+        "title": "Dual-Income Couple Money Plan: A Worked Example",
+        "covers": "Dual-income couple money plan",
+        "release": "2031-12-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 605,
+        "title": "From Zero Savings to 10 Lakh: A Step-by-Step Plan",
+        "covers": "From zero savings to ₹10 lakh",
+        "release": "2031-12-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 606,
+        "title": "From 10 Lakh to 1 Crore: A Step-by-Step Roadmap",
+        "covers": "From ₹10 lakh to ₹1 crore",
+        "release": "2031-12-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 607,
+        "title": "Debt-Free in 3 Years: A Real Repayment Plan",
+        "covers": "Debt-free in 3 years",
+        "release": "2031-12-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 608,
+        "title": "Building a 50 Lakh Retirement Corpus: Case Study",
+        "covers": "Building a ₹50 lakh retirement corpus",
+        "release": "2031-12-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 609,
+        "title": "Single Income, Two Kids: A Family Money Plan",
+        "covers": "Single income, two kids: a family plan",
+        "release": "2031-12-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 610,
+        "title": "Starting Over at 40: A Money Makeover",
+        "covers": "Starting over at 40: a money makeover",
+        "release": "2031-12-29",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

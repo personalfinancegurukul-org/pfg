@@ -1,0 +1,525 @@
+{
+  "level": {
+    "id": "shelter",
+    "number": 4,
+    "name": "The Shelter",
+    "title": "Financial Protection"
+  },
+  "module": {
+    "id": "vehicle-and-home-insurance",
+    "number": 5,
+    "title": "Understand vehicle and property insurance",
+    "problem": "My vehicle or home gets damaged. What will insurance actually cover?",
+    "outcome": "You understand motor and home insurance and how claims are paid.",
+    "topics": [
+      {
+        "id": "motor-insurance-necessary",
+        "number": 1,
+        "title": "Why motor insurance is necessary",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Third-party cover is legally required.",
+          "It covers your liability to others.",
+          "Claims can be large.",
+          "Own damage cover is extra."
+        ],
+        "takeaway": "Third-party motor cover is mandatory and protects against liability.",
+        "action": "Check that your vehicle's cover is valid today.",
+        "reflect": "What happens if it lapses for a day?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why motor insurance is necessary",
+                "video": "upcoming",
+                "script": "PFG_M04-5_V01_Why_motor_insurance_is_necessary",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "liability-coverage",
+                "name": "Liability coverage",
+                "explanation": "Cover for claims other people make against you."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which cover is mandatory?",
+                "answer": "Third-party.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "third-party-vs-own-damage",
+        "number": 2,
+        "title": "Third-party vs own-damage coverage",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Third-party covers others.",
+          "Own damage covers your vehicle.",
+          "Comprehensive includes both.",
+          "Choose by vehicle value."
+        ],
+        "takeaway": "Third-party covers others; own damage covers your vehicle.",
+        "action": "Find out which damages your current policy covers.",
+        "reflect": "When might third-party cover alone be enough?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Third-party vs own-damage coverage",
+                "video": "upcoming",
+                "script": "PFG_M04-5_V02_Thirdparty_vs_owndamage_coverage",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "third-party-liability",
+                "name": "Third-party liability",
+                "explanation": "Harm you cause to other people or their property. This motor cover is required by law."
+              },
+              {
+                "id": "own-damage",
+                "name": "Own damage",
+                "explanation": "Cover for damage to your own vehicle."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Does third-party fix your car?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "comprehensive-motor-insurance",
+        "number": 3,
+        "title": "Comprehensive motor insurance",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Comprehensive: it combines both.",
+          "Zero depreciation removes depreciation on parts.",
+          "Other add-ons cover specific gaps.",
+          "Choose add-ons by need."
+        ],
+        "takeaway": "Add-ons fill gaps; choose by need.",
+        "action": "List the add-ons you pay for and what each does.",
+        "reflect": "Which add-on is worth its price to you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Comprehensive motor insurance",
+                "video": "upcoming",
+                "script": "PFG_M04-5_V03_Comprehensive_motor_insurance",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "deductibles",
+                "name": "Deductibles",
+                "explanation": "The amount you bear on every motor claim, fixed or chosen by you."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What does zero-dep remove?",
+                "answer": "Depreciation on parts.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "motor-policy-comparison",
+                "title": "Motor policy comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "idv",
+        "number": 4,
+        "title": "IDV explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "IDV is the vehicle's insured value.",
+          "It falls with age.",
+          "It's the maximum payout for total loss.",
+          "Don't set it too low."
+        ],
+        "takeaway": "IDV caps your maximum claim; don't undervalue it.",
+        "action": "Check your vehicle's IDV on the policy.",
+        "reflect": "Why does a very low IDV cost more later?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "IDV explained",
+                "video": "upcoming",
+                "script": "PFG_M04-5_V04_IDV_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "idv",
+                "name": "IDV",
+                "explanation": "Insured declared value: the most a motor policy pays if the vehicle is stolen or beyond repair."
+              },
+              {
+                "id": "depreciation",
+                "name": "Depreciation",
+                "explanation": "The fall in value of a vehicle and its parts with age."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What does IDV cap?",
+                "answer": "Maximum claim.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "idv-and-depreciation-illustration",
+                "title": "IDV and depreciation illustration",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "no-claim-bonus",
+        "number": 5,
+        "title": "No-claim bonus",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "NCB is a discount for claim-free years.",
+          "It grows over years.",
+          "A claim can reset it.",
+          "Compare payout with NCB loss."
+        ],
+        "takeaway": "Weigh small claims against NCB loss.",
+        "action": "Compare your repair cost with the bonus you would lose.",
+        "reflect": "When would you not claim?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "No-claim bonus",
+                "video": "upcoming",
+                "script": "PFG_M04-5_V05_Noclaim_bonus",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "no-claim-bonus",
+                "name": "No-claim bonus",
+                "explanation": "A discount on own-damage premium for years without a claim."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Can claiming reset NCB?",
+                "answer": "Yes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "home-insurance",
+        "number": 6,
+        "title": "Home insurance basics",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Owners can insure the building.",
+          "Anyone can insure contents.",
+          "Covers fire, theft and some natural events.",
+          "Renters can insure contents."
+        ],
+        "takeaway": "Home insurance covers building and contents; renters can insure contents.",
+        "action": "List your home's contents and their rough value.",
+        "reflect": "Why do so few homes in India have insurance?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Home insurance basics",
+                "video": "upcoming",
+                "script": "PFG_M04-5_V06_Home_insurance_basics",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "property-protection",
+                "name": "Property protection",
+                "explanation": "Cover for your home's structure, its contents or both."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Can renters insure contents?",
+                "answer": "Yes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "property-protection-estimator",
+                "title": "Property protection estimator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "property-coverage-exclusions",
+        "number": 7,
+        "title": "Property coverage and exclusions",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Wear and tear.",
+          "Long-unattended property conditions.",
+          "Floods depend on the policy.",
+          "Valuables may have limits."
+        ],
+        "takeaway": "Read exclusions and limits in property policies.",
+        "action": "Check whether flood, fire and theft are covered.",
+        "reflect": "What risk is specific to your area?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Property coverage and exclusions",
+                "video": "upcoming",
+                "script": "PFG_M04-5_V07_Property_coverage_and_exclusions",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is wear and tear covered?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "claim-procedures-documentation",
+        "number": 8,
+        "title": "Claim procedures and documentation",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Inform the insurer quickly.",
+          "Collect photos and an FIR where needed.",
+          "A surveyor assesses damage.",
+          "Submit documents and bills."
+        ],
+        "takeaway": "Inform quickly, gather evidence and submit documents.",
+        "action": "Keep digital copies of your vehicle papers.",
+        "reflect": "What should you photograph after an accident?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Claim procedures and documentation",
+                "video": "upcoming",
+                "script": "PFG_M04-5_V08_Claim_procedures_and_documentation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "When is an FIR needed?",
+                "answer": "Theft or third-party cases.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "claim-settlement-scenario",
+                "title": "Claim settlement scenario",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Compare two fictional motor insurance policies and identify differences in coverage, deductibles and exclusions.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Visit a garage or a motor insurance surveyor and ask which parts of a repair bill owners usually pay themselves.",
+        "required": false
+      },
+      "assessment": {
+        "id": "vehicle-and-home-insurance-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 257,
+        "title": "Car and Bike Insurance: What to Check Before Renewing",
+        "covers": "Vehicle insurance renewal; IDV, add-ons, NCB; checklist",
+        "release": "2029-02-05",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 258,
+        "title": "Home Insurance: What's Covered and What's Not",
+        "covers": "Home insurance; what is covered and excluded; how much",
+        "release": "2029-02-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 269,
+        "title": "Travel Insurance: When It's Worth It",
+        "covers": "Travel insurance; what it covers; when it is worth buying",
+        "release": "2029-03-13",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

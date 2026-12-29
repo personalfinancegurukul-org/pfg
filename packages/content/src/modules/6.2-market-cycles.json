@@ -1,0 +1,861 @@
+{
+  "level": {
+    "id": "hilltop",
+    "number": 6,
+    "name": "The Hilltop",
+    "title": "Financial Decision Making"
+  },
+  "module": {
+    "id": "market-cycles",
+    "number": 2,
+    "title": "Understand market cycles",
+    "problem": "Markets keep changing. How should I understand market movements without panicking?",
+    "outcome": "You understand market cycles and can respond without panic.",
+    "topics": [
+      {
+        "id": "market-cycles-market-cycles",
+        "number": 1,
+        "title": "What are market cycles?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Cycles have phases.",
+          "Economy and sentiment drive them.",
+          "Lengths vary.",
+          "Use: expect change."
+        ],
+        "takeaway": "Markets move in cycles; expect change.",
+        "action": "Mark where you think the market is, then admit how unsure you are.",
+        "reflect": "Why is the phase clear only afterwards?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What are market cycles?",
+                "video": "upcoming",
+                "script": "PFG_M06-2_V01_What_are_market_cycles",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "market-cycle",
+                "name": "Market cycle",
+                "explanation": "The repeating pattern of rise, peak, fall and recovery."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name the four phases.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bull-markets",
+        "number": 2,
+        "title": "Bull markets",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A bull market is a sustained rise.",
+          "Mood: optimism grows.",
+          "Risk: overconfidence grows too.",
+          "Stick to your plan."
+        ],
+        "takeaway": "Bull markets bring optimism and overconfidence; stay disciplined.",
+        "action": "Write what you will not do when prices are rising fast.",
+        "reflect": "How do good times make people careless?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Bull markets",
+                "video": "upcoming",
+                "script": "PFG_M06-2_V02_Bull_markets",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "bull-market",
+                "name": "Bull market",
+                "explanation": "A long period of rising prices."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Bull means?",
+                "answer": "Sustained rise.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bear-markets",
+        "number": 3,
+        "title": "Bear markets",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A bear market is a sustained fall.",
+          "Mood: fear dominates.",
+          "Historically, markets have recovered, though not guaranteed.",
+          "Discipline: avoid panic selling."
+        ],
+        "takeaway": "Bear markets bring fear; avoid panic decisions.",
+        "action": "Write what you will do in a long fall, and keep it with your plan.",
+        "reflect": "Who helps you stay steady?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Bear markets",
+                "video": "upcoming",
+                "script": "PFG_M06-2_V03_Bear_markets",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "bear-market",
+                "name": "Bear market",
+                "explanation": "A long period of falling prices."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Bear means?",
+                "answer": "Sustained fall.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "market-corrections",
+        "number": 4,
+        "title": "Market corrections",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A correction is a moderate fall.",
+          "Corrections are common.",
+          "They're smaller than crashes.",
+          "Response: follow your plan."
+        ],
+        "takeaway": "Corrections are common; stick to your plan.",
+        "action": "Look up how often falls of 10% have happened.",
+        "reflect": "Does knowing the history make it easier?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Market corrections",
+                "video": "upcoming",
+                "script": "PFG_M06-2_V04_Market_corrections",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "correction",
+                "name": "Correction",
+                "explanation": "A shorter fall, often about 10% from a recent high."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Are corrections rare?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "volatility-drawdowns",
+        "number": 5,
+        "title": "Volatility and drawdowns",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Volatility is ups and downs.",
+          "Drawdown is peak-to-trough fall.",
+          "A 50% fall needs 100% gain to recover.",
+          "Know your tolerance."
+        ],
+        "takeaway": "Drawdowns need bigger gains to recover; know your tolerance.",
+        "action": "Find the largest past fall of one index.",
+        "reflect": "Could you have held through it?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Volatility and drawdowns",
+                "video": "upcoming",
+                "script": "PFG_M06-2_V05_Volatility_and_drawdowns",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "drawdown",
+                "name": "Drawdown",
+                "explanation": "The fall from a high point to the next low point.",
+                "alsoIn": "2.7"
+              },
+              {
+                "id": "volatility",
+                "name": "Volatility",
+                "explanation": "How sharply a value moves up and down.",
+                "alsoIn": "2.7"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "50% fall needs what gain?",
+                "answer": "100%",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "portfolio-drawdown-simulator",
+                "title": "Portfolio drawdown simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "market-crashes-happen",
+        "number": 6,
+        "title": "Why market crashes happen",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Bubbles burst.",
+          "Sudden shocks.",
+          "Leverage forces selling.",
+          "Panic spreads."
+        ],
+        "takeaway": "Crashes come from bubbles, shocks, leverage and panic.",
+        "action": "Read about one past crash and list its causes.",
+        "reflect": "Could anyone have seen it coming?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why market crashes happen",
+                "video": "upcoming",
+                "script": "PFG_M06-2_V06_Why_market_crashes_happen",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two causes of crashes.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "market-crash-simulator",
+                "title": "Market crash simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "recovery-after-market-declines",
+        "number": 7,
+        "title": "Recovery after market declines",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Recovery time varies.",
+          "Selling can miss rebounds.",
+          "Diversification helps.",
+          "Past recovery isn't a guarantee."
+        ],
+        "takeaway": "Recoveries have happened but take time and aren't guaranteed.",
+        "action": "Look up how long one recovery took.",
+        "reflect": "What if you needed the money in between?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Recovery after market declines",
+                "video": "upcoming",
+                "script": "PFG_M06-2_V07_Recovery_after_market_declines",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "recovery",
+                "name": "Recovery",
+                "explanation": "The climb back to the earlier level."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is recovery guaranteed?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "recovery-time-calculator",
+                "title": "Recovery time calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "historical-market-cycles",
+        "number": 8,
+        "title": "Understanding historical market cycles",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Long view: look at decades.",
+          "Many crises along the way.",
+          "Lessons: patience mattered.",
+          "Caveat: history isn't prediction."
+        ],
+        "takeaway": "History teaches patience but doesn't predict the future.",
+        "action": "Compare two cycles and note what differed.",
+        "reflect": "What does history not tell us?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding historical market cycles",
+                "video": "upcoming",
+                "script": "PFG_M06-2_V08_Understanding_historical_market_cycles",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is history a guarantee?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "historical-market-cycle-visualiser",
+                "title": "Historical market cycle visualiser",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "timing-market-difficult",
+        "number": 9,
+        "title": "Why timing the market is difficult",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "You must be right twice.",
+          "Best days often come near worst days.",
+          "Missing them costs returns.",
+          "Regular investing avoids timing."
+        ],
+        "takeaway": "Timing needs two right calls; regular investing avoids it.",
+        "action": "Test what missing the best few days would have done.",
+        "reflect": "Why do people keep trying to time it?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why timing the market is difficult",
+                "video": "upcoming",
+                "script": "PFG_M06-2_V09_Why_timing_the_market_is_difficult",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "market-timing",
+                "name": "Market timing",
+                "explanation": "Trying to buy at the bottom and sell at the top."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "How many decisions does timing need?",
+                "answer": "Two.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "long-term-investing-vs-short",
+        "number": 10,
+        "title": "Long-term investing vs short-term speculation",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Investing is long-term and based on value.",
+          "Speculation is short-term betting.",
+          "Speculation carries higher risk.",
+          "Know which you're doing."
+        ],
+        "takeaway": "Know whether you're investing or speculating.",
+        "action": "Label each holding as long-term or speculative.",
+        "reflect": "Is there room for both?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Long-term investing vs short-term speculation",
+                "video": "upcoming",
+                "script": "PFG_M06-2_V10_Longterm_investing_vs_shortterm_speculation",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Buying for a quick flip is?",
+                "answer": "Speculation.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Observe a hypothetical portfolio through a rising market, falling market and recovery.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Discuss a historical market event with an experienced market educator.",
+        "required": false
+      },
+      "assessment": {
+        "id": "market-cycles-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 234,
+        "title": "Market Crash: What to Do and What to Avoid",
+        "covers": "Market crash; what to do and avoid; staying on plan",
+        "release": "2028-11-28",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 393,
+        "title": "SIP in a Falling Market: Pause, Stop or Step Up?",
+        "covers": "SIP in a falling market; pause, stop or step up",
+        "release": "2030-03-19",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 422,
+        "title": "Bull vs Bear Markets: Cycles and What to Do in Each",
+        "covers": "Bull vs bear markets; cycles and what to do",
+        "release": "2030-06-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 427,
+        "title": "Technical Analysis for Beginners: Charts, Support and Resistance",
+        "covers": "Technical analysis basics; charts, support, resistance",
+        "release": "2030-06-29",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 428,
+        "title": "Candlestick Patterns Every Beginner Should Know",
+        "covers": "Candlestick patterns for beginners",
+        "release": "2030-07-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 429,
+        "title": "Moving Averages, RSI and MACD Made Simple",
+        "covers": "Moving averages, RSI and MACD made simple",
+        "release": "2030-07-05",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 431,
+        "title": "Chart Patterns: Head and Shoulders, Triangles and Flags",
+        "covers": "Chart patterns; head and shoulders, triangles, flags",
+        "release": "2030-07-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 432,
+        "title": "Volume Analysis: What Volume Tells You About a Move",
+        "covers": "Volume analysis; what volume tells you",
+        "release": "2030-07-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 433,
+        "title": "Bollinger Bands, ATR and Volatility Indicators",
+        "covers": "Bollinger Bands, ATR and volatility indicators",
+        "release": "2030-07-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 434,
+        "title": "Fibonacci Retracement: Useful Tool or Myth?",
+        "covers": "Fibonacci retracement; tool or myth",
+        "release": "2030-07-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 435,
+        "title": "Multi-Timeframe Analysis: See the Bigger Picture",
+        "covers": "Multi-timeframe analysis",
+        "release": "2030-07-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 436,
+        "title": "Breakouts and Fake Breakouts: How to Tell the Difference",
+        "covers": "Breakouts and fake breakouts",
+        "release": "2030-07-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 444,
+        "title": "How Institutions Move Prices: Order Flow for Beginners",
+        "covers": "How institutions move prices; order flow basics",
+        "release": "2030-08-19",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 457,
+        "title": "Open Interest and Price: How to Read the Combination",
+        "covers": "Open interest and price; reading them together",
+        "release": "2030-09-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 458,
+        "title": "Option Chain: How to Read It Step by Step",
+        "covers": "Read an option chain",
+        "release": "2030-09-30",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 460,
+        "title": "Put-Call Ratio: Does It Predict the Market?",
+        "covers": "Put-call ratio; does it predict the market",
+        "release": "2030-10-05",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 491,
+        "title": "Inverted Yield Curve: What It Means for Your Money",
+        "covers": "Inverted yield curve; what it means",
+        "release": "2031-01-06",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 494,
+        "title": "What Moves the Gold Price: Dollar, Rates and Central Banks",
+        "covers": "What moves gold prices",
+        "release": "2031-01-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 497,
+        "title": "The Dollar Index: Why the Dollar Moves World Markets",
+        "covers": "The dollar index; why it moves markets",
+        "release": "2031-01-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 503,
+        "title": "FII and DII: How Big Money Moves the Market",
+        "covers": "FII and DII flows; how big money moves markets",
+        "release": "2031-02-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 506,
+        "title": "Big Market Crashes in History: What Investors Learned",
+        "covers": "Big market crashes; lessons",
+        "release": "2031-02-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 507,
+        "title": "The 2008 Financial Crisis Explained Simply",
+        "covers": "2008 financial crisis explained",
+        "release": "2031-02-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 508,
+        "title": "The 2020 COVID Crash and Recovery: Lessons for Investors",
+        "covers": "2020 COVID crash and recovery",
+        "release": "2031-02-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 509,
+        "title": "The Dot-Com Bubble: How Hype Destroys Wealth",
+        "covers": "Dot-com bubble; how hype destroys wealth",
+        "release": "2031-03-01",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 510,
+        "title": "How Recessions Work and How to Prepare Your Money",
+        "covers": "Recessions; how to prepare your money",
+        "release": "2031-03-04",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 514,
+        "title": "Interest Rate Cycles: How Cuts and Hikes Affect Each Asset",
+        "covers": "Rate cycles; how each asset reacts",
+        "release": "2031-03-16",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 515,
+        "title": "Trade Wars, Tariffs and Your Portfolio",
+        "covers": "Trade wars and tariffs; portfolio impact",
+        "release": "2031-03-19",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 516,
+        "title": "What Moves the Sensex and Nifty Every Day?",
+        "covers": "What moves Sensex and Nifty daily",
+        "release": "2031-03-22",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 517,
+        "title": "How Elections Affect the Stock Market",
+        "covers": "Elections and the stock market",
+        "release": "2031-03-25",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 519,
+        "title": "Oil Shocks, Wars and Pandemics: How Global Events Move Markets",
+        "covers": "Oil shocks, wars, pandemics; market impact",
+        "release": "2031-03-31",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

@@ -1,0 +1,876 @@
+{
+  "level": {
+    "id": "family-house",
+    "number": 5,
+    "name": "Family House",
+    "title": "Financial Planning"
+  },
+  "module": {
+    "id": "tax",
+    "number": 5,
+    "title": "Understand tax planning",
+    "problem": "I earn money and invest, but I don't understand how taxes affect my financial decisions.",
+    "outcome": "You understand taxable income, regimes and tax on investments.",
+    "topics": [
+      {
+        "id": "taxes-exist",
+        "number": 1,
+        "title": "Why taxes exist",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Taxes fund public services.",
+          "Direct taxes like income tax.",
+          "Indirect taxes like GST.",
+          "Your job is to understand and plan legally."
+        ],
+        "takeaway": "Taxes fund public services; understand them to plan legally.",
+        "action": "Find three taxes you paid this month.",
+        "reflect": "Where do you see your taxes at work?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why taxes exist",
+                "video": "upcoming",
+                "script": "PFG_M05-5_V01_Why_taxes_exist",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is GST direct or indirect?",
+                "answer": "Indirect.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "taxable-income",
+        "number": 2,
+        "title": "Understanding taxable income",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Start with gross income.",
+          "Income comes under different heads.",
+          "Allowed deductions reduce it.",
+          "What's left is taxable income."
+        ],
+        "takeaway": "Taxable income is gross income minus allowed deductions.",
+        "action": "Find your taxable income on last year's return or Form 16.",
+        "reflect": "Why is it different from your salary?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding taxable income",
+                "video": "upcoming",
+                "script": "PFG_M05-5_V02_Understanding_taxable_income",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "taxable-income",
+                "name": "Taxable income",
+                "explanation": "The income left for tax after allowed deductions and exemptions."
+              },
+              {
+                "id": "tax-slabs",
+                "name": "Tax slabs",
+                "explanation": "Bands of income, each taxed at its own rate."
+              },
+              {
+                "id": "tax-residency-basics",
+                "name": "Tax residency basics",
+                "explanation": "How many days you stay in India affects which income is taxed here."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is interest income taxable?",
+                "answer": "Generally yes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "illustrative-income-tax-calculator",
+                "title": "Illustrative income tax calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "salary-structure-deductions",
+        "number": 3,
+        "title": "Salary structure and deductions",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Basic pay and allowances.",
+          "Some allowances may be exempt under rules.",
+          "Some contributions are deductible.",
+          "Rules change; check current law."
+        ],
+        "takeaway": "Understand salary components and check current exemption rules.",
+        "action": "Label each part of your payslip.",
+        "reflect": "Which part did you never understand before?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Salary structure and deductions",
+                "video": "upcoming",
+                "script": "PFG_M05-5_V03_Salary_structure_and_deductions",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "deductions",
+                "name": "Deductions",
+                "explanation": "Amounts the law lets you subtract from income before tax."
+              },
+              {
+                "id": "exemptions",
+                "name": "Exemptions",
+                "explanation": "Income that is not taxed at all, if you meet the conditions."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two salary components.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "taxable-income-breakdown",
+                "title": "Taxable income breakdown",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "old-vs-new-tax-regime",
+        "number": 4,
+        "title": "Old vs new tax regime",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "The old regime allows more deductions.",
+          "The new regime has different rates with fewer deductions.",
+          "Compare with your numbers.",
+          "Use the official calculator for current rules."
+        ],
+        "takeaway": "Compare regimes with your own numbers using official current rules.",
+        "action": "Compare both regimes using current rates from the official tax site.",
+        "reflect": "Why is there no single best regime for everyone?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Old vs new tax regime",
+                "video": "upcoming",
+                "script": "PFG_M05-5_V04_Old_vs_new_tax_regime",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "tax-regime",
+                "name": "Tax regime",
+                "explanation": "The set of rules you choose, old or new, to calculate your tax."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is one regime always better?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "old-vs-new-regime-comparison",
+                "title": "Old vs new regime comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tax-treatment-common-investments",
+        "number": 5,
+        "title": "Tax treatment of common investments",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Interest is generally taxed as income.",
+          "Gains follow capital gains rules.",
+          "Some instruments have special treatment.",
+          "Compare after-tax returns."
+        ],
+        "takeaway": "Compare investments on after-tax returns.",
+        "action": "Check how one investment you hold is taxed.",
+        "reflect": "Should tax decide what you invest in?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Tax treatment of common investments",
+                "video": "upcoming",
+                "script": "PFG_M05-5_V05_Tax_treatment_of_common_investments",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Compare pre- or post-tax returns?",
+                "answer": "Post-tax.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "investment-tax-scenario-simulator",
+                "title": "Investment tax scenario simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "capital-gains",
+        "number": 6,
+        "title": "Capital gains explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Gain is sale price minus cost.",
+          "Holding period decides short or long term.",
+          "Rules differ by asset.",
+          "Keep purchase records."
+        ],
+        "takeaway": "Capital gain is sale minus cost; holding period matters.",
+        "action": "Check the holding period of one asset before you plan to sell it.",
+        "reflect": "How does tax change the timing of a sale?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Capital gains explained",
+                "video": "upcoming",
+                "script": "PFG_M05-5_V06_Capital_gains_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "capital-gains",
+                "name": "Capital gains",
+                "explanation": "Profit from selling an asset such as shares, funds or property."
+              },
+              {
+                "id": "short-term-and-long-term-capital-gains",
+                "name": "Short-term and long-term capital gains",
+                "explanation": "Gains taxed differently depending on how long you held the asset."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What decides short or long term?",
+                "answer": "Holding period.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "capital-gains-calculator",
+                "title": "Capital gains calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tax-interest-income",
+        "number": 7,
+        "title": "Tax on interest income",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Interest is generally taxable.",
+          "It may be taxable as it accrues.",
+          "Tax may be deducted at source.",
+          "Declare it in your return."
+        ],
+        "takeaway": "Interest is taxable; TDS isn't always final; declare it.",
+        "action": "Add up the interest you earned across accounts last year.",
+        "reflect": "Why do people forget this income?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Tax on interest income",
+                "video": "upcoming",
+                "script": "PFG_M05-5_V07_Tax_on_interest_income",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "tds",
+                "name": "TDS",
+                "explanation": "Tax deducted at source, before the money reaches you."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Does TDS mean no more tax?",
+                "answer": "Not necessarily.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tax-planning-vs-tax-evasion",
+        "number": 8,
+        "title": "Tax planning vs tax evasion",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Planning uses legal choices.",
+          "Aggressive avoidance is risky.",
+          "Evasion is illegal.",
+          "Always stay legal and documented."
+        ],
+        "takeaway": "Plan legally; never evade.",
+        "action": "Write one legal way you already reduce tax.",
+        "reflect": "Where is the line between planning and evasion?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Tax planning vs tax evasion",
+                "video": "upcoming",
+                "script": "PFG_M05-5_V08_Tax_planning_vs_tax_evasion",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Hiding cash income is?",
+                "answer": "Evasion.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "organise-tax-documents",
+        "number": 9,
+        "title": "How to organise tax documents",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Income statements.",
+          "Investment proofs.",
+          "Interest certificates.",
+          "Store for several years."
+        ],
+        "takeaway": "Keep income, investment and interest documents organised.",
+        "action": "Make one folder for this year's tax documents.",
+        "reflect": "What do you scramble for every year?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to organise tax documents",
+                "video": "upcoming",
+                "script": "PFG_M05-5_V09_How_to_organise_tax_documents",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name three tax documents.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "common-tax-planning-mistakes",
+        "number": 10,
+        "title": "Common tax planning mistakes",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Last-minute decisions.",
+          "Investing only to save tax.",
+          "Not declaring all income.",
+          "Missing deadlines."
+        ],
+        "takeaway": "Plan early, invest for goals, declare all income and file on time.",
+        "action": "Start your tax planning now instead of in March.",
+        "reflect": "What has last-minute tax saving cost you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Common tax planning mistakes",
+                "video": "upcoming",
+                "script": "PFG_M05-5_V10_Common_tax_planning_mistakes",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one mistake.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Compare the tax calculations of two fictional salaried individuals under the applicable tax rules for the relevant financial year.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a practising chartered accountant or qualified tax professional.",
+        "required": false
+      },
+      "assessment": {
+        "id": "tax-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 12,
+        "title": "Union Budget Explained: What Changes for Your Wallet",
+        "covers": "Key Budget changes for households; tax slabs and deductions that changed; what to do this year",
+        "release": "2027-02-02",
+        "repeatsYearly": true,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 26,
+        "title": "Financial Year-End Checklist: Tax, Investments and Paperwork",
+        "covers": "Year-end tax-saving check; investments and proofs to finish; documents to organise before 31 March",
+        "release": "2027-03-16",
+        "repeatsYearly": true,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 188,
+        "title": "Home Loan Tax Benefits Explained",
+        "covers": "Home loan tax benefits; Section 24 and 80C; old vs new regime",
+        "release": "2028-07-13",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 208,
+        "title": "Rental Income Tax: What You Must Report",
+        "covers": "Rental income tax; what to report; standard deduction",
+        "release": "2028-09-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 271,
+        "title": "Tax Planning Basics for Salaried People",
+        "covers": "Tax planning basics for salaried people; structure and deductions",
+        "release": "2029-03-19",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 272,
+        "title": "Old vs New Tax Regime: Which Should You Choose?",
+        "covers": "Old vs new tax regime; compare with your salary; how to choose",
+        "release": "2029-03-22",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 273,
+        "title": "Section 80C and Beyond: Deductions Explained",
+        "covers": "Section 80C and other deductions; limits and best uses",
+        "release": "2029-03-25",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 274,
+        "title": "Capital Gains Tax on Stocks, Funds and Property",
+        "covers": "Capital gains tax; stocks, funds, property; short vs long term",
+        "release": "2029-03-28",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 275,
+        "title": "How to Reduce Your Tax Legally",
+        "covers": "Reduce tax legally; deductions, exemptions, timing",
+        "release": "2029-03-31",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 276,
+        "title": "HRA and Home Loan: Claiming Both",
+        "covers": "Claim HRA and home loan together; rules and examples",
+        "release": "2029-04-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 277,
+        "title": "Tax on FD, Savings and Interest Income",
+        "covers": "Tax on FD, savings and interest income; TDS and slabs",
+        "release": "2029-04-06",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 278,
+        "title": "Tax Filing Checklist: Documents You Need",
+        "covers": "Tax filing checklist; documents to collect",
+        "release": "2029-04-09",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 280,
+        "title": "Common Tax Mistakes and How to Avoid Them",
+        "covers": "Common tax mistakes; how to avoid them",
+        "release": "2029-04-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 281,
+        "title": "Income Tax Slabs Explained: How Tax Is Actually Calculated",
+        "covers": "How slabs work; calculate tax step by step",
+        "release": "2029-04-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 282,
+        "title": "Advance Tax and TDS: What They Are and When to Pay",
+        "covers": "Advance tax and TDS; what they are; due dates",
+        "release": "2029-04-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 283,
+        "title": "How to Read Form 16, Form 26AS and AIS",
+        "covers": "Read Form 16, 26AS and AIS; match your income and TDS",
+        "release": "2029-04-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 284,
+        "title": "How to File Your ITR Online Step by Step",
+        "covers": "File ITR online; step-by-step walkthrough",
+        "release": "2029-04-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 285,
+        "title": "ITR Forms Explained: Which One Should You File?",
+        "covers": "Which ITR form to file; how to choose",
+        "release": "2029-04-30",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 286,
+        "title": "Tax-Saving Options Compared: ELSS, PPF, NPS, NSC and FD",
+        "covers": "Tax-saving options compared; ELSS, PPF, NPS, NSC, FD",
+        "release": "2029-05-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 287,
+        "title": "Tax on Salary Components: HRA, LTA and Allowances",
+        "covers": "Tax on salary components; HRA, LTA, allowances",
+        "release": "2029-05-06",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 288,
+        "title": "Tax on Rental Income and Home Loan Interest",
+        "covers": "Tax on rental income and home loan interest; worked example",
+        "release": "2029-05-09",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 289,
+        "title": "Tax-Loss and Gain Harvesting: Reduce Capital Gains Legally",
+        "covers": "Tax-loss and gain harvesting; how to do it legally",
+        "release": "2029-05-12",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 290,
+        "title": "Tax on Crypto, Gold and Foreign Investments",
+        "covers": "Tax on crypto, gold and foreign investments; current rules",
+        "release": "2029-05-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 293,
+        "title": "How to Respond to an Income Tax Notice",
+        "covers": "Respond to an income tax notice; types; steps",
+        "release": "2029-05-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 294,
+        "title": "How to Claim a Tax Refund and Track Its Status",
+        "covers": "Claim and track a tax refund; steps and timelines",
+        "release": "2029-05-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 295,
+        "title": "Tax Planning Calendar: What to Do in Every Month",
+        "covers": "Tax planning calendar; what to do each month",
+        "release": "2029-05-30",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 387,
+        "title": "Mutual Fund Taxation: Equity, Debt and Hybrid Explained",
+        "covers": "Mutual fund taxation; equity, debt, hybrid",
+        "release": "2030-03-01",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 505,
+        "title": "Taxes on Trading: Intraday, F&O and Delivery Compared",
+        "covers": "Tax on trading; intraday, F&O, delivery",
+        "release": "2031-02-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 522,
+        "title": "LRS Limit and Taxes on Foreign Investing Explained",
+        "covers": "LRS limit and tax on foreign investing",
+        "release": "2031-04-09",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 580,
+        "title": "Charity and Giving: How to Donate Smartly and Save Tax",
+        "covers": "Smart donations; save tax with 80G",
+        "release": "2031-09-30",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

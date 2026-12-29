@@ -1,0 +1,445 @@
+{
+  "level": {
+    "id": "shelter",
+    "number": 4,
+    "name": "The Shelter",
+    "title": "Financial Protection"
+  },
+  "module": {
+    "id": "accident-cover",
+    "number": 4,
+    "title": "Understand personal accident and disability protection",
+    "problem": "What happens if an accident prevents me from working?",
+    "outcome": "You understand accident and disability protection and can assess gaps.",
+    "topics": [
+      {
+        "id": "personal-accident-insurance",
+        "number": 1,
+        "title": "What is personal accident insurance?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "It pays fixed benefits for accidents.",
+          "Covers accidental death and disability.",
+          "Premiums are usually low.",
+          "It complements other cover."
+        ],
+        "takeaway": "Accident insurance pays fixed benefits for accidents.",
+        "action": "Check whether you already have accident cover through work or a card.",
+        "reflect": "Who around you needs this most?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is personal accident insurance?",
+                "video": "upcoming",
+                "script": "PFG_M04-4_V01_What_is_personal_accident_insurance",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Does PA cover illness?",
+                "answer": "Usually no.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "accidental-death-coverage",
+        "number": 2,
+        "title": "Accidental death coverage",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "It pays a lump sum on accidental death.",
+          "It only covers accidents.",
+          "Life cover is broader.",
+          "They can work together."
+        ],
+        "takeaway": "Accidental death cover is narrower than life cover.",
+        "action": "Read what counts as an accident in one policy.",
+        "reflect": "Why does the definition matter?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Accidental death coverage",
+                "video": "upcoming",
+                "script": "PFG_M04-4_V02_Accidental_death_coverage",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "accidental-death",
+                "name": "Accidental death",
+                "explanation": "Death caused directly by an accident, as the policy defines it."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Broader: life or accidental death cover?",
+                "answer": "Life.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "permanent-temporary-disability",
+        "number": 3,
+        "title": "Permanent and temporary disability",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Permanent total disability pays the full benefit.",
+          "Partial pays a percentage.",
+          "Temporary disability may pay weekly.",
+          "Read the benefit table."
+        ],
+        "takeaway": "Benefits vary by severity: total, partial or temporary.",
+        "action": "Compare how a policy treats permanent and temporary disability.",
+        "reflect": "Which would strain your home more?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Permanent and temporary disability",
+                "video": "upcoming",
+                "script": "PFG_M04-4_V03_Permanent_and_temporary_disability",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "permanent-disability",
+                "name": "Permanent disability",
+                "explanation": "A lasting loss of ability, full or partial."
+              },
+              {
+                "id": "temporary-disability",
+                "name": "Temporary disability",
+                "explanation": "Being unable to work for a limited time."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which pays a percentage?",
+                "answer": "Partial.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "disability-financial-impact-calculator",
+                "title": "Disability financial impact calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "income-protection-concepts",
+        "number": 4,
+        "title": "Income protection concepts",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Injury can stop income.",
+          "Sick leave, weekly benefits and emergency funds help.",
+          "Freelancers are more exposed.",
+          "Plan to cover the gap."
+        ],
+        "takeaway": "Plan how you'll replace income if injury stops work.",
+        "action": "Work out how many months you could manage without income.",
+        "reflect": "What support could family realistically give?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Income protection concepts",
+                "video": "upcoming",
+                "script": "PFG_M04-4_V04_Income_protection_concepts",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "disability-risk",
+                "name": "Disability risk",
+                "explanation": "The chance that an injury or illness stops you from earning."
+              },
+              {
+                "id": "income-replacement",
+                "name": "Income replacement",
+                "explanation": "Money that stands in for your salary while you cannot work."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Who's more exposed?",
+                "answer": "Freelancers.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "income-interruption-simulator",
+                "title": "Income interruption simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "policy-exclusions",
+        "number": 5,
+        "title": "Understanding policy exclusions",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Self-inflicted injury.",
+          "Injury under intoxication.",
+          "Some adventure sports.",
+          "War and similar events."
+        ],
+        "takeaway": "Know the exclusions in your accident cover.",
+        "action": "List three exclusions in one policy.",
+        "reflect": "Which exclusion affects your daily life?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding policy exclusions",
+                "video": "upcoming",
+                "script": "PFG_M04-4_V05_Understanding_policy_exclusions",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "policy-exclusions",
+                "name": "Policy exclusions",
+                "explanation": "Situations an accident policy leaves out, such as certain sports or driving under the influence."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one exclusion.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "accident-cover-vs-health-insurance",
+        "number": 6,
+        "title": "Accident cover vs health insurance",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Health insurance pays hospital bills.",
+          "Accident cover pays fixed benefits.",
+          "They do different jobs.",
+          "A fracture: bills covered by health, benefit by accident cover."
+        ],
+        "takeaway": "Health insurance pays bills; accident cover pays benefits.",
+        "action": "Write what each cover would pay after a road accident.",
+        "reflect": "Why might someone need both?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Accident cover vs health insurance",
+                "video": "upcoming",
+                "script": "PFG_M04-4_V06_Accident_cover_vs_health_insurance",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which pays hospital bills?",
+                "answer": "Health.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "assess-protection-gaps",
+        "number": 7,
+        "title": "How to assess protection gaps",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Start with income at risk.",
+          "Subtract emergency fund and benefits.",
+          "The rest is your gap.",
+          "Close it with savings or cover."
+        ],
+        "takeaway": "Gap = income at risk − resources; close it with savings or cover.",
+        "action": "Subtract your existing cover and savings from your need.",
+        "reflect": "Which gap would you close first?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to assess protection gaps",
+                "video": "upcoming",
+                "script": "PFG_M04-4_V07_How_to_assess_protection_gaps",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What's a protection gap?",
+                "answer": "Need minus resources.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "personal-protection-gap-assessment",
+                "title": "Personal protection gap assessment",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Calculate the financial impact of losing income for three, six and twelve months.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a qualified insurance professional or rehabilitation expert.",
+        "required": false
+      },
+      "assessment": {
+        "id": "accident-cover-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 256,
+        "title": "Critical Illness and Accident Cover: Do You Need Them?",
+        "covers": "Critical illness and accident cover; what they pay; who needs them",
+        "release": "2029-02-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 268,
+        "title": "Personal Accident and Disability Cover for the Self-Employed",
+        "covers": "Accident and disability cover for the self-employed; income protection",
+        "release": "2029-03-10",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

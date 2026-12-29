@@ -1,0 +1,760 @@
+{
+  "level": {
+    "id": "bank-street",
+    "number": 3,
+    "name": "Bank Street",
+    "title": "Investment Fundamentals"
+  },
+  "module": {
+    "id": "stock-market",
+    "number": 2,
+    "title": "Understand equity and stock markets",
+    "problem": "I hear people talk about stocks and the stock market, but I don't understand what actually happens when I buy a share.",
+    "outcome": "You understand share ownership and how stock markets work.",
+    "topics": [
+      {
+        "id": "company-share",
+        "number": 1,
+        "title": "What is a company share?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A share is a slice of ownership in a company.",
+          "It gives rights to a share of profits and a vote.",
+          "Owning one of 1,000 shares means owning 0.1%.",
+          "Its value is linked to the business's value over time."
+        ],
+        "takeaway": "A share is part-ownership of a business, with rights to profits and votes.",
+        "action": "Pick a company you use daily and list what its owners share in.",
+        "reflect": "Does owning a share change how you see the brand?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is a company share?",
+                "video": "upcoming",
+                "script": "PFG_M03-2_V01_What_is_a_company_share",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "equity",
+                "name": "Equity",
+                "explanation": "Ownership in a business."
+              },
+              {
+                "id": "shareholding",
+                "name": "Shareholding",
+                "explanation": "The portion of a company you own through its shares."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "10 of 10,000 shares?",
+                "answer": "0.1%",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "stock-ownership-simulator",
+                "title": "Stock ownership simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "companies-issue-shares",
+        "number": 2,
+        "title": "Why do companies issue shares?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Companies need money to grow.",
+          "Equity doesn't need interest payments, but owners share profits.",
+          "Investors get a share of future growth.",
+          "Existing owners own a smaller percentage."
+        ],
+        "takeaway": "Companies issue shares to raise money without debt, sharing ownership in return.",
+        "action": "Find out why one listed company raised money.",
+        "reflect": "Why give away ownership instead of borrowing?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why do companies issue shares?",
+                "video": "upcoming",
+                "script": "PFG_M03-2_V02_Why_do_companies_issue_shares",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Must a company repay equity like a loan?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "stock-market-stock-market",
+        "number": 3,
+        "title": "What is the stock market?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "It's a regulated marketplace.",
+          "Investors trade through brokers on exchanges.",
+          "Prices are set by buyers and sellers.",
+          "SEBI oversees the market."
+        ],
+        "takeaway": "The stock market is a regulated place where shares are bought and sold.",
+        "action": "Visit an exchange's official website and explore one page.",
+        "reflect": "Is the stock market more like a bazaar or an auction?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is the stock market?",
+                "video": "upcoming",
+                "script": "PFG_M03-2_V03_What_is_the_stock_market",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Who regulates stock markets in India?",
+                "answer": "SEBI.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nse-bse",
+        "number": 4,
+        "title": "NSE and BSE explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "NSE and BSE are India's main stock exchanges.",
+          "Nifty 50 and Sensex are indices tracking large companies.",
+          "Indices show the general direction of the market.",
+          "An index doesn't represent every stock."
+        ],
+        "takeaway": "NSE and BSE are exchanges; Nifty 50 and Sensex are indices.",
+        "action": "Look up what an index such as the Nifty 50 or Sensex tracks.",
+        "reflect": "Why do people quote the index as \"the market\"?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "NSE and BSE explained",
+                "video": "upcoming",
+                "script": "PFG_M03-2_V04_NSE_and_BSE_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "exchange",
+                "name": "Exchange",
+                "explanation": "The regulated marketplace where shares are bought and sold, such as NSE or BSE."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is Sensex an exchange or an index?",
+                "answer": "Index.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "primary-market-vs-secondary-market",
+        "number": 5,
+        "title": "Primary market vs secondary market",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "In the primary market, the company issues new shares and receives the money.",
+          "In the secondary market, investors trade with each other.",
+          "Most daily trading is secondary.",
+          "The secondary market gives liquidity."
+        ],
+        "takeaway": "Primary market: company raises money. Secondary market: investors trade.",
+        "action": "Write which market you would use to buy an existing share.",
+        "reflect": "Who receives the money in each market?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Primary market vs secondary market",
+                "video": "upcoming",
+                "script": "PFG_M03-2_V05_Primary_market_vs_secondary_market",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Buying on the exchange from another investor?",
+                "answer": "Secondary.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ipo",
+        "number": 6,
+        "title": "IPO explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "An IPO is a company's first sale of shares to the public.",
+          "There's a prospectus, a price band, bidding, allotment and listing.",
+          "Listing gains aren't guaranteed; some IPOs fall.",
+          "Read the prospectus, especially the risks."
+        ],
+        "takeaway": "An IPO is a first public share sale. Read the risks; gains aren't guaranteed.",
+        "action": "Read the risk factors in one public offer document.",
+        "reflect": "Why do IPOs create so much excitement?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "IPO explained",
+                "video": "upcoming",
+                "script": "PFG_M03-2_V06_IPO_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "ipo",
+                "name": "IPO",
+                "explanation": "The first time a company sells its shares to the public."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Do IPOs always list higher?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "ipo-allocation-learning-exercise",
+                "title": "IPO allocation learning exercise",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "stock-prices-change",
+        "number": 7,
+        "title": "How stock prices change",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "More buyers than sellers push prices up.",
+          "Prices reflect expectations about future profits.",
+          "News changes those expectations.",
+          "Short-term moves can be noise."
+        ],
+        "takeaway": "Prices move with demand, supply and changing expectations.",
+        "action": "Watch one share price for a week without acting on it.",
+        "reflect": "What moved it: news, results or mood?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How stock prices change",
+                "video": "upcoming",
+                "script": "PFG_M03-2_V07_How_stock_prices_change",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "price-discovery",
+                "name": "Price discovery",
+                "explanation": "How buyers and sellers arrive at a price."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What do prices reflect?",
+                "answer": "Expectations.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "share-price-movement-simulator",
+                "title": "Share price movement simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "stock-markets-rise-fall",
+        "number": 8,
+        "title": "Why stock markets rise and fall",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Economic growth and slowdowns move markets.",
+          "Interest rate changes affect valuations.",
+          "Investor sentiment swings between fear and greed.",
+          "Global events can cause sudden moves."
+        ],
+        "takeaway": "Markets move with the economy, interest rates, sentiment and global events.",
+        "action": "Note one headline that claimed to explain a market move.",
+        "reflect": "How sure can anyone be about the reason?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why stock markets rise and fall",
+                "video": "upcoming",
+                "script": "PFG_M03-2_V08_Why_stock_markets_rise_and_fall",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "demand-and-supply",
+                "name": "Demand and supply",
+                "explanation": "More buyers than sellers push a price up, and the reverse pulls it down."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two reasons markets fall.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "hypothetical-stock-portfolio",
+                "title": "Hypothetical stock portfolio",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dividends",
+        "number": 9,
+        "title": "What are dividends?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A dividend is a share of profits paid to shareholders.",
+          "Dividend yield is dividend divided by price.",
+          "₹5 on a ₹250 share is 2%.",
+          "Dividends can change or stop."
+        ],
+        "takeaway": "Dividends share profits; yield = dividend ÷ price; they're not guaranteed.",
+        "action": "Check one company's dividend history.",
+        "reflect": "Would you prefer dividends or reinvestment?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What are dividends?",
+                "video": "upcoming",
+                "script": "PFG_M03-2_V09_What_are_dividends",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "dividend",
+                "name": "Dividend",
+                "explanation": "A share of profit that a company may pay to its owners."
+              },
+              {
+                "id": "corporate-actions",
+                "name": "Corporate actions",
+                "explanation": "Company decisions that affect shareholders, such as bonus shares, splits or buybacks."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹4 on ₹200?",
+                "answer": "2%",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "read-basic-stock-market-information",
+        "number": 10,
+        "title": "How to read basic stock market information",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Last price and today's change.",
+          "Day and 52 week range, and volume traded.",
+          "Market capitalisation shows company size."
+        ],
+        "takeaway": "A quote shows price, change, range, volume, market cap and P/E. None of it is a recommendation.",
+        "action": "Read one stock page and explain five figures on it.",
+        "reflect": "Which figure is most often taken out of context?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to read basic stock market information",
+                "video": "upcoming",
+                "script": "PFG_M03-2_V10_How_to_read_basic_stock_market_information",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "market-capitalisation",
+                "name": "Market capitalisation",
+                "explanation": "Share price multiplied by the number of shares: the market's price for the whole company."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What does market cap show?",
+                "answer": "Company size.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "market-capitalisation-calculator",
+                "title": "Market capitalisation calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Choose a listed company and explain what owning one share of it means, using only public information. This is an exercise, not a reason to buy.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a market educator or analyst about how a company becomes publicly listed.",
+        "required": false
+      },
+      "assessment": {
+        "id": "stock-market-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 365,
+        "title": "How to Buy Your First Stock",
+        "covers": "Buy your first stock; demat, broker, order",
+        "release": "2029-12-25",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 368,
+        "title": "Dividend Investing: Build Passive Income",
+        "covers": "Dividend investing; income from stocks; tax",
+        "release": "2030-01-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 416,
+        "title": "How the Stock Market Works: Exchanges, Brokers and Depositories",
+        "covers": "How the market works; exchanges, brokers, depositories",
+        "release": "2030-05-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 417,
+        "title": "NSE vs BSE vs NYSE vs NASDAQ: How Stock Exchanges Differ",
+        "covers": "NSE, BSE, NYSE, NASDAQ; how exchanges differ",
+        "release": "2030-05-30",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 418,
+        "title": "Who Regulates the Market? SEBI, RBI and Investor Protection",
+        "covers": "Market regulators; SEBI, RBI and investor protection",
+        "release": "2030-06-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 419,
+        "title": "Demat and Trading Accounts: How to Open and Choose One",
+        "covers": "Demat and trading accounts; open and choose one",
+        "release": "2030-06-05",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 420,
+        "title": "Primary vs Secondary Market Explained",
+        "covers": "Primary vs secondary market",
+        "release": "2030-06-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 421,
+        "title": "Market Indices Explained: Nifty, Sensex, S&P 500",
+        "covers": "Market indices; Nifty, Sensex, S&P 500",
+        "release": "2030-06-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 423,
+        "title": "How Stock Prices Move: Demand, Supply and Order Types",
+        "covers": "How prices move; demand, supply, order types",
+        "release": "2030-06-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 424,
+        "title": "IPOs Explained: How to Apply and Should You Invest?",
+        "covers": "IPOs; how to apply; should you invest",
+        "release": "2030-06-20",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 425,
+        "title": "Stock Splits, Bonus Issues and Buybacks Explained",
+        "covers": "Stock splits, bonus issues and buybacks",
+        "release": "2030-06-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 447,
+        "title": "Futures Explained: Lot Size, Margin and Expiry",
+        "covers": "Futures; lot size, margin, expiry",
+        "release": "2030-08-28",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 450,
+        "title": "Index Futures vs Stock Futures",
+        "covers": "Index futures vs stock futures",
+        "release": "2030-09-06",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 451,
+        "title": "Options Explained: Calls and Puts in Plain English",
+        "covers": "Options; calls and puts in plain English",
+        "release": "2030-09-09",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 469,
+        "title": "Lot Size Changes and SEBI Rules for F&O Traders",
+        "covers": "Lot size changes and SEBI F&O rules",
+        "release": "2030-11-01",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 474,
+        "title": "Stock Options vs Index Options: Key Differences",
+        "covers": "Stock vs index options; differences",
+        "release": "2030-11-16",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 539,
+        "title": "Fractional Investing: Own Pieces of Expensive Stocks",
+        "covers": "Fractional investing; pieces of expensive stocks",
+        "release": "2031-05-30",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

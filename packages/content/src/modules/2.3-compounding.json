@@ -1,0 +1,442 @@
+{
+  "level": {
+    "id": "market",
+    "number": 2,
+    "name": "The Market",
+    "title": "Understanding Money"
+  },
+  "module": {
+    "id": "compounding",
+    "number": 3,
+    "title": "Understand the power of compounding",
+    "problem": "Why does starting early make such a big difference?",
+    "outcome": "You understand compounding and the value of starting early and staying consistent.",
+    "topics": [
+      {
+        "id": "compounding-really",
+        "number": 1,
+        "title": "What is compounding really?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Compounding means growth earns growth.",
+          "At first, the growth looks small.",
+          "Later, the curve bends upward as the base gets bigger.",
+          "At 8%, money roughly doubles every nine years."
+        ],
+        "takeaway": "Compounding is slow, then fast.",
+        "action": "Draw your own savings curve for the next 10 years.",
+        "reflect": "Where else in life do small gains compound?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is compounding really?",
+                "video": "upcoming",
+                "script": "PFG_M02-3_V01_What_is_compounding_really",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "exponential-growth",
+                "name": "Exponential growth",
+                "explanation": "Growth that speeds up because each step builds on a larger base."
+              },
+              {
+                "id": "reinvestment",
+                "name": "Reinvestment",
+                "explanation": "Putting what you earn back in instead of spending it."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Compounding is slow at first. True or false?",
+                "answer": "True.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "compounding-growth-visualiser",
+                "title": "Compounding growth visualiser",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "time-matters",
+        "number": 2,
+        "title": "Why time matters",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Each year, the base is bigger, so the growth is bigger.",
+          "₹1 lakh at 9% grows by ₹9,000 in year one, and by about ₹46,000 in year 20.",
+          "Time is the most powerful ingredient.",
+          "That's why starting earlier makes such a difference."
+        ],
+        "takeaway": "Time is the biggest ingredient.",
+        "action": "Write how many years you have until your main long-term goal.",
+        "reflect": "What would you tell your 20-year-old self?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why time matters",
+                "video": "upcoming",
+                "script": "PFG_M02-3_V02_Why_time_matters",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "time-horizon",
+                "name": "Time horizon",
+                "explanation": "The number of years before you need the money."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which year adds more: year 1 or year 20?",
+                "answer": "Year 20.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "start-early-vs-start-late",
+        "number": 3,
+        "title": "Start early vs start late",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Asha invests ₹2,000 a month from 25 to 55, at an illustrative 9%.",
+          "Ravi does the same from 35 to 55.",
+          "Asha ends with about ₹37 lakh. Ravi about 13 and a half lakh.",
+          "Waiting 10 years cost Ravi over ₹23 lakh, while he only paid in ₹2,40,000 less."
+        ],
+        "takeaway": "Starting early can beat saving more later.",
+        "action": "Compare starting this year with starting five years from now.",
+        "reflect": "Is it ever too late to start?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Start early vs start late",
+                "video": "upcoming",
+                "script": "PFG_M02-3_V03_Start_early_vs_start_late",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "sequence-of-contributions",
+                "name": "Sequence of contributions",
+                "explanation": "When you add the money. Earlier rupees get more time to grow."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What made the difference?",
+                "answer": "Time.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "early-vs-late-investor-simulator",
+                "title": "Early vs late investor simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "small-regular-contributions-vs-large",
+        "number": 4,
+        "title": "Small regular contributions vs large late contributions",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "₹2,000 a month for 20 years uses time on every rupee.",
+          "Putting the same total in only during the last five years gives it much less time.",
+          "The regular investor usually ends with much more.",
+          "Since most people earn monthly, regular contributions are natural."
+        ],
+        "takeaway": "Small regular amounts matter.",
+        "action": "Choose a small amount you could keep up without strain.",
+        "reflect": "Why do people wait for a \"big enough\" amount?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Small regular contributions vs large late contributions",
+                "video": "upcoming",
+                "script": "PFG_M02-3_V04_Small_regular_contributions_vs_large_late_contributions",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "contribution-frequency",
+                "name": "Contribution frequency",
+                "explanation": "How often you add money, such as monthly or yearly."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which usually grows more?",
+                "answer": "Regular, earlier.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "monthly-contribution-calculator",
+                "title": "Monthly contribution calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "effect-interruptions-investing",
+        "number": 5,
+        "title": "The effect of interruptions in investing",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A pause costs you the contributions you didn't make, and the growth they would have earned.",
+          "A two-year pause can reduce the final value noticeably.",
+          "If money is tight, reduce the amount instead of stopping.",
+          "If you do pause, restart as soon as you can."
+        ],
+        "takeaway": "Staying consistent protects growth.",
+        "action": "Decide what you would cut before you pause a contribution.",
+        "reflect": "How would you restart after a break?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "The effect of interruptions in investing",
+                "video": "upcoming",
+                "script": "PFG_M02-3_V05_The_effect_of_interruptions_in_investing",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What two things does a pause cost?",
+                "answer": "Contributions and their growth.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "contribution-pause-experiment",
+                "title": "Contribution pause experiment",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "compounding-mistakes-unrealistic-expectations",
+        "number": 6,
+        "title": "Compounding mistakes and unrealistic expectations",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Every projection depends on an assumed return.",
+          "Real returns vary, and some years can be negative.",
+          "Test your plan at lower rates to see the range.",
+          "Be wary of anyone promising very high, steady returns."
+        ],
+        "takeaway": "I use realistic assumptions and expect variation.",
+        "action": "Test your plan at a lower growth rate than you hope for.",
+        "reflect": "Which return claims have you seen that ignore risk?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Compounding mistakes and unrealistic expectations",
+                "video": "upcoming",
+                "script": "PFG_M02-3_V06_Compounding_mistakes_and_unrealistic_expectations",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "growth-assumptions",
+                "name": "Growth assumptions",
+                "explanation": "The return you assume in a plan. A small change can move the result a lot."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is compounding guaranteed in market investments?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Compare two hypothetical people who start saving at different ages.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Talk to someone who has kept a PPF, EPF or recurring deposit for more than ten years. Ask how the balance grew in the early years and in the later ones.",
+        "required": false
+      },
+      "assessment": {
+        "id": "compounding-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 10,
+        "title": "Simple vs Compound Interest: See the Difference With Numbers",
+        "covers": "Simple vs compound interest; same ₹ amount, both methods, side by side; why time matters",
+        "release": "2027-01-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 44,
+        "title": "The Power of Small Savings: 100 a Day",
+        "covers": "₹100 a day over years; compounding small amounts; a habit plan",
+        "release": "2027-05-09",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 88,
+        "title": "The 15-15-15 Rule: Turn 15,000 a Month Into 1 Crore",
+        "covers": "The 15-15-15 rule; ₹15,000 a month for 15 years at 15%; assumptions and limits",
+        "release": "2027-09-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 89,
+        "title": "The 8-4-3 Rule of Compounding",
+        "covers": "The 8-4-3 rule of compounding; how growth speeds up over time; illustration",
+        "release": "2027-09-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 218,
+        "title": "The Power of Compounding Explained Simply",
+        "covers": "Compounding explained simply; examples; the role of time",
+        "release": "2028-10-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

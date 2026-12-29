@@ -1,0 +1,560 @@
+{
+  "level": {
+    "id": "hilltop",
+    "number": 6,
+    "name": "The Hilltop",
+    "title": "Financial Decision Making"
+  },
+  "module": {
+    "id": "lifelong-learning",
+    "number": 8,
+    "title": "Become your own financial learner",
+    "problem": "Financial markets and personal circumstances change. How do I continue learning and making informed decisions?",
+    "outcome": "You can continue learning independently and make informed decisions as circumstances change.",
+    "topics": [
+      {
+        "id": "stay-financially-educated",
+        "number": 1,
+        "title": "How to stay financially educated",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Habit: make learning regular.",
+          "Use trusted sources.",
+          "Apply what you learn.",
+          "Community: learn with others."
+        ],
+        "takeaway": "Make financial learning a regular habit.",
+        "action": "Choose one weekly slot to learn about money.",
+        "reflect": "What keeps you learning after the first excitement?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to stay financially educated",
+                "video": "upcoming",
+                "script": "PFG_M06-8_V01_How_to_stay_financially_educated",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "financial-literacy",
+                "name": "Financial literacy",
+                "explanation": "Being able to read, question and use money information."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one learning habit.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "finding-trustworthy-financial-information",
+        "number": 2,
+        "title": "Finding trustworthy financial information",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Official regulator sources.",
+          "Qualified: registered professionals.",
+          "Evidence-based content.",
+          "Disclosed conflicts."
+        ],
+        "takeaway": "Prefer official, qualified, evidence-based and transparent sources.",
+        "action": "Bookmark three official or reliable sources.",
+        "reflect": "How do you decide whom to trust?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Finding trustworthy financial information",
+                "video": "upcoming",
+                "script": "PFG_M06-8_V02_Finding_trustworthy_financial_information",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "source-verification",
+                "name": "Source verification",
+                "explanation": "Tracing a claim back to where it first came from."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one trustworthy source type.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "source-credibility-checker",
+                "title": "Source credibility checker",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "financial-news",
+        "number": 3,
+        "title": "Understanding financial news",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Headlines are dramatic.",
+          "Look at context.",
+          "Ask if it affects your plan.",
+          "Most is noise."
+        ],
+        "takeaway": "Read news for context; most is noise for your plan.",
+        "action": "Trace one news story back to its original source.",
+        "reflect": "What did the headline leave out?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding financial news",
+                "video": "upcoming",
+                "script": "PFG_M06-8_V03_Understanding_financial_news",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "evidence-based-decision-making",
+                "name": "Evidence-based decision-making",
+                "explanation": "Letting data, not noise, change your mind."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Act on every headline?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "financial-news-interpretation-quiz",
+                "title": "Financial news interpretation quiz",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reading-official-financial-documents",
+        "number": 4,
+        "title": "Reading official financial documents",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Types: common official documents.",
+          "Read risk, cost and exit sections.",
+          "Compare documents.",
+          "Ask when unclear."
+        ],
+        "takeaway": "Read official documents for risk, cost and exit details.",
+        "action": "Read one page of an official document slowly.",
+        "reflect": "What made it easier to understand?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Reading official financial documents",
+                "video": "upcoming",
+                "script": "PFG_M06-8_V04_Reading_official_financial_documents",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "financial-research",
+                "name": "Financial research",
+                "explanation": "Gathering facts from several reliable places before you decide."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name three key sections.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evaluating-financial-influencers",
+        "number": 5,
+        "title": "Evaluating financial influencers",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Credentials: check registration.",
+          "Check incentives.",
+          "Do they cover risks?",
+          "Track record: look for evidence."
+        ],
+        "takeaway": "Check credentials, incentives, balance and evidence.",
+        "action": "Check one creator's credentials and disclosures.",
+        "reflect": "Whom did you stop following, and why?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Evaluating financial influencers",
+                "video": "upcoming",
+                "script": "PFG_M06-8_V05_Evaluating_financial_influencers",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two checks.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "following-regulatory-updates",
+        "number": 6,
+        "title": "Following regulatory updates",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Know the regulators.",
+          "They publish updates.",
+          "Check impact on you.",
+          "Routine: check regularly."
+        ],
+        "takeaway": "Follow official regulator updates regularly.",
+        "action": "Visit one regulator's website and read a recent update.",
+        "reflect": "Which rule change affects you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Following regulatory updates",
+                "video": "upcoming",
+                "script": "PFG_M06-8_V06_Following_regulatory_updates",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two regulators.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "building-personal-financial-learning-plan",
+        "number": 7,
+        "title": "Building a personal financial learning plan",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Gaps: find weak areas.",
+          "Set learning goals.",
+          "Schedule time.",
+          "Apply with projects."
+        ],
+        "takeaway": "Plan learning around your gaps and apply it.",
+        "action": "Write a 12-month learning plan with one topic a month.",
+        "reflect": "Would you like a study partner?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Building a personal financial learning plan",
+                "video": "upcoming",
+                "script": "PFG_M06-8_V07_Building_a_personal_financial_learning_plan",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "continuous-learning",
+                "name": "Continuous learning",
+                "explanation": "Small, regular updates as rules and life change."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one learning goal.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "financial-learning-tracker",
+                "title": "Financial learning tracker",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conducting-annual-financial-review",
+        "number": 8,
+        "title": "Conducting an annual financial review",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Review your numbers.",
+          "Review goals.",
+          "Review protection.",
+          "Set next learning steps."
+        ],
+        "takeaway": "Review numbers, goals, protection and learning every year.",
+        "action": "Compare today's snapshot with the one from Stage 1.",
+        "reflect": "How has your relationship with money changed?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Conducting an annual financial review",
+                "video": "upcoming",
+                "script": "PFG_M06-8_V08_Conducting_an_annual_financial_review",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "financial-review",
+                "name": "Financial review",
+                "explanation": "A yearly look at the whole picture."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name three review areas.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "annual-financial-review-checklist",
+                "title": "Annual financial review checklist",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Select one financial news story, find its original source and explain what it means without making unsupported assumptions.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Pick a recent RBI or SEBI press release and compare it with how two news outlets reported it.",
+        "required": false
+      },
+      "assessment": {
+        "id": "lifelong-learning-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 15,
+        "title": "How to Read Financial News Without Panicking",
+        "covers": "Read headlines calmly; separate news from noise; questions to ask before acting",
+        "release": "2027-02-11",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 16,
+        "title": "Where to Learn Money: Best Books, Channels and Free Courses",
+        "covers": "Trustworthy books, channels and free courses; how to judge a source; a 30-day learning plan",
+        "release": "2027-02-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 440,
+        "title": "Trading Journal: Why Pros Track Every Trade",
+        "covers": "Keep a trading journal",
+        "release": "2030-08-07",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 470,
+        "title": "How to Practice Options With Paper Trading",
+        "covers": "Practise options with paper trading",
+        "release": "2030-11-04",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 541,
+        "title": "How AI Can Help With Budgeting and Investing",
+        "covers": "AI for budgeting and investing; uses and limits",
+        "release": "2031-06-05",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 542,
+        "title": "Best Free Tools for Tracking Expenses and Investments",
+        "covers": "Free tools to track expenses and investments",
+        "release": "2031-06-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 547,
+        "title": "Spreadsheets for Personal Finance: Build Your Own Dashboard",
+        "covers": "Build a personal finance dashboard in a spreadsheet",
+        "release": "2031-06-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 550,
+        "title": "Using AI Chatbots for Money Questions: What to Trust and What to Check",
+        "covers": "Using AI chatbots for money questions safely",
+        "release": "2031-07-02",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

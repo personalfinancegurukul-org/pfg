@@ -1,0 +1,508 @@
+{
+  "level": {
+    "id": "bank-street",
+    "number": 3,
+    "name": "Bank Street",
+    "title": "Investment Fundamentals"
+  },
+  "module": {
+    "id": "investing-basics",
+    "number": 1,
+    "title": "Understand the investment landscape",
+    "problem": "I have saved money, but I don't understand all the different places where I can put it.",
+    "outcome": "You understand the investment landscape and can match categories to goals.",
+    "topics": [
+      {
+        "id": "saving-vs-investing",
+        "number": 1,
+        "title": "Saving vs investing",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Saving keeps money safe and available, with low returns.",
+          "Investing aims for growth over time and accepts risk.",
+          "Your emergency fund needs saving. A fifteen-year goal may need investing.",
+          "Build savings and protection first, then invest."
+        ],
+        "takeaway": "Saving protects and keeps money available; investing aims for growth with risk.",
+        "action": "Mark which of your money is for saving and which could be invested later.",
+        "reflect": "Where do you draw the line between the two?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Saving vs investing",
+                "video": "upcoming",
+                "script": "PFG_M03-1_V01_Saving_vs_investing",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "investment",
+                "name": "Investment",
+                "explanation": "Money put to work with the aim of growth or income, with some risk."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Emergency fund: save or invest?",
+                "answer": "Save.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "people-invest",
+        "number": 2,
+        "title": "Why do people invest?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Investing aims to grow money faster than inflation.",
+          "It helps reach long-term goals.",
+          "Over time, compounding can build wealth.",
+          "Growth comes with risk, so invest money you won't need soon."
+        ],
+        "takeaway": "People invest to beat inflation, reach goals and build wealth, accepting some risk.",
+        "action": "Write your own reason for investing in one sentence.",
+        "reflect": "Is \"everyone else is doing it\" a reason?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Why do people invest?",
+                "video": "upcoming",
+                "script": "PFG_M03-1_V02_Why_do_people_invest",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "capital-appreciation",
+                "name": "Capital appreciation",
+                "explanation": "A rise in the price of what you own."
+              },
+              {
+                "id": "income-generation",
+                "name": "Income generation",
+                "explanation": "Regular payouts such as interest, rent or dividends."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Give one reason people invest.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "overview-investment-asset-classes",
+        "number": 3,
+        "title": "Overview of investment asset classes",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Equity is ownership in businesses.",
+          "Debt is lending money for interest.",
+          "Gold and commodities are physical goods.",
+          "Real estate is property; cash equivalents are very short-term, safe holdings."
+        ],
+        "takeaway": "The main asset classes are equity, debt, gold and commodities, real estate and cash.",
+        "action": "Place what you already own into asset classes.",
+        "reflect": "Which class is missing, and does it matter?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Overview of investment asset classes",
+                "video": "upcoming",
+                "script": "PFG_M03-1_V03_Overview_of_investment_asset_classes",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "asset-classes",
+                "name": "Asset classes",
+                "explanation": "Families of investments that behave alike, such as equity, debt, gold and real estate."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "A bond is which class?",
+                "answer": "Debt.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "investment-instrument-explorer",
+                "title": "Investment instrument explorer",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "equity-debt-gold-real-estate",
+        "number": 4,
+        "title": "Equity, debt, gold and real estate",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Equity offers growth potential with high volatility.",
+          "Debt offers steadier income with lower growth.",
+          "Gold gives no income but can hold value in crises.",
+          "Real estate offers rent and appreciation but is illiquid and costly to own.",
+          "Each differs in how quickly you can sell."
+        ],
+        "takeaway": "Each asset class has its own return source, risk, liquidity and cost.",
+        "action": "Note one strength and one risk of each of the four classes.",
+        "reflect": "Which one does your family trust most, and why?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Equity, debt, gold and real estate",
+                "video": "upcoming",
+                "script": "PFG_M03-1_V04_Equity_debt_gold_and_real_estate",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "risk-and-return",
+                "name": "Risk and return",
+                "explanation": "The link between how much you could gain and how much you could lose."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Which pays no income?",
+                "answer": "Gold.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "asset-class-comparison",
+                "title": "Asset class comparison",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              },
+              {
+                "id": "play-2",
+                "tool": "risk-return-matrix",
+                "title": "Risk-return matrix",
+                "goal": null,
+                "required": false,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "financial-assets-vs-physical-assets",
+        "number": 5,
+        "title": "Financial assets vs physical assets",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Physical assets need storage and may have purity concerns and extra charges.",
+          "Financial assets are units held electronically, often regulated and easy to divide.",
+          "Financial forms are usually easier to sell.",
+          "Physical assets can have personal or use value too."
+        ],
+        "takeaway": "Financial assets are easier to hold and sell; physical assets carry storage and extra costs.",
+        "action": "List your financial and physical assets separately.",
+        "reflect": "Which is easier to sell in a hurry?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Financial assets vs physical assets",
+                "video": "upcoming",
+                "script": "PFG_M03-1_V05_Financial_assets_vs_physical_assets",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "liquidity",
+                "name": "Liquidity",
+                "explanation": "How quickly you can turn something into cash without losing value.",
+                "alsoIn": "1.4"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is a gold ETF physical or financial?",
+                "answer": "Financial.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "regulated-vs-unregulated-investment-opportunities",
+        "number": 6,
+        "title": "Regulated vs unregulated investment opportunities",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "In India, SEBI, RBI, IRDAI and PFRDA regulate different parts of finance.",
+          "Regulation brings rules, disclosures and complaint routes.",
+          "Unregulated schemes offer little protection.",
+          "Check registration on official websites."
+        ],
+        "takeaway": "Check which regulator oversees a product, and avoid unregulated schemes.",
+        "action": "Look up who regulates one product you have been offered.",
+        "reflect": "What would you do if nobody regulates it?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Regulated vs unregulated investment opportunities",
+                "video": "upcoming",
+                "script": "PFG_M03-1_V06_Regulated_vs_unregulated_investment_opportunities",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Who regulates mutual funds?",
+                "answer": "SEBI.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "select-investment-based-financial-goal",
+        "number": 7,
+        "title": "How to select an investment based on a financial goal",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Define the amount, date and flexibility.",
+          "Your time horizon shapes the category.",
+          "Consider how much fall you can absorb.",
+          "Short goals need safety; long goals can include growth."
+        ],
+        "takeaway": "Start with the goal, its horizon and your capacity, then choose the category.",
+        "action": "Match one goal to a time horizon and a broad category.",
+        "reflect": "Goal first or product first: why does the order matter?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to select an investment based on a financial goal",
+                "video": "upcoming",
+                "script": "PFG_M03-1_V07_How_to_select_an_investment_based_on_a_financial_goal",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "investment-horizon",
+                "name": "Investment horizon",
+                "explanation": "How long you plan to stay invested before using the money."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "1-year goal: equity or safer debt?",
+                "answer": "Safer debt.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "investment-goal-matching-exercise",
+                "title": "Investment goal matching exercise",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Classify ten different financial products into asset classes and identify their major risks.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Interview a financial professional who can explain the different investment options available to an Indian household.",
+        "required": false
+      },
+      "assessment": {
+        "id": "investing-basics-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 178,
+        "title": "Peer-to-Peer Lending: Risks and Rewards",
+        "covers": "Peer-to-peer lending; how platforms work; risks and returns",
+        "release": "2028-06-13",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 216,
+        "title": "Investing for Beginners: Where to Start",
+        "covers": "Investing for beginners; where to start; first steps in order",
+        "release": "2028-10-05",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 217,
+        "title": "Saving vs Investing: What's the Difference?",
+        "covers": "Saving vs investing; purpose, risk, return; when to do each",
+        "release": "2028-10-08",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 227,
+        "title": "How to Invest Your First 10,000",
+        "covers": "Invest your first ₹10,000; simple options; avoid common mistakes",
+        "release": "2028-11-07",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 232,
+        "title": "How to Read Your Investment Statement",
+        "covers": "Read your investment statement; holdings, cost, gains",
+        "release": "2028-11-22",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 446,
+        "title": "Derivatives Explained: Why They Exist",
+        "covers": "Derivatives; why they exist",
+        "release": "2030-08-25",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 526,
+        "title": "PMS vs AIF vs Mutual Funds: What's the Difference?",
+        "covers": "PMS vs AIF vs mutual funds",
+        "release": "2031-04-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

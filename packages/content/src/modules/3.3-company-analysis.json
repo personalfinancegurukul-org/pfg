@@ -1,0 +1,885 @@
+{
+  "level": {
+    "id": "bank-street",
+    "number": 3,
+    "name": "Bank Street",
+    "title": "Investment Fundamentals"
+  },
+  "module": {
+    "id": "company-analysis",
+    "number": 3,
+    "title": "Learn how to analyse a company",
+    "problem": "How can I understand whether a business is financially healthy?",
+    "outcome": "You can analyse a company's financial health using statements and ratios.",
+    "topics": [
+      {
+        "id": "makes-business-valuable",
+        "number": 1,
+        "title": "What makes a business valuable?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A business is valuable because of the profits it's expected to earn.",
+          "Lasting strengths like brand or location protect those profits.",
+          "Room to grow adds value.",
+          "Good management matters."
+        ],
+        "takeaway": "Business value comes from durable future profits, growth and management.",
+        "action": "List three strengths of a local business you know.",
+        "reflect": "Would you buy that business? At what price?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What makes a business valuable?",
+                "video": "upcoming",
+                "script": "PFG_M03-3_V01_What_makes_a_business_valuable",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "What drives value?",
+                "answer": "Future profits.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "revenue",
+        "number": 2,
+        "title": "Understanding revenue",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Revenue is money from selling goods or services.",
+          "Watch revenue growth over years.",
+          "Repeat, steady revenue is higher quality than one-off sales.",
+          "Revenue is not profit; costs come next."
+        ],
+        "takeaway": "Revenue is sales; check its growth and quality, but remember costs.",
+        "action": "Find one company's revenue for the last three years.",
+        "reflect": "What could make revenue growth unhealthy?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding revenue",
+                "video": "upcoming",
+                "script": "PFG_M03-3_V02_Understanding_revenue",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "revenue",
+                "name": "Revenue",
+                "explanation": "All the money earned from sales, before any costs."
+              },
+              {
+                "id": "gross-profit",
+                "name": "Gross profit",
+                "explanation": "Revenue minus the direct cost of making or buying the goods."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is revenue the same as profit?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "profit-vs-cash-flow",
+        "number": 3,
+        "title": "Profit vs cash flow",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Profit is revenue minus expenses on an accounting basis.",
+          "Cash flow is actual money received and paid.",
+          "Unpaid invoices and inventory can create a gap.",
+          "Check the cash flow statement alongside profit."
+        ],
+        "takeaway": "Profit can differ from cash flow; check both.",
+        "action": "Compare one company's profit with its operating cash flow.",
+        "reflect": "How can a profitable company run out of cash?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Profit vs cash flow",
+                "video": "upcoming",
+                "script": "PFG_M03-3_V03_Profit_vs_cash_flow",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "operating-profit",
+                "name": "Operating profit",
+                "explanation": "Profit from the main business after running costs, before interest and tax."
+              },
+              {
+                "id": "net-profit",
+                "name": "Net profit",
+                "explanation": "What is left after every cost, interest and tax."
+              },
+              {
+                "id": "cash-flow",
+                "name": "Cash flow",
+                "explanation": "A payment in or out at a particular time. The timing matters as much as the amount.",
+                "alsoIn": "2.6"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Can profit exist without cash?",
+                "answer": "Yes.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "revenue-vs-profit-visualiser",
+                "title": "Revenue vs profit visualiser",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "balance-sheets",
+        "number": 4,
+        "title": "Understanding balance sheets",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Assets equal liabilities plus equity.",
+          "Equity is like a company's net worth.",
+          "It's a snapshot at a date.",
+          "Look at assets, debts and equity."
+        ],
+        "takeaway": "Assets equal liabilities plus equity; equity is the company's net worth.",
+        "action": "Find total assets and total liabilities in one report.",
+        "reflect": "How is it like your own net worth?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understanding balance sheets",
+                "video": "upcoming",
+                "script": "PFG_M03-3_V04_Understanding_balance_sheets",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Assets 100, liabilities 60. Equity?",
+                "answer": "40.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "assets-liabilities-company",
+        "number": 5,
+        "title": "Assets and liabilities of a company",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Current assets include cash, receivables and inventory.",
+          "Non-current assets include factories and buildings.",
+          "Liabilities include borrowings and payables.",
+          "Watch borrowings closely."
+        ],
+        "takeaway": "Know what a company owns and owes, especially its borrowings.",
+        "action": "List three assets and three liabilities of one company.",
+        "reflect": "Which assets are hard to value?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Assets and liabilities of a company",
+                "video": "upcoming",
+                "script": "PFG_M03-3_V05_Assets_and_liabilities_of_a_company",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Inventory is a…?",
+                "answer": "Current asset.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "eps",
+        "number": 6,
+        "title": "EPS explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "EPS is net profit divided by number of shares.",
+          "₹10 crore profit and 1 crore shares gives ₹10 EPS.",
+          "Look at EPS growth over years.",
+          "EPS is used in the P/E ratio."
+        ],
+        "takeaway": "EPS is profit per share; watch its trend.",
+        "action": "Calculate EPS from profit and number of shares.",
+        "reflect": "Why can EPS rise when profit does not?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "EPS explained",
+                "video": "upcoming",
+                "script": "PFG_M03-3_V06_EPS_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "eps",
+                "name": "EPS",
+                "explanation": "Earnings per share: net profit divided by the number of shares."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹20 crore, 4 crore shares?",
+                "answer": "₹5.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p-e-ratio",
+        "number": 7,
+        "title": "P/E ratio explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "P/E is price divided by earnings per share.",
+          "At 150 and EPS 10, P/E is 15.",
+          "A high P/E can mean high expectations or overpricing.",
+          "Compare within the same industry and over time."
+        ],
+        "takeaway": "P/E compares price with earnings; compare it within an industry.",
+        "action": "Compare the P/E of two companies in the same industry.",
+        "reflect": "Is a low P/E always a bargain?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "P/E ratio explained",
+                "video": "upcoming",
+                "script": "PFG_M03-3_V07_PE_ratio_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "p-e",
+                "name": "P/E",
+                "explanation": "Share price divided by EPS. It shows what buyers pay for each rupee of profit."
+              },
+              {
+                "id": "p-b",
+                "name": "P/B",
+                "explanation": "Share price compared with the company's book value per share."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹200 price, ₹8 EPS?",
+                "answer": "25.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "company-comparison-tool",
+                "title": "Company comparison tool",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "roe-roce",
+        "number": 8,
+        "title": "ROE and ROCE explained",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "ROE is net profit divided by shareholders' equity.",
+          "ROCE is operating profit divided by total capital employed.",
+          "Higher values mean more efficient use of capital.",
+          "Debt can boost ROE, so check ROCE too."
+        ],
+        "takeaway": "ROE and ROCE show how efficiently capital earns profit.",
+        "action": "Calculate ROE for one company and check its debt too.",
+        "reflect": "When does a high ROE mislead?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "ROE and ROCE explained",
+                "video": "upcoming",
+                "script": "PFG_M03-3_V08_ROE_and_ROCE_explained",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "roe",
+                "name": "ROE",
+                "explanation": "Profit earned on the owners' money."
+              },
+              {
+                "id": "roce",
+                "name": "ROCE",
+                "explanation": "Operating profit earned on all the money used, including debt."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹50 crore profit, ₹400 crore equity?",
+                "answer": "12.5%",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "ratio-calculator",
+                "title": "Ratio calculator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "debt-equity-ratio",
+        "number": 9,
+        "title": "Debt-to-equity ratio",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Debt-to-equity is borrowings divided by equity.",
+          "₹200 crore debt on 400 equity is 0.5.",
+          "High debt can hurt in downturns.",
+          "Normal levels vary by industry."
+        ],
+        "takeaway": "Debt-to-equity measures leverage; high debt raises risk.",
+        "action": "Find the debt-to-equity ratio of two similar companies.",
+        "reflect": "How much debt is normal in different industries?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Debt-to-equity ratio",
+                "video": "upcoming",
+                "script": "PFG_M03-3_V09_Debttoequity_ratio",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "debt-ratios",
+                "name": "Debt ratios",
+                "explanation": "Measures of how much a company depends on borrowing."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Debt 300, equity 300?",
+                "answer": "1.0.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reading-annual-report",
+        "number": 10,
+        "title": "Reading an annual report",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Find the financial statements.",
+          "Read key notes.",
+          "Read management discussion and analysis.",
+          "Check the risk section."
+        ],
+        "takeaway": "Focus on statements, notes, management discussion and risks.",
+        "action": "Read the chairman's letter and one page of notes in a report.",
+        "reflect": "What did the notes say that the letter did not?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Reading an annual report",
+                "video": "upcoming",
+                "script": "PFG_M03-3_V10_Reading_an_annual_report",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two sections worth reading.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "financial-statement-explorer",
+                "title": "Financial statement explorer",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "business-quality-vs-stock-price",
+        "number": 11,
+        "title": "Business quality vs stock price",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A business can be excellent.",
+          "The price you pay still matters.",
+          "A great company bought at too high a price can give poor returns.",
+          "A weak company can look cheap for good reasons."
+        ],
+        "takeaway": "Judge both business quality and the price you pay.",
+        "action": "Name one great business that could still be overpriced.",
+        "reflect": "Can a good company be a poor investment?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Business quality vs stock price",
+                "video": "upcoming",
+                "script": "PFG_M03-3_V11_Business_quality_vs_stock_price",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "valuation",
+                "name": "Valuation",
+                "explanation": "An estimate of what a business is worth, compared with its price."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Is a good company always a good investment?",
+                "answer": "No.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "hypothetical-valuation-simulator",
+                "title": "Hypothetical valuation simulator",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "common-mistakes-analysing-companies",
+        "number": 12,
+        "title": "Common mistakes when analysing companies",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Relying on one ratio.",
+          "Ignoring debt.",
+          "Chasing news.",
+          "Comparing across industries."
+        ],
+        "takeaway": "Use several ratios, check debt, avoid news-chasing and compare within industries.",
+        "action": "Write a short checklist of what to verify before you trust an analysis.",
+        "reflect": "Which mistake would you be most likely to make?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Common mistakes when analysing companies",
+                "video": "upcoming",
+                "script": "PFG_M03-3_V12_Common_mistakes_when_analysing_companies",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one mistake to avoid.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Compare two fictional companies using five financial ratios and explain their differences.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Analyse two listed companies using their published annual reports and audited financial statements.",
+        "required": false
+      },
+      "assessment": {
+        "id": "company-analysis-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 366,
+        "title": "How to Read a Company's Financial Statements",
+        "covers": "Read company financial statements; the basics",
+        "release": "2029-12-28",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 367,
+        "title": "PE Ratio, ROE and Other Metrics Made Simple",
+        "covers": "PE, ROE and other ratios made simple",
+        "release": "2029-12-31",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 369,
+        "title": "Value vs Growth Investing",
+        "covers": "Value vs growth investing; styles compared",
+        "release": "2030-01-06",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 396,
+        "title": "How to Read a Balance Sheet in 10 Minutes",
+        "covers": "Read a balance sheet in 10 minutes",
+        "release": "2030-03-28",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 397,
+        "title": "Profit and Loss Statement Explained Simply",
+        "covers": "Profit and loss statement explained",
+        "release": "2030-03-31",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 398,
+        "title": "Cash Flow Statement: Where Real Profit Hides",
+        "covers": "Cash flow statement; where real profit shows",
+        "release": "2030-04-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 399,
+        "title": "Debt-to-Equity, Interest Coverage and Other Safety Ratios",
+        "covers": "Debt-to-equity, interest coverage and safety ratios",
+        "release": "2030-04-06",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 400,
+        "title": "ROCE and ROE: Which Return Ratio Matters More?",
+        "covers": "ROCE vs ROE; which matters more",
+        "release": "2030-04-09",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 401,
+        "title": "Economic Moats: What Makes a Company Last 20 Years?",
+        "covers": "Economic moats; what makes a company last",
+        "release": "2030-04-12",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 402,
+        "title": "How to Value a Stock: PE, PB, EV/EBITDA and DCF",
+        "covers": "Value a stock; PE, PB, EV/EBITDA, DCF",
+        "release": "2030-04-15",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 403,
+        "title": "Price vs Value: What Does Intrinsic Value Really Mean?",
+        "covers": "Price vs value; intrinsic value explained",
+        "release": "2030-04-18",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 404,
+        "title": "Promoter Holding and Pledging: Why They Matter",
+        "covers": "Promoter holding and pledging; why they matter",
+        "release": "2030-04-21",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 405,
+        "title": "How to Read an Annual Report",
+        "covers": "Read an annual report; what to look for",
+        "release": "2030-04-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 406,
+        "title": "Quarterly Results: What to Check in 10 Minutes",
+        "covers": "Quarterly results in 10 minutes",
+        "release": "2030-04-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 407,
+        "title": "How to Use Stock Screeners",
+        "covers": "Use stock screeners; filters that help",
+        "release": "2030-04-30",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 408,
+        "title": "Analyzing Banking Stocks: NIM, NPA and CASA Explained",
+        "covers": "Analyse banking stocks; NIM, NPA, CASA",
+        "release": "2030-05-03",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 409,
+        "title": "Analyzing IT, FMCG and Pharma Stocks: Sector Differences",
+        "covers": "IT, FMCG and pharma stocks; sector differences",
+        "release": "2030-05-06",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 415,
+        "title": "Quality Investing: Buy Great Businesses at Fair Prices",
+        "covers": "Quality investing; great businesses at fair prices",
+        "release": "2030-05-24",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 426,
+        "title": "Fundamental Analysis: A 7-Step Stock Checklist",
+        "covers": "Fundamental analysis; a 7-step checklist",
+        "release": "2030-06-26",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}

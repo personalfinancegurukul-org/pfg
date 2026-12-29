@@ -1,0 +1,653 @@
+{
+  "level": {
+    "id": "family-house",
+    "number": 5,
+    "name": "Family House",
+    "title": "Financial Planning"
+  },
+  "module": {
+    "id": "financial-plan",
+    "number": 8,
+    "title": "Build your complete financial plan",
+    "problem": "I understand budgeting, investing, insurance and retirement, but how do I bring everything together?",
+    "outcome": "You can build and maintain a complete personal financial plan.",
+    "topics": [
+      {
+        "id": "personal-financial-plan",
+        "number": 1,
+        "title": "What is a personal financial plan?",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "A plan is a written roadmap.",
+          "It covers all areas.",
+          "Why: it coordinates decisions.",
+          "Start with one page."
+        ],
+        "takeaway": "A financial plan brings all parts together.",
+        "action": "Draft the headings of your one-page plan.",
+        "reflect": "What makes a plan easy to follow?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "What is a personal financial plan?",
+                "video": "upcoming",
+                "script": "PFG_M05-8_V01_What_is_a_personal_financial_plan",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name four parts of a plan.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "complete-personal-financial-planning-dashboard",
+                "title": "Complete personal financial planning dashboard",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "current-net-worth",
+        "number": 2,
+        "title": "Calculate your current net worth",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "List assets.",
+          "List liabilities.",
+          "Net worth: subtract.",
+          "Track it yearly."
+        ],
+        "takeaway": "Net worth = assets − liabilities; track it yearly.",
+        "action": "Update your net worth with today's date.",
+        "reflect": "What changed since you first calculated it?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Calculate your current net worth",
+                "video": "upcoming",
+                "script": "PFG_M05-8_V02_Calculate_your_current_net_worth",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "personal-financial-statement",
+                "name": "Personal financial statement",
+                "explanation": "One page with what you own, owe, earn and spend."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "₹10L assets, ₹4L loans?",
+                "answer": "₹6L.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "net-worth-projection",
+                "title": "Net worth projection",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "monthly-cash-flow",
+        "number": 3,
+        "title": "Understand your monthly cash flow",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Income.",
+          "Spending.",
+          "Saving.",
+          "Find improvements."
+        ],
+        "takeaway": "Know income, spending and surplus each month.",
+        "action": "Update your average monthly surplus.",
+        "reflect": "What is one honest reason for the change?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Understand your monthly cash flow",
+                "video": "upcoming",
+                "script": "PFG_M05-8_V03_Understand_your_monthly_cash_flow",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "cash-flow",
+                "name": "Cash flow",
+                "explanation": "A payment in or out at a particular time. The timing matters as much as the amount.",
+                "alsoIn": "2.6"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Income − spending?",
+                "answer": "Surplus.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "cash-flow-projection",
+                "title": "Cash flow projection",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "establish-emergency-reserves",
+        "number": 4,
+        "title": "Establish emergency reserves",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Several months of expenses.",
+          "Where: safe and accessible.",
+          "Rebuild after use.",
+          "See Module 1.4."
+        ],
+        "takeaway": "Secure emergency reserves before investing.",
+        "action": "Write your emergency target and today's progress.",
+        "reflect": "What would you never use this fund for?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Establish emergency reserves",
+                "video": "upcoming",
+                "script": "PFG_M05-8_V04_Establish_emergency_reserves",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Emergency fund: safe or risky?",
+                "answer": "Safe.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "set-financial-goals",
+        "number": 5,
+        "title": "Set financial goals",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "List goals.",
+          "Add inflated costs.",
+          "Add dates.",
+          "Add monthly savings."
+        ],
+        "takeaway": "Record goals with cost, date and monthly saving.",
+        "action": "Copy your top three goals into the plan.",
+        "reflect": "Do your goals still excite you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Set financial goals",
+                "video": "upcoming",
+                "script": "PFG_M05-8_V05_Set_financial_goals",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "goal-funding",
+                "name": "Goal funding",
+                "explanation": "Assigning savings to each goal by amount and date."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name four goal fields.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "financial-goal-tracker",
+                "title": "Financial goal tracker",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "plan-investment-contributions",
+        "number": 6,
+        "title": "Plan investment contributions",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Match each goal to a horizon.",
+          "Choose an asset mix.",
+          "Automate contributions.",
+          "Review yearly."
+        ],
+        "takeaway": "Match investments to goals and automate contributions.",
+        "action": "Assign your monthly surplus to goals.",
+        "reflect": "What did you leave out, and are you comfortable with that?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Plan investment contributions",
+                "video": "upcoming",
+                "script": "PFG_M05-8_V06_Plan_investment_contributions",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "asset-allocation",
+                "name": "Asset allocation",
+                "explanation": "How your money is divided between asset classes.",
+                "alsoIn": "3.8"
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Why automate?",
+                "answer": "Consistency.",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "review-protection-requirements",
+        "number": 7,
+        "title": "Review protection requirements",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Health cover.",
+          "Life cover if dependants.",
+          "Accident cover.",
+          "Nominees and documents."
+        ],
+        "takeaway": "Check health, life, accident cover and nominees.",
+        "action": "Add your health and life cover details to the plan.",
+        "reflect": "Which cover needs attention first?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Review protection requirements",
+                "video": "upcoming",
+                "script": "PFG_M05-8_V07_Review_protection_requirements",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "protection-planning",
+                "name": "Protection planning",
+                "explanation": "Placing the right insurance and emergency cover around your plan."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name three protections.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "create-financial-calendar",
+        "number": 8,
+        "title": "Create a financial calendar",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Monthly budget review.",
+          "Quarterly investment check.",
+          "Yearly tax, renewals and review.",
+          "Set reminders."
+        ],
+        "takeaway": "A financial calendar keeps tasks on track.",
+        "action": "Put reviews, renewals and tax dates in one calendar.",
+        "reflect": "Which month is your busiest for money?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Create a financial calendar",
+                "video": "upcoming",
+                "script": "PFG_M05-8_V08_Create_a_financial_calendar",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "financial-milestones",
+                "name": "Financial milestones",
+                "explanation": "Checkpoints that show you are on track."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name one yearly task.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conduct-annual-financial-review",
+        "number": 9,
+        "title": "Conduct an annual financial review",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Check net worth.",
+          "Goals: check goal progress.",
+          "Protection: check cover.",
+          "Check allocation."
+        ],
+        "takeaway": "Review net worth, goals, protection and allocation every year.",
+        "action": "Hold your first review and note three observations.",
+        "reflect": "What would you celebrate?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "Conduct an annual financial review",
+                "video": "upcoming",
+                "script": "PFG_M05-8_V09_Conduct_an_annual_financial_review",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [
+              {
+                "id": "periodic-review",
+                "name": "Periodic review",
+                "explanation": "A fixed time to compare the plan with real life."
+              }
+            ],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name three review items.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "update-financial-plan-after-life",
+        "number": 10,
+        "title": "How to update your financial plan after life changes",
+        "shortTitle": null,
+        "durationMinutes": null,
+        "keyPoints": [
+          "Life events trigger updates.",
+          "Goals, cover and nominees.",
+          "Steps: re-run the plan."
+        ],
+        "takeaway": "Update your plan after every major life change.",
+        "action": "Write which life events should trigger an update.",
+        "reflect": "Which change is coming next for you?",
+        "stages": [
+          {
+            "type": "watch",
+            "items": [
+              {
+                "id": "video-1",
+                "title": "How to update your financial plan after life changes",
+                "video": "upcoming",
+                "script": "PFG_M05-8_V10_How_to_update_your_financial_plan_after_life_changes",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "quiz",
+            "concepts": [],
+            "items": [
+              {
+                "id": "q1",
+                "type": "open",
+                "question": "Name two triggers.",
+                "answer": "",
+                "required": true,
+                "status": "needs options",
+                "source": "roadmap"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "financial-plan-stress-tester",
+                "title": "Financial plan stress tester",
+                "goal": null,
+                "required": true,
+                "status": "to build",
+                "source": "roadmap"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "challenge": {
+        "id": "challenge",
+        "text": "Build a complete fictional financial plan covering current finances, three goals, protection and a review schedule.",
+        "required": true
+      },
+      "realWorld": {
+        "id": "real-world",
+        "text": "Ask a SEBI-registered investment adviser or a certified planner what they check first in a new client's plan.",
+        "required": false
+      },
+      "assessment": {
+        "id": "financial-plan-test",
+        "passPercent": 70,
+        "questions": []
+      }
+    },
+    "supportingVideos": [
+      {
+        "number": 334,
+        "title": "Personal Finance for NRIs: Accounts, Taxes and Investing",
+        "covers": "Personal finance for NRIs; accounts, taxes, investing",
+        "release": "2029-09-23",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 336,
+        "title": "Financial Planning for Government Employees",
+        "covers": "Financial planning for government employees; pensions and benefits",
+        "release": "2029-09-29",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 341,
+        "title": "Financial Planning for Single Professionals",
+        "covers": "Planning for single professionals",
+        "release": "2029-10-14",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 342,
+        "title": "Moving Cities or Countries: A Money Checklist",
+        "covers": "Moving cities or countries; money checklist",
+        "release": "2029-10-17",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 538,
+        "title": "ESOPs and RSUs: How to Manage Employee Stock Wealth",
+        "covers": "ESOPs and RSUs; manage employee stock wealth",
+        "release": "2031-05-27",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      },
+      {
+        "number": 600,
+        "title": "Your Complete Personal Finance Roadmap, Step by Step",
+        "covers": "Your complete personal finance roadmap",
+        "release": "2031-11-29",
+        "repeatsYearly": false,
+        "topic": null,
+        "video": "upcoming"
+      }
+    ]
+  }
+}
