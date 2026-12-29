@@ -66,6 +66,10 @@ python3 thumb.py OUT.png "Line one" "line two" --who arnav --mood happy   # a th
 
 `check.sh` compiles `shot.swift` (a small WebKit renderer, macOS only). Interaction tests print what the page shows, so read the output; they don't pass or fail on their own. Look at pictures of changed pages too, at phone and desktop size.
 
+## Video agents
+
+Each new video has its own folder, `videos/<name>/`, with a numbered folder for each step (the list is in section 9 of `video-guideline`); `rule-of-72` is the first. Older ones are in `docs/Lessons/`. `.claude/agents/` has 16 agents, one for each job in making a video. `video-producer` holds the order, the small team for most videos, and the three points where the user must say yes. The rules themselves are only in the `video-guideline` and `publish-kit` skills: change them there, not in the agents.
+
 ## How the pages are made
 
 **Never edit the HTML in `docs/design/v9` by hand.** It is generated, and the next build overwrites it.

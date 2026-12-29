@@ -1,6 +1,6 @@
 # To-do list
 
-Last updated 27 December 2026. The design (now `docs/design/v9`) is approved and the real product is being built from it.
+Last updated 29 December 2026. The design (now `docs/design/v9`) is approved and the real product is being built from it.
 
 **Ask the user before starting anything on this list.**
 
@@ -34,6 +34,7 @@ Last updated 27 December 2026. The design (now `docs/design/v9`) is approved and
 2. **More detailed characters.** A more detailed Arnav is drawn (`docs/design/arnav-polish.html`, made by `docs/design/source/arnav_detail.py`). Waiting for the user's yes before doing the other four or putting any on the pages.
 
 ## Design still to do
+- [ ] Rule of 72 video, the first with the 16 agents: folders are ready in `videos/rule-of-72/`, with the old lesson outline in `02-script/original-script.md`. Next: the brief and the facts. Ask before starting.
 - [x] Left side panel on every logged-in page (v8): then the menu. On phones the menu button opens it. On desktop it collapses to icons with "PFG".
 - [x] Profile (`docs/design/v8/17-profile.html`) and change password (`docs/design/v8/18-change-password.html`), opened from the account menu.
 - [ ] Decide: passwords or email codes. Sign-up still promises "No password to remember", which clashes with the change password screen.

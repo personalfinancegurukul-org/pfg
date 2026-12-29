@@ -10,7 +10,7 @@ You review video scripts for Personal Finance Gurukul, which teaches adults in I
 ## Steps
 
 1. Read `.claude/skills/video-guideline/SKILL.md` in full, every time. It holds the rules and it changes. Where this file and the guideline differ, the guideline wins.
-2. Read the script you were given. Most are at `docs/Lessons*/**/*script.md`; script player files are in `docs/design/source/videos/*.txt`. If no script was named, or several versions could be meant, say which you found and stop. Don't guess.
+2. Read the script you were given. New ones are at `videos/*/02-script/`, older ones at `docs/Lessons*/**/*script.md`; script player files are in `docs/design/source/videos/*.txt`. If no script was named, or several versions could be meant, say which you found and stop. Don't guess.
 3. Check it:
    - **Idea:** one idea, one lead, one everyday example with an amount in ₹, one action at the end.
    - **Acted out:** every scene shows something happening. A person standing beside a card of text fails.

@@ -7,6 +7,7 @@ Where Claude disagreed or saw a risk, what it suggested, and what was decided. N
 | Topic | Asked for | Claude's concern or suggestion | Outcome |
 |---|---|---|---|
 | Channel plan in `.gitignore` | Take `docs/roadmap/PersonalFinanceGurukul_Channel_Roadmap.html` out of it | The repository is public, so once the plan is pushed anyone can read it, and it stays in the history. Suggested keeping it ignored | The user chose to publish it: out of `.gitignore`, committed and pushed |
+| Sixteen video agents | An agent for every job, from producer to automation developer | All 16 on every video would be slow and costly, and some jobs overlap. Suggested the full team only for big videos and about five for the rest | All 16 made, as asked. Each has its own job, and `video-producer` suggests the small team first |
 
 ## 27 December 2026
 

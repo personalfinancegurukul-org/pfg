@@ -12,9 +12,9 @@ Makes the words and the picture. It never uploads anything.
 
 ## 1. Find the video and learn what is really in it
 
-1. Find the file under `docs/Lessons/` in the main folder. No name given: take the newest finished video there and say which one. If two fit equally well, ask.
+1. Find the file under `videos/*/final/` or `docs/Lessons/` in the main folder. No name given: take the newest finished video there and say which one. If two fit equally well, ask.
 2. Wide (1920x1080) means **long**, tall (1080x1920) means **reel**. Check with `ffprobe`. "Both" or a type that doesn't match the file: write that kit too, and say that a video of that shape still has to be made.
-3. Read the script beside it **and** check it against the video: a transcript (`whisper-cli`, on parts of about 45 seconds, as it skips lines in long files) and a few stills. Where they differ, the video wins.
+3. Read its script (beside it, or in `02-script/`) **and** check it against the video: a transcript (`whisper-cli`, on parts of about 45 seconds, as it skips lines in long files) and a few stills. Where they differ, the video wins.
 4. Read `.claude/skills/video-guideline/SKILL.md`, sections 3, 4 and 10. The same words and rules apply here.
 
 ## 2. Title
@@ -65,7 +65,7 @@ python3 -B thumb.py OUT.png "Where did my" "salary go?" --who meera --mood shock
 
 ## 5. Save and check
 
-Save beside the video, named after it: `NAME_publish.md`, `NAME_thumbnail.png` or `NAME_reel_cover.png`. In the `.md`, put the title, description and pinned comment in code blocks so they can be copied as they are. If files with these names are already there, read them first and keep what the user changed.
+A video in `videos/<name>/`: save `publishing-metadata.md` and `thumbnail.png` in its `final/` (a reel's cover as `reel-cover.png`). Any other video: save beside it, named after it: `NAME_publish.md`, `NAME_thumbnail.png` or `NAME_reel_cover.png`. In the `.md`, put the title, description and pinned comment in code blocks so they can be copied as they are. If files with these names are already there, read them first and keep what the user changed.
 
 Check, and report what you found:
 

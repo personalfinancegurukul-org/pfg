@@ -18,7 +18,7 @@ description: How every Personal Finance Gurukul video is planned, written, drawn
 
 ## 1. Before you write
 
-1. Look for a script the user already wrote or changed, in the **main folder** under `docs/Lessons/`, not only in your worktree. **The user's words win.** Never overwrite their script. If the words are too long or hard, say so and suggest a cut; don't cut quietly.
+1. Look for a script the user already wrote or changed, in the **main folder** under `videos/` and `docs/Lessons/`, not only in your worktree. **The user's words win.** Never overwrite their script. If the words are too long or hard, say so and suggest a cut; don't cut quietly.
 2. Settle these five. Take them from the request or the roadmap, and ask only what you can't work out:
    - **One idea:** "After this, the viewer can ___." Two ideas means two videos.
    - **Who leads**, and who helps (section 5).
@@ -183,7 +183,27 @@ Work in this order: **feel it, see it, name it, try it.** The proper word comes 
 
 ## 9. Script format
 
-Save as `docs/Lessons/<place>/PFG_<Name>_Video/PFG_<Name>_Video_script.md`. Start with the one idea, lead, length, size and action. Then, for each scene:
+**Folders.** Since 29 December 2026 each new video has one folder, `videos/<name>/` in the main folder, with a short name like `rule-of-72`. Older videos and lesson outlines stay in `docs/Lessons/`.
+
+| Folder | What goes in it | Agent |
+|---|---|---|
+| `01-research/` | `brief.md`, `facts.md` | content-strategist, financial-researcher |
+| `02-script/` | `script.md`; the user's own or older script as `original-script.md`, never changed | script-writer |
+| `03-review/` | `script-review.md`, `creative-review.md` | script-reviewer, creative-director |
+| `04-storyboard/` | `storyboard.md` | storyboard-director, visual-director (the "Look" section) |
+| `05-voiceover/` | `voice-sheet.md`. The recordings stay in `docs/design/source/voice/`, where the builders read them | voiceover-director |
+| `06-visual-assets/` | sample pictures of new drawings, for the user's yes | visual-director |
+| `07-motion-graphics/` | `hook.mp4`, drafts, stills. The code stays in `docs/design/source/` | motion-graphics |
+| `08-editing/` | `edit-notes.md`, working cuts | video-editor |
+| `09-subtitles/` | `youtube.srt`, `reel.srt` | subtitle-caption |
+| `10-thumbnail/` | the choices | thumbnail-designer |
+| `11-publishing/` | drafts of titles and descriptions | seo-publishing |
+| `12-quality-check/` | `qa-report.md` | video-qa |
+| `final/` | only what is ready to post: `youtube.mp4` (wide), `youtube-short.mp4` and `instagram-reel.mp4` (tall), `thumbnail.png`, `publishing-metadata.md` | video-editor, thumbnail-designer, seo-publishing |
+
+Start one with `mkdir -p videos/NAME/{01-research,02-script,03-review,04-storyboard,05-voiceover,06-visual-assets,07-motion-graphics,08-editing,09-subtitles,10-thumbnail,11-publishing,12-quality-check,final}`. Agents that can't write files give a report, and the main session saves it in their folder. A new version gets a number (`script-v2.md`); nothing is overwritten. Videos in these folders stay out of git, as the repository is public.
+
+**The script** is `02-script/script.md`. Start with the one idea, lead, length, size and action. Then, for each scene:
 
 | Time | Voice (who, feeling, exact words) | Picture (what happens) | Words on screen (1 to 5) | Sound |
 |---|---|---|---|---|
@@ -208,7 +228,7 @@ End the file with the sums used, the assumptions, and what a finance expert shou
    - [ ] Spoken words match the script (transcribe the joined recordings). Every sum is right.
    - [ ] Size, frames, length; no black gaps; loudness and peak.
    - [ ] The learning-only line, the AI voices note, the logo, the watermark (size and place as in section 4, covering nothing).
-4. Copy the mp4 into the main folder beside the script and open that folder. Say what you couldn't check: how the voices sound to a person, and a real phone.
+4. Copy the mp4 into the video's `final/` in the main folder and open that folder. Say what you couldn't check: how the voices sound to a person, and a real phone.
 5. Offer a thumbnail: 1280x720, navy, one face with a strong feeling, two to four words.
 
 ## Keep this guide alive
