@@ -46,7 +46,11 @@ export function Overview({ name }: { name: string }) {
     { id: 'welcome', name: 'Welcome', note: '5 min video' },
     ...levels.map((l) => ({ id: l.id, name: l.name, note: `${lessons(l)} lessons` })),
   ]
-  const here = levels.find((l) => l.modules.some((m) => m.lessons.some((x) => x.id === next?.lessonId)))
+  const done = levels.reduce((n, l) => n + lessons(l, true), 0)
+  const all = levels.reduce((n, l) => n + lessons(l), 0)
+  const here = levels.find((l) => l.modules.some((m) => m.lessons.some((x) => x.id === next?.lessonId))) ?? levels.findLast((l) => lessons(l, true))
+  const go = done || next?.started ? 'Continue' : 'Start'
+  const none = done ? 'You’ve finished every lesson that’s open. More are coming soon.' : 'The first lessons are coming soon.'
   return (
     <main className="ov">
       <div className="ov-top">
@@ -55,21 +59,21 @@ export function Overview({ name }: { name: string }) {
           <h1>Welcome to <em>your road</em></h1>
           {next ? (
             <>
-              <p>Start here: <b>{next.title}</b>{next.minutes && <> ({next.minutes}&nbsp;min)</>}</p>
+              <p>{go === 'Start' ? 'Start here' : 'Next'}: <b>{next.title}</b>{next.minutes && <> ({next.minutes}&nbsp;min)</>}</p>
               <div className="ov-links">
-                <Link className="ov-go" to="/lesson/$slug" params={{ slug: next.lessonId }}>Start</Link>
+                <Link className="ov-go" to="/lesson/$slug" params={{ slug: next.lessonId }}>{go}</Link>
                 <a href="#welcome">Watch the welcome</a>
                 <a href={`#${levels[0].id}`}>See the first place</a>
               </div>
             </>
-          ) : <p>The first lessons are coming soon.</p>}
+          ) : <p>{none}</p>}
         </div>
         <div className="ov-scene" aria-hidden="true" dangerouslySetInnerHTML={{ __html: scene }} />
         <Curve fill="var(--tdk)" />
       </div>
-      <RoadBar stops={stops}><b>{levels.reduce((n, l) => n + lessons(l), 0)}</b>lessons in all</RoadBar>
+      <RoadBar stops={stops}>{done ? <><b>{done}</b>of {all} lessons done</> : <><b>{all}</b>lessons in all</>}</RoadBar>
       <Welcome />
-      {levels.map((l, i) => <Place key={l.id} level={l} at={i} last={i === levels.length - 1} here={l === here} next={next?.lessonId} />)}
+      {levels.map((l, i) => <Place key={l.id} level={l} at={i} last={i === levels.length - 1} here={l === here} next={next?.lessonId} label={go === 'Start' ? 'Start here' : go} />)}
       <div className="ov-side">
         <h2>Side paths for your life</h2>
         <p>Extra paths next to the main road, for where you are in life.</p>
@@ -77,8 +81,8 @@ export function Overview({ name }: { name: string }) {
       </div>
       <div className="ov-end">
         <h2>One small step at a time</h2>
-        <p>You don’t need to finish the whole road. {next ? <>Start with <b>{next.title}</b></> : 'The first lessons are coming soon.'}</p>
-        {next && <Link className="ov-go" to="/lesson/$slug" params={{ slug: next.lessonId }}>Start</Link>}
+        <p>You don’t need to finish the whole road. {next ? <>{go} with <b>{next.title}</b></> : none}</p>
+        {next && <Link className="ov-go" to="/lesson/$slug" params={{ slug: next.lessonId }}>{go}</Link>}
         <img src={evening} alt="" loading="lazy" width={1440} height={330} />
       </div>
     </main>
@@ -97,7 +101,7 @@ function bend(i: number, last: boolean) {
     : `M50 0V12C50 20 ${a} 18 ${a} 26C${a} 34 50 32 50 40V48C50 58 ${b} 56 ${b} 67C${b} 78 50 76 50 86V100`
 }
 
-const lessons = (l: OverviewLevel) => l.modules.reduce((n, m) => n + m.lessons.length, 0)
+const lessons = (l: OverviewLevel, done = false) => l.modules.reduce((n, m) => n + m.lessons.filter((x) => !done || x.done).length, 0)
 const PLAY = <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M19 15.5v17a2 2 0 003 1.7l13.5-8.5a2 2 0 000-3.4L22 13.8a2 2 0 00-3 1.7z" fill="#0B1B32" /></svg>
 
 type BandProps = { id: string; className?: string; ground: string; road: string; mark: ReactNode; here?: boolean; picture: ReactNode; children: ReactNode }
@@ -137,8 +141,8 @@ function Welcome() {
   )
 }
 
-type PlaceProps = { level: OverviewLevel; at: number; last: boolean; here: boolean; next?: string }
-function Place({ level: l, at, last, here, next }: PlaceProps) {
+type PlaceProps = { level: OverviewLevel; at: number; last: boolean; here: boolean; next?: string; label: string }
+function Place({ level: l, at, last, here, next, label }: PlaceProps) {
   const [open, setOpen] = useState(here) // phones only: wider screens always show the modules
   const { ground, night, picture, drawing } = PLACES[l.id] ?? { ground: '#fff' }
   return (
@@ -147,24 +151,26 @@ function Place({ level: l, at, last, here, next }: PlaceProps) {
       <h2>{l.name}</h2>
       <p className="ov-level">Level {l.number}: {l.title}</p>
       <p className="ov-intro">{l.intro}</p>
-      <p className="ov-facts"><span>{l.outcome}</span><b>{l.modules.length} modules, {lessons(l)} lessons</b>{here && <em>You’re here</em>}</p>
+      <p className="ov-facts"><span>{l.outcome}</span><b>{l.modules.length} modules, {lessons(l)} lessons{lessons(l, true) > 0 && `, ${lessons(l, true)} done`}</b>{here && <em>You’re here</em>}</p>
       <button className="ov-show" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? 'Hide' : 'See'} the {l.modules.length} modules</button>
-      <ol className={open ? 'ov-modules on' : 'ov-modules'}>{l.modules.map((m, i) => <Module key={m.id} module={m} number={i + 1} next={next} />)}</ol>
+      <ol className={open ? 'ov-modules on' : 'ov-modules'}>{l.modules.map((m, i) => <Module key={m.id} module={m} number={i + 1} next={next} label={label} />)}</ol>
     </Band>
   )
 }
 
 /** Every module opens to show its lessons. They are links once the module is ready. */
-function Module({ module: m, number, next }: { module: OverviewModule; number: number; next?: string }) {
+function Module({ module: m, number, next, label }: { module: OverviewModule; number: number; next?: string; label: string }) {
+  const done = m.lessons.filter((x) => x.done).length
+  const all = done === m.lessons.length
   return (
-    <li className={m.open ? undefined : 'soon'}>
+    <li className={m.open ? (all ? 'done' : undefined) : 'soon'}>
       <details open={m.lessons.some((x) => x.id === next)}>
-        <summary className="ov-module"><i aria-hidden="true">{number}</i><span>{m.title}<small>{m.lessons.length} lessons{!m.open && <em>Coming soon</em>}</small></span></summary>
+        <summary className="ov-module"><i aria-hidden="true">{all ? '✓' : number}</i><span>{m.title}<small>{all ? 'All ' : done ? `${done} of ` : ''}{m.lessons.length} lessons{done > 0 && ' done'}{!m.open && <em>Coming soon</em>}</small></span></summary>
         <ol className="ov-lessons">
           {m.lessons.map((x) => (
-            <li key={x.id} className={x.id === next ? 'next' : undefined}>
+            <li key={x.id} className={x.id === next ? 'next' : x.done ? 'done' : undefined}>
               {m.open
-                ? <Link to="/lesson/$slug" params={{ slug: x.id }}><b>{x.title}</b><small>{x.id === next ? 'Start here' : x.minutes && `${x.minutes} min`}</small></Link>
+                ? <Link to="/lesson/$slug" params={{ slug: x.id }}><b>{x.title}</b><small>{x.id === next ? label : x.done ? 'Done' : x.minutes && `${x.minutes} min`}</small></Link>
                 : <p>{x.title}</p>}
             </li>
           ))}

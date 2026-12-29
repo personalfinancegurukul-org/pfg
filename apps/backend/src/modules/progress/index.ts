@@ -1,5 +1,7 @@
-import { Hono } from 'hono'
+import { database } from '../../database/index.ts'
+import { createProgress } from './progress.ts'
 
-// Lessons done and quiz scores. Not built yet.
+// What each person finished. It has no addresses of its own yet: the learning module saves and reads it.
 // This is the module's front door: other code imports only this file.
-export const progress = new Hono()
+export type { Item, Progress } from './progress.ts'
+export const progress = createProgress(database)

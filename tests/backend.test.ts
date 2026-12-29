@@ -1,7 +1,27 @@
 import assert from 'node:assert/strict'
-import { test } from 'node:test'
-import { learning } from '../apps/backend/src/modules/learning/index.ts'
+import { readFileSync, readdirSync } from 'node:fs'
+import { type TestContext, test } from 'node:test'
+import { PGlite } from '@electric-sql/pglite'
+import { Hono } from 'hono'
+import { learningRoutes } from '../apps/backend/src/modules/learning/routes.ts'
+import { createProgress } from '../apps/backend/src/modules/progress/progress.ts'
 import { server } from '../apps/backend/src/server.ts'
+
+const asha = '00000000-0000-4000-8000-000000000001'
+const ravi = '00000000-0000-4000-8000-000000000002'
+
+/** The learning addresses with an empty database, and someone logged in. */
+async function start(t: TestContext) {
+  const db = new PGlite()
+  t.after(() => db.close())
+  const tables = 'apps/backend/src/modules/progress/tables'
+  for (const file of readdirSync(tables).sort()) await db.exec(readFileSync(`${tables}/${file}`, 'utf8'))
+  const routes = learningRoutes(createProgress(db))
+  const as = (id: string) => new Hono<any>().use(async (c, next) => { c.set('user', { id }); await next() }).route('/', routes)
+  const get = async (path: string, id = asha): Promise<any> => (await as(id).request(path)).json()
+  const answer = (path: string, answers: unknown, id = asha) => as(id).request(`/lessons/${path}`, { method: 'POST', body: JSON.stringify({ answers }) })
+  return { db, learning: as(asha), get, answer }
+}
 
 test('the backend answers', async () => {
   const reply = await server.request('/api/v1/status')
@@ -13,16 +33,18 @@ test('a module needs login, and another website can’t send changes', async () 
   assert.equal((await server.request('/api/v1/auth/sign-up', { method: 'POST', headers: { origin: 'https://evil.test' } })).status, 403)
 })
 
-test('the course overview has every level, needs login and holds no quiz answers', async () => {
+test('the course overview has every level, needs login and holds no quiz answers', async (t) => {
+  const { learning } = await start(t)
   assert.equal((await server.request('/api/v1/learn')).status, 401)
   const course = await (await learning.request('/')).json()
   assert.deepEqual(course.levels.map((l: any) => l.modules.length), [8, 8, 8, 8, 8, 8])
   const open = course.levels.flatMap((l: any) => l.modules).filter((m: any) => m.open)
   assert.ok(open.length > 0 && course.next.lessonId === open[0].lessons[0].id)
-  assert.deepEqual(Object.keys(open[0].lessons[0]).sort(), ['id', 'minutes', 'title'])
+  assert.deepEqual(Object.keys(open[0].lessons[0]).sort(), ['done', 'id', 'minutes', 'title'])
 })
 
-test('a lesson hides its answers until the person has answered', async () => {
+test('a lesson hides its answers until the person has answered', async (t) => {
+  const { learning } = await start(t)
   const send = (path: string, body: unknown) => learning.request(path, { method: 'POST', body: JSON.stringify(body) })
   const page = await (await learning.request('/lessons/financial-health')).json()
   assert.deepEqual(page.questions.map((q: any) => Object.keys(q).sort().join()), ['choices,hint,id,items,question,type', ...Array(3).fill('id,options,question,type')])
@@ -34,9 +56,44 @@ test('a lesson hides its answers until the person has answered', async () => {
   assert.equal((await send('/lessons/financial-health/questions/none', { answers: [0] })).status, 404)
 })
 
-test('a lesson of a closed module can’t be opened or answered', async () => {
+test('a lesson of a closed module can’t be opened or answered', async (t) => {
+  const { learning } = await start(t)
   const { levels } = await (await learning.request('/')).json()
   const closed = levels[0].modules[1].lessons[0].id
   assert.equal((await learning.request(`/lessons/${closed}`)).status, 404)
   assert.equal((await learning.request(`/lessons/${closed}/questions/q1`, { method: 'POST', body: '{"answers":[0]}' })).status, 404)
+})
+
+test('progress is saved for one person, keeps the best score and moves the next lesson on', async (t) => {
+  const { db, get, answer } = await start(t)
+  assert.deepEqual((await get('/')).next, { lessonId: 'financial-health', title: 'Are you financially healthy?', minutes: 8, started: false })
+
+  assert.equal((await (await answer('financial-health/questions/sort-1', [0, 1, 0, 0])).json() as any).score, 75)
+  assert.deepEqual((await get('/lessons/financial-health')).answered, [{ id: 'sort-1', right: false }])
+  assert.equal((await get('/')).next.started, true)
+  for (const [q, a] of [['q1', 1], ['q2', 1], ['q3', 0]] as const) await answer(`financial-health/questions/${q}`, [a])
+
+  const lessonsOf = async (id?: string) => (await get('/', id)).levels[0].modules[0].lessons.map((l: any) => l.done)
+  assert.deepEqual(await lessonsOf(), [true, false, false, false, false], 'done, though not all right')
+  assert.equal((await get('/')).next.lessonId, 'four-buckets')
+  assert.deepEqual(await lessonsOf(ravi), [false, false, false, false, false], 'nobody else sees it')
+
+  await answer('financial-health/questions/q1', [0]) // a worse try, after a right one
+  assert.equal((await get('/lessons/financial-health')).answered.find((a: any) => a.id === 'q1').right, true)
+
+  await answer('cash-flow/questions/q1', [0]) // jumped ahead and stopped: that one is next
+  assert.deepEqual([(await get('/')).next.lessonId, (await get('/')).next.started], ['cash-flow', true])
+
+  const saved = async () => (await db.query<any>('select * from pfg_progress.item_progress')).rows.length
+  const before = await saved()
+  await answer('financial-health/questions/q1', [9])
+  await answer('financial-health/questions/none', [0])
+  assert.equal(await saved(), before, 'a wrong request saves nothing')
+})
+
+test('every lesson of an open module can be finished', async (t) => {
+  const { get, answer } = await start(t)
+  for (const l of (await get('/')).levels.flatMap((x: any) => x.modules).filter((m: any) => m.open).flatMap((m: any) => m.lessons))
+    for (const q of (await get(`/lessons/${l.id}`)).questions) assert.equal((await answer(`${l.id}/questions/${q.id}`, (q.items ?? [q]).map(() => 0))).status, 200)
+  assert.equal((await get('/')).next, null)
 })

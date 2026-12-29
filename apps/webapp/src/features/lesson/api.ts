@@ -1,4 +1,5 @@
 import type { Answer, LessonPage, Marked } from '@pfg/contracts'
+import type { QueryClient } from '@tanstack/react-query'
 
 /** One lesson, or null when it doesn't exist or isn't open yet. */
 export const lesson = (id: string) => ({
@@ -21,4 +22,14 @@ export async function check(lessonId: string, questionId: string, answers: numbe
   })
   if (!reply.ok) throw new Error('The backend did not answer')
   return reply.json()
+}
+
+/** The backend has saved an answer. This keeps the pages already opened in step with it. */
+export function remember(queries: QueryClient, lessonId: string, id: string, right: boolean) {
+  queries.setQueryData<LessonPage | null>(lesson(lessonId).queryKey, (l) => {
+    if (!l) return l
+    const before = l.answered.find((a) => a.id === id)
+    return { ...l, answered: [...l.answered.filter((a) => a.id !== id), { id, right: right || !!before?.right }] }
+  })
+  queries.invalidateQueries({ queryKey: ['learn'], exact: true, refetchType: 'none' })
 }

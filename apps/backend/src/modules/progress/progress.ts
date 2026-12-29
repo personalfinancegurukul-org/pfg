@@ -1,0 +1,21 @@
+type Query = { query(sql: string, values?: unknown[]): Promise<{ rows: any[] }> }
+export type Item = { lessonId: string; itemId: string; score: number | null }
+export type Progress = ReturnType<typeof createProgress>
+
+/** Give it only IDs that exist: the lessons are files, so the database can't check. */
+export const createProgress = (db: Query) => ({
+  /** Remembers one finished item. Doing it again keeps the best score. */
+  async save(userId: string, { lessonId, itemId, score }: Item) {
+    await db.query(
+      `insert into pfg_progress.item_progress as p (user_id, lesson_id, item_id, score) values ($1, $2, $3, $4)
+       on conflict (user_id, lesson_id, item_id) do update set score = greatest(p.score, excluded.score), updated_at = now()`,
+      [userId, lessonId, itemId, score],
+    )
+  },
+
+  /** Everything one person finished, the latest first. */
+  async of(userId: string): Promise<Item[]> {
+    const { rows } = await db.query('select lesson_id, item_id, score from pfg_progress.item_progress where user_id = $1 order by updated_at desc', [userId])
+    return rows.map((r) => ({ lessonId: r.lesson_id, itemId: r.item_id, score: r.score }))
+  },
+})

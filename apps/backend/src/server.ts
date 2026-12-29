@@ -4,7 +4,6 @@ import { auth } from './modules/auth/index.ts'
 import { experiments } from './modules/experiments/index.ts'
 import { learning } from './modules/learning/index.ts'
 import { profile } from './modules/profile/index.ts'
-import { progress } from './modules/progress/index.ts'
 import { tracking } from './modules/tracking/index.ts'
 
 // Connects the modules, one line each. A new feature adds a line here and changes nothing else.
@@ -18,4 +17,3 @@ export const server = new Hono()
   .route('/experiments', experiments)
   .route('/learn', learning)
   .route('/profile', profile)
-  .route('/progress', progress)

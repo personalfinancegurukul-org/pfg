@@ -1,5 +1,6 @@
-import { type QuizItem, modules } from '@pfg/content/lessons'
+import { type Lesson, type QuizItem, modules } from '@pfg/content/lessons'
 import type { LessonPage, Marked, Question } from '@pfg/contracts'
+import type { Item } from '../progress/index.ts'
 
 /** A lesson people may open, with its module, or undefined. */
 function find(id: string) {
@@ -8,7 +9,7 @@ function find(id: string) {
   return file && { file, at, lesson: file.module.topics[at] }
 }
 
-const itemsOf = (id: string) => find(id)?.lesson.stages.flatMap((s) => (s.type === 'quiz' ? s.items : [])) ?? []
+const quizOf = (l: Lesson) => l.stages.flatMap((s) => (s.type === 'quiz' ? s.items : []))
 
 /** Names each field to send, so an answer can't slip out with a new field in the JSON. */
 function question(q: QuizItem): Question[] {
@@ -17,11 +18,18 @@ function question(q: QuizItem): Question[] {
   return []
 }
 
-export function lessonPage(id: string): LessonPage | undefined {
+/** A lesson is done when every question is answered, right or wrong. Without questions it can't be done yet. */
+export function isDone(l: Lesson, items: Item[]) {
+  const questions = quizOf(l).flatMap(question)
+  return questions.length > 0 && questions.every((q) => items.some((i) => i.lessonId === l.id && i.itemId === q.id))
+}
+
+export function lessonPage(id: string, items: Item[]): LessonPage | undefined {
   const found = find(id)
   if (!found) return undefined
   const { file: { level, module: m }, at, lesson: t } = found
   const next = m.topics[at + 1]
+  const questions = quizOf(t).flatMap(question)
   return {
     id: t.id,
     number: t.number,
@@ -31,7 +39,8 @@ export function lessonPage(id: string): LessonPage | undefined {
     videos: t.stages.flatMap((s) => (s.type === 'watch' ? s.items.map((v) => ({ title: v.title, url: v.video === 'upcoming' ? null : v.video })) : [])),
     keyPoints: t.keyPoints,
     concepts: t.stages.flatMap((s) => (s.type === 'quiz' ? s.concepts.map((c) => ({ name: c.name, explanation: c.explanation })) : [])),
-    questions: itemsOf(id).flatMap(question),
+    questions,
+    answered: items.filter((i) => i.lessonId === id && questions.some((q) => q.id === i.itemId)).map((i) => ({ id: i.itemId, right: i.score === 100 })),
     playgrounds: t.stages.flatMap((s) => (s.type === 'play' ? s.items.map((p) => p.title) : [])),
     takeaway: t.takeaway,
     action: t.action,
@@ -41,10 +50,13 @@ export function lessonPage(id: string): LessonPage | undefined {
 
 /** Marks one question. Undefined when there is no such question, null when the answers don't fit it. */
 export function mark(lessonId: string, questionId: string, answers: unknown): Marked | null | undefined {
-  const q = itemsOf(lessonId).find((x) => x.id === questionId)
+  const found = find(lessonId)
+  const q = found && quizOf(found.lesson).find((x) => x.id === questionId)
   if (!q || q.type === 'open') return undefined
   const parts = q.type === 'choice' ? [q] : q.items
   const choices = q.type === 'choice' ? q.options.length : q.choices.length
   const fits = Array.isArray(answers) && answers.length === parts.length && answers.every((a) => Number.isInteger(a) && a >= 0 && a < choices)
-  return fits ? { right: parts.map((p) => p.answer), why: parts.map((p) => p.why) } : null
+  if (!fits) return null
+  const good = parts.filter((p, i) => p.answer === answers[i]).length
+  return { right: parts.map((p) => p.answer), why: parts.map((p) => p.why), score: Math.round((good / parts.length) * 100) }
 }

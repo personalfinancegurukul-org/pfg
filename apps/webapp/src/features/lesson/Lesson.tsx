@@ -27,11 +27,14 @@ export function Lesson({ id }: { id: string }) {
       </main>
     )
   if (!data) return <main className="wrap" aria-busy="true"><p className="note">Opening the lesson…</p></main>
-  return <Steps lesson={data} />
+  return <Steps key={data.id} lesson={data} />
 }
 
 function Steps({ lesson: l }: { lesson: LessonPage }) {
-  const [step, setStep] = useState(0)
+  const half = l.answered.length > 0 && l.answered.length < l.questions.length
+  const [step, setStep] = useState(half ? 1 : 0) // someone who left during the quiz goes on from there
+  const [finished] = useState(l.answered.length > 0 && !half)
+  const queries = useQueryClient()
   const [score, setScore] = useState(0)
   const top = useRef<HTMLElement>(null)
   const first = useRef(true)
@@ -48,14 +51,18 @@ function Steps({ lesson: l }: { lesson: LessonPage }) {
       <div className={step ? 'ls-top ls-short' : 'ls-top'}>
         <Link to="/">Back to your road</Link>
         <h1>{l.title}</h1>
-        <p>Lesson {l.number} of {l.module.lessons} in “{l.module.title}”{l.minutes && <>. About {l.minutes}&nbsp;minutes</>}.</p>
+        <p>Lesson {l.number} of {l.module.lessons} in “{l.module.title}”{l.minutes && <>. About {l.minutes}&nbsp;minutes</>}.{finished && ' You’ve finished it before.'}</p>
         <ol aria-label="Steps in this lesson">
           {STEPS.map((s, i) => <li key={s} className={i < step ? 'done' : undefined} aria-current={i === step ? 'step' : undefined}><i>{i < step ? '✓' : i + 1}</i>{s}</li>)}
         </ol>
       </div>
       <section className="ls-body" ref={top} tabIndex={-1} aria-label={`Step ${step + 1} of ${STEPS.length}: ${STEPS[step]}`}>
         {step === 0 && <Watch lesson={l} done={() => setStep(1)} />}
-        {step === 1 && <Quiz lesson={l} done={(n) => { setScore(n); setStep(2) }} />}
+        {step === 1 && <Quiz lesson={l} done={(n) => {
+          setScore(n)
+          setStep(2)
+          queries.invalidateQueries({ queryKey: ['learn'], exact: true, refetchType: 'all' }) // the road shows the tick at once
+        }} />}
         {step === 2 && <Finish lesson={l} score={score} again={() => setStep(1)} />}
       </section>
     </main>

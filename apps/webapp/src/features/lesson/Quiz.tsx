@@ -1,23 +1,29 @@
 import type { LessonPage, Marked, Question } from '@pfg/contracts'
+import { useQueryClient } from '@tanstack/react-query'
 import { useEffect, useRef, useState } from 'react'
-import { check } from './api'
+import { check, remember } from './api'
 
-/** One question at a time. The backend marks each one and gives the reason. */
+/** One question at a time. The backend marks and saves each one, and gives the reason. */
 export function Quiz({ lesson, done }: { lesson: LessonPage; done: (score: number) => void }) {
   const [at, setAt] = useState(0)
-  const [score, setScore] = useState(0)
   const all = lesson.questions
-  if (!all[at]) return <><p>The questions are coming soon.</p><button className="ls-go" onClick={() => done(0)}>Go on</button></>
+  // Someone who left halfway gets the questions that are left. Everyone else gets all of them. Fixed when the quiz opens.
+  const [{ list, before }] = useState(() => {
+    const left = all.filter((q) => !lesson.answered.some((a) => a.id === q.id))
+    return left.length ? { list: left, before: lesson.answered.filter((a) => a.right).length } : { list: all, before: 0 }
+  })
+  const [score, setScore] = useState(before)
+  if (!list[at]) return <><p>The questions are coming soon.</p><button className="ls-go" onClick={() => done(0)}>Go on</button></>
   return (
     <Ask
-      key={all[at].id}
+      key={list[at].id}
       lessonId={lesson.id}
-      question={all[at]}
-      count={`Question ${at + 1} of ${all.length}`}
-      last={at === all.length - 1}
+      question={list[at]}
+      count={`Question ${all.indexOf(list[at]) + 1} of ${all.length}`}
+      last={at === list.length - 1}
       next={(right) => {
         const total = score + (right ? 1 : 0)
-        if (at === all.length - 1) return done(total)
+        if (at === list.length - 1) return done(total)
         setScore(total)
         setAt(at + 1)
       }}
@@ -33,6 +39,7 @@ function Ask({ lessonId, question: q, count, last, next }: AskProps) {
   const [marked, setMarked] = useState<Marked>()
   const [busy, setBusy] = useState(false)
   const [problem, setProblem] = useState(false)
+  const queries = useQueryClient()
   const result = useRef<HTMLDivElement>(null)
   const heading = useRef<HTMLHeadingElement>(null)
 
@@ -47,7 +54,9 @@ function Ask({ lessonId, question: q, count, last, next }: AskProps) {
     setBusy(true)
     setProblem(false)
     try {
-      setMarked(await check(lessonId, q.id, picked as number[]))
+      const answer = await check(lessonId, q.id, picked as number[])
+      setMarked(answer)
+      remember(queries, lessonId, q.id, answer.score === 100)
     } catch {
       setProblem(true)
     }

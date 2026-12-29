@@ -49,7 +49,14 @@ Last updated 27 December 2026. The design (now `docs/design/v9`) is approved and
 - [x] The app's logo opens your road, not the website (29 December 2026). The website shows “Hi NAME, You’re logged in” with Continue learning, and the profile menu has “Visit the website”.
 - [x] The road ends at place 6 on the website and in the app, in the page and in the bar on top (29 December 2026). The app's road page has an ending with a Start button.
 - [x] My Finance Check keeps the live page's layout on computers (one form in the middle, people a bit bigger) and uses the shared text sizes in `packages/brand/src/type.css` (next: use them on the other pages, after the user's yes), and a white card on the start page (29 December 2026). `MIX` in `play.py`; the old live site doesn't get it.
-- [ ] Next: save progress and show Continue, then the playgrounds (Play step), then the module test.
+- [x] **Saved progress** (30 December 2026): each answer is saved as one row (`pfg_progress.item_progress`, best score kept). The road shows ticks and Continue, and a quiz left halfway goes on from there. A lesson is done when every question is answered, right or wrong; 70% is for the module test.
+- [ ] **The order agreed on 30 December 2026**, after comparing with every v9 page. Ask before each step:
+  1. Module page (v9 page 21), module test and result (14, 06) for module 1.1.
+  2. Home (01, 09) and My Progress (08), with real numbers, and the numbers on the profile page.
+  3. Change password page (18), and saving the 18+ tick and the money style.
+  4. The first Play tool: net worth (22).
+  5. Practise (05a, 05b) and Challenges (11), without groups at first.
+  After launch: AI coach and comments (16), and groups, as they cost money and need someone to watch them.
 - [x] **Website pages moved into `apps/website-new`** (29 December 2026): landing, road, our story, privacy, health check and My Finance Check, compared with the live site at 390 and 1440 px. New: Log in and Sign up links, which turn into “Continue learning” after login. `play.py` now writes the finance check for both sites. Until the new site replaces it, change both when the live site changes.
 - [ ] **Before the new website goes live: the privacy page.** Hidden on 29 December 2026 (the user's choice): it still says there is no sign-up. Write new words about accounts and saved progress, get the user's yes, then put the links back in the website's footer and the app's account menu.
 - [ ] Lesson content, still to do: video links, quiz choices for modules 1.2 to 6.8 (first 1.2 to 1.4), module tests except 1.1, a check of which lesson each concept and playground was matched to, and a finance expert's check.
@@ -61,7 +68,8 @@ Last updated 27 December 2026. The design (now `docs/design/v9`) is approved and
 - [ ] Before launch: delete security log rows and empty session IPs after a year (a daily job; a lawyer confirms the year), delete an account, email people about a new device or changed password, and fill country, region and city from the hosting (`placeOf`).
 - [ ] The rest of login: the list is at the end of `platform/auth/README.md`.
 - [ ] `notifications`, a separate module. It is given a user and a message, asks auth which devices that person is logged in on, and sends. Auth knows people and devices; only `notifications` keeps push tokens (Firebase) and knows how to send. Security messages go to every device, reminders only to the one used last. No money details in a message.
-- [ ] `progress`, then `tracking` (after the privacy page and consent), then `experiments`.
+- [ ] Deleting an account must also clear `pfg_progress.item_progress`.
+- [ ] `tracking` (after the privacy page and consent), then `experiments`.
 - [x] **Plain visit count** (29 December 2026): one row a visit in `pfg_tracking.visits`, sent by `lib/visit.ts` in `website-new` on the first page, and again only after 30 minutes away. Time, first page, where they came from, `utm_` words, device, country and state. No name, IP or visitor ID, so no yes/no bar. See it with `npm run visits`. No Google Analytics: the user chose our own.
 - [ ] **Before launch, for the visit count:** country and state come from headers AWS CloudFront adds, so check them on the real hosting (they are empty on localhost). Limit how many hits one address can send. A lawyer should confirm that the plain count needs no permission.
 - [ ] Later, only after a yes: a visitor ID (do people come back?) and the link to their account.
