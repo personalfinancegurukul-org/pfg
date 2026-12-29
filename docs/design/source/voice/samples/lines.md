@@ -84,6 +84,22 @@ Some of these have long pauses or repeated words. `CUT` in `welcome.py` lists th
 | Arnav | It’s the 20th, and I still have money! |  | `w15-a.mp3` |
 | Gurpreet | Quick! Hide it from his weekend plan! |  | `w16-g.mp3` |
 
+## What we offer, v1
+
+| Who | Words | Feeling | File |
+|---|---|---|---|
+| Voiceover | At Personal Finance Gurukul, we make financial education simple, interactive and practical. | warm | `o01-n.mp3` |
+| Voiceover | We don’t tell you what to buy. We help you learn, experiment and understand your money, so you can make your own decisions. | sincere | `o02-n.mp3` |
+| Voiceover | And we do it through six simple learning stages. All aboard! | bright | `o03-n.mp3` |
+| Arnav | Home! I discover where my money goes. | excited | `o04-a.mp3` |
+| Meera | The Market! I learn how money grows and shrinks. | playful | `o05-m.mp3` |
+| Farida | Bank Street! I compare my options before investing. | confident | `o06-f.mp3` |
+| Gurpreet | The Shelter! I prepare for life’s unexpected moments. | warm | `o07-g.mp3` |
+| Thomas | Family House! I plan for my family’s future. | calm | `o08-t.mp3` |
+| Voiceover | And the Hilltop! Where knowledge helps you make your own choices. | inspiring | `o09-n.mp3` |
+| Voiceover | Personal Finance Gurukul. Learn. Experiment. Grow. Let’s build a financially healthier tomorrow, together! | proud | `o10-n.mp3` |
+| Voiceover | Here at Personal Finance Gurukul, we make financial education simple, interactive and practical. (v2 of `o01-n`) | warm | `o11-n.mp3` |
+
 ## Finance Check demo
 
 | Who | Words | Feeling | File |
@@ -99,6 +115,15 @@ Some of these have long pauses or repeated words. `CUT` in `welcome.py` lists th
 | Arnav (different voice, “Shivay”) | Then I tap “Show my result”. And there it is! Start with your monthly budget. It tells me what to fix first, why it matters, and what to do today. |  | `d09-a.mp3` |
 | Arnav (different voice, “Shivay”) | Now I understand my own money. I know what to fix first, and what can wait. |  | `d10-a.mp3` |
 | Arnav (different voice, “Shivay”) | Your answers aren’t saved, or sent anywhere. So, try it yourself. Tap “Check my finances”! |  | `d11-a.mp3` |
+
+## What you get (cut from the v0 channel intro, Jhamman voice)
+
+| Who | Words | Feeling | File |
+|---|---|---|---|
+| Narrator | Our focus is India first. Practical rules, with examples in rupees. |  | `g01-n.mp3` |
+| Narrator | So, what is Personal Finance Gurukul, and what do you get? Think of it as your personal finance classroom. A short, focused lesson every third day. One concept. One video. One experiment. A Friday recap, with the key takeaways from the week. And a free guide on our website, to help you get started. |  | `g02-n.mp3` |
+| Narrator | Let’s make money feel less like studying, and more like levels in a game. |  | `g03-n.mp3` |
+| Narrator | Our first lesson goes live on the first of January: How money works. Banks, interest and the economy, in plain English. |  | `g04-n.mp3` |
 
 ## Other files, words not written down
 

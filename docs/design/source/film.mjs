@@ -3,8 +3,8 @@ import fs from 'fs';import {spawn} from 'child_process';
 const [,,page,out,port,from,to,width=1920,height=1080]=process.argv,wait=ms=>new Promise(r=>setTimeout(r,ms));
 const chrome=spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',['--headless=new','--hide-scrollbars','--user-data-dir='+out+'/chrome'+port,'--remote-debugging-port='+port,'file://'+encodeURI(page)],{stdio:'ignore'});
 process.on('exit',()=>chrome.kill());
-let tab;for(let k=0;k<60&&!tab;k++){await wait(300);try{tab=(await(await fetch(`http://127.0.0.1:${port}/json`)).json()).find(x=>x.type=='page'&&x.url.startsWith('file'))}catch{}}
-if(!tab)throw Error('Chrome did not start');
+let tab;for(let k=0;k<60&&!tab;k++){await wait(300);try{tab=(await(await fetch(`http://127.0.0.1:${port}/json`)).json()).find(x=>x.type=='page'&&x.url=='file://'+encodeURI(page))}catch{}}
+if(!tab)throw Error(`Chrome did not start, or an old one still uses port ${port}`);
 const ws=new WebSocket(tab.webSocketDebuggerUrl);await new Promise(r=>ws.onopen=r);let id=0;const reply={};
 ws.onmessage=e=>{const d=JSON.parse(e.data);reply[d.id]?.(d)};
 const send=(method,params={})=>new Promise((ok,no)=>{reply[++id]=d=>{const x=d.error||d.result.exceptionDetails;x?no(Error(JSON.stringify(x))):ok(d.result)};ws.send(JSON.stringify({id,method,params}))});

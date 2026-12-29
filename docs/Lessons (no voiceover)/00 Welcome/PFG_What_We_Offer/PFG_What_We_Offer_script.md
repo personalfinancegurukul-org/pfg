@@ -1,44 +1,56 @@
-# What we offer: video script
+# What We Offer – Personal Finance Gurukul
 
-- **Video:** `what-we-offer.mp4`, 43 seconds, wide (1920 x 1080).
-- **Made from:** the welcome video, from 1:09 to the end, without the "A few months later" scene.
-- **Voices:** the narrator, Arnav, Meera, Farida, Gurpreet and Thomas. The voices are made with AI.
-- **Captions:** shown for every line except scenes 2 and 5, where the words are big on the screen.
+> **Status, 27 December 2026:** made as `what-we-offer-v1.mp4` (57 seconds, wide). On 28 December 2026 the user changed the first line to "Here at Personal Finance Gurukul": that is `what-we-offer-v2.mp4`. `what-we-offer.mp4` is the older version with the old words.
+>
+> Spoken at a natural pace, the words need longer than the times below. In the video, the scenes start at 0:00, 0:07, 0:15, 0:20 and 0:45. On the screen, "Six stops" became "Six stages" to match the voice, and the last card says "For learning only", as on the website.
 
-## 1. It's not your fault (0:00)
+## 1. Learn by doing (0:00–0:05)
 
-*On screen:* Arnav stands alone. His four friends run in to join him. The big words NAV, CAGR and XIRR turn into steps, and he climbs them to the flag.
+**On screen:** Arnav stands alone. His four friends run in to join him. NAV, CAGR and XIRR turn into steps, and he climbs towards the flag.
 
-**Narrator:** It's not your fault. And you can learn it, one small step at a time.
+**Narrator:**
 
-## 2. Our promise (0:05)
+"Here at Personal Finance Gurukul, we make financial education simple, interactive and practical."
 
-*On screen:* "BUY!" tags get kicked away. A ₹ coin with big eyes walks in. Arnav cheers.
+## 2. Our promise (0:05–0:11)
 
-**Narrator:** We won't tell you what to buy. We'll help you understand your own numbers. So you can decide for yourself.
+**On screen:** "BUY!" tags get kicked away. A ₹ coin with big eyes walks in. Arnav cheers.
 
-## 3. All aboard (0:11)
+**Narrator:**
 
-*On screen:* Night. The friends' train sets off. "Six stops" and a map of the six places.
+"We don't tell you what to buy. We help you learn, experiment and understand your money, so you can make your own decisions."
 
-**Narrator:** Six stops. All aboard!
+## 3. All aboard (0:11–0:13)
 
-## 4. The six stops (0:13)
+**On screen:** Night. The friends' train sets off. "Six stops" and a map of the six places appear.
 
-| Time | Stop | On screen | Who | Words |
-|---|---|---|---|---|
-| 0:13 | 1. Home | Jars for rent, food and savings | **Arnav** | Home! I see where my money goes. |
-| 0:16 | 2. The Market | A line that goes up, then down | **Meera** | The Market! I learn how money grows, and shrinks. |
-| 0:20 | 3. Bank Street | Two choices side by side, under a magnifying glass | **Farida** | Bank Street! I compare before I invest. |
-| 0:23 | 4. The Shelter | Rain, and a big umbrella over a house | **Gurpreet** | The Shelter! I prepare for a rainy day. |
-| 0:26 | 5. Family House | A tree grows as the years pass | **Thomas** | Family House! We plan for the years ahead. |
-| 0:30 | 6. The Hilltop | All five friends, and signs for Save, Spend and Invest | **Narrator** | And the Hilltop, where you make your own choices. |
+**Narrator:**
 
-## 5. Goodbye (0:34)
+"And we do it through six simple learning stages. All aboard!"
 
-*On screen:* The train rolls in under the logo. Then a last card: "For learning only. Not investment advice. The voices are made with AI."
+## 4. The six stages (0:13–0:34)
 
-**Narrator:** Personal Finance Gurukul. Learn. Experiment. Grow.
+| Time | Stage | Who | Dialogue |
+|---|---|---|---|
+| 0:13 | 1. Home | Arnav | "Home! I discover where my money goes." |
+| 0:16 | 2. The Market | Meera | "The Market! I learn how money grows and shrinks." |
+| 0:20 | 3. Bank Street | Farida | "Bank Street! I compare my options before investing." |
+| 0:23 | 4. The Shelter | Gurpreet | "The Shelter! I prepare for life's unexpected moments." |
+| 0:26 | 5. Family House | Thomas | "Family House! I plan for my family's future." |
+| 0:30 | 6. The Hilltop | Narrator | "And the Hilltop! Where knowledge helps you make your own choices." |
 
----
-For learning only. Not investment advice.
+## 5. Our journey together (0:34–0:43)
+
+**On screen:** The train rolls in under the Personal Finance Gurukul logo. The final card displays the tagline and disclaimer.
+
+**Narrator:**
+
+"Personal Finance Gurukul. Learn. Experiment. Grow. Let's build a financially healthier tomorrow, together!"
+
+**Final screen:**
+
+PERSONAL FINANCE GURUKUL
+
+**Learn. Experiment. Grow.**
+
+For learning purposes only. Not investment advice. AI-generated voices.

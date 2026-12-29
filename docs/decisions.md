@@ -6,6 +6,7 @@ Where Claude disagreed or saw a risk, what it suggested, and what was decided. N
 
 | Topic | Asked for | Claude's concern or suggestion | Outcome |
 |---|---|---|---|
+| "How we helped Arnav" video | Introduce what we offer, with the steps Arnav takes | Lessons are not open to the public yet, so suggested ending on My Finance Check and saying lessons are coming soon | Script written. The ending: **Open** |
 | Demo video | Arnav tells how the check helped him | Close to an invented testimonial, which the design rules don't allow, so every frame says Arnav is made up and his numbers are examples. Suggested posting it only after the finance expert's check | Built. When to post: **Open** |
 | My Finance Check as a React route | A React route, not an `.html` file | Agrees on the route. Suggested keeping the scenes as `play.py` makes them, not rewriting them as React components: a big job with no visible gain, and the site is moving to `pfg-app` | `/finance-check` is a real route. Rewriting the scenes: **Open** |
 | Playable check in v9 | Move `finance-check-play.html` into v9 | Agrees. It is now `v9/20-finance-check-play.html`. The landing page opens it and says “seven short parts”. Page 19 and the form version stay | Built |
