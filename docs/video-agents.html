@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en-IN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The video team: who does what, and when</title>
+<style>
+@font-face{font-family:Manrope;src:url(../apps/website/public/fonts/manrope-latin.woff2) format("woff2");font-weight:200 800;unicode-range:U+0000-20A8,U+2122-2300}
+@font-face{font-family:Manrope;src:url(../apps/website/public/fonts/manrope-latin-ext.woff2) format("woff2");font-weight:200 800;unicode-range:U+20A9-20CF}
+:root{--ink:#15263A;--soft:#4d6176;--line:#DCE5EB;--teal:#087F78;--mint:#75DDB8;--wash:#E7FAF1;--cream:#FFF3D6;--gold:#D7A94B;--navy:#0B1B32}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.5 Manrope,system-ui,sans-serif}
+h1,h2,h3,p,ol,ul,dl,dd{margin:0;padding:0}ol,.plain{list-style:none}
+h1,h2,h3{font-weight:800;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,54px);line-height:1.05;color:#fff;max-width:16ch}h1 em{font-style:normal;color:var(--mint)}
+h2{font-size:clamp(26px,4vw,34px);line-height:1.12}h3{font-size:20px;line-height:1.25}
+code{font:600 .88em ui-monospace,Menlo,Consolas,monospace;color:var(--teal);overflow-wrap:anywhere}
+.w{max-width:860px;margin:auto;padding:0 18px}
+header{background:var(--navy);color:#dbe6ee;padding:44px 0 0}header p{max-width:58ch;margin-top:14px}
+.path{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;font-weight:700;font-size:15px}
+.path li{padding:7px 14px;border-radius:99px;background:#17304d;color:#fff}.path .y{background:var(--gold);color:var(--navy)}
+.wave{display:block;width:100%;height:46px;margin-top:26px}
+.pick{display:flex;align-items:center;gap:12px;margin:26px 0 8px;padding:14px 16px;border-radius:16px;background:var(--wash);font-weight:600;cursor:pointer}
+.pick input{width:24px;height:24px;flex:none;accent-color:var(--teal)}
+.stage{padding-top:34px}.sh p{color:var(--soft);margin-top:4px}
+.stage ol{margin-top:18px}
+.stage li{display:grid;grid-template-columns:44px 1fr;gap:14px;position:relative;padding-bottom:26px}
+.stage li::before{content:"";position:absolute;left:21px;top:0;bottom:0;width:3px;background:var(--line)}
+.dot{position:relative;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--teal);color:#fff;font-weight:800}
+.nm{margin:2px 0 6px}.nm b{margin-left:10px;padding:2px 10px;border-radius:99px;background:var(--wash);color:var(--teal);font-size:14px;white-space:nowrap}
+dl{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:10px;font-size:15px}dt{color:var(--soft)}dd{font-weight:700}
+.say{margin-top:10px;color:var(--soft);font-size:16px}
+.yes>div{background:var(--cream);border-radius:16px;padding:14px 18px}.yes .dot{background:var(--gold);color:var(--navy);font-size:22px}
+main{counter-reset:n}.step{counter-increment:n}.step .dot::before{content:counter(n)}
+main:has(#small:checked) :is(.step:not(.small),.stage:not(:has(.small))){display:none}
+.more{background:var(--wash);margin-top:34px;padding:44px 0}.more h2:not(:first-child){margin-top:38px}
+.more .plain{margin-top:14px}.more .plain li{padding:12px 0;border-top:1px solid #c5e6d8}
+footer{padding:26px 0 40px;color:var(--soft);font-size:15px}
+@media print{.pick{display:none}.stage li{break-inside:avoid}}
+</style></head><body>
+<header><div class="w">
+<h1>The video team: who does what, <em>and when</em></h1>
+<p>16 helpers, called agents, each do one job. Work goes from top to bottom and stops three times for your yes.</p>
+<ol class="path"><li>Plan</li><li>Words</li><li class="y">Yes 1</li><li>Pictures and voices</li><li class="y">Yes 2</li><li>Build</li><li class="y">Yes 3</li><li>Publish</li></ol>
+</div><svg class="wave" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 24C200 54 400 0 640 20S1040 48 1200 16V46H0z" fill="#fff"/></svg></header>
+<main><div class="w">
+<label class="pick"><input type="checkbox" id="small">Show only the small team: enough for most videos, faster, and uses less of your Claude limit</label>
+<section class="stage" aria-labelledby="s1"><div class="sh"><h2 id="s1">Plan</h2><p>Decide what the video is, and get the facts right.</p></div><ol>
+<li class="step"><span class="dot" aria-hidden="true"></span><div><h3>The planner</h3><p class="nm"><code>video-producer</code></p><p>Looks at what already exists, says what comes next and picks which agents this video needs.</p><dl><div><dt>Gives you</dt><dd>A run list</dd></div><div><dt>Can it change files?</dt><dd>No, it only reports</dd></div></dl><p class="say">Say: “Where does the SIP video stand?”</p></div></li>
+<li class="step small"><span class="dot" aria-hidden="true"></span><div><h3>The idea person</h3><p class="nm"><code>content-strategist</code><b>Small team</b></p><p>Chooses the one idea, the friend who leads, the example in ₹, the hook and the ending.</p><dl><div><dt>Gives you</dt><dd><code>brief.md</code></dd></div><div><dt>Folder</dt><dd>01-research</dd></div><div><dt>Can it change files?</dt><dd>No, it only reports</dd></div></dl><p class="say">Say: “Write a brief for a video on emergency money.”</p></div></li>
+<li class="step"><span class="dot" aria-hidden="true"></span><div><h3>The fact checker</h3><p class="nm"><code>financial-researcher</code></p><p>Checks every rate, rule and sum with official sources such as RBI, SEBI and AMFI. Add it whenever a video has numbers, rules or tax.</p><dl><div><dt>Gives you</dt><dd><code>facts.md</code></dd></div><div><dt>Folder</dt><dd>01-research</dd></div><div><dt>Can it change files?</dt><dd>No, it only reports</dd></div></dl><p class="say">Say: “Check the facts for the Rule of 72 video.”</p></div></li>
+</ol></section>
+<section class="stage" aria-labelledby="s2"><div class="sh"><h2 id="s2">Words</h2><p>Write the story and test it before anything is drawn.</p></div><ol>
+<li class="step small"><span class="dot" aria-hidden="true"></span><div><h3>The writer</h3><p class="nm"><code>script-writer</code><b>Small team</b></p><p>Turns the brief into scenes the five friends act out, with every spoken line.</p><dl><div><dt>Gives you</dt><dd><code>script.md</code></dd></div><div><dt>Folder</dt><dd>02-script</dd></div><div><dt>Can it change files?</dt><dd>Yes</dd></div></dl><p class="say">Say: “Write the script for Rule of 72.”</p></div></li>
+<li class="step small"><span class="dot" aria-hidden="true"></span><div><h3>The rule checker</h3><p class="nm"><code>script-reviewer</code><b>Small team</b></p><p>Checks the words, sums, fairness and safety lines against the video guideline.</p><dl><div><dt>Gives you</dt><dd><code>script-review.md</code></dd></div><div><dt>Folder</dt><dd>03-review</dd></div><div><dt>Can it change files?</dt><dd>No, it only reports</dd></div></dl><p class="say">Say: “Is this script ready?”</p></div></li>
+<li class="step"><span class="dot" aria-hidden="true"></span><div><h3>The honest viewer</h3><p class="nm"><code>creative-director</code></p><p>Asks if people would keep watching. It comes in three times: for the script, the hook and the finished video.</p><dl><div><dt>Gives you</dt><dd><code>creative-review.md</code></dd></div><div><dt>Folder</dt><dd>03-review</dd></div><div><dt>Can it change files?</dt><dd>No, it only reports</dd></div></dl><p class="say">Say: “Is this boring?”</p></div></li>
+<li class="yes"><span class="dot" aria-hidden="true">✓</span><div><h3>Yes 1: you approve the words</h3><p>Nothing is drawn or recorded before this.</p></div></li>
+</ol></section>
+<section class="stage" aria-labelledby="s3"><div class="sh"><h2 id="s3">Pictures and voices</h2><p>Plan every shot, then draw and record.</p></div><ol>
+<li class="step"><span class="dot" aria-hidden="true"></span><div><h3>The shot planner</h3><p class="nm"><code>storyboard-director</code></p><p>Splits the script into shots: what happens, who moves, the camera and the timing.</p><dl><div><dt>Gives you</dt><dd><code>storyboard.md</code></dd></div><div><dt>Folder</dt><dd>04-storyboard</dd></div><div><dt>Can it change files?</dt><dd>Yes</dd></div></dl><p class="say">Say: “Make the storyboard for the approved script.”</p></div></li>
+<li class="step"><span class="dot" aria-hidden="true"></span><div><h3>The art director</h3><p class="nm"><code>visual-director</code></p><p>Sets colours, sizes and drawings for each shot. New drawings come to you first.</p><dl><div><dt>Gives you</dt><dd>Sample pictures and the “Look” section</dd></div><div><dt>Folder</dt><dd>06-visual-assets</dd></div><div><dt>Can it change files?</dt><dd>Yes</dd></div></dl><p class="say">Say: “Draw the tiffin carrier so I can see it.”</p></div></li>
+<li class="step"><span class="dot" aria-hidden="true"></span><div><h3>The voice director</h3><p class="nm"><code>voiceover-director</code></p><p>Lists every line with its feeling, finds recordings to use again and records the new ones. It asks first, because recording uses ElevenLabs credits.</p><dl><div><dt>Gives you</dt><dd><code>voice-sheet.md</code> and voice files</dd></div><div><dt>Folder</dt><dd>05-voiceover</dd></div><div><dt>Can it change files?</dt><dd>Yes</dd></div></dl><p class="say">Say: “Make the voice list and tell me the cost.”</p></div></li>
+<li class="step small"><span class="dot" aria-hidden="true"></span><div><h3>The animator</h3><p class="nm"><code>motion-graphics</code><b>Small team</b></p><p>Builds only the first 10 seconds, then stops and waits for you.</p><dl><div><dt>Gives you</dt><dd><code>hook.mp4</code></dd></div><div><dt>Folder</dt><dd>07-motion-graphics</dd></div><div><dt>Can it change files?</dt><dd>Yes</dd></div></dl><p class="say">Say: “Build the hook.”</p></div></li>
+<li class="yes"><span class="dot" aria-hidden="true">✓</span><div><h3>Yes 2: you approve the hook</h3><p>The rest is animated only after this.</p></div></li>
+</ol></section>
+<section class="stage" aria-labelledby="s4"><div class="sh"><h2 id="s4">Build</h2><p>Make the whole video and check it.</p></div><ol>
+<li class="step small"><span class="dot" aria-hidden="true"></span><div><h3>The animator, again</h3><p class="nm"><code>motion-graphics</code><b>Small team</b></p><p>Animates the rest of the video from the storyboard and the voices.</p><dl><div><dt>Gives you</dt><dd>The moving picture</dd></div><div><dt>Folder</dt><dd>07-motion-graphics</dd></div><div><dt>Can it change files?</dt><dd>Yes</dd></div></dl><p class="say">Say: “I like the hook. Build the rest.”</p></div></li>
+<li class="step"><span class="dot" aria-hidden="true"></span><div><h3>The caption maker</h3><p class="nm"><code>subtitle-caption</code></p><p>Makes captions for the picture and a caption file for YouTube.</p><dl><div><dt>Gives you</dt><dd><code>youtube.srt</code></dd></div><div><dt>Folder</dt><dd>09-subtitles</dd></div><div><dt>Can it change files?</dt><dd>Yes</dd></div></dl><p class="say">Say: “Make the captions.”</p></div></li>
+<li class="step"><span class="dot" aria-hidden="true"></span><div><h3>The editor</h3><p class="nm"><code>video-editor</code></p><p>Joins the parts, balances voices, music and effects, and makes the final file.</p><dl><div><dt>Gives you</dt><dd><code>youtube.mp4</code></dd></div><div><dt>Folder</dt><dd>08-editing, final</dd></div><div><dt>Can it change files?</dt><dd>Yes</dd></div></dl><p class="say">Say: “Put the video together.”</p></div></li>
+<li class="step small"><span class="dot" aria-hidden="true"></span><div><h3>The final checker</h3><p class="nm"><code>video-qa</code><b>Small team</b></p><p>Checks the finished file: picture, sound, spoken words, sums and safety lines.</p><dl><div><dt>Gives you</dt><dd><code>qa-report.md</code></dd></div><div><dt>Folder</dt><dd>12-quality-check</dd></div><div><dt>Can it change files?</dt><dd>No, it only reports</dd></div></dl><p class="say">Say: “Is this video ready to post?”</p></div></li>
+<li class="yes"><span class="dot" aria-hidden="true">✓</span><div><h3>Yes 3: you approve the video</h3><p>A finance expert also checks it before you post.</p></div></li>
+</ol></section>
+<section class="stage" aria-labelledby="s5"><div class="sh"><h2 id="s5">Publish</h2><p>Get it ready to post. You do the uploading.</p></div><ol>
+<li class="step"><span class="dot" aria-hidden="true"></span><div><h3>The thumbnail maker</h3><p class="nm"><code>thumbnail-designer</code></p><p>Makes two or three thumbnails that can be read on a phone, and picks one.</p><dl><div><dt>Gives you</dt><dd><code>thumbnail.png</code></dd></div><div><dt>Folder</dt><dd>10-thumbnail, final</dd></div><div><dt>Can it change files?</dt><dd>Yes</dd></div></dl><p class="say">Say: “Make thumbnails for this video.”</p></div></li>
+<li class="step"><span class="dot" aria-hidden="true"></span><div><h3>The title writer</h3><p class="nm"><code>seo-publishing</code></p><p>Writes the title, description, chapters, hashtags and pinned comment. It never uploads.</p><dl><div><dt>Gives you</dt><dd><code>publishing-metadata.md</code></dd></div><div><dt>Folder</dt><dd>11-publishing, final</dd></div><div><dt>Can it change files?</dt><dd>Yes</dd></div></dl><p class="say">Say: “Write the title and description.”</p></div></li>
+</ol></section>
+</div>
+<div class="more"><div class="w">
+<h2>Outside the line: the toolmaker</h2>
+<p style="margin-top:10px"><code>automation-developer</code> fixes the shared tools the others use. Call it only when a tool is broken, or when two videos need the same new step. Say: “The thumbnail tool is broken. Fix it.”</p>
+<h2>How to use them</h2>
+<ul class="plain">
+<li><b>Just ask in plain words.</b> “Create a video about emergency money” is enough. Claude calls the agents in order and brings you the results.</li>
+<li><b>Need only one?</b> Name it: “Use thumbnail-designer for this video.”</li>
+<li><b>Something is wrong?</b> The work goes back to the agent that made it. A wrong word goes to <code>script-writer</code>, a bad movement to <code>motion-graphics</code>.</li>
+<li><b>Agents can’t talk to you.</b> Claude passes their questions on, and passes your answer back.</li>
+</ul>
+<h2>What always needs your yes</h2>
+<ul class="plain">
+<li><b>The three stops:</b> the words, the hook and the finished video.</li>
+<li><b>New drawings,</b> before they are used.</li>
+<li><b>Recording voices,</b> because it uses ElevenLabs credits.</li>
+<li><b>Posting.</b> No agent uploads anything. You do that.</li>
+</ul>
+<h2>Where things are kept</h2>
+<p style="margin-top:10px">Each video has its own folder, <code>videos/name-of-video/</code>, with a numbered folder for each step. What is ready to post is in <code>final/</code>. Voice recordings and animation code stay in <code>docs/design/source/</code>.</p>
+</div></div></main>
+<footer><div class="w">Made on 29 December 2026 from the files in <code>.claude/agents/</code>. If an agent changes, this page has to be changed too.</div></footer>
+</body></html>
