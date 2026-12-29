@@ -202,3 +202,4 @@ When the user likes or dislikes something in a video, add it here in one line wi
 - 26 December 2026: disliked people standing beside text cards, small lettering and no real movement. The style must come from the website and the Welcome video.
 - 27 December 2026: approved the New Year opening (`new-year-opening.mp4`, made by `newyear_film.py`): a joke told only with movement, a new background colour on every beat, one or two funny words a day, silence at the slam, then a question landing word by word.
 - 27 December 2026: the full New Year video (`newyear_full.py`) builds on the Welcome video and reuses its movements. Copy its way of working for the next one: a `LINES` table with where each voice really starts and ends, captions of one sentence at a time, a check that no drawing name repeats, and pictures at any second with `python3 newyear_full.py FOLDER 12 30`.
+- 27 December 2026: in the channel intro, don't mention a salary. “My money! Come back!” is approved.

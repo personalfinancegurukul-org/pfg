@@ -56,6 +56,24 @@ Look here before calling ElevenLabs: a line in this list needs no new recording.
 | Gurpreet | Happy New Year! | cheering | `samples/gurpreet-happy-new-year.mp3` |
 | Thomas | Happy New Year! | cheering | `samples/thomas-happy-new-year.mp3` |
 
+## Intro and endings
+
+| Who | Words | Feeling | File |
+|---|---|---|---|
+| Voiceover | Personal Finance Gurukul. Learn. Experiment. Grow. |  | `clip-intro.mp3` |
+| Arnav | My salary! | proud, delighted | `in-salary.mp3` |
+| Arnav | My money! Come back! | panicking, shouting | `in-money.mp3` |
+| Arnav | Hey, come back! | panicking, shouting | `in-back.mp3` |
+| All five, one file each | Catch it! | shouting, excited | `in-catch-a.mp3`, `in-catch-m.mp3`, `in-catch-f.mp3`, `in-catch-g.mp3`, `in-catch-t.mp3` |
+| Voiceover | Stop chasing money. Start understanding it. | calm, smiling | `in-stop.mp3` |
+| Voiceover | If you found this video helpful, don't forget to like, share and subscribe to Personal Finance Gurukul. | warm, friendly | `out-like.mp3` |
+| Voiceover | Have a question? Or want us to cover a specific topic? Drop it in the comments below. | curious, inviting | `out-question.mp3` |
+| Voiceover | Remember, your financial journey starts with learning, grows with experimentation, and succeeds with better decisions. | sincere, inspiring | `out-remember.mp3` |
+| Voiceover | This is Personal Finance Gurukul. | proud | `out-this.mp3` |
+| Voiceover | Learn today, secure tomorrow! (skip the first 0.68 s, a small click) | proud, smiling | `out-secure.mp3` |
+| Voiceover | Like, share and follow Personal Finance Gurukul. | bright, friendly | `out-reel-like.mp3` |
+| Voiceover | Have questions? Drop them in the comments! | bright, inviting | `out-reel-question.mp3` |
+
 ## Welcome
 
 Some of these have long pauses or repeated words. `CUT` in `welcome.py` lists the parts that are used.

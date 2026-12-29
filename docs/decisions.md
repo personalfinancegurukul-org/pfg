@@ -2,6 +2,12 @@
 
 Where Claude disagreed or saw a risk, what it suggested, and what was decided. Newest first. **Open** means the user hasn't decided yet.
 
+## 27 December 2026
+
+| Topic | Asked for | Claude's concern or suggestion | Outcome |
+|---|---|---|---|
+| “Learn Today, Secure Tomorrow!” in the video endings | Say it at the end of both | Sounds close to a promise about someone's future, which the video guide avoids. Suggested ending on “Learn. Experiment. Grow.” only | Built with the user's words, as a separate last line that is easy to cut. **Open** |
+
 ## 26 December 2026
 
 | Topic | Asked for | Claude's concern or suggestion | Outcome |
