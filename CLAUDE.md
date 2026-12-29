@@ -19,7 +19,7 @@ PersonalFinanceGurukul: an India-first platform that teaches adults (18+) about 
 ## Sources, in order
 
 1. `docs/product-flow/overall_roadmap.html` is the source of truth for content (6 levels, 48 modules, 397 topics, 42 tools). It and `module_phase_1.html` are the user's originals: never edit them. `docs/design/source/roadmap_text.txt` is the roadmap as searchable text.
-2. The brand guidelines lead every design: `docs/roadmap/PersonalFinanceGurukul_Channel_Roadmap.html` has the summary (under "The brand, decided"; not in git, only on the user's computer), and `docs/design/source/logo.html` the full rules (logo, colour codes, type, visual language, guardrails). Ask the user before departing from them. Use the logo artwork unchanged. The name carries the tagline “Learn • Experiment • Grow” under it (`WT` in `pages.py`, `Logo` in `components/Site.tsx`), except in the app's side panel.
+2. The brand guidelines lead every design: `docs/roadmap/PersonalFinanceGurukul_Channel_Roadmap.html` has the summary (under "The brand, decided"), and `docs/design/source/logo.html` the full rules (logo, colour codes, type, visual language, guardrails). Ask the user before departing from them. Use the logo artwork unchanged. The name carries the tagline “Learn • Experiment • Grow” under it (`WT` in `pages.py`, `Logo` in `components/Site.tsx`), except in the app's side panel.
 3. `docs/product-flow/platform_flow.html` is an early mock-up with an old 80% pass mark. The designs use 70% to pass and 85% for strong.
 
 ## Versions
