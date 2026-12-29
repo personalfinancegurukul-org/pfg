@@ -63,15 +63,18 @@ Sizes are real pixels in a 1920x1080 picture. In `welcome.py` the drawing is 160
 
 | Use | Size | Weight | Letter spacing |
 |---|---|---|---|
-| Hero number (₹30,000) | 240 to 260, and up to 400 for a slam | 800 | -0.04em |
-| Title words | 180 to 230 | 800 | -0.05em |
-| Key phrase | 120 to 180 | 800 | -0.04em |
-| Board or sign text | 90 to 130 | 800 | -0.035em |
-| Labels on objects | 52 to 70 | 700 | -0.03em |
-| Captions | 42 to 48 | 700, speaker's name 800 in mint | normal |
-| Small print | 34 at least | 600 | normal |
+| Hero number (₹30,000), one a video | 160 to 180 | 800 | -0.04em |
+| Title words | 120 to 135 | 800 | -0.05em |
+| Key phrase | 90 to 105 | 800 | -0.04em |
+| Board, sign or card heading | 54 to 86 | 700 | -0.035em |
+| Labels, tags | 28 to 42 | 600 | -0.03em |
+| Captions | 38 | 600, speaker's name 800 in mint | normal |
+| Small print | 28 at least | 600 | normal |
 
-- Tall video (1080x1920): hero 200 to 240, key phrase 100 to 130, captions 54 to 60. Keep the top 250 px and bottom 400 px free of important things: the apps cover them.
+- **These are the sizes since 28 December 2026.** The user found the older ones (hero 240 to 400, title 180 to 230, key phrase 120 to 180) too big. The brand guideline asks for light, spacious and calm: extra bold only for the main line, bold for headings, semi-bold for labels.
+- **Drawings:** a character is about 40% of the picture's height (scale 1.12 in the 1600x900 drawing), the coin 75 units, an icon 60 to 110 units. Leave about a third of the picture empty.
+- **Backgrounds:** light by default (cream, sand, mint wash, sky) with a mint ground. Navy only for one strong moment or a card. Gold for one thing in a scene. Movement is soft: small hops, little shaking.
+- Tall video (1080x1920, sizes not yet reviewed by the user after this change): hero 200 to 240, key phrase 100 to 130, captions 54 to 60. Keep the top 250 px and bottom 400 px free of important things: the apps cover them.
 - Lines sit close: line height 1.03 to 1.1 for big text. Two lines at most. No single word left alone on a line. Numbers use equal-width digits (`tabular-nums`) so they don't shake while counting.
 - **Two-colour headlines, as on the website:** one part white or navy, the part that matters in mint (on navy) or Teal Dark (on light).
 - **Test:** shrink a still to 360 px wide. If you can't read it, it's too small.
@@ -96,8 +99,22 @@ Sizes are real pixels in a 1920x1080 picture. In `welcome.py` the drawing is 160
 
 - **One flat, full-screen colour per scene, and change it with each beat of the story.** Most scenes light; navy for the title, night, the big sum and the end. No gradients, glow or glass.
 - Shapes: solid, rounded, with a light half and a dark half. Wavy ground. Big props, few boxes.
-- One focus at a time. A character fills half to three-quarters of the height; faces go close for feelings.
+- One focus at a time. Faces go closer only for a strong feeling.
 - Logo: the approved artwork, unchanged. On navy use the reversed mark with "Personal" in mint.
+- **Watermark, on every video, start to end** (wide video, 1920x1080). Same size everywhere; the user found 1.35 times this too big. Copy `logo()` from `docs/design/source/what_you_get.py` (on 28 December 2026 still only in the worktree `.claude/worktrees/how-we-help-script`).
+
+| Part | Value |
+|---|---|
+| Place | Top left: 14 px from the left, 40 px from the top (9 px until 28 December 2026: too close to the edge to see clearly). YouTube's controls cover the bottom and its info button the top right |
+| Box | 52 px high, about 320 px wide, corners 14 px, navy `#0B1B32` at 90% |
+| Lotus | reversed mark, 38 px high (never under 24 px) |
+| Name | PersonalFinanceGurukul, Manrope 800, 23 px, letter spacing -0.045em: "Personal" mint, "Finance" gold, "Gurukul" teal |
+| Tagline | Learn • Experiment • Grow, Manrope 600, 14 px, letter spacing 0.03em, white with gold dots |
+| In and out | fades in at 0.3 s for 0.4 s, and out in the last 0.6 s |
+
+  - Keep the top left 340 x 100 px of every scene empty: no words, faces or props there.
+  - Over the coin ending's night part (from 13.35 s of `youtube-end-coin.mp4`) leave out the box, as headlines sit right beside it. They must start at least 380 px from the left.
+  - The tagline can't be read on a phone at this size. Making it readable there would make the watermark too big for the user.
 - For the feel, open `docs/design/v9/00-landing-home.html`: night street, train, money house, road with six places.
 
 ## 5. Characters and voices
@@ -186,11 +203,11 @@ End the file with the sums used, the assumptions, and what a finance expert shou
 3. Before you say it's ready, check each of these and report the results:
    - [ ] The hook works with no sound and no introduction.
    - [ ] One still for every 2 seconds: no two neighbours look the same, nothing is cut off, no caption covers a face or key words.
-   - [ ] Every scene readable at 360 px wide; Manrope loaded.
+   - [ ] The main line of every scene readable at 360 px wide; Manrope loaded.
    - [ ] Beside stills of the Welcome video, it looks like the same family.
    - [ ] Spoken words match the script (transcribe the joined recordings). Every sum is right.
    - [ ] Size, frames, length; no black gaps; loudness and peak.
-   - [ ] The learning-only line, the AI voices note, the logo.
+   - [ ] The learning-only line, the AI voices note, the logo, the watermark (size and place as in section 4, covering nothing).
 4. Copy the mp4 into the main folder beside the script and open that folder. Say what you couldn't check: how the voices sound to a person, and a real phone.
 5. Offer a thumbnail: 1280x720, navy, one face with a strong feeling, two to four words.
 
@@ -202,3 +219,6 @@ When the user likes or dislikes something in a video, add it here in one line wi
 - 26 December 2026: disliked people standing beside text cards, small lettering and no real movement. The style must come from the website and the Welcome video.
 - 27 December 2026: approved the New Year opening (`new-year-opening.mp4`, made by `newyear_film.py`): a joke told only with movement, a new background colour on every beat, one or two funny words a day, silence at the slam, then a question landing word by word.
 - 27 December 2026: the full New Year video (`newyear_full.py`) builds on the Welcome video and reuses its movements. Copy its way of working for the next one: a `LINES` table with where each voice really starts and ends, captions of one sentence at a time, a check that no drawing name repeats, and pictures at any second with `python3 newyear_full.py FOLDER 12 30`.
+- 28 December 2026: asked for a watermark (logo, name, tagline) top left on videos, visible in YouTube's player. 1.35 times the size in section 4 was too big. Later the same day: move it a bit lower so it is seen clearly, now 40 px from the top.
+- 28 December 2026: “too big” for the words, icons and drawings of “What you get”: follow the brand guideline. `what_you_get.py` is the model for sizes.
+- 28 December 2026: in the ending, show the next video's thumbnail in the “Watch next” box and the channel's mark in the Subscribe circle: `coin_end.py v2 THUMB.png`.

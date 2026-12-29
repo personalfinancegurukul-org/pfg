@@ -19,7 +19,7 @@ PersonalFinanceGurukul: an India-first platform that teaches adults (18+) about 
 ## Sources, in order
 
 1. `docs/product-flow/overall_roadmap.html` is the source of truth for content (6 levels, 48 modules, 397 topics, 42 tools). It and `module_phase_1.html` are the user's originals: never edit them. `docs/design/source/roadmap_text.txt` is the roadmap as searchable text.
-2. The brand guidelines, `~/Downloads/Personal Finance Gurukul brand guidelines.html`, lead every design. Ask the user before departing from them. Use the logo artwork unchanged. The name carries the tagline “Learn • Experiment • Grow” under it (`WT` in `pages.py`, `Logo` in `components/Site.tsx`), except in the app's side panel.
+2. The brand guidelines lead every design: `docs/roadmap/PersonalFinanceGurukul_Channel_Roadmap.html` has the summary (under "The brand, decided"; not in git, only on the user's computer), and `docs/design/source/logo.html` the full rules (logo, colour codes, type, visual language, guardrails). Ask the user before departing from them. Use the logo artwork unchanged. The name carries the tagline “Learn • Experiment • Grow” under it (`WT` in `pages.py`, `Logo` in `components/Site.tsx`), except in the app's side panel.
 3. `docs/product-flow/platform_flow.html` is an early mock-up with an old 80% pass mark. The designs use 70% to pass and 85% for strong.
 
 ## Versions
@@ -58,6 +58,7 @@ python3 cast.py              # rebuild docs/design/characters.html
 python3 welcome.py           # rebuild docs/Lessons/00 Welcome/v2/welcome-video.mp4 (about 1 minute; needs ffmpeg, node, Chrome)
 python3 demo.py              # rebuild finance-check-demo.mp4 in docs/Lessons/All Demos/03 How to Use My Finance Check in Detail/PFG_My_Finance_Check_Demo (tall, 1080x1920; plays the real check from apps/website/check, so rebuild it when the check changes)
 python3 clips.py             # rebuild youtube-intro.mp4 and youtube-end.mp4 in docs/Lessons/Basic (film.py is shared by both video builders)
+python3 thumb.py OUT.png "Line one" "line two" --who arnav --mood happy   # a thumbnail, 1280x720 (or 1080x1920 with --reel); /publish-kit uses it with the title and description
 ./check.sh                   # every page at 360, 768 and 1440 px, plus all links
 ./check.sh lesson            # one interaction test: lesson, budget, quiz, challenges, course, panel, learn, progress, account, health, finance, play, site or video
 ./check.sh shot 00-landing-home.html 390 900 /tmp/out.png   # picture of one page
