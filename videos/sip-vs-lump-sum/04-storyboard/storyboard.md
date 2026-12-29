@@ -1,6 +1,6 @@
 # Storyboard: All in, or tin by tin? (SIP vs lump sum)
 
-Made 29 December 2026 from `02-script/script-v2.md`, whose words, picture idea and ending the user approved that day. The words here are the script's, unchanged. **The storyboard, the drawings and the hook still need the user's yes.**
+Made 29 December 2026 from `02-script/script-v2.md`, whose words, picture idea and ending the user approved that day. The words here are the script's, unchanged. The user approved this storyboard and the first four drawings on 29 December 2026. **The hook, the new drawings and recording the voices still need a yes.**
 
 **98 shots, 5:00, 1920x1080.** About 3 seconds a shot.
 
@@ -201,9 +201,9 @@ Small print for all 20 seconds: "For learning only. Not investment advice. Mutua
 
 | Shot | Time | Voice line | What happens | Who, face and movement | Camera | Change to next |
 |---|---|---|---|---|---|---|
-| 95 | 4:40.0 to 4:42.9 | N: "Before you invest, see where you stand." | Night, stars and hills. Farida taps her phone, and on the hill the money house lights up part by part: tank, pipe, umbrella | F taps, her face lit by the screen. G looks up at the house, mouth full | Wide, the house on the hill | Push towards the house |
+| 95 | 4:40.0 to 4:42.9 | N: "Before you invest, see where you stand." | Night, stars and hills. Farida taps her phone, and on the hill the money house lights up part by part: tank, pipe, umbrella | F taps, her face lit by the screen. G looks up at the house, smiling | Wide, the house on the hill | Push towards the house |
 | 96 | 4:42.9 to 4:48.0 | N: "Try My Finance Check. It's free." | On "Try" the address lands: **"personalfinancegurukul.com/finance-check"**, with **"My Finance Check"** above it. The address stays to the end. A ding on "free" | F holds the phone out to us. G reads it over her shoulder and gives a thumbs up | Closer on the house and phone | Camera tilts up to the sky, the address stays |
-| 97 | 4:48.0 to 4:54.0 | N: "Learn. Experiment. Grow." | The logo lands, then **"Learn. Experiment. Grow."**, one word on each ding (4:48.4 to 4:50.7). At 4:51.0 the two places open: next video and Subscribe | G and F, small at the bottom, nudge each other at each word, then look up at the two places | Still | The train's lamp appears at the edge |
+| 97 | 4:48.0 to 4:54.0 | N: "Learn. Experiment. Grow." | The logo lands, then **"Learn. Experiment. Grow."**, one word on each ding (4:48.4 to 4:50.7). At 4:51.0 the two places open: next video (the Welcome video's thumbnail until the next one is chosen) and Subscribe | G and F, small at the bottom, nudge each other at each word, then look up at the two places | Still | The train's lamp appears at the edge |
 | 98 | 4:54.0 to 5:00.0 | N: "See you in the next one!" | The real train passes below the two places. No ₹ and no tins of money on it: they are going home, it isn't his decision. Horn, music ends | G and F wave from a window, eating lunch. Halfway, he offers us the carrier | Still, only the train moves | Fades with the music in the last 0.6 s |
 
 ## Checks
@@ -239,7 +239,7 @@ Small print for all 20 seconds: "For learning only. Not investment advice. Mutua
 
 ## Drawings
 
-Shots where each drawing matters, most used first. visual-director's first samples (carrier, toy track, stations, toy engine, notebook, platform) are in `06-visual-assets/`, waiting for the user's yes. The sample train pulls an **open flat wagon**. Shots 16, 17, 33, 41 to 47 and 54 need a **coach with walls, windows and two doors**.
+Shots where each drawing matters, most used first. visual-director's first samples (carrier, toy track, stations, toy engine, notebook, platform) are in `06-visual-assets/`, approved on 29 December 2026. The sample train pulls an **open flat wagon**. Shots 16, 17, 33, 41 to 47 and 54 need a **coach with walls, windows and two doors**.
 
 | Drawing | State | Shots |
 |---|---|---|
@@ -274,3 +274,77 @@ Shots where each drawing matters, most used first. visual-director's first sampl
 | SIP letters that open into words | New | 31 |
 
 **Already drawn, use again:** both friends, the real train with lit windows, night with stars and hills, the bench (`lesson.py`), the tea glass, the phone, the calendar page, the coin, the magnifying glass, rain, the water tank, the money house, and the logo.
+
+## Look
+
+Added 29 December 2026 by visual-director. The hook is exact. The rest has one row for each group of shots, and gets exact after the hook is approved.
+
+**For every shot**
+
+- Font: Manrope. Words are Midnight Navy `#0B1B32` on light colours, with the part that matters in Teal Dark `#087F78`. On navy: white, with mint `#75DDB8`.
+- Sizes are real pixels in 1920x1080. The drawing is 1600x900, so divide by 1.2.
+- **Watermark:** 14 px from the left, 40 px from the top. Top left 340 x 100 px stays empty.
+- **Caption strip:** the bottom 170 px (from 910 px down). Only plain ground there.
+- **Small print:** 29 px, weight 600, navy, never in the caption strip. White on the night scenes.
+- **Two carriers:** the real one is grey steel, without ₹. The toy ones are bright, with ₹: Gurpreet's gold with a clip, Farida's teal and loose.
+- Green and gold never mean "you will win". Results are navy, both the same size.
+- Drawings are in `06-visual-assets/drawings.py`, or already in `docs/design/source/`.
+
+### The hook, shot by shot
+
+Stills: `hook-1.png` to `hook-4.png`. **They need the user's yes.**
+
+| Shot | Background | Drawings, and where they come from | Hero words, size and colour | Where it sits | Kept empty |
+|---|---|---|---|---|---|
+| 1 | Sand `#F8E3B0`. Platform: gold and white edge, Teal Dark front | Gurpreet `dancer()` with the shut steel carrier; open `wagon()`; `nose()`, the front of the approved train; "Platform 1" sign | "₹12,000", 160 px, 800, navy | Gurpreet at 504 px from the left, feet at 878 px, 40% of the height. Wagon to his right, front of the train at the right edge. Number above the wagon, from 744 px, foot at 348 px | Watermark, caption strip, the space between him and the wagon for the jump |
+| 2 | Mint Wash `#E7FAF1`, hill in mint and teal | The same train on `RIDE`, the hilly track. Gurpreet dances, carrier over his head | "₹14,400", 160 px, 800, navy. Small print from here on | Number at the left, from 96 px, foot at 372 px; small print 60 px under it. Gurpreet in the middle, the front of the train ahead of him on the right | Watermark, sky above the train |
+| 3 | Sky `#CFE3EA`, the same blue as track 3, where the money also falls to ₹9,600 | The same train at the ₹8 height of `RIDE`. Gurpreet on one leg, the carrier pulled down to his chest | "₹9,600", 160 px, 800, navy, never red | Track falls from top left to bottom right. Gurpreet left of the middle. Number in the open sky at the right, from 1152 px, foot at 348 px; small print under it | Watermark, right side below the number: that is the drop |
+| 4 | Sky, no change | Close on the carrier: `lids()` opens four empty tins with frightened eyes. Gurpreet's eyes just above | None. Only the small print, at the top right | Carrier in the middle, about 45% of the height when open. The end of the wagon at bottom left | The whole right side: the lids and his eyes look down into it |
+
+- **One focus:** 1 the number, 2 the dance, 3 the frozen leg and the number, 4 the eyes.
+- **Between shots 2 and 3** the carrier comes down from over his head to his chest during the fall. Otherwise his face can't be just above it in shot 4.
+- **Height is the price** in the hook too: ₹10 at the platform, ₹12 at the top, ₹8 where the train stops. The track goes on down after that, so there is a drop to look into.
+
+### The rest, group by group
+
+"Needs a yes" means: not drawn yet, or not seen by the user.
+
+| Shots | Background | Drawings, and where they come from | Hero words, size and colour | Where it sits | Kept empty |
+|---|---|---|---|---|---|
+| 5 to 8 | Sand, the platform of `gurpreet-carrier.png` | Gurpreet's hug, Farida, bench, shelter (approved); tea glass; real train | "₹12,000", 100 px, navy | Friends in the middle, train from the right | Sky above; the gap at his feet in shot 8 |
+| 9 to 11 | Cream `#FFF3D6` | Farida's notebook, calendar page, phone, ₹3,000 coins | "₹3,000 a month" and "Same ₹12,000", 100 px, navy; the number in Teal Dark | Notebook fills the lower half, words above it | Page middle for the coins |
+| 12 | Navy: the title | Night, stars, the real train with lit windows (exist) | "All in, or tin by tin?", 125 px, white and mint. "SIP or lump sum?", 54 px, white | Title in the middle, train low | Sky round the title |
+| 13, 14 | Morning sand | Platform, real train leaving, toolbox | None | Friends left, line running to the right | Sky at the right, where the train gets small |
+| 15 to 17 | Mint Wash | `notebook()`, toy track (approved). `closedcoach()`, `toy-coach.png`: **needs a yes**. Tins of every colour | "Pretend money", 100 px. "Mutual fund" on the coach's sign, 54 px, Teal Dark | Coach large in the middle | Above the coach |
+| 18 to 22 | Mint Wash | Track, price `board()`, `cloud()`, engine with lamps (approved) | "Height = price", 100 px. "?", 160 px | Track across the picture, board at the top | Top right |
+| 23, 24 | Cream | Flat track, four stations (approved), flag (new) | "1, 2, 3, 4" on the calendar pages, 48 px | Corner to corner | Above the track |
+| 25 | Mint Wash, no rails | Water tank from `house.py` | None | Tank left, friends right | A wide space round the tank |
+| 26 to 28 | Cream | Toy carrier and clip, real carrier with the laddoo (approved) | "₹12,000", 100 px. "Lump sum", 100 px, Teal Dark | Toy carrier left, Gurpreet right | Beside the laddoo's lid in shot 28 |
+| 29 to 32 | Mint Wash | Farida's tins, stations, phone. SIP letters (new) | "SIP", 125 px. Its three words, 90 px, first letters in Teal Dark | Letters in the middle, one on each tin | Everything round the letters |
+| 33 | Mint Wash | `toy-coach.png`, both doors open: **needs a yes** | "Two ways, one train", 98 px, "one train" in Teal Dark | Words above the roof, engine at the right | The strip between words and roof |
+| 34 to 39 | **Track 1: sand yellow `#F8E3B0`** | Toy track, open toy wagon, stations, clock | "Who ends with more?", 100 px. Prices on navy signs, 50 px | Track in the lower half, friends as giants behind it | Top middle for the words |
+| 40 | Sand yellow | `toy-results.png` (approved): the train is parked past station 4 | "₹14,400" and "₹13,200", 100 px, navy, the same size | Side by side in the upper half, face and name beside each | Between the numbers and the track |
+| 41 | **Track 2: teal `#0B9B91`** | Track as a bowl | "Guess again", 100 px, white | Bowl low, words above | Inside the bowl |
+| 42 to 47 | Light teal `#BFEEDD` inside, teal outside the windows | `toy-coach-inside.png`: **needs a yes**. Station clock over the door | Price on the board, 60 px. Value under each tin, 34 px | Gurpreet's window and seat left, Farida's right, door between | The floor (captions) |
+| 48 | Teal | Coach roof, bowl behind | "₹12,000" and "₹13,500", 100 px, white, the same size | Same places as in shot 40 | As shot 40 |
+| 49 to 51 | Teal | Magnifying glass, phone, calendar page (exist) | None | Two faces, close | Top right |
+| 52 to 57 | **Track 3: pale rain blue `#CFE3EA`** | Low track, rain, coach from outside with wet windows, wheels large | Prices on signs, 50 px | Track low, a lot of sky | The sky: nobody finds a hill there |
+| 58 | Rain blue, nothing else | The two friends only. Then the results | "₹9,600" and "₹11,400", 100 px, navy. "Put in ₹12,000", 34 px | Friends in the middle. Numbers at each side of them, after the still second | Everything else, on purpose |
+| 59 to 61 | Rain blue, one step darker ground | Friends sitting (**needs a yes**), tins with coins, calendar days with legs | "−₹2,400" and "−₹600", 90 px, navy, not red. "Less on one day" and "Both can lose", 100 px | Friends in the middle, tins at each side | Above their heads |
+| 62 | Cream, each track in its own colour | Three tracks as one line, cloud | "Any shape", 100 px | Line across, cloud at the right | Top left and top middle |
+| 63, 64 | Gold `#D7A94B`, once | Toy cup and lid (new) | None | Cup in the middle | Round the cup |
+| 65 to 69 | Mint Wash, left; cream, right | Two taps, drip, splash (new) | "Monthly, or all at once?", 90 px, one half at each tap. "Comes monthly", "Came all at once", 90 px | One tap on each side | Middle, for the faces |
+| 70 to 75 | Cream | Toy track split in two, toy carrier apart | "All in now" and "Spread it out", 90 px, the same size | Left track, then right track | The sky over each hill |
+| 76 to 78 | Evening: Deep Blue `#122945` above, lamps in gold | Evening station, old toy trains in pairs (**need a yes**) | "Past studies" and "Not a promise", 90 px, white | Low platform one small step down | Dark sky for the words and the small print |
+| 79 to 83 | Teal Dark `#087F78` | Cap, two tickets, punch, mended pipe (new); water tank | "Bad-day money", "Costly loans?", "Needed soon?", 86 px. "3 things to ask first", 60 px on the ticket | Tickets large in front, friends behind | One side for the object being asked about |
+| 84, 85 | Mint Wash, a lot of sky | Toy train with an empty seat, tank, pipe, calendar | "No rush", 100 px, Teal Dark | Farida close, line running away | Half the picture: calm sky |
+| 86 to 89 | Sand: **the same as shots 1, 8 and 4** | Same platform and wagon as the hook | None | Same places as in the hook | Same as the hook |
+| 90 to 94 | Cream | Real carrier open, with steam and food (approved; dal changed on 29 December) | "Lunch!", 125 px, navy | Carrier in the middle as in shot 4, then the four tins from above (new view) | Above the steam |
+| 95, 96 | Navy night, hills | Money house from `house.py`, phone | "My Finance Check", 100 px, white. Address, 54 px, mint | House on the hill at the right, words left, at least 380 px from the left edge | Watermark, the line of the small print |
+| 97, 98 | Navy night | Approved logo, reversed; the look of `Basic/youtube-end.mp4`; real train | "Learn. Experiment. Grow.", 90 px, white | Logo in the middle, two places under it, train at the bottom | The two places for YouTube's links |
+
+### Clashes between the storyboard and the rules
+
+1. **Dance and lids (shots 2 to 4).** Carrier over his head, then his face just above it. Solved: it comes down during the fall.
+2. **Gold and green.** The brand says never use them for sure profit. So the rising and falling numbers stay navy.
+3. **Shot 63 in gold** is the only gold background. If it feels like a prize, use cream.

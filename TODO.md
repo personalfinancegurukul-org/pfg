@@ -34,7 +34,7 @@ Last updated 29 December 2026. The design (now `docs/design/v9`) is approved and
 2. **More detailed characters.** A more detailed Arnav is drawn (`docs/design/arnav-polish.html`, made by `docs/design/source/arnav_detail.py`). Waiting for the user's yes before doing the other four or putting any on the pages.
 
 ## Design still to do
-- [ ] SIP vs lump sum video, "All in, or tin by tin?" (5:00, wide): folder `videos/sip-vs-lump-sum/`. The user approved the words (`02-script/script-v2.md`), the tiffin and toy train idea and My Finance Check as the ending on 29 December 2026. Now: storyboard and the two main drawings. Then, each after a yes: voices, the 10-second hook, the rest. A finance expert must check the script and My Finance Check before it is posted.
+- [ ] SIP vs lump sum video, "All in, or tin by tin?" (5:00, wide): folder `videos/sip-vs-lump-sum/`. The user approved the words (`02-script/script-v2.md`), the tiffin and toy train idea and My Finance Check as the ending on 29 December 2026. The storyboard (98 shots) and the first four drawings were approved the same day. Now: drawing fixes, the toy coach and the 10-second hook. Then, each after a yes: voices, the rest. A finance expert must check the script and My Finance Check before it is posted.
 - [ ] Rule of 72 video, the first with the 16 agents: folders are ready in `videos/rule-of-72/`, with the old lesson outline in `02-script/original-script.md`. Next: the brief and the facts. Ask before starting.
 - [x] Left side panel on every logged-in page (v8): then the menu. On phones the menu button opens it. On desktop it collapses to icons with "PFG".
 - [x] Profile (`docs/design/v8/17-profile.html`) and change password (`docs/design/v8/18-change-password.html`), opened from the account menu.
