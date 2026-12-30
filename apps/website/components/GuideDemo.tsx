@@ -1,6 +1,6 @@
 'use client'
 import { useState } from 'react'
-import { GROWTH, RETIRED, extraCost, monthly, pot, youPay } from '@/lib/guide-sums'
+import { GROWTH, RETIRED, extraCost, monthly, pot, sweep, youPay } from '@/lib/guide-sums'
 import { PRICE_RISE, count, short } from '@/lib/health'
 import { rupees } from '@/lib/money'
 
@@ -32,6 +32,12 @@ const DEMOS = {
     sliders: [money('You put in once', 10000, 1000000, 10000, 100000), time('For how long', 1, 30, 20)],
     says: ([a, y]) => `A fund that costs 1% more could take about ${short(extraCost(a, y))}.`,
     note: `We assumed ${GROWTH}% growth a year before the extra cost. Real growth changes, and can be a loss.`,
+  },
+  sweep: {
+    sliders: [money('Money in your savings account', 0, 300000, 5000, 80000)],
+    says: ([b]) => (sweep(b) ? `${rupees(sweep(b))} would move to an FD.` : 'Nothing moves. You’re under the limit.'),
+    lines: ([b]) => [['Stays in savings', rupees(b - sweep(b))], ['Earns the FD rate', rupees(sweep(b))]],
+    note: 'With one big bank’s limits in December 2026: over ₹50,000, it leaves at least ₹35,000. Yours may differ.',
   },
   bill: {
     sliders: [money('Hospital bill', 50000, 2000000, 50000, 800000), money('Your cover for the year', 100000, 2000000, 100000, 500000)],

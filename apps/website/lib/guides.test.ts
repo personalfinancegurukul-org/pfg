@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { existsSync } from 'node:fs'
 import test from 'node:test'
 import { GUIDES } from './guides.ts'
-import { extraCost, monthly, once, pot, youPay } from './guide-sums.ts'
+import { extraCost, monthly, once, pot, sweep, youPay } from './guide-sums.ts'
 
 const near = (a: number, b: number) => assert.ok(Math.abs(a - b) <= Math.abs(b) * 0.005, `${a} is not about ${b}`)
 
@@ -17,6 +17,12 @@ test('the figures written in the guides', () => {
   near(pot(40000, 25, 6).pot, 51500000) // ₹5.15 crore
   assert.equal(pot(40000, 25, 6).today, 12000000)
   assert.equal(12800 + 6500 + 1500 + 3000 + 6200, 30000)
+})
+test('auto sweep', () => {
+  assert.equal(sweep(80000), 45000)
+  assert.equal(sweep(50000), 0) // only above the limit
+  assert.equal(sweep(52000), 15000)
+  assert.equal(45000 * (6 - 2.5) / 100, 1575)
 })
 test('hospital bills', () => {
   assert.equal(youPay(800000, 500000), 300000)

@@ -1,5 +1,5 @@
 import { Guide, Says, Sums, Taps, guideMeta } from '@/components/Guide'
-import { NomineeDemo } from '@/components/NomineeDemo'
+import { PickDemo } from '@/components/PickDemo'
 
 export const metadata = guideMeta('bank-account-nominee')
 
@@ -21,7 +21,7 @@ const ASK: [string, string][] = [
 
 export default function Page() {
   return (
-    <Guide slug="bank-account-nominee" demo={<NomineeDemo />} next={['emergency-fund', 'health-insurance']}
+    <Guide slug="bank-account-nominee" demo={<PickDemo kind="nominee" />} next={['nominee-or-legal-heir', 'forgotten-bank-account']}
       answer={<>A nominee is the person the bank can pay if you die. Without one, your family <b>can still claim the money</b>, but with more papers, at a very hard time. Tap to see the difference.</>}>
       <section>
         <h2>What does a nominee do?</h2>

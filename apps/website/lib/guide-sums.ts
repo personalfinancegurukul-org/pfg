@@ -13,6 +13,8 @@ export const once = (amount: number, years: number, rate = GROWTH) => amount * (
 export const extraCost = (amount: number, years: number) => once(amount, years) - once(amount, years, GROWTH - 1)
 /** What is left to pay on a hospital bill. The co-pay is taken from the bill, then the cover's limit applies. */
 export const youPay = (bill: number, cover: number, copay = 0) => bill - Math.min(cover, bill * (1 - copay / 100))
+/** What auto sweep moves to an FD: over a limit of ₹50,000 it leaves at least ₹35,000 and moves the rest in steps of ₹5,000 (SBI's page, December 2026). */
+export const sweep = (balance: number) => balance > 50000 ? Math.floor((balance - 35000) / 5000) * 5000 : 0
 /** Savings are assumed to grow only as fast as prices, so the pot is simply the months to cover. */
 export function pot(needs: number, years: number, rise: number) {
   const then = once(needs, years, rise)

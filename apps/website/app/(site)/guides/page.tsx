@@ -1,11 +1,10 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import { GuideList } from '@/components/GuideList'
 import { Curve, Footer, Nav } from '@/components/Site'
-import { GUIDES } from '@/lib/guides'
 
 export const metadata: Metadata = {
   title: 'Money guides in simple words',
-  description: 'Short guides for adults in India: bank nominees, salary, the 50/30/20 rule, emergency fund, compound interest, mutual funds, health insurance and retirement.',
+  description: 'Short guides for adults in India: bank nominees, old accounts, UPI, salary, the 50/30/20 rule, emergency fund, compound interest, mutual funds, health insurance and retirement.',
 }
 
 export default function Guides() {
@@ -22,14 +21,7 @@ export default function Guides() {
         <Curve fill="#fff" />
       </header>
       <main className="w">
-        <ul className="gl">
-          {Object.entries(GUIDES).map(([slug, g]) => (
-            <li key={slug}>
-              <img src={`/art/${g.art}.svg`} alt="" loading="lazy" width={120} height={90} />
-              <div><h2><Link href={`/guides/${slug}`}>{g.title}</Link></h2><p>{g.about.split('. ')[0].replace(/\.$/, '')}.</p></div>
-            </li>
-          ))}
-        </ul>
+        <GuideList />
       </main>
       <Curve fill="var(--navy)" />
       <Footer />
