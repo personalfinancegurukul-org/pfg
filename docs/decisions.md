@@ -2,6 +2,12 @@
 
 Where Claude disagreed or saw a risk, what it suggested, and what was decided. Newest first. **Open** means the user hasn't decided yet.
 
+## 31 December 2026
+
+| Topic | Asked for | Claude's concern or suggestion | Outcome |
+|---|---|---|---|
+| New script for 1.1 | An 11-minute script on the economy, banks and financial health, then with our own characters and made better | "The ₹80,000 card" is already approved and made as video 1 of 1.1, and both say that income alone isn't financial health. Suggested keeping both, with this one beside it as a longer video. Cut to about 7 minutes | **Open.** Script written, `videos/m01-1-economy-and-you` |
+
 ## 30 December 2026
 
 | Topic | Asked for | Claude's concern or suggestion | Outcome |
