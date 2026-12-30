@@ -73,7 +73,7 @@ export default function Welcome() {
               <img src="/art/welcome.jpg" alt="" width={1000} height={562} />
               <span><Play />Watch the welcome video<small>5 min</small></span>
             </a>
-            <p className="wr">Prefer to read? <Link href="/guides/welcome-to-personal-finance-gurukul">Read it as an article</Link></p>
+            <p className="wr">New: <Link href="/guides/welcome-to-personal-finance-gurukul">Play the story</Link></p>
             </div>
           </div>
         </div>

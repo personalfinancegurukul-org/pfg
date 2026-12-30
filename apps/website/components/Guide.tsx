@@ -7,9 +7,9 @@ import { GuideFrame } from './GuideFrame'
 
 export const guideMeta = (slug: Slug): Metadata => ({ title: GUIDES[slug].title, description: GUIDES[slug].about })
 
-/** One guide: the short answer and a slider on top, then the details. next: guides to read after it. */
-export function Guide({ slug, answer, demo, next, children }: { slug: Slug; answer: ReactNode; demo: ReactNode; next: Slug[]; children: ReactNode }) {
-  const { title, end, about } = GUIDES[slug]
+/** What Google reads about a guide. */
+export function ForSearch({ slug }: { slug: Slug }) {
+  const { title, about } = GUIDES[slug]
   const us = { '@type': 'Organization', name: 'Personal Finance Gurukul', url: SITE }
   const forSearch = {
     '@context': 'https://schema.org',
@@ -18,9 +18,15 @@ export function Guide({ slug, answer, demo, next, children }: { slug: Slug; answ
       { '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ['Money guides', '/guides'], [title, `/guides/${slug}`]].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + path })) },
     ],
   }
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(forSearch) }} />
+}
+
+/** One guide: the short answer and a slider on top, then the details. next: guides to read after it. */
+export function Guide({ slug, answer, demo, next, children }: { slug: Slug; answer: ReactNode; demo: ReactNode; next: Slug[]; children: ReactNode }) {
+  const { title, end } = GUIDES[slug]
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(forSearch) }} />
+      <ForSearch slug={slug} />
       <GuideFrame here={slug} recommended={recommend(slug, next)}>
         <div className="gp nv">
           <Link className="gx" href="/guides"><span aria-hidden="true">✕</span> Close, see all guides</Link>
