@@ -21,8 +21,8 @@ export function Nav() {
   return (
     <div className="top0"><nav aria-label="Main">
       <Logo />
-      <Link className="o x" href="/#house">Your money house</Link>
       <Link className="o x" href="/road">What you’ll learn</Link>
+      <Link className="o x" href="/guides">Money guides</Link>
       <Link className="o x" href="/our-story">Our story</Link>
       <Link className="o lg" href="/sign-up">Log in</Link>
       <Link className="btn s" href="/finance-check">Check my finances</Link>

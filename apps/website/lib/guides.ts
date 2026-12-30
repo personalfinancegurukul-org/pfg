@@ -1,6 +1,7 @@
 // The guides for people who search for a money question. A new one needs a line here and a page in app/(site)/guides.
 // title and about are what Google shows; end is the part of the title in mint; art is the picture on /guides
 export const GUIDES = {
+  'bank-account-nominee': { title: 'Bank account nominee: why and how', end: 'why and how', art: 'road-5', about: 'A nominee is the person your bank can pay if you die. See what your family needs with and without one, and how to check yours today. For India.' },
   'manage-monthly-salary': { title: 'How to manage your monthly salary', end: 'monthly salary', art: 'place-0', about: 'Give every rupee a job before the month begins: needs, yearly costs, savings, then fun. A simple plan with a ₹30,000 example, for adults in India.' },
   '50-30-20-rule': { title: 'The 50/30/20 rule, in rupees', end: 'in rupees', art: 'grow', about: 'Half your take-home pay for needs, 30% for wants and 20% for savings. See it for your own salary, and how to change it when rent is high.' },
   'emergency-fund': { title: 'How much emergency fund do I need?', end: 'do I need?', art: 'place-3', about: 'Three months of costs, or six if others depend on you. Work out your number, where to keep the money and how to build it slowly. For India, in simple words.' },
