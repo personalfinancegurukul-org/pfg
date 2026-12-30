@@ -44,7 +44,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;heigh
 input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--tdk);border:7px solid #fff;box-shadow:0 0 0 2px var(--tdk)}
 .hg{display:grid;grid-template-columns:1fr 1.02fr;gap:clamp(30px,4vw,68px);align-items:center;padding-top:clamp(20px,3vw,44px)}
 .scene{display:block;width:100%;height:clamp(280px,27vw,460px);margin-top:26px}
-.hero .cv{margin-top:calc(-1*clamp(44px,7vw,100px))}
+.hero .cv{margin-top:calc(-1*clamp(44px,7vw,100px))}.hero .cta{row-gap:30px}
 .pad{padding-block:clamp(50px,6vw,90px)}
 .jr{background:var(--cream)}.map{display:block;width:100%;height:auto;margin-top:10px}
 .lab{display:grid;grid-template-columns:repeat(6,1fr);max-width:1440px;margin:auto;padding-inline:1vw;text-align:center;gap:10px}
@@ -162,7 +162,7 @@ dialog .bar{margin:14px 0 22px}dialog h2{font-size:clamp(25px,3.4vw,34px);outlin
 @media(min-width:641px){.bd .ad{display:none}}
 /* phones: most visitors are here. Nothing to swipe sideways, the question near the top, the main button always in reach */
 @media(max-width:640px){
-html{scroll-padding-bottom:96px}.dk,nav .lg{display:none!important}.cta .btn,.end .btn{width:100%}.cta{margin-top:20px}.lead{margin-top:12px}footer{padding-bottom:28px}footer .w{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:36px}nav.fn{grid-template-columns:1fr 1fr;gap:16px}.fn a{min-height:44px}
+html{scroll-padding-bottom:96px}.dk,nav .lg{display:none!important}.cta .btn,.end .btn{width:100%}.cta{margin-top:20px}.hero .cta{row-gap:20px}.lead{margin-top:12px}footer{padding-bottom:28px}footer .w{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:36px}nav.fn{grid-template-columns:1fr 1fr;gap:16px}.fn a{min-height:44px}
 .mn{display:block;border:0;position:relative}.mn summary{padding:0;min-height:44px;align-items:center;gap:8px;color:#fff;font-size:16px}.mn summary::after{border-color:var(--mint);width:9px;height:9px;margin:0 3px 5px}.mn[open] summary::after{margin:5px 3px 0}.mn div{position:absolute;right:0;top:50px;z-index:5;width:240px;background:#fff;border-radius:18px;padding:8px 0;box-shadow:0 18px 50px #0008}.mn a{display:flex;align-items:center;min-height:50px;padding:0 20px;font-weight:700;color:var(--navy);text-decoration:none}
 .hs{gap:22px;padding-top:8px}.demo{border-radius:22px;padding:14px 18px}.demo .mh{height:150px;margin-bottom:10px}.demo label{font-size:16px}.demo input{height:44px}.hero .scene{height:160px;margin-top:14px}
 #house{padding-top:6px}.tw.hz{overflow:visible;margin-top:10px}.hz>div{min-width:0}.hz .trn{display:none}.hz ol{display:block;margin:0;text-align:left}.hz li{display:grid;grid-template-columns:112px minmax(0,1fr);column-gap:16px;padding:12px 20px;border-bottom:2px solid #0b1b3214}.hz li:last-child{border:0}.hz .ph{display:block;width:112px;height:128px;grid-row:1/5;align-self:center}.hz b{font-size:20px;align-self:end}.hz span{grid-column:2}.like{margin-top:4px}
