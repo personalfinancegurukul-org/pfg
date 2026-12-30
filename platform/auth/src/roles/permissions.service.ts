@@ -10,10 +10,10 @@ export function createPermissions({ database }: Settings) {
   async function permissionsOf(userId: string): Promise<Permission[]> {
     const { rows } = await database.query(
       `select p.permission_id, p.permission_code, p.display_name, p.module
-       from auth.users u
-       join auth.roles r using (role_id)
-       join auth.role_permissions rp using (role_id)
-       join auth.permissions p using (permission_id)
+       from platform_auth.users u
+       join platform_auth.roles r using (role_id)
+       join platform_auth.role_permissions rp using (role_id)
+       join platform_auth.permissions p using (permission_id)
        where u.user_id = $1 and u.is_active and r.is_active and p.is_active
        order by p.permission_code`,
       [userId],
@@ -38,16 +38,16 @@ export function createPermissions({ database }: Settings) {
   const makeSuperAdmin = (email: string) =>
     database.transaction(async (db) => {
       const { rows } = await db.query(
-        `update auth.users set role_id = (select role_id from auth.roles where role_code = 'SUPER_ADMIN'), updated_at = now()
+        `update platform_auth.users set role_id = (select role_id from platform_auth.roles where role_code = 'SUPER_ADMIN'), updated_at = now()
          where lower(email) = lower($1) and email_verified_at is not null and is_active returning user_id`,
         [email.trim()],
       )
       if (!rows[0]) return false
-      await db.query(`update auth.roles set is_active = true where role_code = 'SUPER_ADMIN'`)
-      await db.query(`update auth.permissions set is_active = true where module = 'AUTH'`)
+      await db.query(`update platform_auth.roles set is_active = true where role_code = 'SUPER_ADMIN'`)
+      await db.query(`update platform_auth.permissions set is_active = true where module = 'AUTH'`)
       await db.query(
-        `insert into auth.role_permissions (role_id, permission_id)
-         select role_id, permission_id from auth.roles, auth.permissions where role_code = 'SUPER_ADMIN' and module = 'AUTH' on conflict do nothing`,
+        `insert into platform_auth.role_permissions (role_id, permission_id)
+         select role_id, permission_id from platform_auth.roles, platform_auth.permissions where role_code = 'SUPER_ADMIN' and module = 'AUTH' on conflict do nothing`,
       )
       await note(db, 'role-added', rows[0].user_id, undefined, 'SUPER_ADMIN, by a command on the server')
       return true

@@ -22,7 +22,7 @@ export async function note(db: Query, action: Action, userId: UserId | null, vis
     installed: v?.installed, app_version: v?.appVersion, app_build: v?.appBuild, done_by: doneBy,
   }
   const values = Object.values(row).map((value) => value ?? null)
-  await db.query(`insert into auth.security_events (${Object.keys(row)}) values (${values.map((_, i) => `$${i + 1}`)})`, values)
+  await db.query(`insert into platform_auth.security_events (${Object.keys(row)}) values (${values.map((_, i) => `$${i + 1}`)})`, values)
 }
 
 const MOST_PER_IP = 50 // in 15 minutes. High, because many Indian phones share one IP
@@ -32,7 +32,7 @@ export async function tooManyFrom(db: Query, { ip }: Visitor) {
   if (!ip) return false
   // One home can use any address in an IPv6 /64, so those count as one.
   const { rows } = await db.query(
-    `select count(*)::int as n from auth.security_events
+    `select count(*)::int as n from platform_auth.security_events
      where happened_at > now() - interval '15 minutes'
        and action in ('login-refused', 'code-refused', 'email-sent')
        and ip <<= set_masklen($1::inet, case family($1::inet) when 6 then 64 else 32 end)`,

@@ -29,6 +29,8 @@ Every app, shared package, backend module and outside library has one line here.
 | `@fontsource-variable/manrope` | The brand font, from our own address | The font comes from another company’s server |
 | `hono` | A small way to answer backend requests | We write our own request handling |
 | `@hono/node-server` | Runs Hono with Node | The backend can’t start on a computer |
+| `nodemailer`, `@types/nodemailer` | Sends the codes through any mail service | We write the email protocol ourselves |
+| `@vercel/functions` | Lets Vercel finish an email, and close database connections, before it pauses the backend | Sign-up codes may never arrive |
 | `pg`, `@types/pg` | Talks to Postgres | We write the database connection ourselves |
 | `@node-rs/argon2` | Turns passwords into hashes that are slow to guess | A leaked database gives away passwords |
 | `@electric-sql/pglite` | A Postgres inside the tests | Login can't be tested without Docker |

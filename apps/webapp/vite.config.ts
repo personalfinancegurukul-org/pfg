@@ -7,7 +7,9 @@ export default defineConfig({
   server: { port: 3001, strictPort: true, proxy: { '/api': 'http://localhost:3002' } },
   resolve: { tsconfigPaths: true },
   plugins: [
-    tanstackStart({ router: { basepath: '/learn' }, prerender: { enabled: true, crawlLinks: false, failOnError: true } }),
+    // maskPath must differ from '/', or the fallback page replaces the home page.
+    // Pages are prepared at build time. _shell.html opens the rest, such as a lesson: vercel.json sends them there.
+    tanstackStart({ router: { basepath: '/learn' }, prerender: { enabled: true, crawlLinks: false, failOnError: true }, spa: { enabled: true, maskPath: '/?shell', prerender: { outputPath: '/_shell' } } }),
     react(),
   ],
 })

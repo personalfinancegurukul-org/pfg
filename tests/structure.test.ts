@@ -45,7 +45,7 @@ test('every app and package lists what it uses', () => {
 const part = (path: string, folder: string) => path.match(new RegExp(`/src/${folder}/([^/]+)`))?.[1]
 
 test('backend modules use each other only through index.ts', () => {
-  none((i) => part(i.to, 'modules') && part(i.to, 'modules') !== part(i.path, 'modules') && !i.to.endsWith('/index.ts'))
+  none((i) => i.home === 'apps/backend' && part(i.to, 'modules') && part(i.to, 'modules') !== part(i.path, 'modules') && !i.to.endsWith('/index.ts'))
 })
 
 test('only backend modules use the database', () => {
@@ -57,7 +57,7 @@ test('quiz answers stay in the backend', () => none((i) => i.to === '@pfg/conten
 test('the platform never uses a product’s code', () => none((i) => i.home.startsWith('platform/') && i.to.startsWith('@pfg/')))
 
 test('auth and each backend module own their tables and never touch another’s', () => {
-  const owners = [...folders('platform').map((p) => [p, p.split('/').at(-1)!]), ...folders('apps/backend/src/modules').map((m) => [m, `pfg_${m.split('/').at(-1)}`])]
+  const owners = [...folders('platform').map((p) => [p, `platform_${p.split('/').at(-1)}`]), ...folders('apps/backend/src/modules').map((m) => [m, `pfg_${m.split('/').at(-1)}`])]
   const schemas = owners.map(([, own]) => own).join('|')
   const bad = owners.flatMap(([m, own]) => {
     if (!existsSync(`${m}/tables`)) return []
@@ -65,7 +65,8 @@ test('auth and each backend module own their tables and never touch another’s'
       const sql = readFileSync(`${m}/tables/${f}`, 'utf8').replace(/--.*/g, '')
       const used = [...sql.matchAll(new RegExp(`\\b(${schemas}|public)\\s*\\.`, 'g'))].map(([, s]) => s)
       const bare = [...sql.matchAll(/\b(?:table|references)\s+(?:if (?:not )?exists\s+)?(\w+)(?![\w.])/gi)].map(([, t]) => t)
-      return [...used.filter((s) => s !== own), ...bare].map((s) => `${m}/tables/${f} uses ${s}`)
+      const locked = [...sql.matchAll(/create table (\S+)/g)].map(([, t]) => t).filter((t) => !new RegExp(`alter table ${t}\\s+enable row level security`).test(sql)).map((t) => `no lock on ${t}`)
+      return [...used.filter((s) => s !== own), ...bare, ...locked].map((s) => `${m}/tables/${f} uses ${s}`)
     })
   })
   assert.deepEqual(bad, [])

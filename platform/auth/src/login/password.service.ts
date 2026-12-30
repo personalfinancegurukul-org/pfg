@@ -15,11 +15,11 @@ export function createPasswords(settings: Settings, { startSession }: Sessions) 
   const nobody = hash(randomBytes(16).toString('hex'))
 
   const findByEmail = async (db: Query, email: string) =>
-    (await db.query('select user_id, password_hash, email_verified_at, is_active from auth.users where lower(email) = $1', [email])).rows[0]
+    (await db.query('select user_id, password_hash, email_verified_at, is_active from platform_auth.users where lower(email) = $1', [email])).rows[0]
 
   const mayEmail = async (db: Query, userId: UserId) => {
     const { rows } = await db.query(
-      `select count(*)::int as n from auth.security_events where user_id = $1 and action = 'email-sent' and happened_at > now() - interval '1 day'`,
+      `select count(*)::int as n from platform_auth.security_events where user_id = $1 and action = 'email-sent' and happened_at > now() - interval '1 day'`,
       [userId],
     )
     return rows[0].n < MOST_EMAILS
@@ -35,9 +35,10 @@ export function createPasswords(settings: Settings, { startSession }: Sessions) 
   /** Doesn't wait, because a slower answer would show that the email has an account. */
   function send(email: Email | undefined) {
     if (!email) return
-    Promise.resolve()
+    const sending = Promise.resolve()
       .then(() => settings.sendEmail(email))
       .catch(() => console.error(`Auth could not send a ${email.kind} email`)) // the error itself might contain the code
+    settings.finishLater?.(sending)
   }
 
   const refuseCode = async (userId: UserId | null, visitor: Visitor, reason: string) => {
@@ -54,7 +55,7 @@ export function createPasswords(settings: Settings, { startSession }: Sessions) 
   /** Counts the try before checking it, so many guesses at once still get only three. The caller clears the count when it was right. */
   async function tryPassword(user: { user_id: UserId; password_hash: string }, typed: string, visitor: Visitor): Promise<'right' | 'wrong-password' | 'locked'> {
     const { rows } = await database.query(
-      `update auth.users set
+      `update platform_auth.users set
          failed_logins = case when locked_until is null then failed_logins + 1 else 1 end,
          locked_until = case when locked_until is null and failed_logins + 1 >= 3 then now() + interval '15 minutes' end
        where user_id = $1 and (locked_until is null or locked_until <= now())
@@ -73,7 +74,7 @@ export function createPasswords(settings: Settings, { startSession }: Sessions) 
     const passwordHash = await hash(password)
     const message = await database.transaction(async (db): Promise<Email | undefined> => {
       const { rows } = await db.query(
-        `insert into auth.users (name, email, password_hash, language) values ($1, $2, $3, $4)
+        `insert into platform_auth.users (name, email, password_hash, language) values ($1, $2, $3, $4)
          on conflict (lower(email)) do nothing returning user_id`,
         [name, email, passwordHash, language],
       )
@@ -92,7 +93,7 @@ export function createPasswords(settings: Settings, { startSession }: Sessions) 
       }
       // They never finished signing up, so start again with what was typed now.
       await db.query(
-        `update auth.users set name = $2, password_hash = $3, language = $4, failed_logins = 0, locked_until = null, updated_at = now()
+        `update platform_auth.users set name = $2, password_hash = $3, language = $4, failed_logins = 0, locked_until = null, updated_at = now()
          where user_id = $1 and email_verified_at is null`,
         [user.user_id, name, passwordHash, language],
       )
@@ -115,7 +116,7 @@ export function createPasswords(settings: Settings, { startSession }: Sessions) 
     const token = await database.transaction(async (db) => {
       if (!(await useCode(db, codeId))) return undefined
       const { rows } = await db.query(
-        `update auth.users set email_verified_at = now(), failed_logins = 0, locked_until = null, updated_at = now()
+        `update platform_auth.users set email_verified_at = now(), failed_logins = 0, locked_until = null, updated_at = now()
          where user_id = $1 and password_hash = $2 and email_verified_at is null and is_active returning user_id`,
         [user.user_id, user.password_hash],
       )
@@ -140,7 +141,7 @@ export function createPasswords(settings: Settings, { startSession }: Sessions) 
     const result = await database.transaction(async (db) => {
       // Fails if the password was changed or the person switched off since we looked.
       const saved = await db.query(
-        `update auth.users set failed_logins = 0, locked_until = null
+        `update platform_auth.users set failed_logins = 0, locked_until = null
          where user_id = $1 and password_hash = $2 and is_active returning email_verified_at`,
         [user.user_id, user.password_hash],
       )
@@ -176,7 +177,7 @@ export function createPasswords(settings: Settings, { startSession }: Sessions) 
       if (!(await useCode(db, codeId))) return false
       // The code came from their inbox, so the email is verified too.
       await db.query(
-        `update auth.users set password_hash = $2, email_verified_at = coalesce(email_verified_at, now()), failed_logins = 0, locked_until = null, updated_at = now()
+        `update platform_auth.users set password_hash = $2, email_verified_at = coalesce(email_verified_at, now()), failed_logins = 0, locked_until = null, updated_at = now()
          where user_id = $1`,
         [user.user_id, passwordHash],
       )
@@ -200,12 +201,12 @@ export function createPasswords(settings: Settings, { startSession }: Sessions) 
     const passwordHash = await hash(newPassword)
     const done = await database.transaction(async (db) => {
       const { rows } = await db.query(
-        `update auth.users set password_hash = $3, failed_logins = 0, locked_until = null, updated_at = now()
+        `update platform_auth.users set password_hash = $3, failed_logins = 0, locked_until = null, updated_at = now()
          where user_id = $1 and password_hash = $2 and is_active returning user_id`,
         [user.user_id, user.password_hash, passwordHash],
       )
       if (!rows[0]) return false // changed by someone else in the same moment
-      await db.query(`update auth.one_time_codes set used_at = now() where user_id = $1 and purpose = 'reset-password' and used_at is null`, [user.user_id])
+      await db.query(`update platform_auth.one_time_codes set used_at = now() where user_id = $1 and purpose = 'reset-password' and used_at is null`, [user.user_id])
       await note(db, 'password-changed', user.user_id, visitor)
       await endSessionsOf(db, user.user_id, visitor, { except: visitor.sessionId })
       return true

@@ -1,7 +1,8 @@
 import type { Visit } from '@pfg/contracts'
 import { deviceOf } from '@platform/auth'
-import { type Context, Hono } from 'hono'
+import { Hono } from 'hono'
 import { bodyLimit } from 'hono/body-limit'
+import { placeOf } from '../../hosting.ts'
 
 type Query = { query(sql: string, values?: unknown[]): Promise<{ rows: any[] }> }
 
@@ -13,15 +14,6 @@ const slug = (x: unknown) => (typeof x === 'string' ? x.toLowerCase().replace(/[
 
 /** Only the site's name, never the page or what someone searched for. */
 const site = (x: unknown) => (typeof x === 'string' && /^[a-z0-9.-]{1,100}$/i.test(x) ? x.toLowerCase().replace(/^www\./, '') : null)
-
-/** Country and state, in the headers AWS CloudFront adds. Empty on your own computer. Check this when hosting is chosen. */
-function placeOf(c: Context) {
-  const read = (header: string) => {
-    const text = c.req.header(header)
-    try { return text ? decodeURIComponent(text).replace(/\p{Cc}/gu, '').slice(0, 60) || null : null } catch { return null }
-  }
-  return { country: read('cloudfront-viewer-country-name'), region: read('cloudfront-viewer-country-region-name') }
-}
 
 /** Saves one row a visit. The browser decides when a visit is new. The IP is never read here. */
 export const visitRoutes = (db: Query) =>

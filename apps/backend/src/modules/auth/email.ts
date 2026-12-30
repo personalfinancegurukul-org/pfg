@@ -1,9 +1,7 @@
 import { appendFile } from 'node:fs/promises'
 import type { Email } from '@platform/auth'
+import { createTransport } from 'nodemailer'
 import { live, settings } from '../../settings.ts'
-
-// Not chosen yet. Until then the backend refuses to start on a real address.
-if (live) throw new Error('Choose an email service before going live: apps/backend/src/modules/auth/email.ts')
 
 const file = new URL('../../../emails.log', import.meta.url)
 
@@ -18,8 +16,22 @@ const words = (email: Email) => {
   }
 }
 
-/** On your own computer, emails are written to apps/backend/emails.log instead of being sent. */
+// SMTP, which every mail service has. To change the service, change the settings, not the code.
+// A live backend without these settings stops at the start, not when somebody waits for a code.
+const from = live ? settings.email.from : ''
+const mailer = live
+  ? createTransport({
+      host: settings.email.host, port: 465, secure: true, auth: { user: settings.email.user, pass: settings.email.key },
+      connectionTimeout: 10_000, greetingTimeout: 10_000, socketTimeout: 15_000,
+    })
+  : undefined
+
+/** On a real address the email is sent. On your own computer, emails are written to apps/backend/emails.log instead of being sent. */
 export async function sendEmail(email: Email) {
   const [subject, text] = words(email)
+  if (mailer) {
+    await mailer.sendMail({ from, to: email.to, subject, text })
+    return
+  }
   await appendFile(file, `${new Date().toLocaleString('en-IN')}\nTo: ${email.to}\nSubject: ${subject}\n\n${text}\n\n---\n`)
 }

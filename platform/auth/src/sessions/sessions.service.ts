@@ -19,7 +19,7 @@ const JWT_MINUTES = 10 // how long we trust a JWT before asking the database aga
 /** SQL: this login, s, of this user, u, still counts. */
 export const ACTIVE = `s.ended_at is null and s.expires_at > now() and u.is_active
   and (s.created_at > now() - interval '${STAFF_HOURS} hours' or not exists (
-    select from auth.role_permissions rp join auth.permissions p using (permission_id) where rp.role_id = u.role_id and p.module = 'AUTH'))`
+    select from platform_auth.role_permissions rp join platform_auth.permissions p using (permission_id) where rp.role_id = u.role_id and p.module = 'AUTH'))`
 
 const hashOf = (token: string) => createHash('sha256').update(token).digest('hex')
 
@@ -37,9 +37,9 @@ export function createSessions(settings: Settings) {
   /** Every way to log in ends here. Returns the token for keepInBrowser, once the transaction is saved. */
   async function startSession(db: Query, userId: UserId, visitor: Visitor) {
     const token = randomBytes(32).toString('base64url')
-    const { rows: used } = await db.query('select count(*)::int as n, bool_or(device_id = $2) as this_one from auth.user_devices where user_id = $1', [userId, visitor.deviceId])
+    const { rows: used } = await db.query('select count(*)::int as n, bool_or(device_id = $2) as this_one from platform_auth.user_devices where user_id = $1', [userId, visitor.deviceId])
     await db.query(
-      `insert into auth.user_devices (user_id, device_id, device_type, platform, manufacturer, model, os, browser, installed, app_version, app_build)
+      `insert into platform_auth.user_devices (user_id, device_id, device_type, platform, manufacturer, model, os, browser, installed, app_version, app_build)
        values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11)
        on conflict (user_id, device_id) do update set device_type = excluded.device_type, platform = excluded.platform, manufacturer = excluded.manufacturer,
          model = excluded.model, os = excluded.os, browser = excluded.browser, installed = excluded.installed, app_version = excluded.app_version,
@@ -47,7 +47,7 @@ export function createSessions(settings: Settings) {
       [userId, visitor.deviceId, visitor.device, visitor.platform, visitor.manufacturer, visitor.model, visitor.os, visitor.browser, visitor.installed, visitor.appVersion, visitor.appBuild],
     )
     const { rows } = await db.query(
-      `insert into auth.sessions (user_id, device_id, token_hash, ip, country, region, city, expires_at)
+      `insert into platform_auth.sessions (user_id, device_id, token_hash, ip, country, region, city, expires_at)
        values ($1, $2, $3, $4, $5, $6, $7, now() + make_interval(days => $8)) returning session_id`,
       [userId, visitor.deviceId, hashOf(token), visitor.ip, visitor.country, visitor.region, visitor.city, DAYS],
     )
@@ -92,7 +92,7 @@ export function createSessions(settings: Settings) {
     // No JWT, or it ran out: ask the database, then give a new one.
     const { rows } = await database.query(
       `select s.session_id, s.last_seen_at < now() - interval '5 minutes' as seen_long_ago, u.user_id, u.name, u.email, u.language
-       from auth.sessions s join auth.users u using (user_id)
+       from platform_auth.sessions s join platform_auth.users u using (user_id)
        where s.token_hash = $1 and ${ACTIVE}`,
       [hashOf(token)],
     )
@@ -102,8 +102,8 @@ export function createSessions(settings: Settings) {
     if (row.seen_long_ago) {
       await database.query(
         `with used as (
-           update auth.sessions set last_seen_at = now(), expires_at = now() + make_interval(days => $2) where session_id = $1 returning user_id, device_id)
-         update auth.user_devices d set last_seen_at = now() from used where d.user_id = used.user_id and d.device_id = used.device_id`,
+           update platform_auth.sessions set last_seen_at = now(), expires_at = now() + make_interval(days => $2) where session_id = $1 returning user_id, device_id)
+         update platform_auth.user_devices d set last_seen_at = now() from used where d.user_id = used.user_id and d.device_id = used.device_id`,
         [row.session_id, DAYS],
       )
       setSession(c, token)
@@ -116,7 +116,7 @@ export function createSessions(settings: Settings) {
 
   /** Saves a new name and puts it in this browser's JWT. Their other devices show it within 10 minutes. */
   async function rename(c: Context, user: User, name: string) {
-    await database.query('update auth.users set name = $2, updated_at = now() where user_id = $1', [user.id, name])
+    await database.query('update platform_auth.users set name = $2, updated_at = now() where user_id = $1', [user.id, name])
     await giveJwt(c, getCookie(c, cookie)!, { ...user, name })
   }
 
@@ -131,7 +131,7 @@ export function createSessions(settings: Settings) {
     forget(c)
     if (!token) return
     await database.transaction(async (db) => {
-      const { rows } = await db.query('update auth.sessions set ended_at = now() where token_hash = $1 and ended_at is null returning user_id, session_id', [hashOf(token)])
+      const { rows } = await db.query('update platform_auth.sessions set ended_at = now() where token_hash = $1 and ended_at is null returning user_id, session_id', [hashOf(token)])
       if (rows[0]) await note(db, 'logged-out', rows[0].user_id, { ...visitorOf(c, settings), sessionId: rows[0].session_id })
     })
   }
@@ -139,7 +139,7 @@ export function createSessions(settings: Settings) {
   /** Logs a person out everywhere. Takes the id other modules know. */
   const endAllSessions = (id: string) =>
     database.transaction(async (db) => {
-      const { rows } = await db.query('select user_id from auth.users where user_id = $1', [id])
+      const { rows } = await db.query('select user_id from platform_auth.users where user_id = $1', [id])
       if (rows[0]) await endSessionsOf(db, rows[0].user_id)
     })
 
@@ -148,6 +148,6 @@ export function createSessions(settings: Settings) {
 
 /** Logs a person out everywhere, or everywhere except one login. doneBy is the admin, if it was one. */
 export async function endSessionsOf(db: Query, userId: UserId, visitor?: Visitor, { except = null, doneBy }: { except?: string | null; doneBy?: string } = {}) {
-  await db.query('update auth.sessions set ended_at = now() where user_id = $1 and ended_at is null and session_id is distinct from $2::uuid', [userId, except])
+  await db.query('update platform_auth.sessions set ended_at = now() where user_id = $1 and ended_at is null and session_id is distinct from $2::uuid', [userId, except])
   await note(db, 'all-sessions-ended', userId, visitor, except ? 'except-this-one' : undefined, doneBy)
 }

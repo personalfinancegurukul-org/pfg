@@ -6,8 +6,8 @@ test('a mobile number is optional, has its country code, and belongs to one pers
   const { join, db, rows } = await start(t)
   await join(asha)
   await join({ ...asha, name: 'Ravi', email: 'ravi@example.com' })
-  const set = (name: string, change: string) => db.exec(`update auth.users set ${change} where name = '${name}'`)
-  assert.deepEqual(await rows('select mobile from auth.users'), [{ mobile: null }, { mobile: null }])
+  const set = (name: string, change: string) => db.exec(`update platform_auth.users set ${change} where name = '${name}'`)
+  assert.deepEqual(await rows('select mobile from platform_auth.users'), [{ mobile: null }, { mobile: null }])
 
   for (const wrong of ['9876543210', '+0123456789', '+91 98765 43210', '']) await assert.rejects(set('Asha', `mobile = '${wrong}'`), wrong)
   await assert.rejects(set('Asha', 'mobile_verified_at = now()'), 'no number to verify')

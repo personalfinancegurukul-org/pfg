@@ -2,7 +2,7 @@
 -- Only this module may read or change these tables.
 -- Save nothing except the consent answer until the privacy page is updated and the person has said yes.
 -- There is no free-text or "details" column on purpose: money amounts and typed words must never come here.
--- user_id is the public_id from platform/auth, with no database link, so this module stands alone.
+-- user_id is platform/auth's user_id, with no database link, so this module stands alone.
 -- That means deleting an account must also call this module: the database won't do it by itself.
 
 create schema pfg_tracking;
@@ -19,17 +19,22 @@ create table pfg_tracking.consents (
 create index consents_newest on pfg_tracking.consents (visitor_id, decided_at desc, consent_id desc);
 create index consents_by_user on pfg_tracking.consents (user_id) where user_id is not null;
 
--- One visit: from opening the site until about 30 minutes without a pulse. The IP is not kept here.
+-- The plain count: one row for each visit to the website, with nothing that says who it was.
+-- visitor_id and user_id stay empty: they are for later, and only after the person has said yes (see consents).
+-- There is no IP column on purpose. The state is worked out from the IP by the hosting, and only the state is kept.
 create table pfg_tracking.visits (
-  visit_id     uuid primary key, -- made by the browser, so sending it twice saves it once
-  visitor_id   uuid not null,
+  visit_id     uuid primary key default gen_random_uuid(),
+  visitor_id   uuid,
   user_id      uuid,
   device_type  text check (device_type in ('phone', 'tablet', 'computer')),
   os           text check (char_length(os) <= 40),
   browser      text check (char_length(browser) <= 40),
   country      text check (char_length(country) <= 60),
   region       text check (char_length(region) <= 60),
+  page         text check (page ~ '^/[^?#]*$' and char_length(page) <= 200), -- the first page they opened
   came_from    text check (came_from !~ '[/?#]' and char_length(came_from) <= 100), -- only the site's name: youtube.com
+  source       text check (source ~ '^[a-z0-9]+(-[a-z0-9]+)*$' and char_length(source) <= 80), -- utm_source in a link we shared
+  medium       text check (medium ~ '^[a-z0-9]+(-[a-z0-9]+)*$' and char_length(medium) <= 80), -- utm_medium
   campaign     text check (campaign ~ '^[a-z0-9]+(-[a-z0-9]+)*$' and char_length(campaign) <= 80),
   started_at   timestamptz not null default now(),
   last_seen_at timestamptz not null default now()
@@ -61,4 +66,11 @@ create table pfg_tracking.events (
   happened_at  timestamptz not null default now()
 );
 create index events_by_visit on pfg_tracking.events (visit_id, happened_at);
+create index events_by_page_view on pfg_tracking.events (page_view_id) where page_view_id is not null;
 create index events_by_action on pfg_tracking.events (action, happened_at);
+
+-- A second lock: anyone who isn't the owner of the tables sees no rows, even if a host opens the database to the internet.
+alter table pfg_tracking.consents   enable row level security;
+alter table pfg_tracking.visits     enable row level security;
+alter table pfg_tracking.page_views enable row level security;
+alter table pfg_tracking.events     enable row level security;

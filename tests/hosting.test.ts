@@ -1,0 +1,32 @@
+// What changes with the hosting: the visitor's IP and place, and the addresses in vercel.json.
+import assert from 'node:assert/strict'
+import { readFileSync, readdirSync } from 'node:fs'
+import { test } from 'node:test'
+import { Hono } from 'hono'
+import { placeOf, visitorIp } from '../apps/backend/src/hosting.ts'
+
+const app = new Hono().get('/', (c) => c.json({ ip: visitorIp(c) ?? null, ...placeOf(c) }))
+const ask = async (headers: Record<string, string>) => (await app.request('/', { headers })).json()
+const fromVercel = { 'x-vercel-forwarded-for': '203.0.113.7', 'x-vercel-ip-country': 'IN', 'x-vercel-ip-country-region': 'MH' }
+
+test('IP and place are read on Vercel, and never believed anywhere else', async (t) => {
+  t.after(() => { delete process.env.VERCEL })
+  assert.deepEqual(await ask(fromVercel), { ip: null, country: null, region: null })
+  process.env.VERCEL = '1'
+  assert.deepEqual(await ask(fromVercel), { ip: '203.0.113.7', country: 'India', region: 'Maharashtra' })
+  assert.deepEqual(await ask({ 'x-forwarded-for': '1.2.3.4' }), { ip: null, country: null, region: null })
+  assert.deepEqual(await ask({ 'x-vercel-ip-country': 'US', 'x-vercel-ip-country-region': 'CA' }), { ip: null, country: 'United States', region: 'CA' })
+  assert.deepEqual(await ask({ 'x-vercel-ip-country': '%E0%A4%A', 'x-vercel-ip-country-region': 'ZZ' }), { ip: null, country: null, region: 'ZZ' })
+})
+
+test('one address opens all three apps, near the database', () => {
+  const { regions, services, rewrites } = JSON.parse(readFileSync('vercel.json', 'utf8'))
+  assert.deepEqual(regions, ['bom1']) // Mumbai
+  assert.deepEqual(rewrites.map((r: any) => [r.source, r.destination.service]), [['/api/(.*)', 'backend'], ['/learn', 'webapp'], ['/learn/(.*)', 'webapp'], ['/(.*)', 'website']])
+  assert.deepEqual(Object.values<any>(services).map((s) => s.root), ['apps/website-new', 'apps/webapp', 'apps/backend'])
+})
+
+test('the live build gets every lesson file', () => {
+  const listed = [...readFileSync('packages/content/src/lessons.ts', 'utf8').matchAll(/from '\.\/modules\/(.+?)'/g)].map(([, f]) => f)
+  assert.deepEqual(listed, readdirSync('packages/content/src/modules').filter((f) => f.endsWith('.json')).sort())
+})

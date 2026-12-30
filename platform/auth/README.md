@@ -87,7 +87,7 @@ It is the NestJS way of sorting files, without the NestJS framework. `sessions.s
 This folder stands alone: it imports nothing from the project around it. An application needs Node 22.18 or newer, Hono 5 and Postgres 15 or newer.
 
 1. **Add it.** Never copy this folder: every copy would need every fix. An application in the same repository adds `@platform/auth` to its `package.json`. For one in another repository, run `npm pack` here and `npm install` the file there; when auth changes, raise the version and install it again.
-2. **Make the tables.** Run the files in `tables/` once, in order, on the application's database. Everything goes in its own schema, `auth`.
+2. **Make the tables.** Run the files in `tables/` once, in order, on the application's database. Everything goes in its own schema, `platform_auth`. It isn't called `auth`, because Supabase has its own schema with that name.
 3. **Call `createAuth` once**, with the application's own settings (`src/settings.ts` explains each one):
 
 ```ts
@@ -208,7 +208,7 @@ These addresses check the session in the database, not only the JWT.
 6. If the log row can't be saved, the change isn't saved either.
 7. The database refuses to edit the log or delete rows younger than a year. This stops mistakes and bugs, not the owner of the database. On the live server, let the backend log in as a user that doesn't own the tables.
 8. Only the IP is hard to fake, once `clientIp` is right. The rest is what the browser or app says: a clue, never proof. Never block someone because of their city.
-9. The place comes from the hosting, through the setting `placeOf`. Never send IPs to another company, and never save coordinates. Until hosting is chosen, country, region and city stay empty.
+9. The place comes from the hosting, through the setting `placeOf`. Never send IPs to another company, and never save coordinates. Without `placeOf`, country, region and city stay empty.
 10. No address shows the log yet. When admins need it, it gets its own permission.
 11. Empty IPs in `sessions` and delete `security_events` rows after one year (a lawyer still has to confirm the year).
 
@@ -296,8 +296,8 @@ erDiagram
   }
   roles {
     bigint role_id PK
-    varchar role_code UK "never changes, such as MANAGER"
-    varchar display_name
+    text role_code UK "never changes, such as MANAGER"
+    text display_name
     text description
     boolean is_active "false: its users lose what it allows"
     timestamptz created_at
@@ -311,10 +311,10 @@ erDiagram
   }
   permissions {
     bigint permission_id PK
-    varchar permission_code UK "never changes, what the backend checks"
-    varchar display_name
+    text permission_code UK "never changes, what the backend checks"
+    text display_name
     text description
-    varchar module
+    text module
     boolean is_active "false: nobody has it"
     timestamptz created_at
     timestamptz updated_at

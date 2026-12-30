@@ -1,7 +1,7 @@
 -- Module: experiments. Switches features on for some users, and A/B tests.
 -- Only this module may read or change these tables.
 -- The backend asks auth for the person's roles and joining date, then applies these rules.
--- user_id is the public_id from platform/auth, with no database link, so this module stands alone.
+-- user_id is platform/auth's user_id, with no database link, so this module stands alone.
 -- That means deleting an account must also call this module: the database won't do it by itself.
 
 create schema pfg_experiments;
@@ -28,3 +28,7 @@ create table pfg_experiments.assignments (
   primary key (feature_key, user_id)
 );
 create index assignments_by_user on pfg_experiments.assignments (user_id);
+
+-- A second lock: anyone who isn't the owner of the tables sees no rows, even if a host opens the database to the internet.
+alter table pfg_experiments.features    enable row level security;
+alter table pfg_experiments.assignments enable row level security;

@@ -1,8 +1,18 @@
+import { rootCertificates } from 'node:tls'
 import { Pool } from 'pg'
+import { lookAfter } from '../hosting.ts'
 import { settings } from '../settings.ts'
+import { supabaseCertificate } from './supabase-certificate.ts'
 
-// The database connection. Only modules may import it. Plain Postgres: Docker now, AWS later.
-export const pool = new Pool({ connectionString: settings.databaseUrl, connectionTimeoutMillis: 5000 })
+// The database connection. Only modules may import it. Plain Postgres: Docker on your own computer, Supabase live.
+export const pool = new Pool({
+  connectionString: settings.databaseUrl,
+  connectionTimeoutMillis: 5000,
+  ssl: settings.databaseIsLocal ? false : { ca: [...rootCertificates, supabaseCertificate], rejectUnauthorized: true },
+  max: settings.databaseIsLocal ? 10 : 5, // live, many copies of the backend share the database
+  idleTimeoutMillis: 5000,
+})
+lookAfter(pool)
 pool.on('error', (error) => console.error('Database connection lost:', error.message)) // it reconnects by itself
 
 type Query = { query(sql: string, values?: unknown[]): Promise<{ rows: any[] }> }

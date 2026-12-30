@@ -17,3 +17,5 @@ export const server = new Hono()
   .route('/experiments', experiments)
   .route('/learn', learning)
   .route('/profile', profile)
+
+export default server // Vercel looks for this

@@ -11,6 +11,45 @@ npm run check    # tests, builds and types; run before every release
 
 On your own computer, emails such as sign-up codes are written to `apps/backend/emails.log` instead of being sent. `npm run db:reset` deletes everything in your local database and starts again.
 
+## The live site, on Vercel
+
+One Vercel project runs all three apps at one address. `vercel.json` says which address opens which app, and that the backend runs in Mumbai, next to the database. It uses Vercel Services, which is still in beta (December 2026). Everything in the code that depends on Vercel is in `apps/backend/src/hosting.ts`.
+
+In the project: **Root Directory** stays empty. Add these under Environment Variables, before the first release, because the backend doesn't start without them:
+
+| Name | What |
+|---|---|
+| `SITE_ORIGIN` | The address people see, such as `https://personalfinancegurukul.com`, with nothing after it. The test site has its own |
+| `DATABASE_URL` | Supabase: Connect > **Transaction pooler** (port 6543), without the password. The direct address doesn't work from Vercel |
+| `PGPASSWORD` | The database password |
+| `AUTH_SECRET` | Make one with `openssl rand -base64 32`. A different one for each site. Changing it later logs everybody out |
+| `EMAIL_HOST` | The mail service: `smtp.zoho.in` |
+| `EMAIL_USER` | The mailbox that sends the codes: `noreply@personalfinancegurukul.com` |
+| `EMAIL_KEY` | An app password made for that mailbox, not its normal password |
+| `EMAIL_FROM` | `PersonalFinanceGurukul <noreply@personalfinancegurukul.com>` |
+
+The test site gets its own database, so made-up accounts never mix with real people. A release never changes the tables: run `npm run db:live` first.
+
+## The tables
+
+Each part keeps its own tables, and one command runs every file in the right order.
+
+| Schema | Tables | File |
+|---|---|---|
+| `platform_auth` | `users`, `one_time_codes`, `linked_accounts`, `user_devices`, `sessions`, `security_events`, `roles`, `permissions`, `role_permissions` | `platform/auth/tables/001_auth.sql` |
+| `pfg_profile` | `profiles`, `privacy_agreements` | `apps/backend/src/modules/profile/tables/001_profile.sql` |
+| `pfg_progress` | `item_progress` | `apps/backend/src/modules/progress/tables/001_progress.sql` |
+| `pfg_tracking` | `consents`, `visits`, `page_views`, `events` | `apps/backend/src/modules/tracking/tables/001_tracking.sql` |
+| `pfg_experiments` | `features`, `assignments` | `apps/backend/src/modules/experiments/tables/001_experiments.sql` |
+| `pfg_database` | `table_files`: which files ran | made by the command |
+
+Rules once people use the live site:
+
+1. **Never edit a file that has run.** Add the next number, such as `002_test_scores.sql`. The command stops if an old file changed.
+2. **Add first, remove later.** Add the new column, release the code that uses it, and remove the old column in a later release. Never rename or remove a column that the live code still reads.
+3. **Back up first, then run it on your own computer, then stage, then live.** `npm run db:stage` and `npm run db:live` show what will run and ask first. Their settings are in `apps/backend/.env.stage` and `.env.live` (copy `.env.live.example`).
+4. **Never paste the files into Supabase's SQL page.** The command wouldn't know they ran.
+
 `npm run make-admin -- name@example.com` makes someone the first Super Administrator, after they have signed up.
 
 ## The parts

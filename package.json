@@ -15,6 +15,8 @@
   "scripts": {
     "dev": "concurrently -k -n website,webapp,backend \"npm run dev -w @pfg/website-new\" \"npm run dev -w @pfg/webapp\" \"npm run dev -w @pfg/backend\"",
     "db": "docker compose up -d --wait && npm run db -w @pfg/backend",
+    "db:stage": "npm run db:stage -w @pfg/backend",
+    "db:live": "npm run db:live -w @pfg/backend",
     "db:reset": "docker compose down -v && npm run db",
     "build": "concurrently -g -n website,webapp,auth \"npm run build -w @pfg/website-new\" \"npm run build -w @pfg/webapp\" \"npm run build -w @platform/auth\"",
     "test": "node --env-file=apps/backend/.env.example --conditions=source --test tests/*.test.ts platform/*/tests/*.test.ts",

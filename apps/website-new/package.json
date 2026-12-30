@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev",
-    "build": "vite build",
+    "build": "vite build && ls dist/client/index.html dist/client/404.html",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

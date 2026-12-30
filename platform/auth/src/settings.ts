@@ -26,6 +26,8 @@ export type Settings = {
   secret: string
   database: Database
   sendEmail(email: Email): Promise<void>
+  /** Told about work that goes on after the reply, so hosting that pauses the server can wait for it. */
+  finishLater?(work: Promise<unknown>): void
   /** The visitor's IP. Only the product knows whether a proxy in front of it can be trusted to tell. */
   clientIp(c: Context): string | undefined
   /** Roughly where the visitor is, if the hosting tells you. Never from something the browser can send, and never by giving the IP to another company. */

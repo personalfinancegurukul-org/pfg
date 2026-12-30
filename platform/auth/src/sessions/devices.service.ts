@@ -8,9 +8,9 @@ export function createDevices({ database }: Settings) {
   async function devicesOf(userId: string, thisSession?: string) {
     const { rows } = await database.query(
       `select d.*, s.session_id, s.country, s.region, s.city, s.created_at as started_at, s.last_seen_at as used_at
-       from (select * from auth.user_devices where user_id = $1 order by last_seen_at desc limit 50) d
-       join auth.users u using (user_id)
-       left join auth.sessions s on s.user_id = d.user_id and s.device_id = d.device_id and ${ACTIVE}
+       from (select * from platform_auth.user_devices where user_id = $1 order by last_seen_at desc limit 50) d
+       join platform_auth.users u using (user_id)
+       left join platform_auth.sessions s on s.user_id = d.user_id and s.device_id = d.device_id and ${ACTIVE}
        order by d.last_seen_at desc, d.device_id, s.last_seen_at desc`,
       [userId],
     )
@@ -34,7 +34,7 @@ export function createDevices({ database }: Settings) {
     if (!/^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(sessionId)) return false
     return database.transaction(async (db) => {
       const { rows } = await db.query(
-        'update auth.sessions set ended_at = now() where session_id = $1 and user_id = $2 and ended_at is null returning user_id',
+        'update platform_auth.sessions set ended_at = now() where session_id = $1 and user_id = $2 and ended_at is null returning user_id',
         [sessionId, userId],
       )
       if (rows[0]) await note(db, 'session-ended', userId, visitor, sessionId)

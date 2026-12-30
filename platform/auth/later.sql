@@ -9,9 +9,9 @@
 --
 -- Once a file has run on the real database, never edit it. Add the next number.
 
-create schema auth;
+create schema platform_auth;
 
-create table auth.users (
+create table platform_auth.users (
   user_id            bigint generated always as identity primary key,
   public_id          uuid not null unique default gen_random_uuid(),
   name               text not null check (char_length(btrim(name)) between 1 and 80),
@@ -27,7 +27,7 @@ create table auth.users (
   created_at         timestamptz not null default now(),
   updated_at         timestamptz not null default now()
 );
-create unique index users_email on auth.users (lower(email)); -- A@x.com and a@x.com are the same person
+create unique index users_email on platform_auth.users (lower(email)); -- A@x.com and a@x.com are the same person
 
 -- Every product that uses this login.
 create table auth.products (
@@ -39,7 +39,7 @@ create table auth.products (
 
 -- Which products a person has joined. One account works for all of them.
 create table auth.memberships (
-  user_id     bigint not null references auth.users (user_id) on delete cascade,
+  user_id     bigint not null references platform_auth.users (user_id) on delete cascade,
   product_key text not null references auth.products (product_key),
   is_active   boolean not null default true, -- false blocks them in this product only
   joined_at   timestamptz not null default now(),
@@ -48,22 +48,22 @@ create table auth.memberships (
 create index memberships_by_product on auth.memberships (product_key);
 
 -- Each product has its own roles, such as learner, editor and admin.
-create table auth.roles (
+create table platform_auth.roles (
   product_key text not null references auth.products (product_key),
   role_key    text not null check (role_key ~ '^[a-z]+(-[a-z]+)*$' and char_length(role_key) <= 40),
   about       text not null,
   is_default  boolean not null default false, -- the role people get when they join
   primary key (product_key, role_key)
 );
-create unique index roles_one_default on auth.roles (product_key) where is_default;
+create unique index roles_one_default on platform_auth.roles (product_key) where is_default;
 
 -- What a role may do, such as lesson.edit or user.block. The product decides what each one protects.
-create table auth.role_permissions (
+create table platform_auth.role_permissions (
   product_key text not null,
   role_key    text not null,
   permission  text not null check (permission ~ '^[a-z-]+\.[a-z-]+$' and char_length(permission) <= 80),
   primary key (product_key, role_key, permission),
-  foreign key (product_key, role_key) references auth.roles (product_key, role_key) on delete cascade
+  foreign key (product_key, role_key) references platform_auth.roles (product_key, role_key) on delete cascade
 );
 
 -- The roles a person has. They must be a member of that product first. Never take a role from the browser.
@@ -71,28 +71,28 @@ create table auth.member_roles (
   user_id     bigint not null,
   product_key text not null,
   role_key    text not null,
-  given_by    bigint references auth.users (user_id) on delete set null, -- the admin; empty at sign-up
+  given_by    bigint references platform_auth.users (user_id) on delete set null, -- the admin; empty at sign-up
   given_at    timestamptz not null default now(),
   primary key (user_id, product_key, role_key),
   foreign key (user_id, product_key) references auth.memberships (user_id, product_key) on delete cascade,
-  foreign key (product_key, role_key) references auth.roles (product_key, role_key)
+  foreign key (product_key, role_key) references platform_auth.roles (product_key, role_key)
 );
 
 -- Sign in with Google. Find people by Google's own id, never by email, because an email can change.
 -- Add Google to an existing account only if the email is verified on both sides.
-create table auth.user_logins (
+create table platform_auth.user_logins (
   provider         text not null check (provider in ('google')),
   provider_user_id text not null,
-  user_id          bigint not null references auth.users (user_id) on delete cascade,
+  user_id          bigint not null references platform_auth.users (user_id) on delete cascade,
   created_at       timestamptz not null default now(),
   primary key (provider, provider_user_id),
   unique (user_id, provider)
 );
 
 -- One row per login, with the device and rough place. The row made at sign-up has is_sign_up = true.
-create table auth.sessions (
+create table platform_auth.sessions (
   session_id   uuid primary key default gen_random_uuid(),
-  user_id      bigint not null references auth.users (user_id) on delete cascade,
+  user_id      bigint not null references platform_auth.users (user_id) on delete cascade,
   token_hash   text not null unique, -- the browser holds the real token; we keep only its hash
   login_method text not null check (login_method in ('password', 'google')),
   product_key  text references auth.products (product_key), -- where this login started
@@ -109,15 +109,15 @@ create table auth.sessions (
   expires_at   timestamptz not null,
   ended_at     timestamptz -- logged out, or ended by us
 );
-create index sessions_by_user on auth.sessions (user_id, created_at desc);
-create index sessions_ip_to_empty on auth.sessions (created_at) where ip is not null;
+create index sessions_by_user on platform_auth.sessions (user_id, created_at desc);
+create index sessions_ip_to_empty on platform_auth.sessions (created_at) where ip is not null;
 
 -- Every try to log in, right or wrong. Used to lock accounts, slow down one IP trying many accounts, and look into attacks.
 -- Never save the password that was typed. Rows stay when an account is deleted, but no longer say whose they were.
 -- Delete rows after one year.
 create table auth.login_attempts (
   attempt_id   bigint generated always as identity primary key,
-  user_id      bigint references auth.users (user_id) on delete set null, -- empty when no account matched
+  user_id      bigint references platform_auth.users (user_id) on delete set null, -- empty when no account matched
   email_hash   text, -- a keyed hash of what was typed, only when no account matched: people sometimes type a password there
   login_method text not null check (login_method in ('password', 'google')),
   product_key  text references auth.products (product_key), -- where they were logging in
@@ -140,29 +140,29 @@ create index login_attempts_by_time on auth.login_attempts (tried_at);
 
 -- Important things that happen to an account while someone uses it. Ordinary page visits belong to the tracking module.
 -- Rows are only added, never changed. Delete them after one year.
-create table auth.security_events (
+create table platform_auth.security_events (
   event_id    bigint generated always as identity primary key,
-  user_id     bigint references auth.users (user_id) on delete set null,
+  user_id     bigint references platform_auth.users (user_id) on delete set null,
   product_key text references auth.products (product_key), -- empty when it is about the whole account
-  session_id  uuid references auth.sessions (session_id) on delete set null, -- the login it happened in
+  session_id  uuid references platform_auth.sessions (session_id) on delete set null, -- the login it happened in
   action      text not null check (action in (
     'account-locked', 'account-unlocked', 'new-device', 'ip-changed', 'logged-out', 'all-sessions-ended',
     'password-changed', 'password-reset', 'email-changed', 'mobile-changed', 'google-added', 'google-removed',
     'role-added', 'role-removed', 'product-blocked', 'product-unblocked', 'account-switched-off', 'account-switched-on')),
-  done_by     bigint references auth.users (user_id) on delete set null, -- the admin, when it wasn't the user
+  done_by     bigint references platform_auth.users (user_id) on delete set null, -- the admin, when it wasn't the user
   ip          inet,
   device_type text check (device_type in ('phone', 'tablet', 'computer')),
   os          text check (char_length(os) <= 40),
   browser     text check (char_length(browser) <= 40),
   happened_at timestamptz not null default now()
 );
-create index security_events_by_user on auth.security_events (user_id, happened_at desc);
-create index security_events_by_time on auth.security_events (happened_at);
+create index security_events_by_user on platform_auth.security_events (user_id, happened_at desc);
+create index security_events_by_time on platform_auth.security_events (happened_at);
 
 -- Short codes sent to check an email or mobile, or to set a new password.
-create table auth.one_time_codes (
+create table platform_auth.one_time_codes (
   code_id    bigint generated always as identity primary key,
-  user_id    bigint not null references auth.users (user_id) on delete cascade,
+  user_id    bigint not null references platform_auth.users (user_id) on delete cascade,
   purpose    text not null check (purpose in ('verify-email', 'verify-mobile', 'reset-password')),
   sent_to    text not null, -- the email or mobile being checked
   code_hash  text not null, -- never the code itself
@@ -171,4 +171,4 @@ create table auth.one_time_codes (
   expires_at timestamptz not null,
   used_at    timestamptz
 );
-create index one_time_codes_newest on auth.one_time_codes (user_id, purpose, created_at desc);
+create index one_time_codes_newest on platform_auth.one_time_codes (user_id, purpose, created_at desc);

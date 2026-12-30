@@ -1,29 +1,25 @@
-// Runs every table file that hasn't run yet: auth first, then each module. Start it with: npm run db
-import { createHash } from 'node:crypto'
-import { existsSync, readFileSync, readdirSync } from 'node:fs'
+// Adds the tables a database doesn't have yet. On your own computer: npm run db. On the test site: npm run db:stage. On the live one: npm run db:live. The last two ask first.
+import { createInterface } from 'node:readline/promises'
+import { settings } from '../settings.ts'
 import { database, pool } from './index.ts'
+import { newFiles, runNewFiles } from './table-files.ts'
 
-const root = new URL('../../../../', import.meta.url)
-const modules = readdirSync(new URL('apps/backend/src/modules/', root)).map((m) => `apps/backend/src/modules/${m}/tables/`)
-const files = ['platform/auth/tables/', ...modules]
-  .filter((folder) => existsSync(new URL(folder, root)))
-  .flatMap((folder) => readdirSync(new URL(folder, root)).filter((f) => f.endsWith('.sql')).sort().map((f) => folder + f))
+const site = process.argv.includes('--live') ? 'live' : process.argv.includes('--stage') ? 'stage' : undefined
 
 try {
-  await database.transaction(async (db) => {
-    await db.query('select pg_advisory_xact_lock(1)') // two updates at once wait for each other
-    await db.query('create table if not exists public.table_files (file text primary key, hash text not null, ran_at timestamptz not null default now())')
-    const ran = new Map((await db.query('select file, hash from public.table_files')).rows.map((r) => [r.file, r.hash]))
-    for (const file of files) {
-      const sql = readFileSync(new URL(file, root), 'utf8')
-      const hash = createHash('sha256').update(sql).digest('hex')
-      if (ran.get(file) === hash) continue
-      if (ran.has(file)) throw new Error(`${file} changed after it ran. Add a new numbered file instead`)
-      await db.query(sql)
-      await db.query('insert into public.table_files (file, hash) values ($1, $2)', [file, hash])
-      console.log(`Added ${file}`)
+  if (site && settings.databaseIsLocal) throw new Error(`DATABASE_URL in .env.${site} is your own computer`)
+  if (!site && !settings.databaseIsLocal) throw new Error('DATABASE_URL is not on your own computer. Use npm run db:stage or npm run db:live')
+  if (site) {
+    const files = await newFiles(database)
+    console.log(`${site === 'live' ? 'LIVE database, with real people' : 'Stage database, for testing'}: ${new URL(settings.databaseUrl).hostname}\n${files.length ? `These files will run:\n${files.map((f) => `  ${f.file}`).join('\n')}` : 'Nothing new to run'}`)
+    if (files.length) {
+      const ask = createInterface({ input: process.stdin, output: process.stdout })
+      const answer = await ask.question(`Type "${site}" to go on: `)
+      ask.close()
+      if (answer.trim() !== site) throw new Error('Stopped. Nothing was changed')
     }
-  })
+  }
+  for (const file of await database.transaction((db) => runNewFiles(db))) console.log(`Added ${file}`)
   console.log('Database is up to date')
 } catch (error) {
   console.error('Database not updated:', error instanceof Error ? error.message : error)

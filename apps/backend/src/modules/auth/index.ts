@@ -1,6 +1,7 @@
 import { getConnInfo } from '@hono/node-server/conninfo'
 import { createAuth } from '@platform/auth'
 import { database } from '../../database/index.ts'
+import { finishLater, placeOf, visitorIp } from '../../hosting.ts'
 import { settings } from '../../settings.ts'
 import { sendEmail } from './email.ts'
 
@@ -14,13 +15,16 @@ export const auth = createAuth({
   secret: settings.authSecret,
   database,
   sendEmail,
+  finishLater,
+  placeOf,
   permissionModules,
-  // The direct connection. Behind a proxy that is the proxy's own address, so change this when hosting is chosen.
   clientIp: (c) => {
+    const ip = visitorIp(c)
+    if (ip) return ip
     try {
       return getConnInfo(c).remote.address
     } catch {
-      return undefined // tests have no connection
+      return undefined // no direct connection: a test
     }
   },
 })

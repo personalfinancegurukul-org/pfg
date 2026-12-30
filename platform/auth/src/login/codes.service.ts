@@ -12,7 +12,7 @@ const hashOf = (secret: string, userId: UserId, purpose: Purpose, code: string) 
 export async function makeCode(db: Query, secret: string, userId: UserId, purpose: Purpose) {
   const code = String(randomInt(1_000_000)).padStart(6, '0')
   await db.query(
-    `insert into auth.one_time_codes (user_id, purpose, code_hash, expires_at) values ($1, $2, $3, now() + interval '10 minutes')`,
+    `insert into platform_auth.one_time_codes (user_id, purpose, code_hash, expires_at) values ($1, $2, $3, now() + interval '10 minutes')`,
     [userId, purpose, hashOf(secret, userId, purpose, code)],
   )
   return code
@@ -24,8 +24,8 @@ export async function makeCode(db: Query, secret: string, userId: UserId, purpos
  */
 export async function checkCode(db: Query, secret: string, userId: UserId, purpose: Purpose, code: string) {
   const { rows } = await db.query(
-    `update auth.one_time_codes set tries = tries + 1
-     where code_id = (select max(code_id) from auth.one_time_codes where user_id = $1 and purpose = $2)
+    `update platform_auth.one_time_codes set tries = tries + 1
+     where code_id = (select max(code_id) from platform_auth.one_time_codes where user_id = $1 and purpose = $2)
        and used_at is null and expires_at > now() and tries < 3
      returning code_id, code_hash`,
     [userId, purpose],
@@ -37,6 +37,6 @@ export async function checkCode(db: Query, secret: string, userId: UserId, purpo
 
 /** Uses the code up. False if someone else just did. */
 export async function useCode(db: Query, codeId: UserId) {
-  const { rows } = await db.query('update auth.one_time_codes set used_at = now() where code_id = $1 and used_at is null returning code_id', [codeId])
+  const { rows } = await db.query('update platform_auth.one_time_codes set used_at = now() where code_id = $1 and used_at is null returning code_id', [codeId])
   return rows.length === 1
 }

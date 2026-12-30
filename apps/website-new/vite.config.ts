@@ -11,8 +11,9 @@ export default defineConfig({
   },
   resolve: { tsconfigPaths: true },
   plugins: [
-    // Every page is prepared at build time. Links into the web app aren't followed: it is a separate app.
-    tanstackStart({ prerender: { enabled: true, crawlLinks: false, failOnError: true } }),
+    // maskPath must differ from '/', or the fallback page replaces the home page.
+    // Every page is prepared at build time, and 404.html is shown for an address that doesn't exist. Links into the web app aren't followed: it is a separate app.
+    tanstackStart({ prerender: { enabled: true, crawlLinks: false, failOnError: true }, spa: { enabled: true, maskPath: '/?shell', prerender: { outputPath: '/404' } } }),
     react(),
   ],
 })

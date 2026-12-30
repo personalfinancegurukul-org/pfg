@@ -6,6 +6,8 @@
     "dev": "node --env-file=.env.example --env-file-if-exists=.env --conditions=source --watch src/start.ts",
     "start": "node --conditions=source src/start.ts",
     "db": "node --env-file=.env.example --env-file-if-exists=.env --conditions=source src/database/update.ts",
+    "db:stage": "node --env-file=.env.stage --conditions=source src/database/update.ts --stage",
+    "db:live": "node --env-file=.env.live --conditions=source src/database/update.ts --live",
     "visits": "node --env-file=.env.example --env-file-if-exists=.env --conditions=source src/modules/tracking/show-visits.ts",
     "typecheck": "tsc --noEmit",
     "make-admin": "node --env-file=.env.example --env-file-if-exists=.env --conditions=source src/modules/auth/make-admin.ts"
@@ -15,10 +17,13 @@
     "@pfg/content": "*",
     "@pfg/contracts": "*",
     "@platform/auth": "*",
+    "@vercel/functions": "^4.0.9",
     "hono": "^5.0.6",
+    "nodemailer": "^11.4.1",
     "pg": "^8.23.1"
   },
   "devDependencies": {
+    "@types/nodemailer": "^8.0.2",
     "@types/pg": "^8.23.1"
   }
 }

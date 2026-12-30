@@ -52,9 +52,9 @@ test('a role gives its permissions, until any part of it is switched off', async
   await as.asha('PATCH', `/permissions/${report}`, { displayName: 'A new name' })
   assert.deepEqual(await edit(), [true, 200], 'the display name doesn’t matter')
 
-  await db.exec(`update auth.users set is_active = false where name = 'Ravi'`)
+  await db.exec(`update platform_auth.users set is_active = false where name = 'Ravi'`)
   assert.equal(await auth.hasPermission(ids.ravi, 'REPORT_EDIT'), false)
-  await db.exec(`update auth.users set is_active = true where name = 'Ravi'`)
+  await db.exec(`update platform_auth.users set is_active = true where name = 'Ravi'`)
   await as.asha('DELETE', `/roles/${manager}/permissions/${report}`)
   assert.deepEqual(await edit(), [false, 403])
 
@@ -68,14 +68,14 @@ test('codes are unique and never change, and a permission can stand alone or be 
   const { as, makeRole, permissionId, rows } = await office(t)
   await as.asha('POST', '/permissions', { permissionCode: 'REPORT_EXPORT', displayName: 'Export', module: 'REPORT' })
   const id = await permissionId('REPORT_EXPORT')
-  assert.equal((await rows(`select * from auth.role_permissions where permission_id = ${id}`)).length, 0)
+  assert.equal((await rows(`select * from platform_auth.role_permissions where permission_id = ${id}`)).length, 0)
 
   assert.equal((await as.asha('POST', '/permissions', { permissionCode: 'REPORT_EXPORT', displayName: 'Again' })).status, 409)
   const staff = await makeRole('STAFF', 'REPORT_EXPORT')
   const manager = await makeRole('MANAGER', 'REPORT_EXPORT')
   assert.equal((await as.asha('POST', '/roles', { roleCode: 'STAFF', displayName: 'Again' })).status, 409)
   await as.asha('PUT', `/roles/${staff}/permissions/${id}`)
-  assert.equal((await rows(`select * from auth.role_permissions where permission_id = ${id}`)).length, 2, 'once in each role')
+  assert.equal((await rows(`select * from platform_auth.role_permissions where permission_id = ${id}`)).length, 2, 'once in each role')
 
   for (const module of ['REPROT', 'report', 'AUTH', '', 1]) {
     assert.equal((await as.asha('PATCH', `/permissions/${id}`, { module })).status, 400, `${module} isn’t in the list`)
@@ -125,7 +125,7 @@ test('nobody can raise themselves, or give more than they have', async (t) => {
   await as.asha('PATCH', `/permissions/${permissionId}`, { isActive: false })
   assert.equal(await give('meena', strong), 403)
 
-  const [last] = await rows(`select e.action, e.reason, u.name as person, a.name as admin from auth.security_events e join auth.users u using (user_id) join auth.users a on a.user_id = e.done_by where action = 'role-added' order by event_id desc limit 1`)
+  const [last] = await rows(`select e.action, e.reason, u.name as person, a.name as admin from platform_auth.security_events e join platform_auth.users u using (user_id) join platform_auth.users a on a.user_id = e.done_by where action = 'role-added' order by event_id desc limit 1`)
   assert.deepEqual(last, { action: 'role-added', reason: 'VIEWER', person: 'Meena', admin: 'Ravi' })
 })
 
@@ -138,7 +138,7 @@ test('Super Administrator can’t be broken from the screens, and the command re
   assert.equal((await as.asha('PATCH', `/permissions/${manage}`, { module: null })).status, 409)
   assert.equal((await as.asha('POST', '/permissions', { permissionCode: 'X', displayName: 'X', module: 'AUTH' })).status, 400)
 
-  await db.exec('delete from auth.role_permissions; update auth.roles set is_active = false')
+  await db.exec('delete from platform_auth.role_permissions; update platform_auth.roles set is_active = false')
   assert.equal(await auth.hasPermission(ids.asha, 'ROLE_MANAGE'), false)
   assert.equal(await auth.makeSuperAdmin('ASHA@example.com'), true)
   assert.equal(await auth.hasPermission(ids.asha, 'ROLE_MANAGE'), true)

@@ -21,7 +21,7 @@ async function setup(t: TestContext) {
     const reply = await app.request(`/auth${path}`, { method, headers: { origin, cookie, 'content-type': 'application/json' }, body: body && JSON.stringify(body) })
     return { status: reply.status, body: (await reply.json()) as any }
   }
-  const events = (action: string) => app.rows(`select * from auth.security_events where action = '${action}' order by event_id`)
+  const events = (action: string) => app.rows(`select * from platform_auth.security_events where action = '${action}' order by event_id`)
   return { ...app, login, call, events }
 }
 
@@ -31,7 +31,7 @@ test('the log keeps the device, app and place of good and refused logins', async
   const [event] = (await events('logged-in')).slice(-1)
   const said = { platform: 'ANDROID', manufacturer: 'Samsung', model: 'Galaxy A15', device_type: 'phone', os: 'Android', browser: 'Chrome', installed: true, app_version: '1.4.0', app_build: '142', country: 'India', region: 'Karnataka', city: 'Mysuru', ip: '203.0.113.7', user_agent: phone['user-agent'] }
   for (const [column, value] of Object.entries(said)) assert.equal(String(event[column]), String(value), column)
-  const [session] = await rows('select * from auth.sessions order by created_at desc limit 1')
+  const [session] = await rows('select * from platform_auth.sessions order by created_at desc limit 1')
   assert.deepEqual([event.session_id, event.device_id, session.city], [session.session_id, session.device_id, 'Mysuru'])
 
   await send('/auth/login', { ...asha, email: 'who@example.com' }, laptop)
@@ -49,7 +49,7 @@ test('made-up device details are cut short or dropped, and secrets never reach t
   await send('/auth/forgot-password', asha)
   const reset = await code()
   await send('/auth/reset-password', { ...asha, code: reset, password: 'a new long one' })
-  const log = JSON.stringify(await rows('select action, reason, user_agent, model from auth.security_events'))
+  const log = JSON.stringify(await rows('select action, reason, user_agent, model from platform_auth.security_events'))
   for (const secret of [asha.password, 'a new long one', reset]) assert.ok(!log.includes(secret))
 })
 
@@ -120,7 +120,7 @@ test('one reset code used twice at once works once', async (t) => {
   const reset = await code()
   const tries = ['first new one', 'second new one'].map((password) => send('/auth/reset-password', { ...asha, code: reset, password }))
   assert.deepEqual((await Promise.all(tries)).map((r) => r.status).sort(), [200, 400])
-  assert.equal((await rows(`select * from auth.security_events where action = 'password-reset'`)).length, 1)
+  assert.equal((await rows(`select * from platform_auth.security_events where action = 'password-reset'`)).length, 1)
 })
 
 test('an admin can switch someone off and on, but not themselves or someone above them', async (t) => {
@@ -130,7 +130,7 @@ test('an admin can switch someone off and on, but not themselves or someone abov
   await join(people.meena)
   await auth.makeSuperAdmin(asha.email)
   const admin = await login(laptop)
-  const ids = Object.fromEntries((await rows('select name, user_id from auth.users')).map((u) => [u.name, u.user_id]))
+  const ids = Object.fromEntries((await rows('select name, user_id from platform_auth.users')).map((u) => [u.name, u.user_id]))
   const turn = async (cookie: string, name: string, isActive: unknown) => (await call('PUT', `/users/${ids[name]}/active`, cookie, { isActive })).status
 
   assert.equal(await turn(ravi, 'Meena', false), 403)
@@ -141,13 +141,13 @@ test('an admin can switch someone off and on, but not themselves or someone abov
   assert.equal((await send('/auth/login', people.ravi)).status, 401)
   assert.equal(await turn(admin, 'Ravi', true), 200)
   assert.equal((await send('/auth/login', people.ravi)).status, 200)
-  const done = await rows(`select action, a.name as admin from auth.security_events join auth.users a on a.user_id = done_by where action like 'account-switched%' order by event_id`)
+  const done = await rows(`select action, a.name as admin from platform_auth.security_events join platform_auth.users a on a.user_id = done_by where action like 'account-switched%' order by event_id`)
   assert.deepEqual(done, [{ action: 'account-switched-off', admin: 'Asha' }, { action: 'account-switched-on', admin: 'Asha' }])
 
   // A helper who may switch people off still can't touch a Super Administrator.
-  await db.exec(`insert into auth.roles (role_code, display_name) values ('HELPER', 'Helper');
-    insert into auth.role_permissions (role_id, permission_id) select role_id, permission_id from auth.roles, auth.permissions where role_code = 'HELPER' and permission_code = 'USER_SWITCH_OFF';
-    update auth.users set role_id = (select role_id from auth.roles where role_code = 'HELPER') where name = 'Ravi'`)
+  await db.exec(`insert into platform_auth.roles (role_code, display_name) values ('HELPER', 'Helper');
+    insert into platform_auth.role_permissions (role_id, permission_id) select role_id, permission_id from platform_auth.roles, platform_auth.permissions where role_code = 'HELPER' and permission_code = 'USER_SWITCH_OFF';
+    update platform_auth.users set role_id = (select role_id from platform_auth.roles where role_code = 'HELPER') where name = 'Ravi'`)
   const helper = await login(phone, people.ravi)
   assert.equal(await turn(helper, 'Asha', false), 403)
   assert.equal(await turn(helper, 'Meena', false), 200)
@@ -155,20 +155,20 @@ test('an admin can switch someone off and on, but not themselves or someone abov
 
 test('the log can’t be edited, only cleaned after a year, and a change that can’t be logged isn’t made', async (t) => {
   const { db, rows, login, call, get } = await setup(t)
-  const count = async () => (await rows('select count(*)::int as n from auth.security_events'))[0].n
+  const count = async () => (await rows('select count(*)::int as n from platform_auth.security_events'))[0].n
   const before = await count()
   for (const sql of [
-    'delete from auth.security_events', 'truncate auth.security_events', `update auth.security_events set reason = 'x'`,
-    `update auth.security_events set ip = null`, 'update auth.security_events set user_id = null',
+    'delete from platform_auth.security_events', 'truncate platform_auth.security_events', `update platform_auth.security_events set reason = 'x'`,
+    `update platform_auth.security_events set ip = null`, 'update platform_auth.security_events set user_id = null',
   ]) await assert.rejects(db.exec(sql), /can't be changed/, sql)
   assert.equal(await count(), before)
 
-  await db.exec(`insert into auth.security_events (action, happened_at) values ('logged-in', now() - interval '13 months')`)
-  await db.exec(`delete from auth.security_events where happened_at < now() - interval '1 year'`)
+  await db.exec(`insert into platform_auth.security_events (action, happened_at) values ('logged-in', now() - interval '13 months')`)
+  await db.exec(`delete from platform_auth.security_events where happened_at < now() - interval '1 year'`)
   assert.equal(await count(), before)
 
   const cookie = await login(laptop)
-  await db.exec(`alter table auth.security_events add constraint broken check (action <> 'all-sessions-ended') not valid`)
+  await db.exec(`alter table platform_auth.security_events add constraint broken check (action <> 'all-sessions-ended') not valid`)
   const log = console.error
   console.error = () => {}
   const reply = await call('DELETE', '/me/sessions', cookie).catch(() => ({ status: 500 }))
@@ -176,6 +176,6 @@ test('the log can’t be edited, only cleaned after a year, and a change that ca
   assert.equal(reply.status, 500)
   assert.equal((await get('/mine', cookie)).status, 200)
 
-  await db.exec('delete from auth.users')
-  assert.equal((await rows('select count(*)::int as n from auth.security_events where user_id is not null'))[0].n, 0, 'a deleted person’s id is emptied')
+  await db.exec('delete from platform_auth.users')
+  assert.equal((await rows('select count(*)::int as n from platform_auth.security_events where user_id is not null'))[0].n, 0, 'a deleted person’s id is emptied')
 })
