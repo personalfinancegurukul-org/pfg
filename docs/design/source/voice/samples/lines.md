@@ -102,6 +102,35 @@ Some of these have long pauses or repeated words. `CUT` in `welcome.py` lists th
 | Arnav (different voice, “Shivay”) | Then I tap “Show my result”. And there it is! Start with your monthly budget. It tells me what to fix first, why it matters, and what to do today. |  | `d09-a.mp3` |
 | Arnav (different voice, “Shivay”) | Now I understand my own money. I know what to fix first, and what can wait. |  | `d10-a.mp3` |
 | Arnav (different voice, “Shivay”) | Your answers aren’t saved, or sent anywhere. So, try it yourself. Tap “Check my finances”! |  | `d11-a.mp3` |
+| Arnav | I have eighty thousand! How am I losing? | Module 1.1 video 1, 30 December 2026 | `m101-01-a.mp3` |
+| Meera | Let's play that month again. Slowly. | Module 1.1 video 1, 30 December 2026 | `m101-02-m.mp3` |
+| Narrator | Welcome to Personal Finance Gurukul. Two salaries, one month. Who is really doing better? | Module 1.1 video 1, 30 December 2026 | `m101-03-n.mp3` |
+| Arnav | Rent, twenty-five thousand. Fine. A car loan? Nice, I have a car! | Module 1.1 video 1, 30 December 2026 | `m101-04-a.mp3` |
+| Arnav | Another loan. The card bill. And food. | Module 1.1 video 1, 30 December 2026 | `m101-05-a.mp3` |
+| Meera | Eighty-two thousand going out. | Module 1.1 video 1, 30 December 2026 | `m101-06-m.mp3` |
+| Arnav | And eighty thousand coming in. So who pays the rest? | Module 1.1 video 1, 30 December 2026 | `m101-07-a.mp3` |
+| Meera | The card. And next month its bill is bigger. | Module 1.1 video 1, 30 December 2026 | `m101-08-m.mp3` |
+| Meera | My turn. Rent, food, travel, everything else: twenty-nine thousand. | Module 1.1 video 1, 30 December 2026 | `m101-09-m.mp3` |
+| Arnav | And the other six thousand? | Module 1.1 video 1, 30 December 2026 | `m101-10-a.mp3` |
+| Meera | Into my box. I've done that for about a year. | Module 1.1 video 1, 30 December 2026 | `m101-11-m.mp3` |
+| Arnav | I can pay with… another card? | Module 1.1 video 1, 30 December 2026 | `m101-12-a.mp3` |
+| Meera | I pay from here. And fifty-five thousand stays. | Module 1.1 video 1, 30 December 2026 | `m101-13-m.mp3` |
+| Narrator | So, who is doing better? | Module 1.1 video 1, 30 December 2026 | `m101-14-n.mp3` |
+| Arnav | Not the one with the crown. | Module 1.1 video 1, 30 December 2026 | `m101-15-a.mp3` |
+| Arnav | What comes in. Ha, I win that one! | Module 1.1 video 1, 30 December 2026 | `m101-16-a.mp3` |
+| Meera | What is left each month. | Module 1.1 video 1, 30 December 2026 | `m101-17-m.mp3` |
+| Arnav | What we own. I have a car! | Module 1.1 video 1, 30 December 2026 | `m101-18-a.mp3` |
+| Meera | What we owe. | Module 1.1 video 1, 30 December 2026 | `m101-19-m.mp3` |
+| Arnav | If something goes wrong, are we ready? | Module 1.1 video 1, 30 December 2026 | `m101-20-a.mp3` |
+| Meera | And which way are we going? | Module 1.1 video 1, 30 December 2026 | `m101-21-m.mp3` |
+| Arnav | So I'm bad with money? | Module 1.1 video 1, 30 December 2026 | `m101-22-a.mp3` |
+| Meera | No. This is a map, not a school report. Now you know where to start. | Module 1.1 video 1, 30 December 2026 | `m101-23-m.mp3` |
+| Narrator | Now you. Which of the six would you check first? | Module 1.1 video 1, 30 December 2026 | `m101-24-n.mp3` |
+| Narrator | My Finance Check on our website helps you look. It's free. | Module 1.1 video 1, 30 December 2026 | `m101-25-n.mp3` |
+| Arnav | Then who gets the crown? | Module 1.1 video 1, 30 December 2026 | `m101-26-a.mp3` |
+| Meera | The box. | Module 1.1 video 1, 30 December 2026 | `m101-27-m.mp3` |
+| Arnav | Wait. Is my car a good thing, or a bad thing? | Module 1.1 video 1, 30 December 2026 | `m101-28-a.mp3` |
+| Meera | Round two. | Module 1.1 video 1, 30 December 2026 | `m101-29-m.mp3` |
 
 ## Other files, words not written down
 
