@@ -1,0 +1,120 @@
+import type { Article } from './index.ts'
+import { RATES } from './links.ts'
+
+export const schemes: Record<string, Article> = {
+  'sukanya-samriddhi': {
+    group: 'schemes', title: 'Sukanya Samriddhi for your daughter', end: 'for your daughter', covers: 'T133',
+    about: 'A tax-free government account for a girl under ten. See the limits, when the money comes out, and what ₹5,000 a month could become.',
+    answer: 'It’s a government savings account for a **girl under ten**. You pay in for 15 years, it runs for 21, and the interest is tax-free. The rate is one of the highest among these schemes.',
+    demo: { ask: 'You save ₹5,000 a month. What happens?', picks: [
+      { button: 'Years 1 to 15', says: 'You pay in ₹9 lakh.', list: ['₹60,000 a year', 'It can be more or less, from ₹250 to ₹1,50,000 a year'], note: 'After that you stop paying.' },
+      { button: 'Years 16 to 21', says: 'It grows by itself.', list: ['No more payments', 'Interest is still added'], note: 'Part can be taken out for her studies.' },
+      { button: 'After 21 years', says: 'About ₹28.7 lakh', list: ['It’s hers, without tax'], note: 'Assumed: 8.2% all the time. The government can change the rate every three months.' },
+    ] },
+    parts: [
+      ['The rules', ['one account for each girl, usually for two girls in a family', 'open it before she turns ten', 'at a post office or a bank', 'part of it for higher studies, once she’s 18 or has passed class 10', 'it can be closed for her wedding, once she’s 18']],
+      ['Open it', { steps: ['Take her birth certificate, and your ID and address proof.', 'Fill in the form and pay at least ₹250.', 'Set up a payment for each month.', 'Check the balance once a year.'] }],
+      ['Is it enough?', 'It’s a good safe part of a plan. But the money is locked. So have your emergency money and life cover first, and maybe something else for costs before she’s 18.'],
+    ],
+    says: ['Gurpreet', 'She’s two. The account is one. They’re growing up together.'],
+    mistakes: [['Waiting until she’s nine', 'Each year early gives the money more time.'], ['Missing the ₹250 in a year', 'You then pay a small fine to start it again.']],
+    asks: [['I have twins. What then?', 'There are exceptions for twins and triplets. Ask with the birth certificates.'], ['And for a son?', 'This one is only for girls. PPF works for any child.']],
+    sources: [['National Savings Institute: Sukanya Samriddhi', 'https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=89', ''], RATES], next: ['child-education-cost', 'ppf-or-fd'],
+  },
+  'atal-pension': {
+    group: 'schemes', title: 'Atal Pension: who should join?', end: 'who should join?', covers: 'T134',
+    about: 'A fixed pension of ₹1,000 to ₹5,000 a month from 60, if you join between 18 and 40. See what you pay and why ₹5,000 will buy less later.',
+    answer: 'You pay a little each month until 60, then get **₹1,000 to ₹5,000 a month for life**. It’s for people from **18 to 40** who don’t pay income tax, above all without a pension at work.',
+    demo: { ask: 'For ₹5,000 a month from 60, what do you pay?', picks: [
+      { button: 'Join at 18', says: '₹210 a month', list: ['For 42 years'], note: 'About ₹1.06 lakh paid in all.' },
+      { button: 'Join at 30', says: '₹577 a month', list: ['For 30 years'], note: 'About ₹2.08 lakh paid in all.' },
+      { button: 'Join at 40', says: '₹1,454 a month', list: ['For 20 years'], note: 'About ₹3.49 lakh paid in all. Ask your bank for today’s table.' },
+    ] },
+    parts: [
+      ['What happens after you die?', 'Your wife or husband gets the same pension for life. After that, the nominee gets the money that’s left in it.'],
+      ['Who can’t join?', 'People who pay income tax can’t join any more. You also need a bank or post office account.'],
+      ['Is ₹5,000 enough?', 'No. If prices rise 6% a year, ₹5,000 in 30 years buys what about **₹870** buys today. It’s a good floor, not the whole house. Save something else beside it.'],
+      ['Join', { steps: ['Ask at your bank or post office, or look in its app.', 'Choose the pension, from ₹1,000 to ₹5,000.', 'Name your nominee.', 'Keep enough in the account on the payment day.'] }],
+    ],
+    says: ['Farida', 'My helper joined at 24. She says it’s her salary for resting.'],
+    mistakes: [['Leaving after a few years', 'Leaving early gives you back only what you paid and what it earned. The government’s part is lost.'], ['An empty account on the day', 'There’s a small charge for late payment.']],
+    asks: [['Can I change the amount?', 'Yes, once a year, up or down.'], ['Is it the same as NPS?', 'No. Here the pension is fixed. In NPS you can save much more, but nothing is promised.']],
+    sources: [['Department of Financial Services: Atal Pension Yojana', 'https://financialservices.gov.in/atal-pension-yojana', ''], ['What you pay at each age (Angel One, a broker)', 'https://www.angelone.in/knowledge-center/savings-schemes/atal-pension-yojana-apy', '2026']], next: ['nps-pension', 'pmjjby-pmsby'],
+  },
+  'pmjjby-pmsby': {
+    group: 'schemes', title: 'PMJJBY and PMSBY: cover for ₹456', end: 'cover for ₹456', covers: 'T135 T136',
+    about: '₹436 a year for ₹2 lakh of life cover, and ₹20 for ₹2 lakh of accident cover. See who can join, how to claim, and what to tell your family.',
+    answer: 'Two government covers through your bank account. **₹436 a year** pays ₹2 lakh if you die. **₹20 a year** pays ₹2 lakh if an accident kills or badly disables you.',
+    demo: { ask: 'What happened?', picks: [
+      { button: 'Death by illness', says: '₹2 lakh from PMJJBY', list: ['For people who joined from 18 to 50', 'Not in the first 30 days after joining'], note: 'You can keep it until 55.' },
+      { button: 'Death by accident', says: '₹4 lakh, if you have both', list: ['₹2 lakh from each'], note: 'Covered from the first day.' },
+      { button: 'Loss of one eye, hand or foot', says: '₹1 lakh from PMSBY', list: ['₹2 lakh for losing two of them'], note: 'For ages 18 to 70.' },
+    ] },
+    parts: [
+      ['Which is which?', ['**PMJJBY:** life cover. Any cause of death. ₹436.', '**PMSBY:** accident cover only. ₹20.'], 'Together it’s ₹456 a year, or about ₹38 a month.'],
+      ['Join', { steps: ['Ask your bank or post office, or look under Insurance in its app.', 'Choose one account. You can have each cover only once.', 'Check the nominee.', 'Keep the money in the account at the end of May. The cover runs from 1 June to 31 May.'] }],
+      ['The most important part', '**Tell your family.** They have to claim it at the bank, soon after it happened: with the claim form, the death certificate, and for an accident also the police report. Write “PMJJBY and PMSBY” in your family folder.'],
+      ['Is it enough?', 'No. At ₹20,000 a month, ₹2 lakh lasts ten months. It’s a very good start. If people live on your income, you need more.'],
+    ],
+    says: ['Gurpreet', '₹20 a year. I’ve paid more for bad chai.'],
+    mistakes: [['Thinking you have it, because you once did', 'Look for ₹436 and ₹20 in your June statement. If the account was empty, the cover stopped.'], ['Paying it in two banks', 'Only one counts.']],
+    asks: [['Do I get anything back if nothing happens?', 'No. It’s only protection.'], ['Can I join in the middle of the year?', 'Yes. PMJJBY then costs less for the first year.']],
+    sources: [['Department of Financial Services: PMJJBY', 'https://financialservices.gov.in/pmjjby', ''], ['Department of Financial Services: PMSBY', 'https://financialservices.gov.in/pmsby', '']], next: ['accident-insurance', 'family-money-folder'],
+  },
+  'monthly-income-after-60': {
+    group: 'schemes', title: 'Post office income: SCSS and MIS', end: 'SCSS and MIS', covers: 'T137 T138',
+    about: 'SCSS pays every three months from age 60, MIS pays every month at any age. Compare both, with what ₹9 lakh and ₹10 lakh would pay.',
+    answer: 'Both are safe government deposits for five years that pay you an income. **SCSS** is for people of 60 and older and pays every three months. **MIS** is for everyone and pays every month.',
+    demo: { ask: 'Which one?', picks: [
+      { button: 'SCSS', says: '₹10 lakh pays ₹20,500 every three months.', list: ['From age 60, or 55 if you’ve retired', 'Up to ₹30 lakh'], note: 'At 8.2% a year. That’s the rate for October to December 2026.' },
+      { button: 'MIS', says: '₹9 lakh pays ₹5,550 every month.', list: ['Any age', 'Up to ₹9 lakh alone, ₹15 lakh together'], note: 'At 7.4% a year. That’s the rate for October to December 2026.' },
+    ] },
+    parts: [
+      ['What they share', ['The rate on the day you open it stays for all five years.', 'You get your own money back at the end.', 'The interest is taxed as income.', 'You can leave early, but you lose a part of it.']],
+      ['Open one', { steps: ['Look up today’s rate. It can change every three months for new accounts.', 'Take PAN, Aadhaar, photos and a cheque.', 'Go to a post office, or a bank for SCSS.', 'Name a nominee.', 'Ask them to send the income to your savings account by itself.'] }],
+      ['Think of rising prices', 'The payment stays the same for five years, while milk and medicine cost more. If you spend all of it, you’ll have less each year in real life. Keep part of your money in something that can grow.'],
+    ],
+    says: ['Thomas', 'Every three months my SCSS comes, and I take my wife for lunch. She checks the date.'],
+    mistakes: [['Putting in everything', 'Keep money for emergencies outside. Leaving early costs you.'], ['Leaving the MIS money in the post office', 'It earns very little there. Move it each month.']],
+    asks: [['Can a couple have two SCSS accounts?', 'Yes, if both can join by age. Each has their own limit of ₹30 lakh.'], ['What about TDS on SCSS?', 'For people of 60 and older, it’s cut above ₹1 lakh of interest a year. If you owe no tax, ask about Form 121.']],
+    sources: [['National Savings Institute: SCSS', 'https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=62', ''], ['National Savings Institute: MIS', 'https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=57', ''], RATES], next: ['how-much-to-retire', 'tds-and-fd-interest'],
+  },
+  'rbi-retail-direct': {
+    group: 'schemes', title: 'RBI Retail Direct: lend to the state', end: 'lend to the state', covers: 'T139',
+    about: 'Buy government bonds straight from RBI, with no fee for the account. See T-bills and bonds in plain words, and the risk most people miss.',
+    answer: 'You can **lend money to the government directly**, on a website run by RBI. The account is free. You get interest, and your money back on a fixed day.',
+    demo: { ask: 'How long can you wait?', picks: [
+      { button: 'Under a year', says: 'Treasury bills', list: ['For 91, 182 or 364 days', 'You pay a bit less now and get the full amount later'], note: 'Pay ₹9,700, get ₹10,000. A made-up price.' },
+      { button: 'Many years', says: 'Government bonds', list: ['From a few years up to 40', 'Interest twice a year'], note: 'The longer it is, the more its price moves.' },
+      { button: 'I may need it any day', says: 'Then this isn’t for you.', list: ['Selling early can take time', 'The price may be lower than you paid'], note: 'Use a savings account or an FD.' },
+    ] },
+    parts: [
+      ['How safe is it?', 'The government pays you back, so the risk of not getting your money is very low. **But the price moves.** If interest rates go up and you sell early, you can lose money. If you wait until the end, you get what was promised.'],
+      ['Start', { steps: ['Type rbiretaildirect.org.in yourself.', 'Have PAN, a savings account, email and phone ready.', 'Do the ID check online.', 'Add a nominee.', 'Choose a bill or bond, and pay by UPI or net banking.'] }, 'You can usually start with ₹10,000.'],
+      ['Compare first', 'Look at an FD for the same time, after tax. Interest on bonds is taxed as income, like an FD. For small sums, an FD is often simpler.'],
+    ],
+    says: ['Farida', 'I lent the government ₹10,000. It pays on time, which is more than I can say for my cousin.'],
+    mistakes: [['Buying a 30-year bond with money for next year', 'Match the date with your goal.'], ['Typing the name into a search and tapping the first advert', 'Fake sites copy famous names.']],
+    asks: [['Is there a fee?', 'Opening and keeping the account is free. Your payment method may have a charge.'], ['Can two people open one together?', 'Yes, a joint account is possible.']],
+    sources: [['RBI: questions about Retail Direct', 'https://www.rbi.org.in/scripts/FAQView.aspx?Id=145', '']], next: ['ppf-or-fd', 'monthly-income-after-60'],
+  },
+  'find-government-schemes': {
+    group: 'schemes', title: 'Which government schemes fit me?', end: 'schemes fit me?', covers: 'T142',
+    about: 'myScheme.gov.in asks a few questions and shows schemes you may be able to join. See how to use it and how to spot a fake scheme.',
+    answer: 'The government’s own website **myscheme.gov.in** asks a few questions, such as age, state and income. Then it shows the schemes that may fit you. It’s free, and you don’t need an agent.',
+    demo: { ask: 'Who is it for?', picks: [
+      { button: 'My daughter', says: 'Look at Sukanya Samriddhi.', list: ['Girls under ten', 'And scholarships in your state'], note: 'We have a guide on it.' },
+      { button: 'Me, working', says: 'Look at small covers and pensions.', list: ['PMJJBY and PMSBY: ₹456 a year', 'Atal Pension: 18 to 40, no income tax'], note: 'We have guides on these too.' },
+      { button: 'My parents', says: 'Look at income and health.', list: ['SCSS from age 60', 'Ayushman Bharat from age 70'], note: 'And your state’s own pension for older people.' },
+    ] },
+    parts: [
+      ['How to use it', { steps: ['Type myscheme.gov.in yourself.', 'Choose “Find schemes for you”.', 'Answer the questions.', 'Open one scheme. Read who can join, the papers and how to apply.', 'Apply only on the official site it sends you to, or at a bank, post office or Common Service Centre.'] }],
+      ['Is it real or fake?', ['A real one never asks you to pay a fee to a person’s UPI.', 'It doesn’t come as a link on WhatsApp with “last day today”.', 'Its website usually ends in **.gov.in** or .nic.in.', 'Nobody needs your PIN or OTP over the phone.']],
+      ['Papers you’ll need again and again', 'Aadhaar, a bank account linked to it, an income certificate, proof of address and photos. Scan them once.'],
+    ],
+    says: ['Arnav', 'I found two schemes for my mother in ten minutes. She found three things wrong with my shirt.'],
+    mistakes: [['Paying an agent for a free form', 'A Common Service Centre has small fixed charges. Ask to see the list.'], ['Thinking the website’s list is a yes', 'It’s a “maybe”. The office decides.']],
+    asks: [['I was refused. What now?', 'Ask for the reason in writing. Often one paper is missing, and you can apply again.'], ['Are state schemes there too?', 'Yes, many of them. Choose your state.']],
+    sources: [['myScheme, the government’s scheme finder', 'https://www.myscheme.gov.in/', '']], next: ['pmjjby-pmsby', 'monthly-income-after-60'],
+  },
+}

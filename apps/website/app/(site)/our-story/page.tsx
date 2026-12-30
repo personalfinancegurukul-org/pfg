@@ -135,6 +135,7 @@ export default function OurStory() {
           </div>
         </div>
         <img className="scene" src="/art/evening.svg" alt="" loading="lazy" />
+        <div style={{ background: 'var(--tdk)' }}><Curve fill="var(--navy)" /></div>
       </section>
       <Footer />
     </>

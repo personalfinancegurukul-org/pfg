@@ -1,0 +1,137 @@
+import type { Article } from './index.ts'
+import { FD_TAX, FORMS, LATE, TAX } from './links.ts'
+
+export const tax: Record<string, Article> = {
+  'form-16-and-130': {
+    group: 'tax', title: 'Form 16, now Form 130: what is it?', end: 'what is it?', covers: 'T083',
+    about: 'Your employer’s proof of your pay and the tax cut from it. See why it has a new number, what to check in it and what if you do not get one.',
+    answer: 'It’s a paper from your employer that says **what you were paid and how much tax was cut**. For pay from April 2026 on, it’s called **Form 130**. Before that, it was Form 16.',
+    demo: { ask: 'Which year is it for?', picks: [
+      { button: 'April 2025 to March 2026', says: 'Form 16', list: ['The old name and the old rules'], note: 'You used it for the return in 2026.' },
+      { button: 'April 2026 to March 2027', says: 'Form 130', list: ['You’ll get it around June 2027', 'It says the same kind of things'], note: 'The new income tax law began on 1 April 2026.' },
+    ] },
+    parts: [
+      ['What to check', { steps: ['Your name and PAN.', 'Is the tax the same as on your payslips, added up?', 'Is it the same as in your tax statement on the income tax website?', 'Which tax system did they use, old or new?', 'Is anything missing, such as a bonus or a second job?'] }],
+      ['Two jobs in one year?', 'You’ll get one from each. **Add up both** in your tax return. Each employer may have given you the tax-free part in full, so there may be tax left to pay.'],
+      ['Keep it', 'Banks often ask for the last two or three years when you want a loan. Save the PDFs.'],
+    ],
+    says: ['Arnav', 'I thought Form 16 was for people who are sixteen. In my defence, I was tired.'],
+    mistakes: [['Thinking it’s your tax return', 'It isn’t. It’s the paper you use to fill in the return.'], ['Copying it without looking', 'If your employer made a mistake, it becomes yours.']],
+    asks: [['No tax was cut. Do I still get one?', 'Maybe not. Your payslips are then your proof. Ask HR.'], ['My old employer doesn’t answer. What now?', 'Your tax statement on the income tax website shows what was cut.']],
+    sources: [FORMS], next: ['tax-statement-26as-ais', 'old-or-new-tax'],
+  },
+  'tax-statement-26as-ais': {
+    group: 'tax', title: 'Form 26AS and AIS: what they show', end: 'what they show', covers: 'T084 T086',
+    about: '26AS shows tax already paid for you. AIS shows income others reported about you. Check both before you file, for free.',
+    answer: '**26AS shows the tax** that was already paid in your name. **AIS shows the income** and spending that banks and others reported about you. Look at both before you file.',
+    demo: { ask: 'What are you looking for?', picks: [
+      { button: 'Tax that was cut', says: '26AS', list: ['By your employer and your bank', 'If it isn’t there, you may not get credit for it'], note: 'Ask the one who cut it to put it right.' },
+      { button: 'Income I forgot', says: 'AIS', list: ['Savings interest, dividends', 'Shares and funds you sold'], note: 'The tax office sees the same list.' },
+      { button: 'Something wrong', says: 'Send feedback in the AIS.', list: ['Choose the line, then “not mine” or “wrong amount”'], note: 'Do it before you file, and keep proof.' },
+    ] },
+    parts: [
+      ['How to open them', { steps: ['Type incometax.gov.in yourself and log in.', 'Open AIS from the menu.', 'For 26AS, go to e-File, then Income Tax Returns, then View Form 26AS.', 'Choose the right year.', 'Download both.'] }],
+      ['New numbers', 'With the new law from April 2026, forms have new numbers. 26AS is now linked to **Form 168**. The idea stays the same. For the year up to March 2026, the old names count.'],
+      ['Compare three things', 'Your payslip paper, your 26AS and your own bank statement. A made-up example: the bank paid you ₹18,400 interest and you wrote ₹0. The tax office’s computer will notice.'],
+    ],
+    says: ['Meera', 'It’s like my mother. It already knows, and it’s waiting to see if I’ll say it myself.'],
+    mistakes: [['Paying tax on everything in the AIS', 'Some lines come twice, or aren’t income. Check each one.'], ['Trusting it to be complete', 'If you earned something that isn’t in there, you must still tell them.']],
+    asks: [['When is it ready for last year?', 'Often it’s complete only in June. So don’t file in April.'], ['Is it safe?', 'Yes, on the official website. Don’t give your login to strangers.']],
+    sources: [FORMS, ['Income Tax Department', 'https://www.incometax.gov.in/iec/foportal/', '']], next: ['tds-and-fd-interest', 'missed-tax-return'],
+  },
+  'tds-and-fd-interest': {
+    group: 'tax', title: 'TDS on FD interest: how it works', end: 'how it works', covers: 'T085 T089',
+    about: 'Banks cut 10% above ₹50,000 of interest a year, or ₹1 lakh from age 60. It is not an extra tax. See when you get it back.',
+    answer: 'TDS is tax that’s **cut before the money reaches you**. For FDs, the bank cuts 10% if your interest there is above **₹50,000 a year**, or ₹1 lakh from age 60. You may get it back.',
+    demo: { ask: 'How much interest does one bank pay you in a year?', picks: [
+      { button: '₹30,000', says: 'No TDS.', list: ['But it’s still income', 'Write it in your return'], note: '“Not cut” doesn’t mean “no tax”.' },
+      { button: '₹60,000', says: 'The bank cuts ₹6,000.', list: ['10% of all the interest, not only the part above ₹50,000', 'From age 60: nothing is cut'], note: 'Without your PAN, it’s 20%.' },
+      { button: 'I pay no tax', says: 'Give Form 121 to the bank.', list: ['At the start of the year', 'Only if your tax for the year is really zero'], note: 'It replaced forms 15G and 15H in April 2026.' },
+    ] },
+    parts: [
+      ['It’s a part payment, not an extra tax', ['**Your tax is more than was cut:** you pay the rest.', '**Your tax is less:** you get money back, but only if you file a return.'], 'With ₹60,000 of interest: if you pay 20% tax, you owe ₹12,000 (before the 4% cess). ₹6,000 is cut, so you pay about ₹6,000 more.'],
+      ['Other places where you’ll meet TDS', ['your salary', 'work you do for companies on your own', 'rent, if it’s high', 'selling a house for ₹50 lakh or more', 'taking out PF early']],
+      ['Check it was really paid in', 'Look in your tax statement (26AS) on the income tax website. If it’s missing, ask the bank to correct it.'],
+    ],
+    says: ['Farida', 'They cut ₹6,000 and I was angry. Then I filed, and it came home.'],
+    mistakes: [['Splitting FDs over many banks to hide the interest', 'You may avoid TDS, but not the tax. The tax office sees all of them.'], ['Signing Form 121 when you do owe tax', 'It’s a declaration. A false one can bring a penalty.']],
+    asks: [['The interest comes at the end of five years. When do I pay?', 'Usually the bank reports it each year, and you pay each year.'], ['Is savings account interest cut too?', 'No TDS, but it’s income as well.']],
+    sources: [FD_TAX], next: ['tax-statement-26as-ais', 'old-or-new-tax'],
+  },
+  'missed-tax-return': {
+    group: 'tax', title: 'Forgot to file your tax return?', end: 'your tax return?', covers: 'T087',
+    about: 'You can still file late until 31 December, with a fee of ₹1,000 or ₹5,000. See what you lose, and what is left after that date.',
+    answer: 'You can still file, **until 31 December** of the same year. The fee is ₹5,000, or ₹1,000 if your income is up to ₹5 lakh. After that date, it gets harder and dearer.',
+    demo: { ask: 'What’s the date?', picks: [
+      { button: 'Before 31 July', says: 'You’re on time.', list: ['No fee', 'For most people with a salary'], note: 'Dates can change. Look on incometax.gov.in.' },
+      { button: 'Up to 31 December', says: 'File late, with a fee.', list: ['₹1,000 or ₹5,000', 'Plus 1% a month on any tax you still owe'], note: 'You can still get a refund.' },
+      { button: 'After 31 December', says: 'Only an “updated return” is left.', list: ['You pay extra tax on top', 'You can’t use it to ask for a refund'], note: 'So for a refund, December is the real last day.' },
+    ] },
+    parts: [
+      ['Do it today', { steps: ['Log in to incometax.gov.in.', 'Download 26AS and AIS for the year.', 'Choose the return for your kind of income. With only salary and interest, it’s mostly ITR-1.', 'Pay any tax you owe first. That stops the interest.', 'File it, then **verify it with an OTP**. Without that, it doesn’t count.'] }],
+      ['What being late costs', ['the fee', 'interest on unpaid tax', 'you can’t carry most losses from shares into later years', 'a refund that comes later']],
+      ['Do I have to file at all?', 'Usually yes, if your income was above the tax-free limit (₹4 lakh in the new system, ₹2.5 lakh in the old one if you’re under 60), even if the tax was zero. If your income was below it, there’s normally no late fee.'],
+    ],
+    says: ['Arnav', 'It took 40 minutes. I had worried about it for five months.'],
+    mistakes: [['Not filing because you can’t pay', 'File anyway. Not filing is worse than owing.'], ['Forgetting to verify', 'You have 30 days after filing.']],
+    asks: [['I got a letter. Is it bad?', 'Read it on the official website, not from a link. Many letters only ask a question. Answer by the date.'], ['Can I correct a mistake?', 'Yes, with a revised return. After 31 December there’s a fee for that too.']],
+    sources: [LATE], next: ['tax-statement-26as-ais', 'old-or-new-tax'],
+  },
+  'old-or-new-tax': {
+    group: 'tax', title: 'Old or new tax system: which one?', end: 'which one?', covers: 'T088 T090',
+    about: 'For most salaries the new system is cheaper. Compare at ₹10 lakh and ₹15 lakh, and see when PPF and other tax savers still matter.',
+    answer: 'For most people with a salary, the **new system costs less**, and up to about ₹12.75 lakh of salary there’s no tax. The old one wins only with very big deductions.',
+    demo: { ask: 'What’s your salary for the year?', picks: [
+      { button: '₹10 lakh', says: 'New: ₹0. Old: about ₹75,400.', list: ['Old, with ₹1.5 lakh in tax savers'], note: 'So the new one is better here.' },
+      { button: '₹15 lakh', says: 'New: ₹97,500. Old: about ₹1,40,400.', list: ['Old, with ₹1.5 lakh in tax savers, ₹2 lakh home loan interest and ₹25,000 for health cover'], note: 'Even with all that, the new one is better.' },
+      { button: 'When does old win?', says: 'At ₹15 lakh, with deductions above about ₹5.4 lakh.', list: ['High rent, a home loan and tax savers together'], note: 'That’s besides the standard deduction of ₹50,000.' },
+    ] },
+    parts: [
+      ['The new system in 2026-27', ['up to ₹4 lakh: nothing', 'then 5%, 10%, 15%, 20% and 25%, one step for each ₹4 lakh', 'above ₹24 lakh: 30%', 'With income up to ₹12 lakh, the tax is cancelled.', 'With a salary, ₹75,000 comes off first. That makes ₹12.75 lakh.'], 'A 4% cess is added to the tax. It’s included in our numbers.'],
+      ['Do I still need tax savers?', 'PPF, life insurance and tax-saving funds lower your tax **only in the old system**. In the new one, put money there because it’s good for you, not for tax. What still counts in the new system is your employer’s payment into NPS.'],
+      ['Choose', { steps: ['Add up your real deductions: rent, home loan, PF, PPF, health cover.', 'Put them in the free calculator on incometax.gov.in.', 'Tell your employer in April.', 'With only a salary, you can still change when you file on time.'] }],
+    ],
+    says: ['Meera', 'I bought a policy every March to save tax. Now I pay less tax without it. I’d like my Marches back.'],
+    mistakes: [['Buying something in March to save tax', 'Spending ₹50,000 to save ₹10,000 isn’t a saving, unless you wanted it.'], ['Filing late with the old system', 'If you’re late, you may lose the choice.']],
+    asks: [['What happens at ₹12.80 lakh? Does the tax jump?', 'No. A rule called marginal relief keeps the tax below what you earn above the limit.'], ['Is it the same for profits from shares?', 'No. They have their own rates and aren’t part of the ₹12 lakh rule.']],
+    sources: [TAX], next: ['ctc-and-in-hand', 'missed-tax-return'],
+  },
+  'ctc-and-in-hand': {
+    group: 'tax', title: '₹8 lakh a year: what do you get?', end: 'what do you get?', covers: 'T091',
+    about: 'CTC is what you cost, not what you get. An ₹8 lakh example, line by line, and five questions to ask before you say yes to a job.',
+    answer: 'CTC is **what you cost the company, not what you get**. From ₹8 lakh a year, about ₹52,000 to ₹57,000 a month may reach your bank. Tap to see where the rest goes.',
+    demo: { ask: 'CTC ₹8,00,000. A made-up example.', picks: [
+      { button: 'Never in your payslip', says: '₹67,240', list: ['Employer’s PF: ₹48,000', 'Gratuity: ₹19,240'], note: 'It’s yours later, not now. Basic pay here is ₹4,00,000.' },
+      { button: 'Cut from your pay', says: '₹50,400', list: ['Your own PF: ₹48,000', 'Professional tax: ₹2,400'], note: 'Income tax is ₹0 here, in the new system.' },
+      { button: 'In your bank', says: 'About ₹56,860 a month', list: ['₹6,82,360 a year', 'If ₹60,000 of it is a yearly bonus: ₹51,860 a month'], note: '8,00,000 − 67,240 − 50,400 = 6,82,360' },
+    ] },
+    parts: [
+      ['Words on the paper', ['**Basic:** the main part. PF and gratuity are worked out from it.', '**HRA:** for rent.', '**Variable or bonus:** you get it if things go well.', '**Gratuity:** paid when you leave, usually after five years.', '**Employer’s PF:** goes to your PF account, not your bank.']],
+      ['Ask before you say yes', { steps: ['What will reach my bank each month?', 'How much is variable, and how much did people get last year?', 'Is the health insurance inside the CTC?', 'Is there a joining bonus I’d have to give back?', 'How long is the notice?'] }],
+      ['Compare two offers fairly', '₹8 lakh with ₹1.5 lakh of variable can be less than ₹7.5 lakh with none. Compare what’s certain, each month.'],
+    ],
+    says: ['Arnav', 'I divided eight lakh by twelve and bought a phone. Then came the first payslip.'],
+    mistakes: [['Taking an EMI before the first salary', 'Wait for the real number.'], ['Being angry about PF', 'It’s your money, and your employer adds the same again.']],
+    asks: [['Can my PF be smaller?', 'Some employers pay PF on ₹15,000 only. Then more reaches you now, and less later.'], ['Why did my in-hand pay fall in January?', 'Often because of tax. If you didn’t give proofs in time, more is cut in the last months.']],
+    sources: [TAX], next: ['tax-on-bonus', 'manage-monthly-salary'],
+  },
+  'tax-on-bonus': {
+    group: 'tax', title: 'Why is my bonus less than promised?', end: 'less than promised?', covers: 'T092',
+    about: 'A bonus is taxed like salary, and often all at once in that month. See how much with an example, and a simple way to use it well.',
+    answer: 'There’s no special tax on a bonus. It’s **added to your salary and taxed at your highest rate**. Often all of it is cut in that one month, so it looks worse.',
+    demo: { ask: 'You get a bonus of ₹1,00,000. What’s your salary?', picks: [
+      { button: '₹9 lakh', says: 'You keep all of it.', list: ['₹10 lakh is still under ₹12.75 lakh', 'New tax system'], note: 'If PF is cut from it, a bit less arrives.' },
+      { button: '₹15 lakh', says: 'You keep ₹84,400.', list: ['15% tax is ₹15,000', '4% cess on that is ₹600'], note: 'New tax system, 2026-27.' },
+      { button: '₹30 lakh', says: 'You keep ₹68,800.', list: ['30% tax is ₹30,000', '4% cess on that is ₹1,200'], note: 'New tax system, 2026-27.' },
+    ] },
+    parts: [
+      ['Too much was cut?', 'Your employer guesses your tax for the year. If it was too much, it gets smaller in the next months, or you get it back when you file your return.'],
+      ['Before you spend it', { steps: ['Wait until it’s in your bank.', 'Pay off card dues first.', 'Fill up your emergency money.', 'Put half of the rest towards a goal.', 'Enjoy what’s left, without feeling bad.'] }, 'With ₹84,400: ₹30,000 for the card, ₹20,000 for emergencies, ₹17,200 for a goal, ₹17,200 for you.'],
+      ['Don’t count on it', 'A bonus can be late, smaller or zero. Never plan an EMI on it.'],
+    ],
+    says: ['Gurpreet', 'I get a big month, not a bonus. Same rule: half is for the small months.'],
+    mistakes: [['Spending ₹1,00,000 when ₹84,400 comes', 'Work it out before you go shopping.'], ['Leaving it in the savings account', 'It’ll be gone by June, and you won’t know where.']],
+    asks: [['Is a Diwali gift taxed too?', 'Small gifts from your employer up to a limit are free. Cash and big ones are usually taxed.'], ['Can I ask for it in parts?', 'You can ask. The tax for the year stays about the same.']],
+    sources: [TAX], next: ['ctc-and-in-hand', 'credit-card-minimum-due'],
+  },
+}

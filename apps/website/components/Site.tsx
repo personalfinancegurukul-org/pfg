@@ -21,9 +21,9 @@ export function Nav() {
   return (
     <div className="top0"><nav aria-label="Main">
       <Logo />
-      <Link className="o x" href="/#house">Your money house</Link>
       <Link className="o x" href="/road">What you’ll learn</Link>
       <Link className="o x" href="/our-story">Our story</Link>
+      <Link className="o x" href="/guides">Money guides</Link>
       <Link className="o lg" href="/sign-up">Log in</Link>
       <Link className="btn s" href="/finance-check">Check my finances</Link>
       <details className="mn">
@@ -31,8 +31,8 @@ export function Nav() {
         <div>
           <Link href="/finance-check">My Finance Check</Link>
           <Link href="/road">What you’ll learn</Link>
-          <Link href="/guides">Money guides</Link>
           <Link href="/our-story">Our story</Link>
+          <Link href="/guides">Money guides</Link>
           <Link href="/sign-up">Log in</Link>
         </div>
       </details>
@@ -51,6 +51,7 @@ export function Footer() {
         <nav className="fn" aria-label="Footer">
           <div>
             <h2>Learn</h2>
+            <Link href="/welcome">Start here</Link>
             <Link href="/finance-check">My Finance Check</Link>
             <Link href="/#house">Your money house</Link>
             <Link href="/road">What you’ll learn</Link>
