@@ -226,6 +226,7 @@ export default function Home() {
           <Link className="btn" href="/finance-check">Check my finances</Link>
         </div>
         <img className="scene" src="/art/evening.svg" alt="" loading="lazy" />
+        <div style={{ background: 'var(--tdk)' }}><Curve fill="var(--navy)" /></div>
       </section>
       <Footer />
     </>
