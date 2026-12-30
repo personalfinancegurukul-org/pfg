@@ -62,3 +62,4 @@ def video(fn,title,script,edit):
 video('17-video-template.html','Video template','template',True)
 video('17-video-welcome.html','Welcome video','welcome',False)
 video('17-video-who-we-are.html','Who we are','who-we-are',False)
+video('17-video-seven-steps.html','Fix the leak first','seven-steps',False)

@@ -1,12 +1,14 @@
 import type { Metadata } from 'next'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { SHARE } from '@/lib/share'
+import { SHARE, SITE } from '@/lib/share'
 
 const title = 'My Finance Check'
-const description = 'Seven short parts about your home and money. See what to fix first, why it matters and how to start. Free, no sign-up, and your answers stay with you.'
+const description = 'A free money check for India. In 5 minutes, see what to fix first, why it matters and how to start. No sign-up, and your answers stay with you.'
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE),
+  alternates: { canonical: './' },
   title: `${title} | PersonalFinanceGurukul`,
   description,
   openGraph: { title, description, ...SHARE },

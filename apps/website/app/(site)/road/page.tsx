@@ -6,11 +6,12 @@ import { CheckButton } from '@/components/MoneyCheck'
 import { Modules } from '@/components/Modules'
 import { RoadBar } from '@/components/RoadBar'
 import { Curve, Footer, Nav, Play } from '@/components/Site'
+import { WELCOME } from '@/lib/share'
 import road from '@/lib/road.json'
 
 export const metadata: Metadata = {
   title: 'What you’ll learn',
-  description: 'Six places, 48 modules and 397 short topics about money, from your first budget to big decisions.',
+  description: 'The plan for our free money lessons, opening soon: six places, 48 modules and 397 short topics, from your first budget to big decisions.',
 }
 
 const GROUND = ['#E7FAF1', '#FFF3D6', '#BFEEDD', '#122945', '#E6EDF2', '#0B1B32']
@@ -57,8 +58,8 @@ export default function Road() {
             <div>
               <p className="kick">What you’ll learn</p>
               <h1>One road. <em>Six places.</em></h1>
-              <p className="lead">48 modules and 397 short topics, from your first budget to big decisions. Lessons open soon.</p>
-              <div className="cta"><Link className="btn s" href="/finance-check">Check my finances</Link><a href="#welcome">Watch the welcome</a><a href="#place-1">See the first place</a></div>
+              <p className="lead"><span className="chip">Lessons coming soon</span> This is the plan: 48 modules and 397 short topics, from your first budget to big decisions. You can do these today:</p>
+              <div className="cta"><Link className="btn s" href="/finance-check">Check my finances</Link><a href="#welcome">Watch the welcome</a><CheckButton link>Find my money style</CheckButton></div>
             </div>
             <div className="rsc" aria-hidden="true"><Art name="road-scene" /></div>
           </div>
@@ -68,8 +69,7 @@ export default function Road() {
       <RoadBar stops={STOPS}><b>397</b>topics in all</RoadBar>
       <main>
         <Band id="welcome" ground="#fff" d="M50 0V20C50 40 62 36 62 52S50 74 50 86V100" mark={<Play />} picture={
-          // opens YouTube itself: playing it here would mean changing the privacy page first
-          <a className="vp" href="https://www.youtube.com/watch?v=KXWVNfcklgc" target="_blank" rel="noreferrer" aria-label="Play on YouTube: the welcome video, 5 min">
+          <a className="vp" href={WELCOME} target="_blank" rel="noreferrer" aria-label="Play on YouTube: the welcome video, 5 min">
             <img src="/art/welcome.jpg" alt="" width={1000} height={562} />
             <span><Play />Play on YouTube<small>5 min</small></span>
           </a>

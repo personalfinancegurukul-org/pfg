@@ -1,4 +1,4 @@
-# The intro and the end screen for every YouTube video. Builds youtube-intro.mp4 and youtube-end.mp4 in docs/Lessons (no voiceover)/Basic. Run: python3 clips.py
+# The intro and the end screen for every YouTube video. Builds youtube-intro.mp4 and youtube-end.mp4 in docs/Lessons/Basic. Run: python3 clips.py
 # On YouTube, put the video box and the Subscribe button over the two empty places (Editor, End screen).
 # The voice and the music (voice/clip-*.mp3) were made in ElevenLabs.
 from film import *
@@ -20,7 +20,7 @@ css=SHARED+'''
 '''
 tag=''.join(f'<{e} style="animation-delay:{d}s">{t}</{e}>' for e,d,t in(('span',2.93,'Learn'),('i',3.4,''),('span',3.65,'Experiment'),('i',4.4,''),('span',4.65,'Grow'))) # as each word is said
 say=lambda *l:[(int(t*RATE),pcm(n,RATE)) for t,n in l]
-render('../../Lessons (no voiceover)/Basic/youtube-intro.mp4','Intro',css,f'<div class="stg">{scene}<div class="word">{WM}</div><div class="tag">{tag}</div><div class="fade"></div></div>','function frame(f){step()}',int(6.5*FPS),say((1.08,'clip-intro')),'voice/clip-music-intro.mp3',-26)
+render('../../Lessons/Basic/youtube-intro.mp4','Intro',css,f'<div class="stg">{scene}<div class="word">{WM}</div><div class="tag">{tag}</div><div class="fade"></div></div>','function frame(f){step()}',int(6.5*FPS),say((1.08,'clip-intro')),'voice/clip-music-intro.mp3',-26)
 
 # ---- end screen, 20 seconds: empty places for YouTube's own video box and Subscribe button
 SAY=('Thanks for watching!','Got a question? Ask in the comments','See you in the next one!')
@@ -34,4 +34,4 @@ css=SHARED+'''
 '''
 # Gurpreet waves hello, Farida points at the comments line, Meera waves goodbye; the rest of the time arms are down
 js='function frame(f){const t=f/__F__;arms(t*1.6,t<4?"gurpreet":t>7&&t<11?"farida":t>14&&t<18.5?"meera":"");step()}'.replace('__F__',str(FPS))
-render('../../Lessons (no voiceover)/Basic/youtube-end.mp4','End screen',css,f'<div class="stg">{scene}'+''.join(f'<p class="say">{t}</p>' for t in SAY)+'<div class="fade"></div></div>',js,20*FPS,say((.7,'clip-thanks'),(7,'clip-question'),(13.7,'clip-bye')),'voice/clip-music-end.mp3')
+render('../../Lessons/Basic/youtube-end.mp4','End screen',css,f'<div class="stg">{scene}'+''.join(f'<p class="say">{t}</p>' for t in SAY)+'<div class="fade"></div></div>',js,20*FPS,say((.7,'clip-thanks'),(7,'clip-question'),(13.7,'clip-bye')),'voice/clip-music-end.mp3')

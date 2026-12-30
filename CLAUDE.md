@@ -19,7 +19,7 @@ PersonalFinanceGurukul: an India-first platform that teaches adults (18+) about 
 ## Sources, in order
 
 1. `docs/product-flow/overall_roadmap.html` is the source of truth for content (6 levels, 48 modules, 397 topics, 42 tools). It and `module_phase_1.html` are the user's originals: never edit them. `docs/design/source/roadmap_text.txt` is the roadmap as searchable text.
-2. The brand guidelines, `~/Downloads/Personal Finance Gurukul brand guidelines.html`, lead every design. Ask the user before departing from them. Use the logo artwork unchanged. The name carries the tagline “Learn • Experiment • Grow” under it (`WT` in `pages.py`, `Logo` in `components/Site.tsx`), except in the app's side panel.
+2. The brand guidelines lead every design: `docs/roadmap/PersonalFinanceGurukul_Channel_Roadmap.html` has the summary (under "The brand, decided"), and `docs/design/source/logo.html` the full rules (logo, colour codes, type, visual language, guardrails). Ask the user before departing from them. Use the logo artwork unchanged. The name carries the tagline “Learn • Experiment • Grow” under it (`WT` in `pages.py`, `Logo` in `components/Site.tsx`), except in the app's side panel.
 3. `docs/product-flow/platform_flow.html` is an early mock-up with an old 80% pass mark. The designs use 70% to pass and 85% for strong.
 
 ## Versions
@@ -41,8 +41,9 @@ npm run build      # writes plain files to out/
 - Netlify is no longer used. `personalfinancegurukul.netlify.app` is gone, and `personal-finance-gurukul.netlify.app` (in the user's account, publishing locked) still shows the 24 December 2026 version. Don't publish to it. `netlify.toml` is left over.
 - `/finance-check` (My Finance Check, playable; the landing page, menu and footer open it) is `app/(check)/finance-check/page.tsx`. It shows the three files in `check/`, which `docs/design/source/play.py` writes together with the v9 page, changing only links, the font (kept in `public/fonts`, so Google isn't called) and words about saving: never edit them by hand. Test it with `./check.sh site http://localhost:3000`. `/health-check` still works but nothing links to it.
 - `app/(site)` and `app/(check)` each have their own root layout, because the check's short class names clash with `globals.css`. The names in brackets aren't part of the address.
-- Pages: `/` (v9 landing page), `/health-check` (ten steps, then a report), `/our-story` (the channel's aim, the five friends, and one worry solved in five scenes to show how lessons work; no dates or yearly plan, the user's choice), `/road` (every module and topic, in the look of v9's `02-learning-path.html` but with no progress, as there are no accounts yet; the bar that stays on screen is `components/RoadBar.tsx`), `/sign-up` (says accounts are coming soon; Log in goes there too), `/privacy` (says the site never sees what people type: update it before adding accounts, forms, cookies, visitor counting or videos from other sites).
-- `public/opengraph-image.png` is the picture for shared links. `lib/share.ts` points every page to it by the full live address, so change that if the site moves.
+- Pages: `/` (v9 landing page), `/health-check` (ten steps, then a report), `/our-story` (the channel's aim, the five friends, and one worry solved in five scenes to show how lessons work; no dates or yearly plan, the user's choice), `/road` (every module and topic, in the look of v9's `02-learning-path.html` but with no progress, as there are no accounts yet; the bar that stays on screen is `components/RoadBar.tsx`), `/sign-up` (says accounts are coming soon; Log in goes there too), `/guides` and seven guides for people searching on Google (listed in `lib/guides.ts`; words from the module scripts in `docs/Lessons/`; shared parts in `components/Guide.tsx` and `GuideDemo.tsx`; sums in `lib/guide-sums.ts`, tested. Rates and rules in them were checked on 30 December 2026), `/privacy` (says the site never sees what people type: update it before adding accounts, forms, cookies, visitor counting or videos from other sites).
+- `public/opengraph-image.png` is the picture for shared links. `SITE` in `lib/share.ts` is the live address, used for that picture, each page's main address, `app/robots.ts` and `app/sitemap.ts`: change it there if the site moves. Add new pages to the list in `app/sitemap.ts`. `/health-check` and `/sign-up` are kept out of Google on purpose.
+- Lessons aren't open yet, so no page may promise them as ready. `components/Today.tsx` shows what visitors can do now: take it out when lessons open. `/finance-check#sample` opens the sample result.
 - `lib/health.ts` holds the health check's sums, advice and sample; its rules are also listed for visitors in `components/HealthReport.tsx`, so change both. Answers live in memory only: never store them, send them or put them in a link. `components/MoneyHouse.tsx` is the house drawing.
 - `lib/money.ts` holds the Money Style Quiz (called Money Check until 26 December 2026)'s questions and results. `lib/road.json` came from the roadmap.
 - Drawings in `public/art` are image files, so they can't use the page's colours or font: write real colours in them. Drawings with words in them are in `art/` and go inside the page through `components/Art.tsx`.
@@ -55,15 +56,24 @@ Run from `docs/design/source`:
 ```sh
 python3 play.py              # rebuild all 29 pages of the current version
 python3 cast.py              # rebuild docs/design/characters.html
-python3 welcome.py           # rebuild docs/Lessons (no voiceover)/00 Welcome/PFG_Welcome_Video/welcome-video.mp4 (about 1 minute; needs ffmpeg, node, Chrome)
-python3 demo.py              # rebuild finance-check-demo.mp4 in docs/Lessons (no voiceover)/All Demos/03 How to Use My Finance Check in Detail/PFG_My_Finance_Check_Demo (tall, 1080x1920; plays the real check from apps/website/check, so rebuild it when the check changes)
-python3 clips.py             # rebuild youtube-intro.mp4 and youtube-end.mp4 in docs/Lessons (no voiceover)/Basic (film.py is shared by both video builders)
+python3 welcome.py           # rebuild docs/Lessons/00 Welcome/v2/welcome-video.mp4 (about 1 minute; needs ffmpeg, node, Chrome)
+python3 demo.py              # rebuild finance-check-demo.mp4 in docs/Lessons/All Demos/03 How to Use My Finance Check in Detail/PFG_My_Finance_Check_Demo (tall, 1080x1920; plays the real check from apps/website/check, so rebuild it when the check changes)
+python3 clips.py             # rebuild youtube-intro.mp4 and youtube-end.mp4 in docs/Lessons/Basic (film.py is shared by both video builders)
+python3 thumb.py OUT.png "Line one" "line two" --who arnav --mood happy   # a thumbnail, 1280x720 (or 1080x1920 with --reel); /publish-kit uses it with the title and description
 ./check.sh                   # every page at 360, 768 and 1440 px, plus all links
 ./check.sh lesson            # one interaction test: lesson, budget, quiz, challenges, course, panel, learn, progress, account, health, finance, play, site or video
 ./check.sh shot 00-landing-home.html 390 900 /tmp/out.png   # picture of one page
 ```
 
 `check.sh` compiles `shot.swift` (a small WebKit renderer, macOS only). Interaction tests print what the page shows, so read the output; they don't pass or fail on their own. Look at pictures of changed pages too, at phone and desktop size.
+
+## Video agents
+
+Each new video has its own folder, `videos/<name>/`, with a numbered folder for each step (the list is in section 9 of `video-guideline`); `rule-of-72` is the first. Older ones are in `docs/Lessons/`. `.claude/agents/` has 16 agents, one for each job in making a video. `video-producer` holds the order, the small team for most videos, and the three points where the user must say yes. The rules themselves are only in the `video-guideline` and `publish-kit` skills: change them there, not in the agents.
+
+## Growth agents
+
+Seven more agents in `.claude/agents/` plan and promote: growth-strategist, trend-researcher, website-seo, article-writer, social-promoter, publishing-manager, growth-analyst. Videos and thumbnails stay with the video agents. The rules are only in the `growth-guideline` skill. They save in `growth/`, which stays out of git. No agent posts, uploads or pays, and nothing may count visitors on the website until the privacy page changes.
 
 ## How the pages are made
 

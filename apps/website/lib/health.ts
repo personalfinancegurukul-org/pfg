@@ -5,7 +5,7 @@ export const PRICE_RISE = 6 // % a year, assumed
 
 const sum = (list: number[]) => list.reduce((a, b) => a + b, 0)
 const rs = (n: number) => '₹' + Math.round(n).toLocaleString('en-IN')
-const short = (n: number) =>
+export const short = (n: number) =>
   n >= 1e7 ? `₹${+(n / 1e7).toFixed(2)} crore` : n >= 1e5 ? `₹${+(n / 1e5).toFixed(1)} lakh` : rs(n)
 export const count = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`
 

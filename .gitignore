@@ -8,3 +8,22 @@ dist/
 !.env.live.example
 live-database.crt
 emails.log
+
+# Claude's working copies: each is its own checkout
+.claude/worktrees/
+.claude/settings.local.json
+
+# Built by docs/design/source/check.sh
+docs/design/source/shot
+
+# Scratch files
+docs/tmp/
+
+# The repository is public: new videos stay on our computers. Videos already in git stay tracked.
+docs/Lessons/**/*.mp4
+videos/**/*.mp4
+videos/**/*.mov
+videos/**/*.wav
+
+# Growth plans and our numbers: the repository is public
+growth/

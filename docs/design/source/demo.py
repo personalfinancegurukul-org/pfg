@@ -1,5 +1,5 @@
 # The demo video for My Finance Check, tall for Reels, Shorts and WhatsApp (1080x1920). Arnav uses the real check from apps/website/check, with made-up numbers.
-# Builds ../../Lessons (no voiceover)/All Demos/03 How to Use My Finance Check in Detail/PFG_My_Finance_Check_Demo/finance-check-demo.mp4. Run: python3 demo.py (run play.py first if the check changed)
+# Builds ../../Lessons/All Demos/03 How to Use My Finance Check in Detail/PFG_My_Finance_Check_Demo/finance-check-demo.mp4. Run: python3 demo.py (run play.py first if the check changed)
 # Voice: "Shivay" in ElevenLabs (gzqn8LXDDRSbWvn19pDo, eleven_v4), voice/d01-a.mp3 to d11-a.mp3. python3 demo.py FOLDER 12.5 20 saves pictures at those seconds.
 import html as H,math,sys
 from film import *
@@ -87,7 +87,7 @@ function frame(f){const t=f/FR,a=ez((t-T[1]+.35)/.7),z=ez((t-T[10]+.45)/.7);
 '''
 for k,v in dict(T=T,V=V,CAP=CAP,DO=DO,STOP=STOP,FPS=FPS).items():js=js.replace(f'__{k}__',json.dumps(v,ensure_ascii=False))
 def tick(f=1100,d=.07,v=.16):return array.array('h',(int(32767*v*math.exp(-i/RATE*60)*math.sin(6.2832*f*i/RATE)) for i in range(int(d*RATE))))
-OUTF='../../Lessons (no voiceover)/All Demos/03 How to Use My Finance Check in Detail/PFG_My_Finance_Check_Demo/finance-check-demo.mp4'
+OUTF='../../Lessons/All Demos/03 How to Use My Finance Check in Detail/PFG_My_Finance_Check_Demo/finance-check-demo.mp4'
 if __name__=='__main__':
     sounds=[(int(s*RATE),voice(n,RATE)) for n,s in enumerate(T,1)]+[(int(d[0]*RATE),tick()) for d in DO if d[1] in('tap','show')]
     os.makedirs(os.path.dirname(OUTF),exist_ok=True)

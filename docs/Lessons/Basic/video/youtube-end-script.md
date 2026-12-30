@@ -25,3 +25,4 @@
 - From second 13.4 the small print says "For learning only. Not investment advice." and "The voices are made with AI."
 - "Learn Today, Secure Tomorrow!" sounds close to a promise, so Claude suggested cutting it. The user has not decided yet.
 - Made by `docs/design/source/coin_end.py`: `python3 coin_end.py`.
+- **`youtube-end-coin-v2.mp4`** (28 December 2026): the same words, voices and length. Words and drawings are smaller, the “Watch next” box shows the Lesson 1 thumbnail, the Subscribe circle shows the channel's lotus, and the coin runs in from the left. Made by `coin_end.py v2 THUMB.png`.

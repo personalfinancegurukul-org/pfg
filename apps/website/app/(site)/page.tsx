@@ -3,6 +3,8 @@ import { Art } from '@/components/Art'
 import { CheckButton } from '@/components/MoneyCheck'
 import { Curve, Footer, Nav } from '@/components/Site'
 import { TankDemo } from '@/components/TankDemo'
+import { Today } from '@/components/Today'
+import { SITE } from '@/lib/share'
 import road from '@/lib/road.json'
 
 const FRIENDS = [
@@ -12,7 +14,7 @@ const FRIENDS = [
   ['Gurpreet', 'Punjab', 'My pay changes every month.'],
   ['Thomas', 'Mumbai', 'Will my savings last?'],
 ]
-const PROMISES = ['Free lessons, tools and quizzes', 'No bank details, ever', 'No tips on what to buy', 'Every new word explained']
+const PROMISES = ['Free, now and when lessons open', 'No bank details, ever', 'No tips on what to buy', 'Every new word explained']
 const PARTS = [
   ['The leaking pipe', 'Card dues you didn’t clear', 'Arnav, a Free Spirit, paid only the minimum. The drip never stopped.'],
   ['The heavy sacks', 'Your loans and EMIs', 'Farida, a Bold Builder, has slow months at her shop. Her EMI doesn’t.'],
@@ -34,16 +36,30 @@ const CROPS = ['0 -290 260 320', '320 -262 250 300', '570 -404 350 444', '870 -2
 const FAQ = [
   ['Who sees my numbers?', 'Only you. The sums happen in your browser. Nothing is sent to us, and your answers go when you close or reload the page.'],
   ['I’m starting from zero. Is that okay?', 'Yes. Step one begins with where your money goes each month.'],
-  ['Is it really free?', 'Yes. Every lesson, practice tool and quiz is free. We don’t ask for card details.'],
-  ['Do I need to use real money?', 'No. You can finish every step with pretend money.'],
+  ['Is it really free?', 'Yes. My Finance Check and the quiz are free, and the lessons will be too. We don’t ask for card details.'],
+  ['When do the lessons open?', 'Soon. We’re still making them. Until then, do My Finance Check, find your money style or watch us on YouTube.'],
+  ['Do I need to use real money?', 'No. The practice uses pretend money, and My Finance Check only asks for good guesses.'],
   ['Who is it for?', 'Adults aged 18 and over in India, whatever you earn.'],
-  ['What is My Finance Check?', 'Seven short parts about your home and money. You see what to fix first, why it matters and which lesson helps. About 5 minutes.'],
-  ['What is the Money Style Quiz?', 'Six quick questions. You see your money style today and which lesson to start with. Styles are habits, so they can change. This one doesn’t ask what you earn.'],
+  ['What is My Finance Check?', 'Seven short parts about your home and money. You see what to fix first, why it matters and what to learn next. About 5 minutes.'],
+  ['What is the Money Style Quiz?', 'Six quick questions. You see your money style today and what to learn first. Styles are habits, so they can change. This one doesn’t ask what you earn.'],
 ]
+
+// tells search engines who runs the site
+const ABOUT = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization', '@id': `${SITE}/#us`, name: 'Personal Finance Gurukul', alternateName: 'PersonalFinanceGurukul', url: SITE, logo: `${SITE}/art/logo.svg`,
+      sameAs: ['https://www.youtube.com/@PersonalFinanceGurukul', 'https://www.instagram.com/personalfinancegurukul/'],
+    },
+    { '@type': 'WebSite', name: 'Personal Finance Gurukul', url: SITE, inLanguage: 'en-IN', publisher: { '@id': `${SITE}/#us` } },
+  ],
+}
 
 export default function Home() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ABOUT) }} />
       <header className="nv hero" id="top">
         <div className="w">
           <Nav />
@@ -84,7 +100,7 @@ export default function Home() {
         <section className="tc" id="house">
           <div className="w">
             <h2>Think of your money as a house.</h2>
-            <p className="lead">You only notice a weak spot when it rains. Five friends each found theirs. The check helps you find yours.</p>
+            <p className="lead">You only notice a weak spot when it rains. Five friends each found theirs. The check helps you find yours: what to fix first, why it matters and one step to take today.</p>
           </div>
           <div className="tw hz" tabIndex={0} role="group" aria-label="The five parts of a money house">
             <div>
@@ -108,7 +124,7 @@ export default function Home() {
         <section className="jr" id="road">
           <div className="w">
             <h2>One road. Six places.</h2>
-            <p className="lead">Each place is one part of your money life. A friend shows you around.</p>
+            <p className="lead">Each place is one part of your money life. A friend shows you around. Lessons open soon.</p>
           </div>
           <div className="mw" tabIndex={0} role="group" aria-label="The six places on the learning road">
             <div>
@@ -142,12 +158,13 @@ export default function Home() {
         <section className="pad" id="how" style={{ paddingTop: 20 }}>
           <div className="w">
             <h2>Learn. Experiment. Grow.</h2>
+            <p className="lead">This is how each lesson will work. We’re making them now.</p>
             <ul className="mv">
               <li>
                 <img src="/art/learn.svg" alt="" loading="lazy" width={480} height={400} />
                 <div>
                   <h3>Learn one idea</h3>
-                  <p className="lead">Watch a short video with an everyday example. Five to fifteen minutes.</p>
+                  <p className="lead">A short video with an everyday example. Five to fifteen minutes.</p>
                 </div>
               </li>
               <li>
@@ -165,6 +182,7 @@ export default function Home() {
                 </div>
               </li>
             </ul>
+            <Today />
           </div>
         </section>
         <Curve fill="var(--wash)" />

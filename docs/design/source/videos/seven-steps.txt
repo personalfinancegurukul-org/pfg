@@ -1,0 +1,170 @@
+Title: Fix the leak first: 7 small steps for your money
+
+# 1. The hook
+Place: home
+Who: Arnav, Gurpreet
+Board: house
+- people 2
+- garden 2
+- goals 2
+Arnav: Look! I started investing. My garden is growing!
+- rain
+- leak
+Arnav (worried): Wait. Why is it raining inside my house?
+Gurpreet: Nice garden, my friend. Shame about the house.
+
+# 2. The title
+Place: shelter
+Board: big
+- Fix the leak first
+Voiceover: Good money habits. Wrong order.
+- 7 small steps
+Voiceover: Here is one useful order: seven small steps.
+
+# 3. Step 1: a small tank
+Place: home
+Who: Arnav, Gurpreet
+Board: house
+- people 2
+- leak
+- loan 2
+Gurpreet: Step one: a small tank. Money for a bad day.
+Arnav: My home needs forty thousand rupees a month.
+- tank 0.25
+Gurpreet: Then start with ten thousand. That is about one week.
+
+# 4. Step 2: the umbrella
+Place: shelter
+Who: Arnav, Gurpreet
+Board: house
+- people 2
+- tank 0.25
+- leak
+- loan 2
+Gurpreet: Step two: an umbrella, before the rain.
+- health cover
+Gurpreet: Health insurance, because one hospital bill can empty a tank.
+- life cover
+Gurpreet: And life insurance, if somebody lives on your income.
+
+# 5. Step 3: fix the leak
+Place: market
+Who: Arnav, Gurpreet
+Board: house
+- people 2
+- tank 0.25
+- health cover
+- life cover
+- leak
+- loan 2
+Gurpreet: Step three: that leak. Do you have card dues?
+Arnav (worried): Only ten thousand. It is just a small drip!
+Gurpreet: At three and a half percent a month, it drips ₹350.
+Gurpreet: Pay every EMI on time. Then clear the costliest loan first.
+Arnav: Not the smallest one?
+Gurpreet: Smallest first feels good. Costliest first usually saves more.
+
+# 6. Step 4: fill the tank
+Place: hilltop
+Who: Arnav, Gurpreet
+Board: house
+- people 2
+- health cover
+- life cover
+- loan 1
+- tank 1
+Gurpreet: Step four: the pipe is dry. Now fill the big tank.
+- tank 3
+Gurpreet: Three months of needs is ₹1,20,000.
+- tank 6
+Gurpreet: Six months is ₹2,40,000. Go month by month.
+Arnav: Can I take a bath in it?
+Gurpreet: No.
+
+# 7. Step 5: the garden
+Place: family house
+Who: Arnav, Gurpreet
+Board: house
+- people 2
+- tank 6
+- health cover
+- life cover
+- loan 1
+Arnav: Now can I have my garden?
+- garden 1
+Gurpreet: Yes! Step five: invest for the day you stop working.
+- garden 3
+Gurpreet: A little every month. Is PF cut from your pay? Then one plant is already there.
+Gurpreet: Plants can shrink too. So plant for many years.
+
+# 8. Step 6: the kites
+Place: market
+Who: Arnav, Gurpreet
+Board: house
+- people 2
+- tank 6
+- health cover
+- life cover
+- loan 1
+- garden 3
+Gurpreet: Step six: your kites. Those are your goals.
+- goals 3
+Gurpreet: School fees. A home. Give each one a price and a date.
+Arnav: And a scooter, by next Diwali!
+
+# 9. Step 7: lighter, and kinder
+Place: hilltop
+Who: Arnav, Gurpreet
+Board: house
+- people 2
+- tank 6
+- health cover
+- life cover
+- loan 1
+- garden 3
+- goals 4
+Gurpreet: Step seven: extra money? See if paying the home loan early suits you.
+Gurpreet: And share some. A full tank can fill a glass next door.
+
+# 10. All seven steps
+Place: train
+Who: Arnav, Gurpreet
+Board: steps
+Voiceover: All seven, in order.
+- Small tank
+Wait: 0.7
+- Umbrella
+Wait: 0.7
+- Fix the leak
+Wait: 0.7
+- Fill the tank
+Wait: 0.7
+- Garden
+Wait: 0.7
+- Kites
+Wait: 0.7
+- Lighter load, and share
+Wait: 1.5
+Voiceover: Steps can overlap. Your order may differ, and that is fine.
+Voiceover: Which step are you on today?
+Wait: 2
+
+# 11. The rain again
+Place: home
+Who: Arnav, Gurpreet
+Board: house
+- people 2
+- tank 6
+- health cover
+- life cover
+- garden 3
+- goals 4
+- rain
+Arnav: It is raining again. And I am dry!
+Gurpreet: Then why are you holding an umbrella indoors?
+
+# 12. The end
+Board: end
+- Try My Finance Check
+Voiceover: Find your weak spots with My Finance Check. It is free.
+Voiceover: Learn. Experiment. Grow.
