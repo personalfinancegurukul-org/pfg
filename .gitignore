@@ -18,3 +18,6 @@ docs/Lessons/**/*.mp4
 videos/**/*.mp4
 videos/**/*.mov
 videos/**/*.wav
+
+# Growth plans and our numbers: the repository is public
+growth/

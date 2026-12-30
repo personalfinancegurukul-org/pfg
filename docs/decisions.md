@@ -2,6 +2,14 @@
 
 Where Claude disagreed or saw a risk, what it suggested, and what was decided. Newest first. **Open** means the user hasn't decided yet.
 
+## 30 December 2026
+
+| Topic | Asked for | Claude's concern or suggestion | Outcome |
+|---|---|---|---|
+| Seven pages for Google searches | Fix the review's four points, including pages on seven topics | Seven money pages at once could repeat one mistake seven times, and some need facts checked by an expert. Suggested one first | The user asked for all of them. Built, not published. Expert check: **Open** |
+| Growth agents | Nine agents, as in a picture: strategist, research, SEO, writer, video, creative, social, publisher, analytics | Video and creative would repeat agents we have (script-writer, thumbnail-designer). Suggested seven new ones that work with those. The publisher checks and prepares but never posts, and analytics uses only YouTube, Instagram and Search Console, as the privacy page says we count no visitors | Seven made |
+| `/health-check` in Google | Check for duplicate content | It is close to My Finance Check, so the two would compete. Kept out of Google; the page still works | Built, not published |
+
 ## 29 December 2026
 
 | Topic | Asked for | Claude's concern or suggestion | Outcome |
