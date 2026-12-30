@@ -1,7 +1,10 @@
 import type { Group } from '../group-names.ts'
 import type { Demo } from '../demo.ts'
+import { bank } from './bank.ts'
 import { family } from './family.ts'
+import { loans } from './loans.ts'
 import { retire } from './retire.ts'
+import { safe } from './safe.ts'
 
 /** A paragraph, a list, or numbered steps. **Two stars** make words bold. */
 export type Block = string | string[] | { steps: string[] }
@@ -20,4 +23,4 @@ export type Article = {
   sources: [name: string, link: string, date: string][]
   next: string[]
 }
-export const ARTICLES: Record<string, Article> = { ...family, ...retire }
+export const ARTICLES: Record<string, Article> = { ...bank, ...safe, ...family, ...loans, ...retire }

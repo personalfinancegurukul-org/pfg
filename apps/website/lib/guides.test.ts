@@ -47,3 +47,13 @@ test('articles link to real guides and official pages', () => {
     assert.ok(!a.says || existsSync(`public/art/face-${a.says[0].toLowerCase()}.svg`), slug)
   }
 })
+test('credit card bill of ₹20,000 at 3.5% a month', () => {
+  let owed = 20000, paid = 0, months = 0
+  while (owed > 0) { owed *= 1.035; const pay = Math.min(2000, owed); owed -= pay; paid += pay; months++ }
+  assert.equal(months, 13)
+  near(paid, 25000)
+  owed = 20000, paid = 0
+  for (let i = 0; i < 12; i++) { owed *= 1.035; paid += owed * 0.05; owed *= 0.95 }
+  near(owed, 16300)
+  near(paid, 11300)
+})
