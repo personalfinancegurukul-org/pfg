@@ -42,7 +42,7 @@ export type LessonPage = {
   minutes: number | null
   module: { number: string; title: string; lessons: number }
   videos: { title: string; url: string | null }[] // null until the video is ready: show keyPoints
-  story: Story | null // comes before the main points
+  story: Story | null // comes before the main points and the quiz
   keyPoints: string[]
   concepts: { name: string; explanation: string }[]
   questions: Question[]
@@ -53,15 +53,31 @@ export type LessonPage = {
   action: string
   next: { id: string; title: string } | null
 }
-/** A chat between two friends, then numbers to tap through until the video is ready. `bar` is 0 for the first bar, 1 for the second. */
+/** A real-life problem to play: the problem, a small game, a choice, then what to remember. Its words and numbers are in the lesson's JSON. Icons and scenes are file names in the web app's lesson/art. */
 export type Story = {
+  helper: 'meera' | 'farida' | 'gurpreet' | 'thomas' // Arnav always leads
+  scene: string
   title: string
-  chat: { who: 'arnav' | 'meera' | 'farida' | 'gurpreet' | 'thomas'; text: string }[] // the lead speaks first, then one helper
-  next: string // each `next` is the words on the button
-  heading: string
-  bars: [string, string]
-  steps: { say: string; fresh?: boolean; lines: { text: string; bar: 0 | 1; amount: number }[]; next: string }[] // fresh starts again from nothing
+  chat: [string, string] // Arnav, then the helper
+  start: string // the words on the button
+  play: Game
+  ask: string
+  choices: { icon: string; text: string; changes: Change[]; then: string }[] // none is wrong
+  remember: string
 }
+export type Change = { name: string; from: number | string; to: number | string; feels: 'better' | 'harder' | 'same' } // a number is rupees
+export type Line = [string, string] // bold words, then the rest
+type Card = { icon: string; name: string }
+type Bill = Card & { amount: number }
+export type Game = { title: string; hint: Line } & (
+  | { kind: 'pay'; piles: [Pile, Pile]; cards: Bill[]; short: Line; late: Bill; end: Line } // the late bill is paid from the second pile
+  | { kind: 'sort'; buckets: { id: string; name: string; wrong: string }[]; cards: (Card & { about: string; bucket: string; why: string })[] }
+  | { kind: 'scale'; sides: { owns: string; owes: string; none: string }; cards: (Bill & { side: 'owns' | 'owes' | null; why: string })[]; end: Line }
+  | { kind: 'trim'; need: number; cards: (Bill & { no?: string })[]; end: Line } // no: why this one can't be cut
+  | { kind: 'signs'; cards: (Card & { read: string; healthy: boolean; why: string; again: string })[] }
+)
+type Pile = { name: string; amount: number }
+export type GameOf<K extends Game['kind']> = Extract<Game, { kind: K }>
 /** A tool with sliders: one pile, less another. In `below`, {gap} becomes the amount missing. */
 export type TwoBars = {
   title: string
@@ -76,7 +92,7 @@ export type TwoBars = {
 }
 export type Question =
   | { id: string; type: 'choice'; question: string; options: string[] }
-  | { id: string; type: 'sort'; question: string; hint: string; choices: string[]; items: string[] }
+  | { id: string; type: 'sort'; question: string; hint: string; choices: string[]; items: string[]; icons: { choices: string[]; items: string[] } | null } // icons: a drawing for each, by name
 
 /** POST /api/v1/learn/lessons/:id/questions/:questionId. A choice sends one number, sorting one for each item. */
 export type Answer = { answers: number[] }

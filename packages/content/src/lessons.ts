@@ -1,4 +1,5 @@
 import { readdirSync } from 'node:fs'
+import type { Story, TwoBars } from '@pfg/contracts'
 
 // The lessons with their quiz answers, so only the backend may import this file. The website uses index.ts.
 // These types list only what the code uses so far. Each file in modules/ has more.
@@ -16,31 +17,10 @@ export type Lesson = {
 export type Stage =
   | { type: 'watch'; items: { id: string; title: string; video: string }[]; story?: Story } // video is a link, or 'upcoming'
   | { type: 'quiz'; concepts: { id: string; name: string; explanation: string }[]; items: QuizItem[] }
-  | { type: 'play'; items: { id: string; tool: string; title: string; twoBars?: TwoBars }[] } // without its numbers, a tool says "Coming soon"
-/** A chat between two friends, then numbers to tap through until the video is ready. `bar` is 0 for the first bar, 1 for the second. */
-export type Story = {
-  title: string
-  chat: { who: 'arnav' | 'meera' | 'farida' | 'gurpreet' | 'thomas'; text: string }[] // the lead speaks first, then one helper
-  next: string // each `next` is the words on the button
-  heading: string
-  bars: [string, string]
-  steps: { say: string; fresh?: boolean; lines: { text: string; bar: 0 | 1; amount: number }[]; next: string }[] // fresh starts again from nothing
-}
-/** A tool with sliders: one pile, less another. In `below`, {gap} becomes the amount missing. */
-export type TwoBars = {
-  title: string
-  lead: string
-  result: string
-  bars: [string, string]
-  inputs: { id: string; label: string; bar: 0 | 1; start: number; max: number; step: number }[]
-  below: string
-  zero: string
-  above: string
-  reset: string
-}
+  | { type: 'play'; items: { id: string; tool: string; title: string; twoBars?: TwoBars; inStory?: boolean }[] } // inStory: the story's game does this. With neither, a tool says "Coming soon"
 export type QuizItem =
   | { id: string; type: 'choice'; question: string; options: string[]; answer: number; why: string }
-  | { id: string; type: 'sort'; question: string; hint: string; choices: string[]; items: { text: string; answer: number; why: string }[] }
+  | { id: string; type: 'sort'; question: string; hint: string; choices: string[]; items: { text: string; answer: number; why: string }[]; icons?: { choices: string[]; items: string[] } }
   | { id: string; type: 'open'; question: string; answer: string } // waits for options, so it isn't shown
 export type ModuleFile = {
   level: { id: string; number: number; name: string; title: string }

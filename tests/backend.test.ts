@@ -47,7 +47,7 @@ test('a lesson hides its answers until the person has answered', async (t) => {
   const { learning } = await start(t)
   const send = (path: string, body: unknown) => learning.request(path, { method: 'POST', body: JSON.stringify(body) })
   const page = await (await learning.request('/lessons/financial-health')).json()
-  assert.deepEqual(page.questions.map((q: any) => Object.keys(q).sort().join()), ['choices,hint,id,items,question,type', ...Array(3).fill('id,options,question,type')])
+  assert.deepEqual(page.questions.map((q: any) => Object.keys(q).sort().join()), ['choices,hint,icons,id,items,question,type', ...Array(3).fill('id,options,question,type')])
   assert.ok(!JSON.stringify(page).includes('"why"') && page.questions[0].items.every((i: unknown) => typeof i === 'string'))
 
   assert.deepEqual((await (await send('/lessons/financial-health/questions/q1', { answers: [0] })).json()).right, [1])
@@ -98,13 +98,13 @@ test('every lesson of an open module can be finished', async (t) => {
   assert.equal((await get('/')).next, null)
 })
 
-test('a lesson brings its story and tool, and one without a tool still opens', async (t) => {
+test('a lesson brings its story and tool, and one without sliders still opens', async (t) => {
   const { get } = await start(t)
   const worth = await get('/lessons/net-worth')
   const pile = (bar: number) => worth.play.inputs.reduce((n: number, x: any) => n + (x.bar === bar ? x.start : 0), 0)
-  assert.deepEqual([pile(0), pile(1), worth.story.chat.length, worth.playgrounds], [420000, 510000, 4, []])
+  assert.deepEqual([pile(0), pile(1), worth.story.play.kind, worth.playgrounds], [420000, 510000, 'scale', []])
   const buckets = await get('/lessons/four-buckets')
-  assert.deepEqual([buckets.play, buckets.playgrounds.length], [null, 1])
+  assert.deepEqual([buckets.play, buckets.story.play.kind, buckets.playgrounds], [null, 'sort', []])
 })
 
 test('My Progress counts lessons, right answers and days for one person', async (t) => {

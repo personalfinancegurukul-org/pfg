@@ -11,8 +11,9 @@ const BENDS = [
   ['20%', ''], // the road ends here
 ]
 
-type Stop = { id: string; name: string; note: string }
-/** The winding road that stays on screen: a link to each stop, with the one being read marked. The first is the welcome. */
+type Stop = { id: string; name: string; note: string; part: number; here?: boolean } // part: how much of it is done, from 0 to 1
+/** The winding road that stays on screen: a link to each stop, walked as far as the lessons are done.
+    Gold is where the learner is, a tick is a finished place, a white ring is the place on the screen. The first is the welcome. */
 export function RoadBar({ stops, children }: { stops: Stop[]; children: ReactNode }) {
   const [now, setNow] = useState(0)
   useEffect(() => {
@@ -27,13 +28,13 @@ export function RoadBar({ stops, children }: { stops: Stop[]; children: ReactNod
       <p>{children}</p>
       <ol>
         {stops.map((s, i) => (
-          <li key={s.id}>
-            <a href={`#${s.id}`} aria-label={`${s.name}, ${s.note}`} aria-current={i === now ? 'true' : undefined}>
+          <li key={s.id} className={i > 0 && s.part === 1 ? 'done' : s.here ? 'here' : undefined}>
+            <a href={`#${s.id}`} aria-label={`${s.name}, ${s.note}${s.here ? ', you’re here' : ''}`} aria-current={i === now ? 'true' : undefined}>
               <span className="ov-bend">
-                <svg viewBox="0 0 100 44" preserveAspectRatio="none" aria-hidden="true"><path d={BENDS[i][1]} /><path d={BENDS[i][1]} /></svg>
-                <span className="ov-pin" style={{ top: BENDS[i][0] }}>{i || <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 12v24l20-12z" /></svg>}</span>
+                <svg viewBox="0 0 100 44" preserveAspectRatio="none" aria-hidden="true"><path d={BENDS[i][1]} /><path className="walked" d={BENDS[i][1]} style={{ clipPath: `inset(-20px ${100 - s.part * 100}% -20px -20px)` }} /><path d={BENDS[i][1]} /></svg>
+                <span className="ov-pin" style={{ top: BENDS[i][0] }}>{i ? (s.part === 1 ? '✓' : i) : <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 12v24l20-12z" /></svg>}</span>
               </span>
-              <b>{s.name}</b><small>{s.note}</small>
+              <b><span>{s.name}</span></b><small>{s.note}</small>
             </a>
           </li>
         ))}

@@ -2,6 +2,15 @@
 
 Where Claude disagreed or saw a risk, what it suggested, and what was decided. Newest first. **Open** means the user hasn't decided yet.
 
+## 30 December 2026
+
+| Topic | Asked for | Claude's concern or suggestion | Outcome |
+|---|---|---|---|
+| Progress on the road | Close to v9 page 02, and “challenge me” | Three differences: under 1% the header shows “2 of 397 lessons”, not “0%”. The rings count lessons, because there are no test scores yet. No row of lamps, as the ticks below say the same | The user showed v9's partly done card, so the lamps and the gold ring are in. The first two stay |
+| Help on each screen | Something like a tour, but simple. After seeing it: only a highlight when someone is stuck | Built a short tour first. Agrees that the highlight is better: nobody has to tap a tour away | No tour. After 4 still seconds, one outline and “Tap here”. The rule is in `CLAUDE.md` |
+| Lessons as games | Interactive, tied to real life, not only questions and answers | Agrees, but without timers, lives, coins or leaderboards: money worries are stressful enough | Five stories, each with a small game and a choice |
+| Check my answer | One tap less between questions | Took the button away for pick-one questions, but kept “Next question”, so there is time to read the reason | Built |
+
 ## 29 December 2026
 
 | Topic | Asked for | Claude's concern or suggestion | Outcome |

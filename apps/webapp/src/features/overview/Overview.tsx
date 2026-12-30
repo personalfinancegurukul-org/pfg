@@ -42,13 +42,14 @@ export function Overview({ name }: { name: string }) {
   if (!data) return <main className="wrap" aria-busy="true"><p className="note">Opening your learning…</p></main>
 
   const { next, levels, sidePaths } = data
-  const stops = [
-    { id: 'welcome', name: 'Welcome', note: '5 min video' },
-    ...levels.map((l) => ({ id: l.id, name: l.name, note: `${lessons(l)} lessons` })),
-  ]
   const done = levels.reduce((n, l) => n + lessons(l, true), 0)
   const all = levels.reduce((n, l) => n + lessons(l), 0)
   const here = levels.find((l) => l.modules.some((m) => m.lessons.some((x) => x.id === next?.lessonId))) ?? levels.findLast((l) => lessons(l, true))
+  const stops = [
+    { id: 'welcome', name: 'Welcome', note: '5 min video', part: done ? 1 : 0 },
+    ...levels.map((l) => ({ id: l.id, name: l.name, note: `${lessons(l, true)} of ${lessons(l)}`, part: lessons(l, true) / lessons(l), here: l === here })),
+  ]
+  const percent = percentOf(done, all) // under 1% a count says more than “0%”
   const go = done || next?.started ? 'Continue' : 'Start'
   const none = done ? 'You’ve finished every lesson that’s open. More are coming soon.' : 'The first lessons are coming soon.'
   return (
@@ -71,7 +72,7 @@ export function Overview({ name }: { name: string }) {
         <div className="ov-scene" aria-hidden="true" dangerouslySetInnerHTML={{ __html: scene }} />
         <Curve fill="var(--tdk)" />
       </div>
-      <RoadBar stops={stops}>{done ? <><b>{done}</b>of {all} lessons done</> : <><b>{all}</b>lessons in all</>}</RoadBar>
+      <RoadBar stops={stops}><b>{percent ? `${percent}%` : done}</b><span>{percent ? `${done} of ` : 'of '}{all} lessons</span><small>done</small></RoadBar>
       <Welcome />
       {levels.map((l, i) => <Place key={l.id} level={l} at={i} last={i === levels.length - 1} here={l === here} next={next?.lessonId} label={go === 'Start' ? 'Start here' : go} />)}
       <div className="ov-side">
@@ -101,6 +102,8 @@ function bend(i: number, last: boolean) {
     : `M50 0V12C50 20 ${a} 18 ${a} 26C${a} 34 50 32 50 40V48C50 58 ${b} 56 ${b} 67C${b} 78 50 76 50 86V100`
 }
 
+/** Rounded down, so 100% always means finished. */
+const percentOf = (done: number, all: number) => Math.floor((done / all) * 100)
 const lessons = (l: OverviewLevel, done = false) => l.modules.reduce((n, m) => n + m.lessons.filter((x) => !done || x.done).length, 0)
 const PLAY = <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M19 15.5v17a2 2 0 003 1.7l13.5-8.5a2 2 0 000-3.4L22 13.8a2 2 0 00-3 1.7z" fill="#0B1B32" /></svg>
 
@@ -144,28 +147,42 @@ function Welcome() {
 type PlaceProps = { level: OverviewLevel; at: number; last: boolean; here: boolean; next?: string; label: string }
 function Place({ level: l, at, last, here, next, label }: PlaceProps) {
   const [open, setOpen] = useState(here) // phones only: wider screens always show the modules
+  const done = lessons(l, true), all = lessons(l)
   const { ground, night, picture, drawing } = PLACES[l.id] ?? { ground: '#fff' }
   return (
-    <Band id={l.id} className={`${at % 2 ? 'flip' : ''} ${night ? 'night' : ''}`} ground={ground} road={bend(at, last)} mark={l.number} here={here}
+    <Band id={l.id} className={`${at % 2 ? 'flip' : ''} ${night ? 'night' : ''} ${done === all ? 'walked' : ''}`} ground={ground} road={bend(at, last)} mark={all && done === all ? '✓' : l.number} here={here}
       picture={drawing ? <div aria-hidden="true" dangerouslySetInnerHTML={{ __html: drawing }} /> : picture && <img src={picture} alt="" loading="lazy" width={560} height={356} />}>
       <h2>{l.name}</h2>
       <p className="ov-level">Level {l.number}: {l.title}</p>
       <p className="ov-intro">{l.intro}</p>
-      <p className="ov-facts"><span>{l.outcome}</span><b>{l.modules.length} modules, {lessons(l)} lessons{lessons(l, true) > 0 && `, ${lessons(l, true)} done`}</b>{here && <em>You’re here</em>}</p>
+      {here || done
+        ? <><p className="ov-facts"><span className={here ? undefined : 'mint'}>{here ? 'You’re here' : done === all ? 'Finished' : 'Started'}</span><b>{done} of {all} lessons done</b></p><p className="ov-meter"><i aria-hidden="true"><u style={{ width: `${(done / all) * 100}%` }} /></i>{percentOf(done, all) > 0 && <b>{percentOf(done, all)}%</b>}</p></>
+        : <p className="ov-facts"><span>{l.outcome}</span><b>{l.modules.length} modules, {all} lessons</b></p>}
       <button className="ov-show" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? 'Hide' : 'See'} the {l.modules.length} modules</button>
       <ol className={open ? 'ov-modules on' : 'ov-modules'}>{l.modules.map((m, i) => <Module key={m.id} module={m} number={i + 1} next={next} label={label} />)}</ol>
     </Band>
   )
 }
 
-/** Every module opens to show its lessons. They are links once the module is ready. */
+/** One lamp for each lesson, lit when it is done (from v9 page 02). */
+function Lamp({ lit }: { lit: boolean }) {
+  return (
+    <svg viewBox="0 0 60 60" aria-hidden="true">
+      {lit && <path d="M30 4C40 18 40 28 30 32C20 28 20 18 30 4z" fill="#D7A94B" />}
+      <path d="M4 34H56C54 50 42 56 30 56S6 50 4 34z" fill={lit ? '#087F78' : '#DCE5EB'} /><path d="M30 34H56C54 50 42 56 30 56z" fill={lit ? '#0B1B32' : '#C3D2DE'} opacity=".35" />
+    </svg>
+  )
+}
+
+/** Every module opens to show its lessons. The circle has its number until the first lesson is done, then the percent. Open, it also shows the lamps. They are links once the module is ready. */
 function Module({ module: m, number, next, label }: { module: OverviewModule; number: number; next?: string; label: string }) {
   const done = m.lessons.filter((x) => x.done).length
   const all = done === m.lessons.length
+  const now = m.lessons.some((x) => x.id === next)
   return (
-    <li className={m.open ? (all ? 'done' : undefined) : 'soon'}>
-      <details open={m.lessons.some((x) => x.id === next)}>
-        <summary className="ov-module"><i aria-hidden="true">{all ? '✓' : number}</i><span>{m.title}<small>{all ? 'All ' : done ? `${done} of ` : ''}{m.lessons.length} lessons{done > 0 && ' done'}{!m.open && <em>Coming soon</em>}</small></span></summary>
+    <li className={!m.open ? 'soon' : all ? 'done' : now ? 'now' : undefined}>
+      <details open={now}>
+        <summary className="ov-module"><i aria-hidden="true" style={{ '--part': `${(done / m.lessons.length) * 100}%` } as CSSProperties}>{done ? `${percentOf(done, m.lessons.length)}%` : number}</i><span>{m.title}<small>{now ? `You’re here, ${done} of ${m.lessons.length}` : `${all ? 'All ' : done ? `${done} of ` : ''}${m.lessons.length} lessons${done ? ' done' : ''}`}{!m.open && <em>Coming soon</em>}</small>{(now || (done > 0 && !all)) && <span className="ov-lamps" aria-hidden="true">{m.lessons.map((x, i) => <Lamp key={x.id} lit={i < done} />)}</span>}</span></summary>
         <ol className="ov-lessons">
           {m.lessons.map((x) => (
             <li key={x.id} className={x.id === next ? 'next' : x.done ? 'done' : undefined}>
@@ -174,6 +191,7 @@ function Module({ module: m, number, next, label }: { module: OverviewModule; nu
                 : <p>{x.title}</p>}
             </li>
           ))}
+          {m.open && <li><p>Module test<small>Coming soon</small></p></li>}
         </ol>
       </details>
     </li>

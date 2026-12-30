@@ -14,7 +14,7 @@ const quizOf = (l: Lesson) => l.stages.flatMap((s) => (s.type === 'quiz' ? s.ite
 /** Names each field to send, so an answer can't slip out with a new field in the JSON. */
 function question(q: QuizItem): Question[] {
   if (q.type === 'choice') return [{ id: q.id, type: q.type, question: q.question, options: q.options }]
-  if (q.type === 'sort') return [{ id: q.id, type: q.type, question: q.question, hint: q.hint, choices: q.choices, items: q.items.map((i) => i.text) }]
+  if (q.type === 'sort') return [{ id: q.id, type: q.type, question: q.question, hint: q.hint, choices: q.choices, items: q.items.map((i) => i.text), icons: q.icons ?? null }]
   return []
 }
 
@@ -51,7 +51,7 @@ export function lessonPage(id: string, items: Item[]): LessonPage | undefined {
     questions,
     answered: items.filter((i) => i.lessonId === id && questions.some((q) => q.id === i.itemId)).map((i) => ({ id: i.itemId, right: i.score === 100 })),
     play: tools.find((p) => p.twoBars)?.twoBars ?? null,
-    playgrounds: tools.filter((p) => !p.twoBars).map((p) => p.title),
+    playgrounds: tools.filter((p) => !p.twoBars && !p.inStory).map((p) => p.title),
     takeaway: t.takeaway,
     action: t.action,
     next: next ? { id: next.id, title: next.shortTitle ?? next.title } : null,

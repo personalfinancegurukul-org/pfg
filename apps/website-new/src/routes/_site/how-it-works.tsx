@@ -28,8 +28,8 @@ const STOPS: Stop[] = [
   },
   {
     title: 'Learn one idea',
-    text: 'A lesson takes about 8 to 10 minutes: a short chat, numbers to tap through and the main points. The videos are coming soon.',
-    picture: screen('lesson', 'The lesson “Are you financially healthy?”, which starts with a chat between Arnav and Thomas'),
+    text: 'A lesson takes about 8 to 10 minutes: a real money problem, a small game, your choice and the main points. The videos are coming soon.',
+    picture: screen('lesson', 'A game in the lesson “Are you financially healthy?”: Rohan’s bills to pay, with Thomas helping'),
   },
   {
     title: 'Answer a few questions',

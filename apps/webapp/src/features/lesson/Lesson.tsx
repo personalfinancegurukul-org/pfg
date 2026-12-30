@@ -4,9 +4,14 @@ import { Link } from '@tanstack/react-router'
 import { useEffect, useRef, useState } from 'react'
 import { lesson } from './api'
 import { Quiz } from './Quiz'
-import { Watch } from './Watch'
+import { Hint } from './Hint'
+import { Points } from './Points'
 import { TwoBars } from './TwoBars'
+import { Choose } from './story/Choose'
+import { Play } from './story/Play'
+import { Tell } from './story/Tell'
 import './lesson.css'
+import './story.css'
 
 export function Lesson({ id }: { id: string }) {
   const { data, isError } = useQuery(lesson(id))
@@ -30,54 +35,64 @@ export function Lesson({ id }: { id: string }) {
   return <Steps key={data.id} lesson={data} />
 }
 
+type Stage = 'Story' | 'Play' | 'Choose' | 'Remember' | 'Quiz'
+const GAME: Stage[] = ['Story', 'Play', 'Choose'] // these fill one phone screen, without scrolling
+
 function Steps({ lesson: l }: { lesson: LessonPage }) {
+  const stages: Stage[] = l.story ? ['Story', 'Play', 'Choose', 'Remember', 'Quiz'] : ['Remember', 'Quiz']
   const half = l.answered.length > 0 && l.answered.length < l.questions.length
-  const [step, setStep] = useState(half ? 1 : 0) // someone who left during the quiz goes on from there
-  const [finished] = useState(l.answered.length > 0 && !half)
-  const queries = useQueryClient()
-  const [part, setPart] = useState(0) // of Watch: the chat, the numbers, the main points
-  const steps = l.play ? ['Watch', 'Quiz', 'Play', 'Next'] : ['Watch', 'Quiz', 'Next']
-  const now = steps[step]
+  const [now, setNow] = useState<Stage | 'Done' | 'Numbers'>(half ? 'Quiz' : stages[0]) // someone who left during the quiz goes on from there
+  const [part, setPart] = useState(0) // how much of this stage is behind them, from 0 to 1
   const [score, setScore] = useState(0)
+  const queries = useQueryClient()
   const top = useRef<HTMLElement>(null)
   const first = useRef(true)
+  const step = stages.indexOf(now as Stage) // -1 when the quiz is over
+  const go = (stage: typeof now) => {
+    setPart(0)
+    setNow(stage)
+  }
 
-  // A new step or part starts at its top, for eyes and for screen readers
+  // A new stage starts at its top, for eyes and for screen readers
   useEffect(() => {
     if (first.current) return void (first.current = false)
     scrollTo(0, 0)
     top.current?.focus({ preventScroll: true })
-  }, [step, part])
+  }, [now])
 
+  const s = l.story
   return (
-    <main className="ls">
-      <div className={step || part ? 'ls-top ls-short' : 'ls-top'}>
-        <Link to="/">Back to your road</Link>
-        <div className="ls-at">
-          <b>Lesson {l.number} of {l.module.lessons}</b>
-          <span aria-hidden="true">{Array.from({ length: l.module.lessons }, (_, i) => <i key={i} className={i < l.number ? 'on' : undefined} />)}</span>
-        </div>
+    <main className={GAME.includes(now as Stage) ? 'ls ls-game' : 'ls'}>
+      <div className="ls-top">
+        <Link to="/" aria-label="Back to your road">←</Link>
+        <b>Lesson {l.number} of {l.module.lessons}</b>
         <h1>{l.title}</h1>
-        <p>In “{l.module.title}”{l.minutes && <>. About {l.minutes}&nbsp;minutes</>}.{finished && ' You’ve finished it before.'}</p>
-        <ol aria-label="Steps in this lesson">
-          {steps.map((s, i) => <li key={s} className={i < step ? 'done' : undefined} aria-current={i === step ? 'step' : undefined}><i>{i < step ? '✓' : i + 1}</i><span>{s}</span></li>)}
-        </ol>
       </div>
-      <section className="ls-body" ref={top} tabIndex={-1} aria-label={`Step ${step + 1} of ${steps.length}: ${now}`}>
-        {now === 'Watch' && <Watch lesson={l} part={part} go={setPart} done={() => setStep(1)} />}
-        {now === 'Quiz' && <Quiz lesson={l} finish={l.play ? 'Now try the numbers' : 'Finish the lesson'} done={(n) => {
+      <ol className="ls-path" aria-label="Where you are in this lesson">
+        {stages.map((name, i) => {
+          const done = step < 0 || i < step
+          return <li key={name} style={{ flexGrow: name.length }} className={done ? 'done' : undefined} aria-current={i === step ? 'step' : undefined}><i>{i === step && <u style={{ width: `${part * 100}%` }} />}</i>{done && '✓ '}{name}</li>
+        })}
+      </ol>
+      <section className="ls-body" ref={top} tabIndex={-1} aria-label={step < 0 ? 'After the lesson' : `Stage ${step + 1} of ${stages.length}: ${now}`}>
+        {s && now === 'Story' && <Tell story={s} play={() => go('Play')} skip={() => go('Remember')} />}
+        {s && now === 'Play' && <Play story={s} fill={setPart} done={() => go('Choose')} />}
+        {s && now === 'Choose' && <Choose story={s} fill={setPart} done={() => go('Remember')} />}
+        {now === 'Remember' && <Points lesson={l} done={() => go('Quiz')} />}
+        {now === 'Quiz' && <Quiz lesson={l} fill={setPart} done={(n) => {
           setScore(n)
-          setStep(2)
+          go('Done')
           queries.invalidateQueries({ queryKey: ['learn'], exact: true, refetchType: 'all' }) // the road shows the tick at once
         }} />}
-        {now === 'Play' && l.play && <TwoBars tool={l.play} done={() => setStep(3)} />}
-        {now === 'Next' && <Finish lesson={l} score={score} quiz={() => setStep(1)} play={() => setStep(2)} />}
+        {now === 'Done' && <Finish lesson={l} score={score} go={go} />}
+        {now === 'Numbers' && l.play && <TwoBars tool={l.play} done={() => go('Done')} />}
       </section>
+      {now !== 'Remember' && step >= 0 && <Hint key={now} />}
     </main>
   )
 }
 
-function Finish({ lesson: l, score, quiz, play }: { lesson: LessonPage; score: number; quiz: () => void; play: () => void }) {
+function Finish({ lesson: l, score, go }: { lesson: LessonPage; score: number; go: (to: 'Quiz' | 'Numbers' | 'Story') => void }) {
   return (
     <>
       <h2>Lesson done</h2>
@@ -87,8 +102,9 @@ function Finish({ lesson: l, score, quiz, play }: { lesson: LessonPage; score: n
       {l.playgrounds.length > 0 && <p className="note">Coming soon to practise with: {l.playgrounds.join(', ')}.</p>}
       {!l.next && <p>That was the last lesson of this module. Its test is coming soon.</p>}
       <p className="ls-again">
-        <button className="ls-link" onClick={quiz}>Take the quiz again</button>
-        {l.play && <button className="ls-link" onClick={play}>Try the numbers again</button>}
+        {l.play && <button className="ls-link" onClick={() => go('Numbers')}>Try it with your own numbers</button>}
+        <button className="ls-link" onClick={() => go('Quiz')}>Take the quiz again</button>
+        {l.story && <button className="ls-link" onClick={() => go('Story')}>Play the story again</button>}
       </p>
       <div className="ls-bar">
         {l.next

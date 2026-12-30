@@ -2,5 +2,6 @@
   "name": "@pfg/content",
   "private": true,
   "type": "module",
-  "exports": { ".": "./src/index.ts", "./lessons": "./src/lessons.ts" }
+  "exports": { ".": "./src/index.ts", "./lessons": "./src/lessons.ts" },
+  "dependencies": { "@pfg/contracts": "*" }
 }

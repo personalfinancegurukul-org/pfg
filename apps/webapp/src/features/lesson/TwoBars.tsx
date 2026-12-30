@@ -18,7 +18,7 @@ export function TwoBars({ tool: t, done }: { tool: Tool; done: () => void }) {
       <p>{t.lead} They stay on this page and are never saved.</p>
       <div className="ls-tool">
         <div className="ls-total">
-          <p>{t.result} <b>{left < 0 && '−'}{rupees(Math.abs(left))}</b></p>
+          <p>{t.result} <b>{rupees(left)}</b></p>
           <Bars names={t.bars} totals={totals} longest={Math.max(...totals)} />
         </div>
         <p className="ls-means" role="status">{left < 0 ? t.below.replaceAll('{gap}', rupees(-left)) : left ? t.above : t.zero}</p>
@@ -36,7 +36,7 @@ export function TwoBars({ tool: t, done }: { tool: Tool; done: () => void }) {
         ))}
         <button className="ls-link" onClick={() => setAmounts(t.inputs.map((x) => x.start))}>{t.reset}</button>
       </div>
-      <div className="ls-bar"><button className="ls-go" onClick={done}>Finish the lesson</button></div>
+      <div className="ls-bar"><button className="ls-go" onClick={done}>Done</button></div>
     </>
   )
 }
