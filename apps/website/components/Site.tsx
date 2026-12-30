@@ -45,7 +45,7 @@ export function Footer() {
       <div className="w">
         <div>
           <Logo />
-          <p className="fs">Simple money lessons for adults in India.</p>
+          <p className="fs">Money in simple words, for adults in India.</p>
         </div>
         <nav className="fn" aria-label="Footer">
           <div>

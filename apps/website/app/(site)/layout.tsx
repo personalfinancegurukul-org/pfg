@@ -2,15 +2,17 @@ import type { Metadata } from 'next'
 import { Manrope } from 'next/font/google'
 import type { ReactNode } from 'react'
 import { MoneyCheck } from '@/components/MoneyCheck'
-import { SHARE } from '@/lib/share'
+import { SHARE, SITE } from '@/lib/share'
 import '../globals.css'
 
 const manrope = Manrope({ subsets: ['latin', 'latin-ext'], variable: '--font-manrope' }) // latin-ext has the ₹ sign
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE),
+  alternates: { canonical: './' }, // each page names its own address as the main one
   openGraph: SHARE,
-  title: { default: 'PersonalFinanceGurukul | Make money make sense', template: '%s | PersonalFinanceGurukul' },
-  description: 'Free, simple money lessons and safe practice for adults in India. For learning only. Not investment advice.',
+  title: { default: 'Personal finance in simple words | PersonalFinanceGurukul', template: '%s | PersonalFinanceGurukul' },
+  description: 'See how ready you are for a bad month, what to fix first and your money style. Free and in simple words, for adults in India. Not investment advice.',
 }
 
 export default function Layout({ children }: { children: ReactNode }) {
