@@ -1,6 +1,6 @@
 # Module 01.1: The ₹300 that shook the street
 
-**Draft 2, 31 December 2026. Waiting for the user's yes to the words.** `original-script.md` is the user's own script, unchanged. This version gives its four people's parts to our five friends and acts the story out.
+**Draft 2, 31 December 2026. The user asked for the entire video, so it was made from these words.** `original-script.md` is the user's own script, unchanged. This version gives its four people's parts to our five friends and acts the story out.
 
 - **One idea:** You can't stop prices or rates from moving, but you can be ready when they do.
 - **After this, the viewer can** explain how a price rise reaches their EMI, deposit and job, and check how ready they are.
