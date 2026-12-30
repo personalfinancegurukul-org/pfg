@@ -64,6 +64,7 @@ ICONS = {
  # the welcome guide, /welcome
  'welcome-videos': r(24, 14, 72, 50, N, 7) + r(29, 19, 62, 40, T, 3) + p('M60 19h28a3 3 0 013 3v34a3 3 0 01-3 3H60z', K) + c(60, 39, 14, G) + p('M55 31l14 8-14 8z', N) + l('M46 76h28M60 64v12', N, 5),
  'welcome-lessons': p('M60 24C48 14 34 14 22 18v52c12-4 26-4 38 6z', W) + p('M60 24c12-10 26-10 38-6v52c-12-4-26-4-38 6z', P) + l('M31 32q10-2 20 3M31 44q10-2 20 3M31 56q10-2 20 3', N, 2.6) + l('M60 24v52', G, 4) + coin(80, 44, 11),
+ 'welcome-to-personal-finance-gurukul': r(24, 64, 24, 18, M, 2) + r(48, 50, 24, 32, T, 2) + r(72, 36, 24, 46, K, 2) + l('M84 36V6', N, 4) + p('M84 7H58l7 8-7 8h26z', G) + coin(36, 54, 9) + coin(60, 40, 9),
  'welcome-progress': chart() + b('tick'),
  # salary and saving
  'manage-monthly-salary': cal(coin(60, 57, 17)), '50-30-20-rule': pie(),

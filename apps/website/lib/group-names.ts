@@ -1,6 +1,7 @@
 // In its own file so that the browser doesn't load every article with it
 // Each group: [short name on its button, name above its guides]
 export const GROUPS = {
+  start: ['Start here', 'Start here'],
   habits: ['Saving', 'Salary and saving'],
   bank: ['Bank and UPI', 'Bank and UPI'],
   safe: ['Fraud', 'Stay safe from fraud'],

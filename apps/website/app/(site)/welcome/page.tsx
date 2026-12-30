@@ -16,7 +16,7 @@ const YOUTUBE = 'https://www.youtube.com/@PersonalFinanceGurukul'
 // [icon, name, what it gives, link]
 const NOW = [
   ['money-checklist', 'My Finance Check', 'See what to fix first, in about 5 minutes. Your answers stay in your browser.', '/finance-check'],
-  ['find-government-schemes', 'Money guides', `${Object.keys(GUIDES).length} short answers to everyday questions, from UPI to tax.`, '/guides'],
+  ['find-government-schemes', 'Money guides', `${Object.values(GUIDES).filter((g) => g.group !== 'start').length} short answers to everyday questions, from UPI to tax.`, '/guides'],
   ['welcome-videos', 'Videos', 'Short stories with five friends, on our YouTube channel.', YOUTUBE],
 ]
 const SOON = [
@@ -68,10 +68,13 @@ export default function Welcome() {
               <p className="lead">Personal Finance Gurukul teaches adults in India how money works, in simple words. This page shows what you get and what to do first.</p>
               <div className="cta"><a className="btn" href="#first">Show me what to do first</a><a href="#journey" style={{ color: 'var(--mint)' }}>What will I learn?</a></div>
             </div>
+            <div>
             <a className="vp wv" href={WELCOME} target="_blank" rel="noreferrer" aria-label="Play on YouTube: the welcome video, 5 min">
               <img src="/art/welcome.jpg" alt="" width={1000} height={562} />
               <span><Play />Watch the welcome video<small>5 min</small></span>
             </a>
+            <p className="wr">Prefer to read? <Link href="/guides/welcome-to-personal-finance-gurukul">Read it as an article</Link></p>
+            </div>
           </div>
         </div>
         <Curve fill="#fff" />

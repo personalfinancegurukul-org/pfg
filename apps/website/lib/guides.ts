@@ -6,6 +6,7 @@ import type { Group } from './group-names.ts'
 // group is one of GROUPS in group-names.ts. /guides shows the groups in this order and leaves out a group with no guides yet
 type Card = { group: Group; title: string; end: string; about: string }
 const PAGES = {
+  'welcome-to-personal-finance-gurukul': { group: 'start', title: 'Welcome to Personal Finance Gurukul', end: 'Personal Finance Gurukul', about: 'Our welcome video as a short read: the Rule of 72, why we exist, what we teach, what you get for free and what to do first. For adults in India.' },
   'bank-account-nominee': { group: 'family', title: 'Bank account nominee: why and how', end: 'why and how', about: 'A nominee is the person your bank can pay if you die. See what your family needs with and without one, and how to check yours today. For India.' },
   'nominee-or-legal-heir': { group: 'family', title: 'Nominee or legal heir: who gets it?', end: 'who gets it?', about: 'The nominee receives the money, but may not own it. See how it works for bank money, shares and life insurance in India, and why a will matters.' },
   'forgotten-bank-account': { group: 'invest', title: 'How to find a forgotten bank account', end: 'bank account', about: 'Money in an old account is still yours, even after 10 years. Search on RBI’s free UDGAM website and claim it from your bank, step by step.' },

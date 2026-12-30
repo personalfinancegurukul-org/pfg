@@ -21,6 +21,9 @@ test('the figures written in the guides', () => {
   assert.equal(pot(40000, 25, 6).today, 12000000)
   assert.equal(12800 + 6500 + 1500 + 3000 + 6200, 30000)
 })
+test('the Rule of 72 is close at the rates in the welcome article', () => {
+  for (const rate of [4, 8, 12]) assert.ok(Math.abs(once(100000, 72 / rate, rate) - 200000) < 4000) // a quick estimate: within 2%
+})
 test('auto sweep', () => {
   assert.equal(sweep(80000), 45000)
   assert.equal(sweep(50000), 0) // only above the limit
