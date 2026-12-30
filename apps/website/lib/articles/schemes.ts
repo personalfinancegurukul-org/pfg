@@ -3,7 +3,7 @@ import { RATES } from './links.ts'
 
 export const schemes: Record<string, Article> = {
   'sukanya-samriddhi': {
-    group: 'schemes', title: 'Sukanya Samriddhi for your daughter', end: 'for your daughter', art: 'grow', covers: 'T133',
+    group: 'schemes', title: 'Sukanya Samriddhi for your daughter', end: 'for your daughter', covers: 'T133',
     about: 'A tax-free government account for a girl under ten. See the limits, when the money comes out, and what ₹5,000 a month could become.',
     answer: 'It’s a government savings account for a **girl under ten**. You pay in for 15 years, it runs for 21, and the interest is tax-free. The rate is one of the highest among these schemes.',
     demo: { ask: 'You save ₹5,000 a month. What happens?', picks: [
@@ -22,7 +22,7 @@ export const schemes: Record<string, Article> = {
     sources: [['National Savings Institute: Sukanya Samriddhi', 'https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=89', ''], RATES], next: ['child-education-cost', 'ppf-or-fd'],
   },
   'atal-pension': {
-    group: 'schemes', title: 'Atal Pension: who should join?', end: 'who should join?', art: 'bench', covers: 'T134',
+    group: 'schemes', title: 'Atal Pension: who should join?', end: 'who should join?', covers: 'T134',
     about: 'A fixed pension of ₹1,000 to ₹5,000 a month from 60, if you join between 18 and 40. See what you pay and why ₹5,000 will buy less later.',
     answer: 'You pay a little each month until 60, then get **₹1,000 to ₹5,000 a month for life**. It’s for people from **18 to 40** who don’t pay income tax, above all without a pension at work.',
     demo: { ask: 'For ₹5,000 a month from 60, what do you pay?', picks: [
@@ -42,7 +42,7 @@ export const schemes: Record<string, Article> = {
     sources: [['Department of Financial Services: Atal Pension Yojana', 'https://financialservices.gov.in/atal-pension-yojana', ''], ['What you pay at each age (Angel One, a broker)', 'https://www.angelone.in/knowledge-center/savings-schemes/atal-pension-yojana-apy', '2026']], next: ['nps-pension', 'pmjjby-pmsby'],
   },
   'pmjjby-pmsby': {
-    group: 'schemes', title: 'PMJJBY and PMSBY: cover for ₹456', end: 'cover for ₹456', art: 'train', covers: 'T135 T136',
+    group: 'schemes', title: 'PMJJBY and PMSBY: cover for ₹456', end: 'cover for ₹456', covers: 'T135 T136',
     about: '₹436 a year for ₹2 lakh of life cover, and ₹20 for ₹2 lakh of accident cover. See who can join, how to claim, and what to tell your family.',
     answer: 'Two government covers through your bank account. **₹436 a year** pays ₹2 lakh if you die. **₹20 a year** pays ₹2 lakh if an accident kills or badly disables you.',
     demo: { ask: 'What happened?', picks: [
@@ -62,7 +62,7 @@ export const schemes: Record<string, Article> = {
     sources: [['Department of Financial Services: PMJJBY', 'https://financialservices.gov.in/pmjjby', ''], ['Department of Financial Services: PMSBY', 'https://financialservices.gov.in/pmsby', '']], next: ['accident-insurance', 'family-money-folder'],
   },
   'monthly-income-after-60': {
-    group: 'schemes', title: 'Post office income: SCSS and MIS', end: 'SCSS and MIS', art: 'place-4', covers: 'T137 T138',
+    group: 'schemes', title: 'Post office income: SCSS and MIS', end: 'SCSS and MIS', covers: 'T137 T138',
     about: 'SCSS pays every three months from age 60, MIS pays every month at any age. Compare both, with what ₹9 lakh and ₹10 lakh would pay.',
     answer: 'Both are safe government deposits for five years that pay you an income. **SCSS** is for people of 60 and older and pays every three months. **MIS** is for everyone and pays every month.',
     demo: { ask: 'Which one?', picks: [
@@ -80,7 +80,7 @@ export const schemes: Record<string, Article> = {
     sources: [['National Savings Institute: SCSS', 'https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=62', ''], ['National Savings Institute: MIS', 'https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=57', ''], RATES], next: ['how-much-to-retire', 'tds-and-fd-interest'],
   },
   'rbi-retail-direct': {
-    group: 'schemes', title: 'RBI Retail Direct: lend to the state', end: 'lend to the state', art: 'style-2', covers: 'T139',
+    group: 'schemes', title: 'RBI Retail Direct: lend to the state', end: 'lend to the state', covers: 'T139',
     about: 'Buy government bonds straight from RBI, with no fee for the account. See T-bills and bonds in plain words, and the risk most people miss.',
     answer: 'You can **lend money to the government directly**, on a website run by RBI. The account is free. You get interest, and your money back on a fixed day.',
     demo: { ask: 'How long can you wait?', picks: [
@@ -99,7 +99,7 @@ export const schemes: Record<string, Article> = {
     sources: [['RBI: questions about Retail Direct', 'https://www.rbi.org.in/scripts/FAQView.aspx?Id=145', '']], next: ['ppf-or-fd', 'monthly-income-after-60'],
   },
   'find-government-schemes': {
-    group: 'schemes', title: 'Which government schemes fit me?', end: 'schemes fit me?', art: 'road-6', covers: 'T142',
+    group: 'schemes', title: 'Which government schemes fit me?', end: 'schemes fit me?', covers: 'T142',
     about: 'myScheme.gov.in asks a few questions and shows schemes you may be able to join. See how to use it and how to spot a fake scheme.',
     answer: 'The government’s own website **myscheme.gov.in** asks a few questions, such as age, state and income. Then it shows the schemes that may fit you. It’s free, and you don’t need an agent.',
     demo: { ask: 'Who is it for?', picks: [

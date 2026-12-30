@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react'
 import { GROUPS, type Group } from '@/lib/group-names'
 
 const STEP = 9
-export type Tile = { slug: string; group: Group; title: string; art: string; line: string }
+export type Tile = { slug: string; group: Group; title: string; line: string }
 
 /** Every guide as a tile, under its group. Nine show at first, nine more each time the end comes into view. The rest are hidden, not missing, so Google still finds their links. */
 export function GuideList({ tiles }: { tiles: Tile[] }) {
@@ -28,9 +28,9 @@ export function GuideList({ tiles }: { tiles: Tile[] }) {
           <section key={id} hidden={from >= shown}>
             <h2 className="glh">{GROUPS[id][1]}</h2>
             <ul className="gl">
-              {guides.map(({ slug, title, art, line }, i) => (
+              {guides.map(({ slug, title, line }, i) => (
                 <li key={slug} hidden={from + i >= shown}>
-                  <img src={`/art/${art}.svg`} alt="" loading="lazy" width={240} height={150} />
+                  <img src={`/art/guide/${slug}.svg`} alt="" loading="lazy" width={120} height={90} />
                   <h3><Link href={`/guides/${slug}`}>{title}</Link></h3>
                   <p>{line}</p>
                 </li>

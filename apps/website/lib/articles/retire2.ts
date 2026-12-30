@@ -3,7 +3,7 @@ import { PPF, RATES } from './links.ts'
 
 export const retire2: Record<string, Article> = {
   'check-epf-balance': {
-    group: 'retire', title: 'Check your PF balance in 2 minutes', end: 'in 2 minutes', art: 'style-2', covers: 'T043',
+    group: 'retire', title: 'Check your PF balance in 2 minutes', end: 'in 2 minutes', covers: 'T043',
     about: 'Use the UMANG app, EPFO’s website, an SMS or a missed call. See what to look for and what to do if your employer did not pay in.',
     answer: 'Give a **missed call to 9966044425** from the phone number linked to your PF, and the balance comes by SMS. To see every month, open the passbook.',
     demo: { ask: 'How do you want to check?', picks: [
@@ -22,7 +22,7 @@ export const retire2: Record<string, Article> = {
     sources: [['How to check a PF balance (Policybazaar, a seller’s page)', 'https://www.policybazaar.com/life-insurance/pension-plans/articles/epf-balance-check/', '']], next: ['transfer-old-pf', 'epf-nomination'],
   },
   'ppf-or-fd': {
-    group: 'retire', title: 'What is PPF? Is it better than FD?', end: 'better than FD?', art: 'grow', covers: 'T048 T049',
+    group: 'retire', title: 'What is PPF? Is it better than FD?', end: 'better than FD?', covers: 'T048 T049',
     about: 'PPF is locked for 15 years and tax-free. An FD is flexible and taxed. See both with ₹60,000 a year, and which one suits which goal.',
     answer: 'PPF is a government savings account for **15 years, with tax-free interest**. An FD is open to you sooner, but the interest is taxed. Many people use both.',
     demo: { ask: 'You save ₹60,000 a year for 15 years.', picks: [
@@ -40,7 +40,7 @@ export const retire2: Record<string, Article> = {
     sources: [PPF, RATES], next: ['ppf-nominee', 'nps-pension'],
   },
   'nps-pension': {
-    group: 'retire', title: 'What is NPS, and who is it for?', end: 'who is it for?', art: 'bench', covers: 'T050 T141',
+    group: 'retire', title: 'What is NPS, and who is it for?', end: 'who is it for?', covers: 'T050 T141',
     about: 'A pension account you pay into until 60. See how much you get in cash and how much as a pension, with the rules changed in December 2025.',
     answer: 'NPS is a pension account. You pay in while you work, and it’s invested for you. At 60, **at least 20% must buy a monthly pension**, and the rest can be cash.',
     demo: { ask: 'You’re 60. How much is in it?', picks: [
@@ -60,7 +60,7 @@ export const retire2: Record<string, Article> = {
     sources: [['NPS rules from December 2025, explained by PensionBazaar (a seller)', 'https://www.pensionbazaar.com/nps/pfrda-nps-reform/', '']], next: ['atal-pension', 'track-retirement-savings'],
   },
   'track-retirement-savings': {
-    group: 'retire', title: 'Add up your retirement savings', end: 'retirement savings', art: 'road-6', covers: 'T051',
+    group: 'retire', title: 'Add up your retirement savings', end: 'retirement savings', covers: 'T051',
     about: 'PF, PPF, NPS and the rest on one page, once a year. A simple table to copy, and three questions that show if you are on the way.',
     answer: 'Once a year, write everything you’ve saved for old age on **one page**, and add it up. It takes 15 minutes, and it tells you if you’re on your way.',
     demo: { ask: 'A made-up page. Tap a line.', picks: [

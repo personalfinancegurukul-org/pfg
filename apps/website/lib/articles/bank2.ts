@@ -3,7 +3,7 @@ import { BANKS, CARDS, MANDATE, NEFT, REFUND, RTGS } from './links.ts'
 
 export const bank2: Record<string, Article> = {
   'stop-auto-debits': {
-    group: 'bank', title: 'Find and stop unwanted auto-debits', end: 'unwanted auto-debits', art: 'style-0', covers: 'T053 T054 T097',
+    group: 'bank', title: 'Find and stop unwanted auto-debits', end: 'unwanted auto-debits', covers: 'T053 T054 T097',
     about: 'Old apps and trials may still be taking money each month. See where UPI, card and bank auto-payments hide, and how to stop them.',
     answer: 'A free trial from last year may still be taking your money. **You must get a message at least 24 hours before** most automatic payments, and you can say no.',
     demo: { ask: 'Where does the payment come from?', picks: [
@@ -22,7 +22,7 @@ export const bank2: Record<string, Article> = {
     sources: [MANDATE], next: ['check-bank-statement', 'track-your-spending'],
   },
   'automatic-emi-payments': {
-    group: 'bank', title: 'Pay EMIs and bills by themselves', end: 'by themselves', art: 'train', covers: 'T055 T148',
+    group: 'bank', title: 'Pay EMIs and bills by themselves', end: 'by themselves', covers: 'T055 T148',
     about: 'A standing instruction pays the same amount on the same day each month. See how to set one up, and how to make sure it never fails.',
     answer: 'You can tell the bank once, and it pays every month. It’s called a **standing instruction** or a **mandate**. The only job left is keeping enough money there on the day.',
     demo: { ask: 'What do you want to pay?', picks: [
@@ -41,7 +41,7 @@ export const bank2: Record<string, Article> = {
     sources: [MANDATE], next: ['stop-auto-debits', 'manage-monthly-salary'],
   },
   'neft-rtgs-imps-upi': {
-    group: 'bank', title: 'NEFT, RTGS, IMPS or UPI: which one?', end: 'which one?', art: 'road-1', covers: 'T056',
+    group: 'bank', title: 'NEFT, RTGS, IMPS or UPI: which one?', end: 'which one?', covers: 'T056',
     about: 'UPI for small sums, NEFT when it can wait a little, RTGS from ₹2 lakh. See which transfer suits your amount, and how to avoid mistakes.',
     answer: 'All four move money from bank to bank, day and night. They differ in **how much** and **how fast**. Tap your amount.',
     demo: { ask: 'How much are you sending?', picks: [
@@ -60,7 +60,7 @@ export const bank2: Record<string, Article> = {
     sources: [NEFT, RTGS], next: ['wrong-upi-payment', 'upi-lite'],
   },
   'upi-lite': {
-    group: 'bank', title: 'What is UPI Lite?', end: 'UPI Lite?', art: 'place-2', covers: 'T057',
+    group: 'bank', title: 'What is UPI Lite?', end: 'UPI Lite?', covers: 'T057',
     about: 'A small wallet inside your UPI app for tiny payments, with no PIN. See the limits, what happens if you lose your phone, and how to start.',
     answer: 'UPI Lite is a small purse inside your UPI app. You put in a little money, then pay for chai or a bus **without a PIN**. Up to ₹1,000 a payment, and ₹5,000 in the purse.',
     demo: { ask: 'What are you paying for?', picks: [
@@ -79,7 +79,7 @@ export const bank2: Record<string, Article> = {
     sources: [['UPI Lite limits in 2026 (The Second Angle, a news page)', 'https://thesecondangle.com/what-is-upi-lite-limit/', '']], next: ['bank-app-settings', 'track-your-spending'],
   },
   'check-bank-statement': {
-    group: 'bank', title: 'Read a bank statement in 5 minutes', end: 'in 5 minutes', art: 'learn', covers: 'T032 T060 T061 T062',
+    group: 'bank', title: 'Read a bank statement in 5 minutes', end: 'in 5 minutes', covers: 'T032 T060 T061 T062',
     about: 'One look a month finds wrong charges, old subscriptions and fraud early. See how to download it and which bank charges to look for.',
     answer: 'Once a month, look for three things: **payments you don’t know, charges you didn’t expect, and money that didn’t arrive**. It takes five minutes.',
     demo: { ask: 'You see a line you don’t understand. What is it?', picks: [
@@ -98,7 +98,7 @@ export const bank2: Record<string, Article> = {
     sources: [BANKS, REFUND], next: ['stop-auto-debits', 'minimum-balance-charges'],
   },
   'bank-app-settings': {
-    group: 'bank', title: 'Five bank app settings to turn on', end: 'to turn on', art: 'style-3', covers: 'T026 T027 T028 T143 T145 T149 T109',
+    group: 'bank', title: 'Five bank app settings to turn on', end: 'to turn on', covers: 'T026 T027 T028 T143 T145 T149 T109',
     about: 'Alerts, limits, foreign use off, card lock and the right phone number. Ten minutes in your bank app can save you from a big loss.',
     answer: 'Ten minutes in your bank’s app can stop a big loss. Turn on **alerts**, set **low limits**, and switch off what you don’t use. Tap each one.',
     demo: { ask: 'Which setting?', picks: [
@@ -118,7 +118,7 @@ export const bank2: Record<string, Article> = {
     sources: [REFUND, CARDS], next: ['money-stolen-from-bank', 'lost-debit-card'],
   },
   'lost-debit-card': {
-    group: 'bank', title: 'Lost your debit card? Block it now', end: 'Block it now', art: 'full-arnav-worried', covers: 'T029',
+    group: 'bank', title: 'Lost your debit card? Block it now', end: 'Block it now', covers: 'T029',
     about: 'Block the card in the app or by phone before you search for it. See the order of steps, and who pays if someone uses it.',
     answer: '**Block it first, search later.** Use the app or call the number of your bank. Any money taken after you’ve told the bank is the bank’s loss.',
     demo: { ask: 'What do you have with you?', picks: [
@@ -137,7 +137,7 @@ export const bank2: Record<string, Article> = {
     sources: [REFUND], next: ['money-stolen-from-bank', 'bank-app-settings'],
   },
   'salary-account-after-job': {
-    group: 'bank', title: 'Your salary account after you leave', end: 'after you leave', art: 'place-0', covers: 'T031',
+    group: 'bank', title: 'Your salary account after you leave', end: 'after you leave', covers: 'T031',
     about: 'When the salary stops, a salary account can turn into a normal one with a minimum balance. See what to ask before you change jobs.',
     answer: 'A salary account often needs no minimum balance, because your employer has a deal with the bank. **When the salary stops, that can end.** Ask before it costs you.',
     demo: { ask: 'What will you do with the old account?', picks: [
@@ -156,7 +156,7 @@ export const bank2: Record<string, Article> = {
     sources: [BANKS], next: ['minimum-balance-charges', 'forgotten-bank-account'],
   },
   'change-mobile-number': {
-    group: 'bank', title: 'New phone number? Tell these places', end: 'Tell these places', art: 'bench', covers: 'T147',
+    group: 'bank', title: 'New phone number? Tell these places', end: 'Tell these places', covers: 'T147',
     about: 'Your old number gets the OTPs for your money. See the right order to update your bank, Aadhaar, PF, insurance and investments.',
     answer: 'Every OTP goes to your phone number. If the old one is given to a stranger, **so are your OTPs**. Change it everywhere while the old SIM still works.',
     demo: { ask: 'Does the old number still work?', picks: [

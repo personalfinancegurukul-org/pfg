@@ -3,7 +3,7 @@ import { CREDIT, PREPAY } from './links.ts'
 
 export const loans2: Record<string, Article> = {
   'check-credit-score': {
-    group: 'loans', title: 'Check your credit score for free', end: 'for free', art: 'style-3', covers: 'T067 T068 T112',
+    group: 'loans', title: 'Check your credit score for free', end: 'for free', covers: 'T067 T068 T112',
     about: 'Each credit company must give you one free full report a year. See how to get it, what lowers a score and how to fix a mistake.',
     answer: 'You can get **one free full report a year from each credit company**. It shows every loan and card in your name, and checking it yourself doesn’t lower your score.',
     demo: { ask: 'Your score has dropped. What happened?', picks: [
@@ -23,7 +23,7 @@ export const loans2: Record<string, Article> = {
     sources: [CREDIT], next: ['missed-card-payment', 'loan-guarantor'],
   },
   'personal-loan-or-card-loan': {
-    group: 'loans', title: 'Personal loan or credit card loan?', end: 'credit card loan?', art: 'style-0', covers: 'T069',
+    group: 'loans', title: 'Personal loan or credit card loan?', end: 'credit card loan?', covers: 'T069',
     about: 'Compare the total you pay back, not the EMI. A ₹1 lakh example with three choices, and four questions to ask before you borrow.',
     answer: 'Don’t compare EMIs. **Compare the total you pay back.** A personal loan is usually much cheaper than leaving the money on your card.',
     demo: { ask: 'You need ₹1,00,000 for one year.', picks: [
@@ -42,7 +42,7 @@ export const loans2: Record<string, Article> = {
     sources: [], next: ['emi-or-full-payment', 'credit-card-minimum-due'],
   },
   'prepay-home-loan': {
-    group: 'loans', title: 'Pay a home loan early: is it wise?', end: 'is it wise?', art: 'place-0', covers: 'T070 T131',
+    group: 'loans', title: 'Pay a home loan early: is it wise?', end: 'is it wise?', covers: 'T070 T131',
     about: 'No charge on floating loans since January 2026. See what one extra payment of ₹2 lakh saves, and whether to cut the years or the EMI.',
     answer: 'Yes, you can, and for a floating-rate loan taken by a person for a home, **the bank can’t charge you for it**. An early extra payment saves the most.',
     demo: { ask: '₹30 lakh, 20 years, 8.5%. You pay ₹2 lakh extra after year 2.', picks: [
@@ -61,7 +61,7 @@ export const loans2: Record<string, Article> = {
     sources: [PREPAY], next: ['home-loan-balance-transfer', 'emergency-fund'],
   },
   'emi-or-full-payment': {
-    group: 'loans', title: 'EMI or full price: what’s cheaper?', end: 'what’s cheaper?', art: 'style-2', covers: 'T071',
+    group: 'loans', title: 'EMI or full price: what’s cheaper?', end: 'what’s cheaper?', covers: 'T071',
     about: 'A ₹30,000 phone on EMI can cost ₹2,000 to ₹3,000 more. See why no cost EMI is not always free, and when an EMI is fine.',
     answer: 'Paying in full is almost always cheaper. With **“no cost EMI”**, look for the discount you lose, the fee and the tax. Tap to compare a ₹30,000 phone.',
     demo: { ask: 'How do you pay for a ₹30,000 phone?', picks: [
@@ -80,7 +80,7 @@ export const loans2: Record<string, Article> = {
     sources: [], next: ['personal-loan-or-card-loan', 'track-your-spending'],
   },
   'loan-guarantor': {
-    group: 'loans', title: 'Asked to sign as a loan guarantor?', end: 'a loan guarantor?', art: 'bench', covers: 'T072',
+    group: 'loans', title: 'Asked to sign as a loan guarantor?', end: 'a loan guarantor?', covers: 'T072',
     about: 'If they do not pay, you must. It is on your credit record too. What to ask before you sign, and kind ways to say no.',
     answer: 'You’re not just helping with a form. **If they don’t pay, you have to.** The loan can show on your credit record too, and make your own loan harder.',
     demo: { ask: 'Your friend’s loan is ₹5 lakh. What happens to you?', picks: [

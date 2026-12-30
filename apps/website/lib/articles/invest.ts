@@ -2,7 +2,7 @@ import type { Article } from './index.ts'
 
 export const invest: Record<string, Article> = {
   'find-old-mutual-funds': {
-    group: 'invest', title: 'Find old mutual funds you forgot', end: 'you forgot', art: 'evening', covers: 'T075',
+    group: 'invest', title: 'Find old mutual funds you forgot', end: 'you forgot', covers: 'T075',
     about: 'Changed your phone, email or address? Search with your PAN on MITRA for free. See how to find them and get your name back on them.',
     answer: 'There’s a free search called **MITRA** on mfcentral.com. It looks for mutual funds that nobody has touched for **ten years**. You need your PAN, old email or phone number.',
     demo: { ask: 'What do you remember?', picks: [
@@ -21,7 +21,7 @@ export const invest: Record<string, Article> = {
     sources: [['SEBI’s search for old mutual funds (Tribune, a newspaper)', 'https://www.tribuneindia.com/news/business/sebi-launches-platform-to-help-investors-trace-inactive-mf-folios', ''], ['MF Central', 'https://www.mfcentral.com/', '']], next: ['one-investment-statement', 'demat-mutual-fund-nominee'],
   },
   'unclaimed-insurance': {
-    group: 'invest', title: 'Is there insurance money for you?', end: 'money for you?', art: 'road-5', covers: 'T076',
+    group: 'invest', title: 'Is there insurance money for you?', end: 'money for you?', covers: 'T076',
     about: 'Every insurer must let you search for unclaimed money on its website. See how to look for your own or a parent’s old policy, for free.',
     answer: 'Insurance companies hold money that nobody has asked for. **Every insurer has a free search on its website.** You need a name and a date of birth, or the policy number.',
     demo: { ask: 'Whose policy is it?', picks: [
@@ -40,7 +40,7 @@ export const invest: Record<string, Article> = {
     sources: [['Finding unclaimed insurance money (Upstox News)', 'https://upstox.com/news/personal-finance/insurance/how-to-find-and-claim-your-unclaimed-insurance-amounts-key-fa-qs-answered/article-186403', ''], ['IRDAI: Bima Bharosa', 'https://bimabharosa.irdai.gov.in/', '']], next: ['life-insurance-claim', 'unclaimed-dividends'],
   },
   'one-investment-statement': {
-    group: 'invest', title: 'See all investments in one place', end: 'in one place', art: 'style-3', covers: 'T077 T078',
+    group: 'invest', title: 'See all investments in one place', end: 'in one place', covers: 'T077 T078',
     about: 'A free statement called CAS lists your mutual funds, shares and bonds together, by PAN. See how to get it and what to check in it.',
     answer: 'There’s a free paper called **CAS**. It lists the mutual funds, shares and bonds you hold with your PAN, across all companies. It comes by email.',
     demo: { ask: 'What do you have?', picks: [
@@ -59,7 +59,7 @@ export const invest: Record<string, Article> = {
     sources: [['CDSL: questions about the CAS', 'https://www.cdslindia.com/cas/FAQ.html', ''], ['SEBI for investors: the CAS', 'https://investor.sebi.gov.in/consolidated_account_statement.html', '']], next: ['organise-investment-records', 'find-old-mutual-funds'],
   },
   'unclaimed-dividends': {
-    group: 'invest', title: 'Get back old shares and dividends', end: 'shares and dividends', art: 'train', covers: 'T079 T140',
+    group: 'invest', title: 'Get back old shares and dividends', end: 'shares and dividends', covers: 'T079 T140',
     about: 'Dividends nobody claims for 7 years go to a government fund, IEPF, with the shares. You can claim them back for free. See the steps.',
     answer: 'If a dividend isn’t claimed for **seven years in a row**, the money and the shares go to a government fund called IEPF. **They’re still yours.** You can claim them, free of charge.',
     demo: { ask: 'How long has it been?', picks: [
@@ -78,7 +78,7 @@ export const invest: Record<string, Article> = {
     sources: [['Claiming from IEPF, step by step (RTI Wiki)', 'https://righttoinformation.wiki/claim-unclaimed-shares-dividends-iepf-5-india', '']], next: ['one-investment-statement', 'demat-mutual-fund-nominee'],
   },
   'organise-investment-records': {
-    group: 'invest', title: 'Put your investment papers in order', end: 'in order', art: 'learn', covers: 'T081 T082',
+    group: 'invest', title: 'Put your investment papers in order', end: 'in order', covers: 'T081 T082',
     about: 'One page that shows all you have, what each part is for and where the papers are. Six columns to copy, and what to keep for how long.',
     answer: 'You need **one page and one folder**. The page says what you have and what it’s for. The folder has the proof. An hour now saves days later.',
     demo: { ask: 'What goes on the page?', picks: [

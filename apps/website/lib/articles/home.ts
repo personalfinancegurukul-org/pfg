@@ -3,7 +3,7 @@ import { PAPERS, PREPAY } from './links.ts'
 
 export const home: Record<string, Article> = {
   'before-you-buy-a-flat': {
-    group: 'home', title: 'Buying a flat: costs and checks', end: 'costs and checks', art: 'place-4', covers: 'T123 T126 T132',
+    group: 'home', title: 'Buying a flat: costs and checks', end: 'costs and checks', covers: 'T123 T126 T132',
     about: 'A ₹60 lakh flat can cost ₹70 lakh or more. See stamp duty, GST and the other costs, and the papers to check before you pay a rupee.',
     answer: 'The price isn’t the price. **Add 10% to 20%** for stamp duty, GST, fees and making it liveable. And check the papers before you pay even a small “booking” amount.',
     demo: { ask: 'A flat for ₹60 lakh. A made-up example.', picks: [
@@ -24,7 +24,7 @@ export const home: Record<string, Article> = {
     sources: [['GST on a flat that isn’t finished, explained by CalcGuru', 'https://calcguru.in/gst-on-under-construction-flat/', ''], ['Home loan limits, explained by Bajaj Finserv (a lender)', 'https://www.bajajfinserv.in/insights/rbi-guidelines-for-home-loan', '']], next: ['encumbrance-certificate', 'rent-or-buy'],
   },
   'home-loan-balance-transfer': {
-    group: 'home', title: 'Move your home loan to save money?', end: 'to save money?', art: 'train', covers: 'T124',
+    group: 'home', title: 'Move your home loan to save money?', end: 'to save money?', covers: 'T124',
     about: 'A 1% lower rate on ₹25 lakh can save over ₹2.5 lakh in 15 years. See the costs, when it is not worth it, and ask your own bank first.',
     answer: 'It can be worth it if the rate is clearly lower and **many years are left**. But first ask your own bank for a better rate. That’s one letter and a small fee.',
     demo: { ask: '₹25 lakh left, 15 years to go, 9.25% now.', picks: [
@@ -43,7 +43,7 @@ export const home: Record<string, Article> = {
     sources: [PREPAY, PAPERS], next: ['prepay-home-loan', 'home-loan-insurance-or-term'],
   },
   'home-loan-insurance-or-term': {
-    group: 'home', title: 'Home loan insurance or term plan?', end: 'or term plan?', art: 'place-0', covers: 'T125',
+    group: 'home', title: 'Home loan insurance or term plan?', end: 'or term plan?', covers: 'T125',
     about: 'Loan insurance pays the bank and shrinks with the loan. A term plan pays your family and stays the same. You do not have to buy the bank’s.',
     answer: 'Both can clear the loan if you die. Loan insurance **pays the bank, and gets smaller** as the loan does. A term plan **pays your family, and stays the same**. Compare the price of both.',
     demo: { ask: 'A ₹40 lakh loan. You die after ten years, with ₹28 lakh left.', picks: [
@@ -62,7 +62,7 @@ export const home: Record<string, Article> = {
     sources: [['Is home loan insurance compulsory? (TaxGuru)', 'https://taxguru.in/finance/home-loan-insurance-mandatory-rbi-guidelines-2026.html', '2026']], next: ['term-or-endowment', 'loans-after-death'],
   },
   'rent-or-buy': {
-    group: 'home', title: 'Rent or buy a home: which is better?', end: 'which is better?', art: 'evening', covers: 'T127',
+    group: 'home', title: 'Rent or buy a home: which is better?', end: 'which is better?', covers: 'T127',
     about: 'Compare the money you never see again, not rent with EMI. A ₹60 lakh example, and five questions that matter more than the sums.',
     answer: 'Neither is always better. If you’ll stay **less than about seven years**, renting often wins. If you’ll stay long and can pay the EMI easily, buying can be right.',
     demo: { ask: 'The same flat: ₹60 lakh to buy, ₹15,000 to rent.', picks: [
@@ -81,7 +81,7 @@ export const home: Record<string, Article> = {
     sources: [], next: ['before-you-buy-a-flat', 'prepay-home-loan'],
   },
   'encumbrance-certificate': {
-    group: 'home', title: 'What is an encumbrance certificate?', end: 'certificate?', art: 'style-3', covers: 'T128',
+    group: 'home', title: 'What is an encumbrance certificate?', end: 'certificate?', covers: 'T128',
     about: 'It shows registered sales and loans on a property. See how to get one from your state, how to read it, and what it does not show.',
     answer: 'It’s a list of **registered sales and loans** on a property. If it shows a loan that isn’t closed, the house isn’t free yet. Get it before you pay.',
     demo: { ask: 'What does it say?', picks: [
@@ -100,7 +100,7 @@ export const home: Record<string, Article> = {
     sources: [PAPERS], next: ['before-you-buy-a-flat', 'joint-property-after-death'],
   },
   'joint-property-after-death': {
-    group: 'home', title: 'Joint house: what if one owner dies?', end: 'one owner dies?', art: 'road-5', covers: 'T129',
+    group: 'home', title: 'Joint house: what if one owner dies?', end: 'one owner dies?', covers: 'T129',
     about: 'Usually the share goes to that person’s heirs, not to the other owner. See an example with a couple, the papers, and what to do now.',
     answer: 'The other owner usually **doesn’t get it all**. The share of the person who died goes to **their** heirs, or to whoever is in their will. Many couples don’t know this.',
     demo: { ask: 'A couple own a flat, half each. The husband dies without a will.', picks: [

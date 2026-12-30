@@ -8,7 +8,7 @@ const LIMIT: [string, string, string] = ['Wage limit of ₹25,000 (Gazette of In
 
 export const retire: Record<string, Article> = {
   'epf-nomination': {
-    group: 'retire', title: 'EPF nominee: who can you add?', end: 'who can you add?', art: 'road-6', covers: 'T002 T052',
+    group: 'retire', title: 'EPF nominee: who can you add?', end: 'who can you add?', covers: 'T002 T052',
     about: 'If you have a family, your PF nominee must be from your family. A nominee you named before your wedding no longer counts. See what to do.',
     answer: 'Your PF can go to your family quickly if you name them. But **a nominee you named before your wedding stops counting** once you marry. Tap to see what applies to you.',
     demo: { ask: 'Which one are you?', picks: [
@@ -29,7 +29,7 @@ export const retire: Record<string, Article> = {
     next: ['check-all-nominees', 'transfer-old-pf'],
   },
   'transfer-old-pf': {
-    group: 'retire', title: 'Changed jobs? Move your old PF', end: 'Move your old PF', art: 'train', covers: 'T044 T045',
+    group: 'retire', title: 'Changed jobs? Move your old PF', end: 'Move your old PF', covers: 'T044 T045',
     about: 'Your PF is yours when you leave a job. Moving it keeps your savings and your years for pension together. Here is how to check it.',
     answer: 'Your PF doesn’t disappear when you leave a job. **Moving it to your new job is usually better than taking it out.** It keeps growing, and your years for a pension add up.',
     demo: { ask: 'What would you do with your old PF?', picks: [
@@ -50,7 +50,7 @@ export const retire: Record<string, Article> = {
     next: ['withdraw-pf-early', 'eps-pension'],
   },
   'withdraw-pf-early': {
-    group: 'retire', title: 'Can I take out my PF early?', end: 'my PF early?', art: 'place-5', covers: 'T047',
+    group: 'retire', title: 'Can I take out my PF early?', end: 'my PF early?', covers: 'T047',
     about: 'Yes, for some needs, after 12 months as a member. But a quarter of the money must stay. See the rules from June 2026 in simple words.',
     answer: 'Yes, for some needs. After 12 months as a member you can take out **up to three quarters**. The last quarter must stay, so you still have something for old age.',
     demo: { ask: 'What do you need it for? Say you have ₹4,00,000.', picks: [
@@ -72,7 +72,7 @@ export const retire: Record<string, Article> = {
     next: ['transfer-old-pf', 'emergency-fund'],
   },
   'eps-pension': {
-    group: 'retire', title: 'What is the EPS pension in your PF?', end: 'in your PF?', art: 'bench', covers: 'T046',
+    group: 'retire', title: 'What is the EPS pension in your PF?', end: 'in your PF?', covers: 'T046',
     about: 'Part of your employer’s PF money goes to a monthly pension. You need 10 years of service. See how much it could be, with a simple sum.',
     answer: 'Part of what your employer pays for your PF goes into a pension called **EPS**. After 10 years of service, it can pay you every month from the age of 58.',
     demo: { ask: 'How long have you worked with PF?', picks: [

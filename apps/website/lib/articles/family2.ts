@@ -3,7 +3,7 @@ import { CLAIMS, DEBT, POLICY } from './links.ts'
 
 export const family2: Record<string, Article> = {
   'family-money-folder': {
-    group: 'family', title: 'One folder your family can find', end: 'your family can find', art: 'learn', covers: 'T011 T012 T019 T020 T094 T113 T116 T120 T122',
+    group: 'family', title: 'One folder your family can find', end: 'your family can find', covers: 'T011 T012 T019 T020 T094 T113 T116 T120 T122',
     about: 'If something happens to you, can your family find your accounts, policies and papers? Make one folder this week. No passwords in it.',
     answer: 'If something happened to you tonight, would your family know which banks, policies and papers you have? **One folder fixes that.** No passwords go in it.',
     demo: { ask: 'What goes in?', picks: [
@@ -24,7 +24,7 @@ export const family2: Record<string, Article> = {
     sources: [CLAIMS], next: ['check-all-nominees', 'life-insurance-claim'],
   },
   'bank-money-after-death': {
-    group: 'family', title: 'Bank money after a death: what to do', end: 'what to do', art: 'road-5', covers: 'T017 T016',
+    group: 'family', title: 'Bank money after a death: what to do', end: 'what to do', covers: 'T017 T016',
     about: 'How a family gets the money from a savings or salary account, and opens a locker. The papers, the 15-day rule and what not to do.',
     answer: 'Tell the bank, bring the death certificate, and fill in one form. With all the papers, the bank has **15 days** to pay. Don’t use the card or UPI of the person who died.',
     demo: { ask: 'What is there?', picks: [
@@ -44,7 +44,7 @@ export const family2: Record<string, Article> = {
     sources: [CLAIMS], next: ['bank-account-nominee', 'loans-after-death'],
   },
   'loans-after-death': {
-    group: 'family', title: 'Who pays the loan after a death?', end: 'after a death?', art: 'place-0', covers: 'T014 T018',
+    group: 'family', title: 'Who pays the loan after a death?', end: 'after a death?', covers: 'T014 T018',
     about: 'A co-borrower or guarantor still owes it. Other family members usually do not pay from their own pocket. Home loans and credit cards explained.',
     answer: 'The loan doesn’t simply disappear. But **family members who didn’t sign usually don’t pay from their own pocket**. The lender can claim from what the person left behind.',
     demo: { ask: 'Who are you?', picks: [
@@ -63,7 +63,7 @@ export const family2: Record<string, Article> = {
     sources: DEBT, next: ['home-loan-insurance-or-term', 'nominee-or-legal-heir'],
   },
   'life-insurance-claim': {
-    group: 'family', title: 'How a family claims life insurance', end: 'claims life insurance', art: 'style-1', covers: 'T013',
+    group: 'family', title: 'How a family claims life insurance', end: 'claims life insurance', covers: 'T013',
     about: 'Tell the company, send the claim form and the death certificate, and wait 15 days, or 45 if they check. See every step and what to do if stuck.',
     answer: 'Call the company, send the form and the papers, and note the date. The claim should be settled in **15 days**, or 45 if the company needs to look into it. It’s free.',
     demo: { ask: 'Where are you now?', picks: [
@@ -82,7 +82,7 @@ export const family2: Record<string, Article> = {
     sources: [POLICY], next: ['why-claims-are-rejected', 'epf-nomination'],
   },
   'couples-and-money': {
-    group: 'family', title: 'Couples: share money without fights', end: 'without fights', art: 'place-4', covers: 'T099 T117',
+    group: 'family', title: 'Couples: share money without fights', end: 'without fights', covers: 'T099 T117',
     about: 'One shared account for the home, your own for the rest, and one talk a month. See three ways to split costs, with a worked example.',
     answer: 'A simple way for many couples: **one shared account for the home, and one each for yourself**. Then talk about it for 20 minutes a month.',
     demo: { ask: 'One earns ₹60,000 and one ₹40,000. The home costs ₹50,000.', picks: [
@@ -101,7 +101,7 @@ export const family2: Record<string, Article> = {
     sources: [], next: ['two-bank-accounts', 'family-money-folder'],
   },
   'child-education-cost': {
-    group: 'family', title: 'Save for your child’s education', end: 'child’s education', art: 'grow', covers: 'T114',
+    group: 'family', title: 'Save for your child’s education', end: 'child’s education', covers: 'T114',
     about: 'Costs rise every year, so start with the future price. A worked example: a ₹10 lakh course today, 15 years from now. No product tips.',
     answer: 'Don’t save for today’s price. **Save for the price on the day your child starts.** If costs rise 8% a year, a ₹10 lakh course costs about ₹32 lakh in 15 years.',
     demo: { ask: 'The course costs ₹10 lakh today. When does it start?', picks: [
@@ -120,7 +120,7 @@ export const family2: Record<string, Article> = {
     sources: [], next: ['sukanya-samriddhi', 'talk-money-with-children'],
   },
   'if-you-lose-your-job': {
-    group: 'family', title: 'Who pays the EMIs if I lose my job?', end: 'if I lose my job?', art: 'full-arnav-worried', covers: 'T115',
+    group: 'family', title: 'Who pays the EMIs if I lose my job?', end: 'if I lose my job?', covers: 'T115',
     about: 'Three months of costs in the bank, and a call to the lender before you miss an EMI. What to do in the first week, with an example.',
     answer: 'You do, from your savings. So have **three months of costs, EMIs included**, before you need it. If it has happened already, call the lender **before** you miss a payment.',
     demo: { ask: 'Costs are ₹35,000 a month, with an EMI of ₹12,000.', picks: [
@@ -139,7 +139,7 @@ export const family2: Record<string, Article> = {
     sources: [], next: ['emergency-fund', 'withdraw-pf-early'],
   },
   'talk-money-with-children': {
-    group: 'family', title: 'How to talk about money at home', end: 'money at home', art: 'learn', covers: 'T118',
+    group: 'family', title: 'How to talk about money at home', end: 'money at home', covers: 'T118',
     about: 'Children learn about money by watching you. Simple things to say and do at each age, and what to share when times are hard.',
     answer: 'Yes, talk about it. Children notice worry even when you say nothing. **Tell them the truth in small pieces**, and let them make small mistakes with small money.',
     demo: { ask: 'How old is your child?', picks: [
@@ -158,7 +158,7 @@ export const family2: Record<string, Article> = {
     sources: [], next: ['child-education-cost', 'couples-and-money'],
   },
   'help-parents-bank-online': {
-    group: 'family', title: 'Help your parents bank by phone', end: 'bank by phone', art: 'place-4', covers: 'T119',
+    group: 'family', title: 'Help your parents bank by phone', end: 'bank by phone', covers: 'T119',
     about: 'Set low limits, turn on alerts, agree on one family rule and practise with ₹10. How to help parents without taking over.',
     answer: 'Go slowly, set **low limits**, and practise with ₹10. And agree on one rule: **if anyone hurries you or wants a secret, call me first.**',
     demo: { ask: 'What comes first?', picks: [
@@ -177,7 +177,7 @@ export const family2: Record<string, Article> = {
     sources: [], next: ['digital-arrest-scam', 'bank-app-settings'],
   },
   'parents-medical-costs': {
-    group: 'family', title: 'Plan for your parents’ medical costs', end: 'medical costs', art: 'road-4', covers: 'T121',
+    group: 'family', title: 'Plan for your parents’ medical costs', end: 'medical costs', covers: 'T121',
     about: 'Buy cover as early as you can, check government schemes, and keep a separate fund. What to check in a policy for older people.',
     answer: 'Three layers: **health cover while they can still get it, any government scheme they can use, and a fund** for what neither one pays.',
     demo: { ask: 'How are your parents?', picks: [
@@ -196,7 +196,7 @@ export const family2: Record<string, Article> = {
     sources: [['Government: Ayushman Bharat from age 70', 'https://pib.gov.in/PressReleasePage.aspx?PRID=2330009', '2026']], next: ['medical-emergency', 'health-insurance-waiting-period'],
   },
   'make-a-simple-will': {
-    group: 'family', title: 'Do I need a will? A simple start', end: 'A simple start', art: 'style-1', covers: 'T130',
+    group: 'family', title: 'Do I need a will? A simple start', end: 'A simple start', covers: 'T130',
     about: 'A will says who gets what. It needs your signature and two witnesses, no stamp paper. See who needs one most and the mistakes to avoid.',
     answer: 'If you want to decide who gets what, yes. A will can be **a plain sheet of paper**, with your signature and those of **two witnesses**. Without it, the law decides.',
     demo: { ask: 'Who are you?', picks: [

@@ -23,7 +23,6 @@ export type Article = {
   group: Group
   title: string
   end: string // the part of the title in mint
-  art: string
   covers: string // the numbers of the 150 topics it answers
   about: string // what Google shows; its first sentence is on the tile
   answer: string

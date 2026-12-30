@@ -3,7 +3,7 @@ import { HEALTH, POLICY } from './links.ts'
 
 export const insurance: Record<string, Article> = {
   'stop-paying-term-insurance': {
-    group: 'insurance', title: 'What if I stop my term insurance?', end: 'term insurance?', art: 'place-3', covers: 'T033',
+    group: 'insurance', title: 'What if I stop my term insurance?', end: 'term insurance?', covers: 'T033',
     about: 'You get a short extra time to pay, then the cover ends and nothing comes back. See how to restart it and how never to miss a payment.',
     answer: 'You get some extra days to pay. After that **the cover ends, and with plain term insurance no money comes back**. If you die then, your family gets nothing.',
     demo: { ask: 'How late is the payment?', picks: [
@@ -22,7 +22,7 @@ export const insurance: Record<string, Article> = {
     sources: [POLICY], next: ['yearly-insurance-check', 'life-insurance-claim'],
   },
   'term-or-endowment': {
-    group: 'insurance', title: 'Term insurance or endowment policy?', end: 'endowment policy?', art: 'bench', covers: 'T035',
+    group: 'insurance', title: 'Term insurance or endowment policy?', end: 'endowment policy?', covers: 'T035',
     about: 'Term gives big cover for a small price and pays nothing back. Endowment gives small cover and returns money. See both side by side.',
     answer: 'Term is **only protection**: big cover, small price, nothing back. Endowment mixes **protection and saving**: money comes back, but the cover is small for what you pay.',
     demo: { ask: 'A made-up example for a 30-year-old. Tap one.', picks: [
@@ -40,7 +40,7 @@ export const insurance: Record<string, Article> = {
     sources: [POLICY], next: ['stop-paying-term-insurance', 'yearly-insurance-check'],
   },
   'office-health-insurance': {
-    group: 'insurance', title: 'Is my office health cover enough?', end: 'cover enough?', art: 'road-4', covers: 'T036',
+    group: 'insurance', title: 'Is my office health cover enough?', end: 'cover enough?', covers: 'T036',
     about: 'Office cover usually ends when the job ends, and waiting periods start again. See three checks and what to do before you change jobs.',
     answer: 'It’s a good start, but it usually **ends the day your job ends**. That may be just when you need it. Your own policy beside it closes the gap.',
     demo: { ask: 'What’s your situation?', picks: [
@@ -59,7 +59,7 @@ export const insurance: Record<string, Article> = {
     sources: [HEALTH], next: ['health-insurance-waiting-period', 'health-insurance'],
   },
   'health-insurance-waiting-period': {
-    group: 'insurance', title: 'What is a waiting period?', end: 'waiting period?', art: 'evening', covers: 'T037 T039',
+    group: 'insurance', title: 'What is a waiting period?', end: 'waiting period?', covers: 'T037 T039',
     about: 'A new health policy does not pay for everything at once. See the usual waits, from 30 days to three years, and why to buy while you are well.',
     answer: 'A new health policy doesn’t pay for everything from day one. For some illnesses you wait, **up to three years** for one you already have. So buy while you’re well.',
     demo: { ask: 'You bought a policy today. What happens?', picks: [
@@ -79,7 +79,7 @@ export const insurance: Record<string, Article> = {
     sources: [HEALTH], next: ['why-claims-are-rejected', 'office-health-insurance'],
   },
   'cashless-or-reimbursement': {
-    group: 'insurance', title: 'Cashless or pay first and claim?', end: 'pay first and claim?', art: 'place-3', covers: 'T038',
+    group: 'insurance', title: 'Cashless or pay first and claim?', end: 'pay first and claim?', covers: 'T038',
     about: 'With cashless, the insurer pays the hospital. Otherwise you pay and claim it back. See the steps, the time limits and the papers to keep.',
     answer: '**Cashless:** the insurer pays the hospital. **Reimbursement:** you pay, then claim it back. Either way, some items stay with you.',
     demo: { ask: 'Which hospital is it?', picks: [
@@ -98,7 +98,7 @@ export const insurance: Record<string, Article> = {
     sources: [HEALTH], next: ['why-claims-are-rejected', 'medical-emergency'],
   },
   'why-claims-are-rejected': {
-    group: 'insurance', title: 'Why insurance claims are rejected', end: 'are rejected', art: 'style-3', covers: 'T040',
+    group: 'insurance', title: 'Why insurance claims are rejected', end: 'are rejected', covers: 'T040',
     about: 'Hidden illness, waiting periods, missed payments and missing papers are common reasons. See how to avoid each and how to fight a wrong no.',
     answer: 'Most refusals start **long before the claim**: on the day the form was filled in, or when a payment was missed. Tap the common reasons.',
     demo: { ask: 'What went wrong?', picks: [
@@ -118,7 +118,7 @@ export const insurance: Record<string, Article> = {
     sources: [POLICY, HEALTH], next: ['health-insurance-waiting-period', 'life-insurance-claim'],
   },
   'accident-insurance': {
-    group: 'insurance', title: 'Do I need accident insurance?', end: 'accident insurance?', art: 'train', covers: 'T041',
+    group: 'insurance', title: 'Do I need accident insurance?', end: 'accident insurance?', covers: 'T041',
     about: 'It pays when an accident leaves you unable to work, which life and health insurance do not. See who needs it and the cover you may already have.',
     answer: 'Life insurance pays if you die. Health insurance pays the hospital. **But who pays the rent if you live and can’t work?** That’s what accident insurance is for.',
     demo: { ask: 'After an accident, who pays?', picks: [
@@ -137,7 +137,7 @@ export const insurance: Record<string, Article> = {
     sources: [], next: ['pmjjby-pmsby', 'yearly-insurance-check'],
   },
   'yearly-insurance-check': {
-    group: 'insurance', title: 'Check your insurance once a year', end: 'once a year', art: 'road-1', covers: 'T042 T034',
+    group: 'insurance', title: 'Check your insurance once a year', end: 'once a year', covers: 'T042 T034',
     about: 'Five things to check in ten minutes: cover, nominee, dates, what is not covered and who knows about it. With a list to copy for your family.',
     answer: 'A policy nobody knows about pays nobody. Once a year, check five things: **cover, nominee, dates, what’s not covered, and who knows**.',
     demo: { ask: 'You have ₹1 crore of cover. Does your family know?', picks: [

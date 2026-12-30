@@ -3,7 +3,7 @@ import { FD_TAX, FORMS, LATE, TAX } from './links.ts'
 
 export const tax: Record<string, Article> = {
   'form-16-and-130': {
-    group: 'tax', title: 'Form 16, now Form 130: what is it?', end: 'what is it?', art: 'learn', covers: 'T083',
+    group: 'tax', title: 'Form 16, now Form 130: what is it?', end: 'what is it?', covers: 'T083',
     about: 'Your employer’s proof of your pay and the tax cut from it. See why it has a new number, what to check in it and what if you do not get one.',
     answer: 'It’s a paper from your employer that says **what you were paid and how much tax was cut**. For pay from April 2026 on, it’s called **Form 130**. Before that, it was Form 16.',
     demo: { ask: 'Which year is it for?', picks: [
@@ -21,7 +21,7 @@ export const tax: Record<string, Article> = {
     sources: [FORMS], next: ['tax-statement-26as-ais', 'old-or-new-tax'],
   },
   'tax-statement-26as-ais': {
-    group: 'tax', title: 'Form 26AS and AIS: what they show', end: 'what they show', art: 'style-3', covers: 'T084 T086',
+    group: 'tax', title: 'Form 26AS and AIS: what they show', end: 'what they show', covers: 'T084 T086',
     about: '26AS shows tax already paid for you. AIS shows income others reported about you. Check both before you file, for free.',
     answer: '**26AS shows the tax** that was already paid in your name. **AIS shows the income** and spending that banks and others reported about you. Look at both before you file.',
     demo: { ask: 'What are you looking for?', picks: [
@@ -40,7 +40,7 @@ export const tax: Record<string, Article> = {
     sources: [FORMS, ['Income Tax Department', 'https://www.incometax.gov.in/iec/foportal/', '']], next: ['tds-and-fd-interest', 'missed-tax-return'],
   },
   'tds-and-fd-interest': {
-    group: 'tax', title: 'TDS on FD interest: how it works', end: 'how it works', art: 'place-2', covers: 'T085 T089',
+    group: 'tax', title: 'TDS on FD interest: how it works', end: 'how it works', covers: 'T085 T089',
     about: 'Banks cut 10% above ₹50,000 of interest a year, or ₹1 lakh from age 60. It is not an extra tax. See when you get it back.',
     answer: 'TDS is tax that’s **cut before the money reaches you**. For FDs, the bank cuts 10% if your interest there is above **₹50,000 a year**, or ₹1 lakh from age 60. You may get it back.',
     demo: { ask: 'How much interest does one bank pay you in a year?', picks: [
@@ -59,7 +59,7 @@ export const tax: Record<string, Article> = {
     sources: [FD_TAX], next: ['tax-statement-26as-ais', 'old-or-new-tax'],
   },
   'missed-tax-return': {
-    group: 'tax', title: 'Forgot to file your tax return?', end: 'your tax return?', art: 'full-arnav-worried', covers: 'T087',
+    group: 'tax', title: 'Forgot to file your tax return?', end: 'your tax return?', covers: 'T087',
     about: 'You can still file late until 31 December, with a fee of ₹1,000 or ₹5,000. See what you lose, and what is left after that date.',
     answer: 'You can still file, **until 31 December** of the same year. The fee is ₹5,000, or ₹1,000 if your income is up to ₹5 lakh. After that date, it gets harder and dearer.',
     demo: { ask: 'What’s the date?', picks: [
@@ -78,7 +78,7 @@ export const tax: Record<string, Article> = {
     sources: [LATE], next: ['tax-statement-26as-ais', 'old-or-new-tax'],
   },
   'old-or-new-tax': {
-    group: 'tax', title: 'Old or new tax system: which one?', end: 'which one?', art: 'road-1', covers: 'T088 T090',
+    group: 'tax', title: 'Old or new tax system: which one?', end: 'which one?', covers: 'T088 T090',
     about: 'For most salaries the new system is cheaper. Compare at ₹10 lakh and ₹15 lakh, and see when PPF and other tax savers still matter.',
     answer: 'For most people with a salary, the **new system costs less**, and up to about ₹12.75 lakh of salary there’s no tax. The old one wins only with very big deductions.',
     demo: { ask: 'What’s your salary for the year?', picks: [
@@ -97,7 +97,7 @@ export const tax: Record<string, Article> = {
     sources: [TAX], next: ['ctc-and-in-hand', 'missed-tax-return'],
   },
   'ctc-and-in-hand': {
-    group: 'tax', title: '₹8 lakh a year: what do you get?', end: 'what do you get?', art: 'style-0', covers: 'T091',
+    group: 'tax', title: '₹8 lakh a year: what do you get?', end: 'what do you get?', covers: 'T091',
     about: 'CTC is what you cost, not what you get. An ₹8 lakh example, line by line, and five questions to ask before you say yes to a job.',
     answer: 'CTC is **what you cost the company, not what you get**. From ₹8 lakh a year, about ₹52,000 to ₹57,000 a month may reach your bank. Tap to see where the rest goes.',
     demo: { ask: 'CTC ₹8,00,000. A made-up example.', picks: [
@@ -116,7 +116,7 @@ export const tax: Record<string, Article> = {
     sources: [TAX], next: ['tax-on-bonus', 'manage-monthly-salary'],
   },
   'tax-on-bonus': {
-    group: 'tax', title: 'Why is my bonus less than promised?', end: 'less than promised?', art: 'style-1', covers: 'T092',
+    group: 'tax', title: 'Why is my bonus less than promised?', end: 'less than promised?', covers: 'T092',
     about: 'A bonus is taxed like salary, and often all at once in that month. See how much with an example, and a simple way to use it well.',
     answer: 'There’s no special tax on a bonus. It’s **added to your salary and taxed at your highest rate**. Often all of it is cut in that one month, so it looks worse.',
     demo: { ask: 'You get a bonus of ₹1,00,000. What’s your salary?', picks: [

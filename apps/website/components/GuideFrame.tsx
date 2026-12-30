@@ -17,7 +17,7 @@ export function GuideFrame({ here, recommended, children }: { here?: Slug; recom
         <aside aria-label="Recommended">
           <section>
             <h2>Recommended</h2>
-            <ul>{recommended.map((s) => <li key={s}><img src={`/art/${GUIDES[s].art}.svg`} alt="" loading="lazy" width={64} height={48} /><Link href={`/guides/${s}`}>{GUIDES[s].title}</Link></li>)}</ul>
+            <ul>{recommended.map((s) => <li key={s}><img src={`/art/guide/${s}.svg`} alt="" loading="lazy" width={64} height={48} /><Link href={`/guides/${s}`}>{GUIDES[s].title}</Link></li>)}</ul>
           </section>
           <section>
             <h2>What about the rest of your money?</h2>

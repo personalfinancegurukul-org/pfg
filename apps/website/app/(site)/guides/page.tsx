@@ -3,7 +3,7 @@ import { GuideFrame } from '@/components/GuideFrame'
 import { GuideList } from '@/components/GuideList'
 import { GUIDES } from '@/lib/guides'
 
-const tiles = Object.entries(GUIDES).map(([slug, { group, title, art, about }]) => ({ slug, group, title, art, line: about.split('. ')[0].replace(/\.$/, '') + '.' }))
+const tiles = Object.entries(GUIDES).map(([slug, { group, title, about }]) => ({ slug, group, title, line: about.split('. ')[0].replace(/\.$/, '') + '.' }))
 // Good first reads for anyone
 const START = ['track-your-spending', 'emergency-fund', 'check-all-nominees', 'bank-app-settings', 'money-checklist']
 

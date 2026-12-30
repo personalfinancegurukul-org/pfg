@@ -2,7 +2,7 @@ import type { Article } from './index.ts'
 
 export const habits: Record<string, Article> = {
   'track-your-spending': {
-    group: 'habits', title: 'Where does my salary go each month?', end: 'go each month?', art: 'full-arnav', covers: 'T093',
+    group: 'habits', title: 'Where does my salary go each month?', end: 'go each month?', covers: 'T093',
     about: 'Track one month in four simple groups and you will see it. With a ₹50,000 example, and a way that takes one minute a day.',
     answer: 'Most people guess their spending and guess too low. Write it down for **one month, in four groups**. Then you’ll know, and you can change one thing.',
     demo: { ask: 'Salary ₹50,000. Tap a group to see a made-up month.', picks: [
@@ -22,7 +22,7 @@ export const habits: Record<string, Article> = {
     sources: [], next: ['manage-monthly-salary', 'stop-auto-debits'],
   },
   'how-much-in-savings-account': {
-    group: 'habits', title: 'How much to keep in savings?', end: 'in savings?', art: 'place-3', covers: 'T096',
+    group: 'habits', title: 'How much to keep in savings?', end: 'in savings?', covers: 'T096',
     about: 'About one month of costs, plus what goes out soon. See where the rest could sit, with a simple example. No product tips.',
     answer: 'Keep about **one month of costs**, plus anything you’ll pay soon. The rest can work harder somewhere safe, and still be there when you need it.',
     demo: { ask: 'When will you need the money?', picks: [
@@ -41,7 +41,7 @@ export const habits: Record<string, Article> = {
     sources: [['DICGC: cover for bank deposits', 'https://www.dicgc.org.in/', '']], next: ['two-bank-accounts', 'auto-sweep'],
   },
   'two-bank-accounts': {
-    group: 'habits', title: 'Two bank accounts, one simple trick', end: 'one simple trick', art: 'style-2', covers: 'T098',
+    group: 'habits', title: 'Two bank accounts, one simple trick', end: 'one simple trick', covers: 'T098',
     about: 'Salary comes into one account and spending money moves to the other. When it is gone, it is gone. See how to set it up in a day.',
     answer: 'Let the salary come into one account, and send only your **spending money** to another. When that one is empty, you stop. No counting needed.',
     demo: { ask: 'Salary ₹40,000. Which account is it for?', picks: [
@@ -59,7 +59,7 @@ export const habits: Record<string, Article> = {
     sources: [], next: ['manage-monthly-salary', 'couples-and-money'],
   },
   'money-checklist': {
-    group: 'habits', title: 'A money checklist: month and year', end: 'month and year', art: 'road-1', covers: 'T100 T101',
+    group: 'habits', title: 'A money checklist: month and year', end: 'month and year', covers: 'T100 T101',
     about: 'Five minutes a month and one hour a year keep your money in order. A short list to copy, and what to change after a raise, wedding or child.',
     answer: '**Five minutes a month, one hour a year.** That’s enough to keep most things in order. Pick a date you’ll remember, and copy the list.',
     demo: { ask: 'When?', picks: [
@@ -78,7 +78,7 @@ export const habits: Record<string, Article> = {
     sources: [], next: ['check-all-nominees', 'check-bank-statement'],
   },
   'medical-emergency': {
-    group: 'habits', title: 'Ready for a medical emergency?', end: 'medical emergency?', art: 'road-4', covers: 'T102',
+    group: 'habits', title: 'Ready for a medical emergency?', end: 'medical emergency?', covers: 'T102',
     about: 'You need three things: health cover, cash for the first day and papers you can find at night. Check your family in five minutes.',
     answer: 'A hospital asks for money before it asks how you are. You need three things: **health cover, cash for the first day, and papers you can find at night**.',
     demo: { ask: 'The bill is ₹1,50,000. What do you have?', picks: [

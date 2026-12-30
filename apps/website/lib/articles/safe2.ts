@@ -3,7 +3,7 @@ import { REFUND, SAATHI } from './links.ts'
 
 export const safe2: Record<string, Article> = {
   'sim-swap-scam': {
-    group: 'safe', title: 'SIM swap: when your phone goes dead', end: 'your phone goes dead', art: 'evening', covers: 'T104',
+    group: 'safe', title: 'SIM swap: when your phone goes dead', end: 'your phone goes dead', covers: 'T104',
     about: 'A thief gets a new SIM with your number, and your OTPs go to them. See the warning sign and what to do in the first ten minutes.',
     answer: 'Your phone suddenly has **no signal**, but others around you do. Someone may have taken over your number to get your OTPs. Act in minutes, not hours.',
     demo: { ask: 'What do you see?', picks: [
@@ -22,7 +22,7 @@ export const safe2: Record<string, Article> = {
     sources: [SAATHI, REFUND], next: ['money-stolen-from-bank', 'bank-app-settings'],
   },
   'fake-bank-messages': {
-    group: 'safe', title: 'Is this bank message fake?', end: 'message fake?', art: 'road-5', covers: 'T107 T103 T108',
+    group: 'safe', title: 'Is this bank message fake?', end: 'message fake?', covers: 'T107 T103 T108',
     about: 'It hurries you, has a link, or asks for a PIN or OTP. Learn the signs, five things never to share, and why to refuse screen-sharing apps.',
     answer: 'If a message **hurries you, has a link, or asks for a PIN, OTP or password**, treat it as fake. Don’t tap. Open your bank’s own app and look there.',
     demo: { ask: 'Fake or real?', picks: [
@@ -41,7 +41,7 @@ export const safe2: Record<string, Article> = {
     sources: [SAATHI, REFUND], next: ['money-stolen-from-bank', 'digital-arrest-scam'],
   },
   'protect-your-aadhaar': {
-    group: 'safe', title: 'Protect your Aadhaar from misuse', end: 'from misuse', art: 'style-1', covers: 'T111',
+    group: 'safe', title: 'Protect your Aadhaar from misuse', end: 'from misuse', covers: 'T111',
     about: 'Lock your fingerprints and see where your Aadhaar was used, for free. Show only the last four digits when you can. Here is how.',
     answer: 'You can **lock your fingerprint and eye scan**, so nobody can use them, and see where your Aadhaar was used. Both are free on UIDAI’s website or app.',
     demo: { ask: 'What do you want to do?', picks: [

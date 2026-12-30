@@ -4,7 +4,7 @@ const BANKS: [string, string, string] = ['RBI: how banks must treat customers', 
 
 export const bank: Record<string, Article> = {
   'minimum-balance-charges': {
-    group: 'bank', title: 'Minimum balance: can banks charge?', end: 'can banks charge?', art: 'place-2', covers: 'T024',
+    group: 'bank', title: 'Minimum balance: can banks charge?', end: 'can banks charge?', covers: 'T024',
     about: 'Yes, but only after a warning and a month to fix it, and never below zero. See the RBI rules and how to open an account with no minimum.',
     answer: 'Yes, but only after **a warning and one full month** to put it right. The charge must match how much you were short, and it can’t push your account below zero.',
     demo: { ask: 'What happened?', picks: [

@@ -35,7 +35,7 @@ test('every guide has a page, a picture and a title Google can show', () => {
   for (const [slug, g] of Object.entries(GUIDES)) {
     assert.ok(slug in ARTICLES || existsSync(`app/(site)/guides/${slug}/page.tsx`), slug)
     assert.ok(g.group in GROUPS, slug)
-    assert.ok(existsSync(`public/art/${g.art}.svg`), g.art)
+    assert.ok(existsSync(`public/art/guide/${slug}.svg`), slug)
     assert.ok(g.title.endsWith(g.end) && g.title.length <= 36 && g.about.length <= 160, slug)
   }
 })
