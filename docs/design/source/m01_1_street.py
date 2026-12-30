@@ -88,12 +88,11 @@ css='''*{animation:none!important;transition:none!important}.stg .hd,.stg .bw0,.
 assert all(l[1] and len(l[1])<=84 for l in CAP),[l for l in CAP if len(l[1])>84]
 js='const AT=__AT__,EN=__EN__,QS=__QS__,WHO=__WHO__,V=__V__,CAP=__CAP__,STOP=__STOP__,CUT=__CUT__,FPS=__FPS__;'+own+open('m01_1_street.js').read()
 for a,b in dict(AT=AT,EN=END,QS={l['n']:[round(AT[l['n']]+o,3) for _,o in l['c']] for l in LINES},WHO={l['n']:l['w'] for l in LINES},V={l['n']:loud(l) for l in LINES},CAP=CAP,STOP=STOP,CUT=CUT,FPS=FPS).items():js=js.replace(f'__{a}__',json.dumps(b,ensure_ascii=False))
-if __name__=="__main__":
-    sys.modules["m01_1_street"]=sys.modules["__main__"]
+# also used by m01_2_boxes.py. sounds: a function, called only for the full film
+def make(title,css,body,js,STOP,CUT,CAP,AT,sounds):
     print('film',STOP,'s; intro goes in at',CUT);to=os.path.abspath(sys.argv[1]);PORT=9800+os.getpid()%200*10
     if to.endswith('.mp4'):
-        from m01_1_street_sound import sounds
-        render(to,'The 300 that shook the street',css,body,js,int(round(STOP*FPS)),sounds(),port=PORT);open(to[:-4]+'.json','w').write(json.dumps(dict(CUT=CUT,STOP=STOP,CAP=CAP),ensure_ascii=False))
+        render(to,title,css,body,js,int(round(STOP*FPS)),sounds(),port=PORT);open(to[:-4]+'.json','w').write(json.dumps(dict(CUT=CUT,STOP=STOP,CAP=CAP),ensure_ascii=False))
     else:
         with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
             a=sys.argv[2:];todo=[2*k+.9 for k in range(int(STOP/2))] if a==['all'] else [AT[int(x[1:].split('+')[0])]+float((x.split('+')+['0'])[1]) if x[0]=='L' else float(x) for x in a] # L40+1.5: 1.5 seconds into line 40
@@ -105,3 +104,9 @@ if __name__=="__main__":
                 if fr[k::6]:jobs.append(subprocess.Popen(['node',tmp+'/s.mjs',tmp+'/film.html',tmp,str(PORT+k),','.join(map(str,fr[k::6])),'0']))
             assert not any([j.wait() for j in jobs])
             for f in sorted(set(fr)):subprocess.run(['ffmpeg','-v','error','-y','-i',f'{tmp}/{f:05}.jpg','-i',mark,'-filter_complex','overlay','-frames:v','1',f'{to}/{f/FPS:06.2f}.jpg'],check=True)
+def street_sounds():
+    from m01_1_street_sound import sounds
+    return sounds()
+if __name__=="__main__":
+    sys.modules["m01_1_street"]=sys.modules["__main__"]
+    make('The 300 that shook the street',css,body,js,STOP,CUT,CAP,AT,street_sounds)

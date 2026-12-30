@@ -7,6 +7,8 @@ Where Claude disagreed or saw a risk, what it suggested, and what was decided. N
 | Topic | Asked for | Claude's concern or suggestion | Outcome |
 |---|---|---|---|
 | New script for 1.1 | An 11-minute script on the economy, banks and financial health, then with our own characters and made better | "The ₹80,000 card" is already approved and made as video 1 of 1.1, and both say that income alone isn't financial health. Suggested keeping both, with this one beside it as a longer video. Cut to about 7 minutes | **Open.** The user asked for the entire video without answering this; made on 31 December 2026, `videos/m01-1-economy-and-you` |
+| Video 1.2, “Understanding Income, Expenses, Assets and Liabilities” | Make the video from the user's script (Rahul on ₹1 lakh, Amit on ₹50,000) | EMIs of ₹20,000 are too low for loans of ₹30 lakh and ₹5 lakh, and Rahul paid rent while owning a flat with a home loan. The opening question was never answered. Suggested the home loan EMI in place of rent (total still ₹80,000), net worth numbers for the second person, and our own friends in a “let's pretend” game. Told to the user before making it | Made with these changes, not yet seen by the user: **Open.** `videos/m01-2-four-boxes`; the original script is kept beside the new one |
+| Its number | Call it 1.2 | On the roadmap this topic is the second one of module 1.1, and 1.2 is about spending and budgets. “The ₹80,000 card” already promises “Four boxes” next | Made as video 2 of module 1, folder `m01-2-four-boxes` |
 
 ## 30 December 2026
 

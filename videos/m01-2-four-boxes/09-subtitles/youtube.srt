@@ -1,0 +1,423 @@
+1
+00:00:04,000 --> 00:00:06,370
+Arnav earns ₹1 lakh a month.
+
+2
+00:00:06,389 --> 00:00:08,599
+Gurpreet earns ₹50,000.
+
+3
+00:00:08,619 --> 00:00:09,750
+Who is better off?
+
+4
+00:00:10,349 --> 00:00:11,929
+Arnav: Easy.
+
+5
+00:00:11,949 --> 00:00:12,869
+Arnav: Me!
+
+6
+00:00:13,119 --> 00:00:14,349
+Meera: Are you sure?
+
+7
+00:00:14,369 --> 00:00:15,949
+Meera: Open your four boxes.
+
+8
+00:00:19,650 --> 00:00:20,900
+Arnav: My money! Come back!
+
+9
+00:00:20,950 --> 00:00:21,800
+Catch it!
+
+10
+00:00:22,250 --> 00:00:23,550
+Stop chasing money.
+
+11
+00:00:23,580 --> 00:00:25,200
+Start understanding it.
+
+12
+00:00:25,250 --> 00:00:27,300
+Personal Finance Gurukul.
+
+13
+00:00:28,099 --> 00:00:30,179
+Let’s pretend this is Arnav’s life.
+
+14
+00:00:30,199 --> 00:00:31,109
+Box one.
+
+15
+00:00:31,129 --> 00:00:31,919
+Income.
+
+16
+00:00:32,170 --> 00:00:33,560
+Arnav: My salary!
+
+17
+00:00:33,579 --> 00:00:35,450
+Arnav: ₹1 lakh, every month.
+
+18
+00:00:35,800 --> 00:00:37,550
+Farida: Mine comes from my shop.
+
+19
+00:00:37,750 --> 00:00:39,820
+Gurpreet: Mine comes from repair jobs.
+
+20
+00:00:40,070 --> 00:00:42,149
+Thomas: Rent and interest.
+
+21
+00:00:42,170 --> 00:00:44,040
+Thomas: I earned that sitting down.
+
+22
+00:00:44,540 --> 00:00:46,649
+Income is the money coming in.
+
+23
+00:00:46,670 --> 00:00:48,609
+But it doesn’t say how much you keep.
+
+24
+00:00:49,359 --> 00:00:50,399
+Box two.
+
+25
+00:00:50,420 --> 00:00:51,509
+Expenses.
+
+26
+00:00:51,530 --> 00:00:53,120
+The money going out.
+
+27
+00:00:53,370 --> 00:00:55,810
+Meera: Home loan EMI, ₹25,000.
+
+28
+00:00:55,830 --> 00:00:57,460
+Meera: Car EMI, ₹10,000.
+
+29
+00:00:57,480 --> 00:00:58,700
+Meera: Food, ₹12,000.
+
+30
+00:00:58,720 --> 00:01:00,020
+Meera: Travel, ₹8,000.
+
+31
+00:01:00,170 --> 00:01:02,660
+Meera: Shopping and fun, ₹25,000!
+
+32
+00:01:02,810 --> 00:01:04,179
+Arnav: It was a sale!
+
+33
+00:01:04,629 --> 00:01:05,909
+Meera: ₹80,000 out.
+
+34
+00:01:05,929 --> 00:01:07,090
+Meera: ₹20,000 left.
+
+35
+00:01:07,790 --> 00:01:11,579
+If you earn ₹1 lakh and spend ₹1 lakh, are you getting richer?
+
+36
+00:01:13,329 --> 00:01:14,170
+Arnav: No.
+
+37
+00:01:14,189 --> 00:01:16,109
+Arnav: It just walks through my house.
+
+38
+00:01:16,960 --> 00:01:18,010
+Box three.
+
+39
+00:01:18,030 --> 00:01:18,990
+Assets.
+
+40
+00:01:19,010 --> 00:01:21,180
+Things you own that are worth money.
+
+41
+00:01:21,480 --> 00:01:22,910
+Arnav: ₹2 lakh in the bank.
+
+42
+00:01:22,930 --> 00:01:24,790
+Arnav: ₹3 lakh in fixed deposits.
+
+43
+00:01:24,810 --> 00:01:26,780
+Arnav: ₹5 lakh in mutual funds.
+
+44
+00:01:26,930 --> 00:01:28,190
+Arnav: And my flat!
+
+45
+00:01:28,210 --> 00:01:29,400
+Arnav: ₹40 lakh.
+
+46
+00:01:29,850 --> 00:01:31,240
+Farida: Gold counts too.
+
+47
+00:01:31,260 --> 00:01:32,710
+Farida: So does a business.
+
+48
+00:01:33,060 --> 00:01:34,710
+Meera: That’s ₹50 lakh.
+
+49
+00:01:34,859 --> 00:01:36,100
+Arnav: ₹50 lakh!
+
+50
+00:01:36,120 --> 00:01:37,340
+Arnav: I’m rich!
+
+51
+00:01:38,090 --> 00:01:39,769
+Thomas: There is one more box.
+
+52
+00:01:40,519 --> 00:01:41,620
+Box four.
+
+53
+00:01:41,640 --> 00:01:42,830
+Liabilities.
+
+54
+00:01:42,850 --> 00:01:44,370
+The money you owe.
+
+55
+00:01:44,620 --> 00:01:46,660
+Thomas: Home loan, ₹30 lakh left.
+
+56
+00:01:46,680 --> 00:01:48,370
+Thomas: Car loan, ₹5 lakh.
+
+57
+00:01:48,670 --> 00:01:50,250
+Farida: Card dues count too.
+
+58
+00:01:50,269 --> 00:01:52,000
+Farida: So does money from a friend.
+
+59
+00:01:52,450 --> 00:01:54,090
+Arnav: But the flat is mine!
+
+60
+00:01:54,340 --> 00:01:55,800
+Thomas: ₹40 lakh flat.
+
+61
+00:01:55,820 --> 00:01:57,010
+Thomas: ₹30 lakh loan.
+
+62
+00:01:57,030 --> 00:01:58,530
+Thomas: Your part is ₹10 lakh.
+
+63
+00:01:59,380 --> 00:02:01,359
+Arnav: So I own one floor.
+
+64
+00:02:02,210 --> 00:02:04,110
+Now put the boxes on a scale.
+
+65
+00:02:04,130 --> 00:02:06,830
+What you own, minus what you owe.
+
+66
+00:02:06,850 --> 00:02:08,650
+That is your net worth.
+
+67
+00:02:09,199 --> 00:02:11,500
+Meera: ₹50 lakh, minus ₹35 lakh.
+
+68
+00:02:11,519 --> 00:02:12,579
+Meera: ₹15 lakh.
+
+69
+00:02:12,879 --> 00:02:14,210
+Arnav: That’s still good!
+
+70
+00:02:14,359 --> 00:02:15,180
+Meera: It is.
+
+71
+00:02:15,199 --> 00:02:16,859
+Meera: Now look at Gurpreet.
+
+72
+00:02:17,359 --> 00:02:18,629
+Gurpreet: Half the salary.
+
+73
+00:02:18,649 --> 00:02:21,369
+Gurpreet: But I keep some every month, and invest a part.
+
+74
+00:02:22,719 --> 00:02:24,739
+Meera: He owns ₹17 lakh.
+
+75
+00:02:24,759 --> 00:02:26,119
+Meera: He owes ₹1 lakh.
+
+76
+00:02:26,139 --> 00:02:27,379
+Meera: That’s ₹16 lakh.
+
+77
+00:02:28,829 --> 00:02:30,169
+Arnav: He’s ahead of me?
+
+78
+00:02:32,319 --> 00:02:35,029
+A big salary alone doesn’t make you wealthy.
+
+79
+00:02:35,049 --> 00:02:37,359
+And a small one doesn’t make you weak.
+
+80
+00:02:37,959 --> 00:02:40,079
+Thomas: And net worth isn’t everything.
+
+81
+00:02:40,099 --> 00:02:41,619
+Thomas: Bad-day savings count.
+
+82
+00:02:41,639 --> 00:02:43,269
+Thomas: So does paying on time.
+
+83
+00:02:44,019 --> 00:02:45,459
+Income comes in.
+
+84
+00:02:45,479 --> 00:02:47,179
+Expenses go out.
+
+85
+00:02:47,199 --> 00:02:48,829
+Assets, you own.
+
+86
+00:02:48,849 --> 00:02:50,889
+Liabilities, you owe.
+
+87
+00:02:51,239 --> 00:02:54,139
+Own, minus owe, is your net worth.
+
+88
+00:02:54,889 --> 00:02:56,469
+Do you know your four numbers?
+
+89
+00:02:56,489 --> 00:02:57,969
+If not, don’t worry.
+
+90
+00:02:57,989 --> 00:02:59,399
+Write them down today.
+
+91
+00:03:00,149 --> 00:03:00,729
+And tell us.
+
+92
+00:03:00,750 --> 00:03:02,239
+What matters more?
+
+93
+00:03:02,259 --> 00:03:04,709
+Earning more, or managing what you earn?
+
+94
+00:03:06,459 --> 00:03:08,000
+Gurpreet: Arnav, want a lift?
+
+95
+00:03:08,199 --> 00:03:09,489
+Arnav: Can I hold the trophy?
+
+96
+00:03:09,739 --> 00:03:10,959
+Gurpreet: No.
+
+97
+00:03:14,183 --> 00:03:16,683
+If you found this video helpful,
+
+98
+00:03:16,733 --> 00:03:20,233
+don’t forget to like, share and subscribe to Personal Finance Gurukul.
+
+99
+00:03:20,383 --> 00:03:23,933
+Have a question, or want us to cover a specific topic?
+
+100
+00:03:24,033 --> 00:03:25,833
+Drop it in the comments below.
+
+101
+00:03:26,133 --> 00:03:28,433
+Remember, your financial journey
+
+102
+00:03:28,453 --> 00:03:31,733
+starts with learning, grows with experimentation
+
+103
+00:03:31,783 --> 00:03:34,133
+and succeeds with better decisions.
+
+104
+00:03:34,183 --> 00:03:36,833
+This is Personal Finance Gurukul.
+
+105
+00:03:37,483 --> 00:03:40,233
+Learn. Experiment. Grow.
+
+106
+00:03:40,333 --> 00:03:43,633
+Learn today, secure tomorrow!
