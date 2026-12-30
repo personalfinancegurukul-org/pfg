@@ -20,6 +20,8 @@ const PAGES = {
   'health-insurance': { group: 'insurance', title: 'Health insurance basics in India', end: 'in India', about: 'What a policy pays, what it doesn’t, and the words to know: sum insured, waiting period, co-pay, room rent limit and cashless. In simple words.' },
   'how-much-to-retire': { group: 'retire', title: 'How much money do I need to retire?', end: 'to retire?', about: 'Start with what you spend today, add price rises, and count the years. Work out a first guess for India with a simple slider. No promises.' },
 } satisfies Record<string, Card>
+/** Has a finance expert read the guides? Until then Google is asked to skip them, and they aren't in the sitemap. The pages work and are in the menu. */
+export const CHECKED = false
 export const GUIDES: Record<string, Card> = { ...PAGES, ...ARTICLES }
 export type Slug = string
 /** Five guides to read after this one: the chosen ones first, then others on its topic. */

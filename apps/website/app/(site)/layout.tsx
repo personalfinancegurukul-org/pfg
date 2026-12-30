@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Manrope } from 'next/font/google'
 import type { ReactNode } from 'react'
 import { MoneyCheck } from '@/components/MoneyCheck'
+import { Visit } from '@/components/Visit'
 import { SHARE, SITE } from '@/lib/share'
 import '../globals.css'
 
@@ -21,6 +22,7 @@ export default function Layout({ children }: { children: ReactNode }) {
       <body>
         {children}
         <MoneyCheck />
+        <Visit />
       </body>
     </html>
   )

@@ -52,6 +52,7 @@ import m6_8 from './modules/6.8-lifelong-learning.json' with { type: 'json' }
 // These types list only what the code uses so far. Each file in modules/ has more.
 export type Lesson = {
   id: string
+  open?: true // people can take it. Without this it says “Coming soon”
   number: number
   title: string
   shortTitle: string | null
@@ -71,8 +72,8 @@ export type QuizItem =
   | { id: string; type: 'open'; question: string; answer: string } // waits for options, so it isn't shown
 export type ModuleFile = {
   level: { id: string; number: number; name: string; title: string }
-  /** `"open": true` in the JSON lets people in. Without it the module says "Coming soon". */
-  module: { id: string; number: number; open?: boolean; title: string; problem: string; topics: Lesson[] }
+  /** `"open": true` on a lesson in the JSON lets people in. A module without an open lesson says "Coming soon". */
+  module: { id: string; number: number; title: string; problem: string; topics: Lesson[] }
 }
 
 /** All 48 modules, in the order of the road. Listed by name, so the live build includes them and the backend restarts when one changes. */

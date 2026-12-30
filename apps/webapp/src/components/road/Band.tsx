@@ -50,9 +50,9 @@ export function Meter({ here, done, all }: { here: boolean; done: number; all: n
   )
 }
 
-type BandProps = { id: string; className?: string; ground: string; road: string; mark: ReactNode; here?: boolean; tip?: ReactNode; picture: ReactNode; children: ReactNode }
+type BandProps = { id: string; className?: string; ground: string; road: string; mark: ReactNode; here?: boolean; tip?: ReactNode; picture: ReactNode; aside?: ReactNode; children: ReactNode }
 /** One stretch of the road: words on one side, the marker, a picture on the other. */
-export function Band({ id, className = '', ground, road, mark, here, tip, picture, children }: BandProps) {
+export function Band({ id, className = '', ground, road, mark, here, tip, picture, aside, children }: BandProps) {
   return (
     <section id={id} className={`ov-place ${className}`} style={{ '--ground': ground } as CSSProperties}>
       <Curve fill={ground} />
@@ -62,6 +62,7 @@ export function Band({ id, className = '', ground, road, mark, here, tip, pictur
         <div className="ov-text">{children}</div>
         <span className={here ? 'ov-mark here' : 'ov-mark'} aria-hidden="true"><b>{mark}</b></span>
         <div className="ov-picture">{picture}</div>
+        {aside && <div className="ov-aside">{aside}</div>}
       </div>
     </section>
   )

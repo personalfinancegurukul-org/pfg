@@ -3,7 +3,7 @@
 Three separate apps standing on three shared packages. Phone first. Pages say “This page isn’t built yet” until they are.
 
 ```sh
-npm install      # needs Node 22.18 or newer
+npm install && npm install --prefix apps/website      # needs Node 22.18 or newer
 npm run db       # starts the database and adds new tables; needs Docker open
 npm run dev      # all three apps at http://localhost:3000
 npm run check    # tests, builds and types; run before every release
@@ -38,7 +38,7 @@ Each part keeps its own tables, and one command runs every file in the right ord
 |---|---|---|
 | `platform_auth` | `users`, `one_time_codes`, `linked_accounts`, `user_devices`, `sessions`, `security_events`, `roles`, `permissions`, `role_permissions` | `platform/auth/tables/001_auth.sql` |
 | `pfg_profile` | `profiles`, `privacy_agreements` | `apps/backend/src/modules/profile/tables/001_profile.sql` |
-| `pfg_progress` | `item_progress` | `apps/backend/src/modules/progress/tables/001_progress.sql` |
+| `pfg_progress` | `item_progress` | `apps/backend/src/modules/progress/tables/001_progress.sql`, `002_answers.sql` |
 | `pfg_tracking` | `consents`, `visits`, `page_views`, `events` | `apps/backend/src/modules/tracking/tables/001_tracking.sql` |
 | `pfg_experiments` | `features`, `assignments` | `apps/backend/src/modules/experiments/tables/001_experiments.sql` |
 | `pfg_database` | `table_files`: which files ran | made by the command |
@@ -56,7 +56,7 @@ Rules once people use the live site:
 
 | Folder | What it is | Address |
 |---|---|---|
-| `apps/website-new` | Public pages, no login (TanStack Start) | `/` |
+| `apps/website` | Public pages, no login (Next.js) | `/` |
 | `apps/webapp` | Sign-up, lessons, quizzes, progress (TanStack Start and Query) | `/learn` |
 | `apps/backend` | `auth`, `profile`, `progress`, `tracking`, `experiments` (Hono) | `/api/v1` |
 | `platform/auth` | Login for any application. See its `README.md` | `/api/v1/auth` |
@@ -85,12 +85,10 @@ Rules once people use the live site:
 6. Add, don’t edit: a new feature is a new folder plus one line to connect it. If old code is wrong, fix it.
 7. In `contracts`, add fields freely; never rename or remove one still in use.
 8. Tracking records actions, never money amounts. The privacy page and consent come first.
-9. Every page says “For learning only. Not investment advice.”
+9. Every page of the website says “For learning only. Not investment advice.” The web app has no footer (the user, 30 December 2026).
 
 `routeTree.gen.ts` files are made by the build. Don’t edit them.
 
-Not set up yet: publishing, and putting the three apps behind one live address.
-
-`apps/website` is the old Next.js site, and it is the one that is **live**. It has its own `npm install` and commands, and is not part of the ones above. When `website-new` matches it, `website-new` takes its place and its name.
+`apps/website` isn't a workspace: it has its own `npm install`, package list and tests. The main commands above include it.
 
 Designs are in `docs/design`, the roadmap in `docs/product-flow`, the to-do list in `TODO.md` and the decision log in `docs/decisions.md`.

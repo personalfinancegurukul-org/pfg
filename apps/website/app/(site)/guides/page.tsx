@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { GuideFrame } from '@/components/GuideFrame'
 import { GuideList } from '@/components/GuideList'
-import { GUIDES } from '@/lib/guides'
+import { CHECKED, GUIDES } from '@/lib/guides'
 
 const tiles = Object.entries(GUIDES).map(([slug, { group, title, about }]) => ({ slug, group, title, line: about.split('. ')[0].replace(/\.$/, '') + '.' }))
 // Good first reads for anyone
@@ -9,6 +9,7 @@ const START = ['track-your-spending', 'emergency-fund', 'check-all-nominees', 'b
 
 export const metadata: Metadata = {
   title: 'Money guides in simple words',
+  robots: { index: CHECKED },
   description: 'Short guides for adults in India on salary, bank accounts, scams, nominees, insurance, loans, PF and pension, investing, tax, buying a home and government schemes.',
 }
 

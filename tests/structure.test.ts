@@ -6,7 +6,7 @@ import { test } from 'node:test'
 
 const folders = (path: string) => readdirSync(path, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => join(path, e.name))
 const json = (path: string) => JSON.parse(readFileSync(path, 'utf8'))
-// apps/website is the old Next.js site that is live now. It isn't a workspace, so these rules skip it.
+// apps/website (Next.js) isn't a workspace: it has its own npm install, so these rules skip it.
 const workspaces = (json('package.json').workspaces as string[]).flatMap((w) => (w.endsWith('/*') ? folders(w.slice(0, -2)) : [w]))
 const names = new Map(workspaces.map((w) => [json(`${w}/package.json`).name as string, w]))
 
@@ -91,4 +91,11 @@ test('every part and library has a reason in WHY.md', () => {
     .filter((l) => !names.has(l))
   assert.deepEqual([...new Set([...workspaces, ...modules, ...libraries])].filter((p) => !written.has(p)), [])
   for (const p of written) if (/^(apps|packages|platform)\//.test(p)) assert.ok(existsSync(p), `${p} is in WHY.md but doesn't exist`)
+})
+
+test('every lesson screen has the same bottom area', () => {
+  const lesson = files.filter((f) => f.path.includes('/features/lesson/') && !f.path.endsWith('/Bottom.tsx')).map((f) => ({ path: f.path, text: readFileSync(f.path, 'utf8') }))
+  assert.deepEqual(lesson.filter((f) => f.text.includes('"ls-bar"')).map((f) => f.path), [], 'use <Bottom>, not a bar of your own')
+  const loose = lesson.flatMap((f) => (f.text.replace(/<Bottom>[\s\S]*?<\/Bottom>/g, '').match(/<button[^>]*className="ls-go"/g) ?? []).map(() => f.path))
+  assert.deepEqual(loose, [], 'the main button goes inside <Bottom>')
 })

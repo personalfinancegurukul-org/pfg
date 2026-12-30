@@ -20,8 +20,8 @@ export type OverviewModule = {
   number: string // '1.1'
   title: string
   problem: string
-  open: boolean // false shows "Coming soon"
-  lessons: { id: string; title: string; minutes: number | null; done: boolean }[]
+  open: boolean // at least one lesson is open. false shows "Coming soon"
+  lessons: { id: string; title: string; minutes: number | null; soon: boolean; done: boolean; locked: boolean }[] // soon: not open for anyone yet. locked: the lesson before it isn't done
 }
 
 /** GET /api/v1/learn/progress. What this person has done, for My Progress. */
@@ -40,22 +40,25 @@ export type ProgressPlace = {
   modules: { id: string; number: number; title: string; lessons: LessonProgress[] }[] // the open ones
 }
 /** right counts questions they got fully right in their best try. */
-export type LessonProgress = { id: string; title: string; minutes: number | null; done: boolean; questions: number; answered: number; right: number }
+export type LessonProgress = { id: string; title: string; minutes: number | null; soon: boolean; done: boolean; locked: boolean; questions: number; answered: number; right: number; learned: { takeaway: string; action: string } | null } // learned: once it is done
 
-/** GET /api/v1/learn/lessons/:id. Holds no answers. Answers 404 while its module is closed. */
+/** GET /api/v1/learn/lessons/:id. Holds no answers. Answers 404 while it is closed, and 403 with Locked until the lesson before it is done. */
+export type Locked = { error: 'locked'; first: { id: string; title: string } } // first: the one they can do now
+/** An open lesson. */
 export type LessonPage = {
   id: string
   number: number
   title: string
   minutes: number | null
-  module: { number: string; title: string; lessons: number }
+  module: { number: string; title: string; lessons: number; others: number } // others: how many other lessons of it are done
   videos: { title: string; url: string | null; sample: boolean }[] // null until the video is ready: show keyPoints. A sample stands in for it
-  story: Story | null // comes before the main points and the quiz
+  story: Story | null // the practice, between the video and the quiz
   keyPoints: string[]
   concepts: { name: string; explanation: string }[]
   questions: Question[]
-  answered: { id: string; right: boolean }[] // by this person, in any try
+  answered: { id: string; right: boolean; last: (Marked & { answers: number[] | null }) | null }[] // by this person. right: in any try. last: the latest try, marked. Its answers are null when we didn't save what they picked
   play: TwoBars | null // extra: the lesson is done without it
+  financeCheck: boolean // instead of a tool of its own, the lesson ends with My Finance Check on the website
   playgrounds: string[] // tools that aren't ready yet
   takeaway: string
   action: string
@@ -78,7 +81,7 @@ export type Line = [string, string] // bold words, then the rest
 type Card = { icon: string; name: string }
 type Bill = Card & { amount: number }
 export type Game = { title: string; hint: Line } & (
-  | { kind: 'pay'; piles: [Pile, Pile]; cards: Bill[]; short: Line; late: Bill; end: Line } // the late bill is paid from the second pile
+  | { kind: 'pay'; piles: [Pile, Pile]; cards: Bill[]; short: Line; night: Line; late: Bill; end: Line } // the late bill comes at night and is paid from the second pile
   | { kind: 'sort'; buckets: { id: string; name: string; wrong: string }[]; cards: (Card & { about: string; bucket: string; why: string })[] }
   | { kind: 'scale'; sides: { owns: string; owes: string; none: string }; cards: (Bill & { side: 'owns' | 'owes' | null; why: string })[]; end: Line }
   | { kind: 'trim'; need: number; cards: (Bill & { no?: string })[]; end: Line } // no: why this one can't be cut

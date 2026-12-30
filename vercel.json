@@ -5,10 +5,9 @@
   ],
   "services": {
     "website": {
-      "root": "apps/website-new",
-      "framework": "vite",
+      "root": "apps/website",
+      "framework": "nextjs",
       "buildCommand": "npm run build",
-      "outputDirectory": "dist/client",
       "headers": [
         {
           "source": "/(.*)",
@@ -107,6 +106,13 @@
       ]
     }
   },
+  "redirects": [
+    {
+      "source": "/finance-check.html",
+      "destination": "/finance-check",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/api/(.*)",

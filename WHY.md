@@ -4,7 +4,7 @@ Every app, shared package, backend module and outside library has one line here.
 
 | Part | Why we have it | Without it |
 |---|---|---|
-| `apps/website-new` | Brings new people in, with pages that Google can read | Nobody finds us |
+| `apps/website` | Brings new people in, with pages that Google can read | Nobody finds us |
 | `apps/webapp` | Where people learn and come back | Nowhere to take lessons |
 | `apps/backend` | The only part that touches saved data | Nothing is saved or tracked |
 | `packages/brand` | One look in every app | The apps slowly stop matching |
@@ -34,6 +34,7 @@ Every app, shared package, backend module and outside library has one line here.
 | `pg`, `@types/pg` | Talks to Postgres | We write the database connection ourselves |
 | `@node-rs/argon2` | Turns passwords into hashes that are slow to guess | A leaked database gives away passwords |
 | `@electric-sql/pglite` | A Postgres inside the tests | Login can't be tested without Docker |
-| `vite`, `@vitejs/plugin-react` | Builds the two frontends; TanStack Start needs it | Nothing builds |
+| `next` (in `apps/website`) | Builds the website into plain files | No public pages |
+| `vite`, `@vitejs/plugin-react` | Builds the web app; TanStack Start needs it | Nothing builds |
 | `typescript`, `@types/node`, `@types/react`, `@types/react-dom` | Finds mistakes before people do | Mistakes show up on the live site |
 | `concurrently` | Starts all three apps with one command | Three terminal windows |

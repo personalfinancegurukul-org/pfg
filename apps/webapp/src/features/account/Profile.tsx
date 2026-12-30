@@ -67,7 +67,7 @@ export function Profile({ user }: { user: Me }) {
             <li><img src={style} alt="" /><span><b>Money style</b>Six questions, two minutes</span><a href="/#money-check">Take the quiz</a></li>
             <li><img src={score} alt="" /><span><b>Overall score</b>After your first test</span><Link to="/progress">See progress</Link></li>
             <li><img src={group} alt="" /><span><b>Group nickname</b>For learning with friends</span><small>Soon</small></li>
-            <li><img src={lock} alt="" /><span><b>Password</b>Keep it only for this site</span><Link to="/forgot-password">Set a new one</Link></li>
+            <li><img src={lock} alt="" /><span><b>Password</b>Keep it only for this site</span><Link to="/change-password">Change it</Link></li>
           </ul>
           <p className="me-never">We never ask for your bank details, PAN, Aadhaar or PIN.</p>
         </section>

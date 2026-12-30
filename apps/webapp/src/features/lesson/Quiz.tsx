@@ -1,6 +1,7 @@
 import type { LessonPage, Marked, Question } from '@pfg/contracts'
 import { useQueryClient } from '@tanstack/react-query'
 import { useEffect, useRef, useState } from 'react'
+import { Bottom } from './Bottom'
 import { check, remember } from './api'
 import { FRIENDS } from './friends'
 import { icon } from './pictures'
@@ -18,15 +19,15 @@ export function Quiz({ lesson, fill, done }: { lesson: LessonPage; fill: (part: 
   const [score, setScore] = useState(before)
   const number = list[at] ? all.indexOf(list[at]) : 0
   useEffect(() => { if (all.length) fill(number / all.length) }, [number])
-  if (!list[at]) return <><p>The questions are coming soon.</p><button className="ls-go" onClick={() => done(0)}>Go on</button></>
+  if (!list[at]) return <><p>The questions are coming soon.</p><Bottom><button className="ls-go" onClick={() => done(0)}>Go on</button></Bottom></>
   return (
     <Ask
       key={list[at].id}
       lessonId={lesson.id}
       question={list[at]}
-      friend={(list[at].type === 'sort' && lesson.story?.helper) || 'arnav'} // the lesson's helper asks the sorting question
+      friend={lesson.story?.helper ?? 'arnav'} // the lesson's helper asks. Arnav is often in the question
       count={`Question ${number + 1} of ${all.length}`}
-      after={at === list.length - 1 ? 'Finish the lesson' : 'Next question'}
+      after={at === list.length - 1 ? 'Finish the quiz' : 'Next question'}
       next={(right) => {
         const total = score + (right ? 1 : 0)
         if (at === list.length - 1) return done(total)
@@ -37,10 +38,19 @@ export function Quiz({ lesson, fill, done }: { lesson: LessonPage; fill: (part: 
   )
 }
 
+/** The last sentence is the question. What comes before it are the facts. */
+function split(text: string) {
+  const [, facts, question] = text.match(/^(.*[.!?])\s+(\S.*)$/) ?? []
+  return { facts, question: question ?? text }
+}
+/** An answer about one of our friends shows their face. The others get a letter. */
+const faceOf = (answer: string) => Object.values(FRIENDS).find((f) => answer.startsWith(f.name))?.face
+
 type AskProps = { friend: keyof typeof FRIENDS; lessonId: string; question: Question; count: string; after: string; next: (right: boolean) => void }
 function Ask({ friend, lessonId, question: q, count, after, next }: AskProps) {
   const rows = q.type === 'sort' ? q.items : [q.question]
   const choices = q.type === 'sort' ? q.choices : q.options
+  const { facts, question } = split(q.question)
   const [picked, setPicked] = useState<(number | undefined)[]>(() => rows.map(() => undefined))
   const [marked, setMarked] = useState<Marked>()
   const [busy, setBusy] = useState(false)
@@ -69,7 +79,7 @@ function Ask({ friend, lessonId, question: q, count, after, next }: AskProps) {
     try {
       const answer = await check(lessonId, q.id, answers as number[])
       setMarked(answer)
-      remember(queries, lessonId, q.id, answer.score === 100)
+      remember(queries, lessonId, q.id, answers as number[], answer)
     } catch {
       setProblem(true)
     }
@@ -78,11 +88,15 @@ function Ask({ friend, lessonId, question: q, count, after, next }: AskProps) {
 
   return (
     <>
-      <img className="ls-friend" src={FRIENDS[friend].full} alt="" />
-      <p className="ls-count">{count}</p>
-      <h2 ref={heading} tabIndex={-1}>{q.question}</h2>
-      {q.type === 'sort' && <p className="note">{q.hint} Pick one for each. Tap again to undo.</p>}
-      <div className={q.type === 'sort' ? 'ls-sort' : 'ls-choice'}>
+      <div className="ls-ask">
+        <img src={FRIENDS[friend].full} alt="" />
+        <div>
+          <p className="ls-count">{count}</p>
+          <h2 ref={heading} tabIndex={-1}>{facts && <small>{facts} </small>}{question}</h2>
+          {q.type === 'sort' && <p className="note">{q.hint} Pick one for each. Tap again to undo.</p>}
+        </div>
+      </div>
+      <div className={q.type === 'sort' ? 'ls-sort' : 'ls-choice'} data-answers={choices.length}>
         {rows.map((row, r) => (
           <div key={row} role="group" aria-label={row}>
             {q.type === 'sort' && <p>{q.icons && <img src={icon(q.icons.items[r])} alt="" />}{row}</p>}
@@ -92,6 +106,7 @@ function Ask({ friend, lessonId, question: q, count, after, next }: AskProps) {
                 return (
                   <button key={c} className={state} aria-pressed={picked[r] === i} disabled={busy || !!marked} data-tap={r === open ? 'below' : undefined}
                     onClick={() => pick(r, i)}>
+                    {q.type === 'choice' && (faceOf(c) ? <img src={faceOf(c)} alt="" /> : <u aria-hidden="true">{'ABCDEF'[i]}</u>)}
                     {q.type === 'sort' && q.icons && <img src={icon(q.icons.choices[i])} alt="" />}
                     <b>{c}{state && <span>{state === 'right' ? 'Right answer' : 'Your answer'}</span>}</b>
                     {(q.type === 'choice' || state) && <i aria-hidden="true">{state === 'wrong' ? '✕' : '✓'}</i>}
@@ -110,11 +125,11 @@ function Ask({ friend, lessonId, question: q, count, after, next }: AskProps) {
           : <Say sign={good ? '✓' : '✕'} line={[good ? 'That’s right.' : 'Not quite.', marked.why[0]]} />)}
       </div>
       {(marked || q.type === 'sort') && (
-        <div className="ls-bar">
+        <Bottom>
           {marked
             ? <button className="ls-go" onClick={() => next(good === rows.length)}>{after}</button>
             : <button className="ls-go" disabled={!ready || busy} onClick={() => send(picked)}>{busy ? 'Checking…' : ready ? 'Check my answers' : 'Pick one for each'}</button>}
-        </div>
+        </Bottom>
       )}
     </>
   )

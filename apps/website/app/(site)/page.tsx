@@ -1,9 +1,8 @@
-import Link from 'next/link'
+import { Link } from '@/components/Link'
 import { Art } from '@/components/Art'
 import { CheckButton } from '@/components/MoneyCheck'
-import { Curve, Footer, Nav } from '@/components/Site'
+import { Curve, Footer, Join, Nav } from '@/components/Site'
 import { TankDemo } from '@/components/TankDemo'
-import { Today } from '@/components/Today'
 import { SITE } from '@/lib/share'
 import road from '@/lib/road.json'
 
@@ -14,7 +13,7 @@ const FRIENDS = [
   ['Gurpreet', 'Punjab', 'My pay changes every month.'],
   ['Thomas', 'Mumbai', 'Will my savings last?'],
 ]
-const PROMISES = ['Free, now and when lessons open', 'No bank details, ever', 'No tips on what to buy', 'Every new word explained']
+const PROMISES = ['Free lessons, tools and quizzes', 'No bank details, ever', 'No tips on what to buy', 'Every new word explained']
 const PARTS = [
   ['The leaking pipe', 'Card dues you didn’t clear', 'Arnav, a Free Spirit, paid only the minimum. The drip never stopped.'],
   ['The heavy sacks', 'Your loans and EMIs', 'Farida, a Bold Builder, has slow months at her shop. Her EMI doesn’t.'],
@@ -36,8 +35,8 @@ const CROPS = ['0 -290 260 320', '320 -262 250 300', '570 -404 350 444', '870 -2
 const FAQ = [
   ['Who sees my numbers?', 'Only you. The sums happen in your browser. Nothing is sent to us, and your answers go when you close or reload the page.'],
   ['I’m starting from zero. Is that okay?', 'Yes. Step one begins with where your money goes each month.'],
-  ['Is it really free?', 'Yes. My Finance Check and the quiz are free, and the lessons will be too. We don’t ask for card details.'],
-  ['When do the lessons open?', 'Soon. We’re still making them. Until then, do My Finance Check, find your money style or watch us on YouTube.'],
+  ['Is it really free?', 'Yes. Every lesson, practice tool and quiz is free. We don’t ask for card details.'],
+  ['Are the lessons open?', 'The first ones are. Sign up free and start at Home. We add more as we finish them.'],
   ['Do I need to use real money?', 'No. The practice uses pretend money, and My Finance Check only asks for good guesses.'],
   ['Who is it for?', 'Adults aged 18 and over in India, whatever you earn.'],
   ['What is My Finance Check?', 'Seven short parts about your home and money. You see what to fix first, why it matters and what to learn next. About 5 minutes.'],
@@ -71,6 +70,7 @@ export default function Home() {
                 <Link className="btn" href="/finance-check">Check my finances</Link>
                 <span style={{ flexBasis: '100%' }}>Free. 5 minutes. No sign-up. Nobody else sees your numbers.</span>
               </div>
+              <Join />
             </div>
             <TankDemo />
           </div>
@@ -124,7 +124,7 @@ export default function Home() {
         <section className="jr" id="road">
           <div className="w">
             <h2>One road. Six places.</h2>
-            <p className="lead">Each place is one part of your money life. A friend shows you around. Lessons open soon.</p>
+            <p className="lead">Each place is one part of your money life. A friend shows you around.</p>
           </div>
           <div className="mw" tabIndex={0} role="group" aria-label="The six places on the learning road">
             <div>
@@ -158,7 +158,6 @@ export default function Home() {
         <section className="pad" id="how" style={{ paddingTop: 20 }}>
           <div className="w">
             <h2>Learn. Experiment. Grow.</h2>
-            <p className="lead">This is how each lesson will work. We’re making them now.</p>
             <ul className="mv">
               <li>
                 <img src="/art/learn.svg" alt="" loading="lazy" width={480} height={400} />
@@ -182,7 +181,6 @@ export default function Home() {
                 </div>
               </li>
             </ul>
-            <Today />
           </div>
         </section>
         <Curve fill="var(--wash)" />

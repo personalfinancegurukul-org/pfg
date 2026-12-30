@@ -3,6 +3,7 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { type TestContext, test } from 'node:test'
 import { PGlite } from '@electric-sql/pglite'
 import { Hono } from 'hono'
+import { modules } from '../packages/content/src/lessons.ts'
 import { learningRoutes } from '../apps/backend/src/modules/learning/routes.ts'
 import { createProgress } from '../apps/backend/src/modules/progress/progress.ts'
 import { server } from '../apps/backend/src/server.ts'
@@ -10,17 +11,26 @@ import { server } from '../apps/backend/src/server.ts'
 const asha = '00000000-0000-4000-8000-000000000001'
 const ravi = '00000000-0000-4000-8000-000000000002'
 
-/** The learning addresses with an empty database, and someone logged in. */
+const topics = modules.flatMap((f) => f.module.topics)
+const live = topics.filter((l) => l.open).map((l) => l.id) // what people can take today
+const first = modules[0].module.topics
+
+/** The learning addresses with an empty database, and someone logged in. All of module 1.1 is open here, so the tests don't depend on what is live. */
 async function start(t: TestContext) {
+  for (const l of first) l.open = true
   const db = new PGlite()
-  t.after(() => db.close())
+  t.after(() => { for (const l of first) if (!live.includes(l.id)) delete l.open; return db.close() })
   const tables = 'apps/backend/src/modules/progress/tables'
   for (const file of readdirSync(tables).sort()) await db.exec(readFileSync(`${tables}/${file}`, 'utf8'))
   const routes = learningRoutes(createProgress(db))
   const as = (id: string) => new Hono<any>().use(async (c, next) => { c.set('user', { id }); await next() }).route('/', routes)
   const get = async (path: string, id = asha): Promise<any> => (await as(id).request(path)).json()
   const answer = (path: string, answers: unknown, id = asha) => as(id).request(`/lessons/${path}`, { method: 'POST', body: JSON.stringify({ answers }) })
-  return { db, learning: as(asha), get, answer }
+  /** Answers every question of the lessons, right or wrong, so the next one opens. */
+  const finish = async (...ids: string[]) => {
+    for (const id of ids) for (const q of (await get(`/lessons/${id}`)).questions) assert.equal((await answer(`${id}/questions/${q.id}`, (q.items ?? [q]).map(() => 0))).status, 200)
+  }
+  return { db, learning: as(asha), get, answer, finish }
 }
 
 test('the backend answers', async () => {
@@ -40,7 +50,7 @@ test('the course overview has every level, needs login and holds no quiz answers
   assert.deepEqual(course.levels.map((l: any) => l.modules.length), [8, 8, 8, 8, 8, 8])
   const open = course.levels.flatMap((l: any) => l.modules).filter((m: any) => m.open)
   assert.ok(open.length > 0 && course.next.lessonId === open[0].lessons[0].id)
-  assert.deepEqual(Object.keys(open[0].lessons[0]).sort(), ['done', 'id', 'minutes', 'title'])
+  assert.deepEqual(Object.keys(open[0].lessons[0]).sort(), ['done', 'id', 'locked', 'minutes', 'soon', 'title'])
 })
 
 test('a lesson hides its answers until the person has answered', async (t) => {
@@ -69,7 +79,7 @@ test('progress is saved for one person, keeps the best score and moves the next 
   assert.deepEqual((await get('/')).next, { lessonId: 'financial-health', title: 'Are you financially healthy?', minutes: 8, started: false })
 
   assert.equal((await (await answer('financial-health/questions/sort-1', [0, 1, 0, 0])).json() as any).score, 75)
-  assert.deepEqual((await get('/lessons/financial-health')).answered, [{ id: 'sort-1', right: false }])
+  assert.deepEqual((await get('/lessons/financial-health')).answered.map(({ id, right }: any) => ({ id, right })), [{ id: 'sort-1', right: false }])
   assert.equal((await get('/')).next.started, true)
   for (const [q, a] of [['q1', 1], ['q2', 1], ['q3', 0]] as const) await answer(`financial-health/questions/${q}`, [a])
 
@@ -79,10 +89,14 @@ test('progress is saved for one person, keeps the best score and moves the next 
   assert.deepEqual(await lessonsOf(ravi), [false, false, false, false, false], 'nobody else sees it')
 
   await answer('financial-health/questions/q1', [0]) // a worse try, after a right one
-  assert.equal((await get('/lessons/financial-health')).answered.find((a: any) => a.id === 'q1').right, true)
+  const q1 = (await get('/lessons/financial-health')).answered.find((a: any) => a.id === 'q1')
+  assert.equal(q1.right, true, 'the best try counts')
+  assert.deepEqual([q1.last.answers, q1.last.right, q1.last.score], [[0], [1], 0], 'they see what they picked the last time')
+  await db.query("update pfg_progress.item_progress set answers = null where item_id = 'q2'")
+  assert.equal((await get('/lessons/financial-health')).answered.find((a: any) => a.id === 'q2').last.answers, null, 'an answer from before answers were saved')
 
   await new Promise((r) => setTimeout(r, 5)) // the test database counts in milliseconds, and the latest answer decides what's next
-  await answer('cash-flow/questions/q1', [0]) // jumped ahead and stopped: that one is next
+  await db.query("insert into pfg_progress.item_progress (user_id, lesson_id, item_id, score) values ($1, 'cash-flow', 'q1', 0)", [asha]) // begun before lessons had a lock: it stays open, and is next
   assert.deepEqual([(await get('/')).next.lessonId, (await get('/')).next.started], ['cash-flow', true])
 
   const saved = async () => (await db.query<any>('select * from pfg_progress.item_progress')).rows.length
@@ -99,8 +113,38 @@ test('every lesson of an open module can be finished', async (t) => {
   assert.equal((await get('/')).next, null)
 })
 
+test('only the lessons marked open can be taken', async (t) => {
+  const { get, learning, finish } = await start(t)
+  await finish('financial-health', 'four-buckets')
+  for (const l of first.slice(1)) delete l.open
+  const course = await get('/')
+  assert.deepEqual(course.levels[0].modules[0].lessons.map((l: any) => [l.soon, l.done]), [[false, true], ...Array(4).fill([true, false])])
+  assert.equal(course.next, null)
+  assert.equal((await learning.request('/lessons/four-buckets')).status, 404)
+  assert.equal((await learning.request('/lessons/four-buckets/questions/q1', { method: 'POST', body: '{"answers":[0]}' })).status, 404)
+  assert.equal((await get('/lessons/financial-health')).next, null)
+  assert.equal((await get('/progress')).places[0].done, 1, 'a closed lesson doesn’t count until it opens again')
+})
+
+test('a lesson opens when the one before it is done', async (t) => {
+  const { learning, get, answer, finish } = await start(t)
+  const locks = async () => (await get('/')).levels[0].modules[0].lessons.map((l: any) => l.locked)
+  assert.deepEqual(await locks(), [false, true, true, true, true])
+  const reply = await learning.request('/lessons/net-worth')
+  assert.deepEqual([reply.status, await reply.json()], [403, { error: 'locked', first: { id: 'financial-health', title: 'Are you financially healthy?' } }])
+  assert.equal((await answer('net-worth/questions/q1', [1])).status, 403)
+
+  await answer('financial-health/questions/q1', [1])
+  assert.deepEqual(await locks(), [false, true, true, true, true], 'begun is not done')
+  await finish('financial-health')
+  assert.deepEqual(await locks(), [false, false, true, true, true], 'any score opens the next')
+  assert.equal((await get('/lessons/net-worth')).first.id, 'four-buckets')
+  assert.deepEqual((await get('/', ravi)).levels[0].modules[0].lessons.map((l: any) => l.locked), [false, true, true, true, true], 'only for the one who did it')
+})
+
 test('a lesson brings its story and tool, and one without sliders still opens', async (t) => {
-  const { get } = await start(t)
+  const { get, finish } = await start(t)
+  await finish('financial-health', 'four-buckets')
   const worth = await get('/lessons/net-worth')
   const pile = (bar: number) => worth.play.inputs.reduce((n: number, x: any) => n + (x.bar === bar ? x.start : 0), 0)
   assert.deepEqual([pile(0), pile(1), worth.story.play.kind, worth.playgrounds], [420000, 510000, 'scale', []])
@@ -115,7 +159,7 @@ test('My Progress counts lessons, right answers and days for one person', async 
 
   await answer('financial-health/questions/sort-1', [0, 1, 0, 0]) // partly right doesn't count as right
   for (const [q, a] of [['q1', 1], ['q2', 1], ['q3', 0]] as const) await answer(`financial-health/questions/${q}`, [a])
-  await answer('net-worth/questions/q1', [1])
+  await db.query("insert into pfg_progress.item_progress (user_id, lesson_id, item_id, score) values ($1, 'net-worth', 'q1', 100)", [asha])
   await db.query("update pfg_progress.item_progress set done_at = '2026-12-28T19:00:00Z', updated_at = '2026-12-28T19:00:00Z' where item_id = 'q2'") // 00:30 on the 29th in India
   await db.query("update pfg_progress.item_progress set done_at = '2026-12-29T10:00:00Z', updated_at = '2026-12-29T10:00:00Z' where item_id <> 'q2'") // also the 29th
 
@@ -125,4 +169,5 @@ test('My Progress counts lessons, right answers and days for one person', async 
   assert.deepEqual([worth.done, worth.answered, worth.right], [false, 1, 1])
   assert.deepEqual([now.days, now.places[0].done, now.places[0].lessons, now.next.lessonId], [1, 1, 51, (await get('/')).next.lessonId])
   assert.equal((await get('/progress', ravi)).places[0].done, 0, 'nobody else sees it')
+  for (const l of now.places[0].modules[0].lessons) assert.equal(!!l.learned, l.done, 'what they learned shows only once a lesson is done')
 })

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import { Link } from '@/components/Link'
 import { Art } from '@/components/Art'
 import { Friends } from '@/components/Friends'
 import { CheckButton } from '@/components/MoneyCheck'
@@ -95,7 +95,7 @@ export default function OurStory() {
         <section className="pad" style={{ paddingTop: 20 }}>
           <div className="w">
             <h2>Watch one worry get solved.</h2>
-            <p className="lead">Every lesson will follow these five steps. Play through them with the friends.</p>
+            <p className="lead">Every lesson follows these five steps. Play through them with the friends.</p>
             <WorryStory />
           </div>
         </section>
@@ -127,7 +127,7 @@ export default function OurStory() {
         <div className="w">
           <h2>How will we know it worked?</h2>
           <p className="lead">Not by counting views. It works when you can explain an idea in your own words and use it on your own money.</p>
-          <p className="lead">Lessons open soon. You can do these today:</p>
+          <p className="lead">You can do these today:</p>
           <div className="cta" style={{ justifyContent: 'center', marginTop: 0 }}>
             <CheckButton>Take the Money Style Quiz</CheckButton>
             <Link href="/finance-check" style={{ color: 'var(--mint)' }}>Check my finances</Link>

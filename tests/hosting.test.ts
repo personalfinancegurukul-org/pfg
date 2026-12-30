@@ -23,8 +23,10 @@ test('one address opens all three apps, near the database', () => {
   const { regions, services, rewrites } = JSON.parse(readFileSync('vercel.json', 'utf8'))
   assert.deepEqual(regions, ['bom1']) // Mumbai
   assert.deepEqual(rewrites.map((r: any) => [r.source, r.destination.service]), [['/api/(.*)', 'backend'], ['/learn', 'webapp'], ['/learn/(.*)', 'webapp'], ['/(.*)', 'website']])
-  assert.deepEqual(Object.values<any>(services).map((s) => s.root), ['apps/website-new', 'apps/webapp', 'apps/backend'])
+  assert.deepEqual(Object.values<any>(services).map((s) => s.root), ['apps/website', 'apps/webapp', 'apps/backend'])
 })
+
+test('the road is the same on the website and in the web app', () => assert.equal(readFileSync('apps/website/lib/road.json', 'utf8'), readFileSync('packages/content/src/road.json', 'utf8')))
 
 test('the live build gets every lesson file', () => {
   const listed = [...readFileSync('packages/content/src/lessons.ts', 'utf8').matchAll(/from '\.\/modules\/(.+?)'/g)].map(([, f]) => f)

@@ -1,5 +1,5 @@
 'use client'
-import Link from 'next/link'
+import { Link } from '@/components/Link'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { QUESTIONS, STYLES, result } from '@/lib/money'
 
@@ -14,6 +14,9 @@ export function MoneyCheck() {
   const heading = useRef<HTMLHeadingElement>(null)
   const [answers, setAnswers] = useState<number[]>([])
   const n = answers.length
+
+  // the app's profile page links to /#money-check
+  useEffect(() => { if (location.hash === '#money-check' && !dialog.current?.open) dialog.current?.showModal() }, [])
 
   // after each answer, start reading at the top of the next question
   useEffect(() => {
@@ -75,7 +78,7 @@ function Result({ answers, heading, close }: { answers: number[]; heading: React
         <button className="btn s" style={{ background: 'var(--wash)', color: 'var(--navy)' }} onClick={share}>{copy}</button>
       </div>
       <p style={{ fontSize: 15, color: 'var(--soft)', marginTop: 14 }}>
-        Lessons open soon. Styles are habits, not labels, and they can change. For learning only.
+        Styles are habits, not labels, and they can change. For learning only.
       </p>
     </>
   )

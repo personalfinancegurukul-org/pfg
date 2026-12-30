@@ -1,12 +1,14 @@
 import type { Me } from '@pfg/contracts'
 
-type Path = 'sign-up' | 'verify-email' | 'login' | 'logout' | 'forgot-password' | 'reset-password' | 'me'
+type Path = 'sign-up' | 'verify-email' | 'login' | 'logout' | 'forgot-password' | 'reset-password' | 'change-password' | 'me'
 
 /** What people see for each problem the backend can answer with. */
 export const words: Record<string, string> = {
   'login-refused': 'That email and password don’t match. After three wrong tries, wait 15 minutes or set a new password.',
   'code-refused': 'That code didn’t work. Check it, or ask for a new one.',
   'too-many-tries': 'Too many tries from here. Please wait 15 minutes.',
+  'wrong-password': 'That isn’t your current password. After three wrong tries, wait 15 minutes.',
+  'not-logged-in': 'You’ve been logged out. Log in, then try again.',
   'wrong-field': 'Something doesn’t look right. Please check what you typed.',
   'no-answer': 'We couldn’t reach PersonalFinanceGurukul. Please try again.',
 }

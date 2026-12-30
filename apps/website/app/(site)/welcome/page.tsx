@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import { Link } from '@/components/Link'
 import { CheckButton } from '@/components/MoneyCheck'
 import { Curve, Footer, Nav, Play } from '@/components/Site'
 import { GAINS } from '@/lib/gains'
@@ -15,14 +15,15 @@ export const metadata: Metadata = {
 const YOUTUBE = 'https://www.youtube.com/@PersonalFinanceGurukul'
 // [icon, name, what it gives, link]
 const NOW = [
+  ['welcome-lessons', 'The first lesson', 'A real problem, a small game and a choice. A few minutes. You need a free account.', '/learn/sign-up'],
   ['money-checklist', 'My Finance Check', 'See what to fix first, in about 5 minutes. Your answers stay in your browser.', '/finance-check'],
   ['find-government-schemes', 'Money guides', `${Object.values(GUIDES).filter((g) => g.group !== 'start').length} short answers to everyday questions, from UPI to tax.`, '/guides'],
   ['welcome-videos', 'Videos', 'Short stories with five friends, on our YouTube channel.', YOUTUBE],
 ]
 const SOON = [
-  ['welcome-lessons', 'Lessons', 'A real problem, a small game and a choice. A few minutes each.'],
+  ['welcome-lessons', 'More lessons', 'We add them place by place, starting at Home.'],
   ['mutual-funds', 'Practice with pretend money', 'Try a budget or an investment, and see what happens. Nothing real is lost.'],
-  ['welcome-progress', 'Your progress', 'A short test after each module, so you know what has stuck.'],
+  ['welcome-progress', 'Module tests', 'A short test after each module, so you know what has stuck.'],
 ]
 const WAY = [
   ['meera', 'Learn', 'Start with a story about a real worry. The proper words come later.'],
@@ -33,7 +34,7 @@ const STEPS: [string, string, string, string][] = [
   ['Today, 5 minutes', 'Do My Finance Check. It shows the one thing to fix first.', '/finance-check', 'Check my finances'],
   ['This week', 'Read one money guide about that thing, and try one idea from it.', '/guides', 'Find a guide'],
   ['Every week', 'Watch one short video, or read one more guide. One is enough.', YOUTUBE, 'Open our channel'],
-  ['When lessons open', 'Start at Home, the first place. Already know the basics? Start further along the road.', '/road', 'See the road'],
+  ['When you’re ready', 'Sign up free and start at Home, the first place on the road.', '/learn/sign-up', 'Sign up free'],
 ]
 const ASK = [
   ['Do I need to know anything first?', 'No. We start from “where does my salary go?” and explain each new word when it comes.'],
@@ -103,7 +104,7 @@ export default function Welcome() {
             <div>
               <h2>Your journey: one road, six places.</h2>
               <p className="lead">Each place has eight modules. Tap a place to see what you’ll be able to do after each one.</p>
-              <p className="facts"><span className="chip">Lessons coming soon</span></p>
+              <p className="facts"><span className="chip">The first lesson is open</span></p>
               <img className="wt" src="/art/train.svg" alt="" loading="lazy" />
             </div>
             <ol className="mc">{road.map((place, i) => (

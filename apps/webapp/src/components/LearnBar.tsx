@@ -79,7 +79,7 @@ export function LearnBar({ user }: { user: Me }) {
         <b>{user.name}</b><p>{user.email}</p>
         <ul>
           <li><Link to="/profile" onClick={() => document.getElementById('bar-account')?.hidePopover()}>View profile</Link></li>
-          <li><span>Change password <small>Soon</small></span></li>
+          <li><Link to="/change-password" onClick={() => document.getElementById('bar-account')?.hidePopover()}>Change password</Link></li>
           <li><a href="/">Visit the website</a></li>{/* a separate app, so a plain link */}
           <li><button onClick={logOut}>Log out</button></li>
         </ul>

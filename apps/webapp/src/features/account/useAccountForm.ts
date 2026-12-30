@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { words } from './api'
 
-export type Mistakes = Partial<Record<'name' | 'email' | 'password' | 'adult' | 'code' | 'form', string>>
+export type Mistakes = Partial<Record<'name' | 'email' | 'password' | 'newPassword' | 'adult' | 'code' | 'form', string>>
 
 export const emailMistake = (email: string) => (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? undefined : 'Check your email. It should look like name@example.com.')
 export const passwordMistake = (password: string) => (password.length >= 8 ? undefined : 'Use at least 8 characters.')

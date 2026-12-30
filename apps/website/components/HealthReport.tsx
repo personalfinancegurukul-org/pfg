@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import Link from 'next/link'
+import { Link } from '@/components/Link'
 import { ADVICE, CARD_RATE, PRICE_RISE, assess, count, lasts, type Answers, type Point } from '@/lib/health'
 import { MoneyHouse } from './MoneyHouse'
 import { Curve, Nav } from './Site'
@@ -97,7 +97,7 @@ export function HealthReport({ answers, sample, onBack }: { answers: Answers; sa
           </section>
         )}
         <section className="w">
-          <p className="hn">Lessons and practice tools open soon. Until then, each link shows where the lesson is on the road.</p>
+          <p className="hn">The first lesson is open. Each link shows where the lesson is on the road.</p>
           <details>
             <summary>How we worked this out</summary>
             <ul>

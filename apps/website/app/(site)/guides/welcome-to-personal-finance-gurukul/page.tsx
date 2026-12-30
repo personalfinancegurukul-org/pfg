@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import { Link } from '@/components/Link'
 import type { CSSProperties } from 'react'
 import { Art } from '@/components/Art'
 import { ForSearch, guideMeta } from '@/components/Guide'
@@ -79,7 +79,7 @@ export default function Page() {
 
           <section className="v-mid">
             <h2 className="v-in">So we built a road. <em>All aboard!</em></h2>
-            <p className="lead v-in">Six places. Simple rules first, complex products later. Keep scrolling to ride with the friends. Lessons are coming soon.</p>
+            <p className="lead v-in">Six places. Simple rules first, complex products later. Keep scrolling to ride with the friends. The first lesson is open.</p>
           </section>
           <Ride stops={stops} />
 

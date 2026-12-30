@@ -17,7 +17,7 @@ export function Overview({ name }: { name: string }) {
   const queries = useQueryClient()
   const ready = !!data
   // /learn/#now is the module they are on. The router looks for it before the lessons are here, so look again.
-  useEffect(() => { if (ready && location.hash === '#now') document.getElementById('now')?.scrollIntoView() }, [ready])
+  useEffect(() => { if (ready && location.hash === '#now') document.getElementById('now')?.scrollIntoView({ behavior: 'instant' }) }, [ready])
 
   if (isError)
     return (

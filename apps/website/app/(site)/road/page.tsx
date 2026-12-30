@@ -1,17 +1,18 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import { Link } from '@/components/Link'
 import type { CSSProperties, ReactNode } from 'react'
 import { Art } from '@/components/Art'
 import { CheckButton } from '@/components/MoneyCheck'
 import { Modules } from '@/components/Modules'
 import { RoadBar } from '@/components/RoadBar'
 import { Curve, Footer, Nav, Play } from '@/components/Site'
+import { Video } from '@/components/Video'
 import { WELCOME } from '@/lib/share'
 import road from '@/lib/road.json'
 
 export const metadata: Metadata = {
   title: 'What you’ll learn',
-  description: 'The plan for our free money lessons, opening soon: six places, 48 modules and 397 short topics, from your first budget to big decisions.',
+  description: 'Free money lessons for India: six places, 48 modules and 397 short topics, from your first budget to big decisions. The first lesson is open.',
 }
 
 const GROUND = ['#E7FAF1', '#FFF3D6', '#BFEEDD', '#122945', '#E6EDF2', '#0B1B32']
@@ -23,12 +24,12 @@ const STOPS = [
 ]
 const SIDE = ['Increase your earning ability', 'Students aged 18 and over', 'Couples and families', 'Self-employed people', 'Senior citizens']
 
-// the road swings the other way in every second section, and ends at the last one
+// the road swings the other way in every second section, and ends at the last one's marker
 function path(i: number) {
   const a = i % 2 ? 71 : 29, b = 100 - a
   return i < 5
     ? `M50 0V12C50 20 ${a} 18 ${a} 26C${a} 34 50 32 50 40V48C50 58 ${b} 56 ${b} 67C${b} 78 50 76 50 86V100`
-    : `M50 0V10C50 17 ${a} 15 ${a} 23C${a} 32 50 30 50 42`
+    : `M50 0V15C50 38 ${a} 34 ${a} 54S50 74 50 100`
 }
 
 type BandProps = { id: string; className?: string; ground: string; d: string; mark: ReactNode; picture: ReactNode; children: ReactNode }
@@ -58,7 +59,7 @@ export default function Road() {
             <div>
               <p className="kick">What you’ll learn</p>
               <h1>One road. <em>Six places.</em></h1>
-              <p className="lead"><span className="chip">Lessons coming soon</span> This is the plan: 48 modules and 397 short topics, from your first budget to big decisions. You can do these today:</p>
+              <p className="lead">48 modules and 397 short topics, from your first budget to big decisions. The first lesson is open.</p>
               <div className="cta"><Link className="btn s" href="/finance-check">Check my finances</Link><a href="#welcome">Watch the welcome</a><CheckButton link>Find my money style</CheckButton></div>
             </div>
             <div className="rsc" aria-hidden="true"><Art name="road-scene" /></div>
@@ -69,10 +70,7 @@ export default function Road() {
       <RoadBar stops={STOPS}><b>397</b>topics in all</RoadBar>
       <main>
         <Band id="welcome" ground="#fff" d="M50 0V20C50 40 62 36 62 52S50 74 50 86V100" mark={<Play />} picture={
-          <a className="vp" href={WELCOME} target="_blank" rel="noreferrer" aria-label="Play on YouTube: the welcome video, 5 min">
-            <img src="/art/welcome.jpg" alt="" width={1000} height={562} />
-            <span><Play />Play on YouTube<small>5 min</small></span>
-          </a>
+          <Video url={WELCOME} title="The welcome video" note="5 min" picture="/art/welcome.jpg" />
         }>
           <h2>Welcome</h2>
           <h3>Before you start</h3>

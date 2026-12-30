@@ -35,7 +35,6 @@ function LoggedIn() {
     <>
       <LearnBar user={user} />
       <Outlet />
-      <footer>For learning only. Not investment advice.</footer>
     </>
   )
 }

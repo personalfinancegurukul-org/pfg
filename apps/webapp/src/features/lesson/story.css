@@ -1,5 +1,5 @@
 /* The story: one phone screen each for the problem, the game and the choice. */
-.ls-game { display: flex; flex-direction: column; height: calc(100dvh - 56px); min-height: 540px; max-height: 860px; }
+.ls-game { display: flex; flex-direction: column; height: calc(100dvh - 56px); min-height: 540px; } /* phones and tablets: always the whole screen, no empty strip under it */
 .ls-game .ls-top, .ls-game .ls-path { flex: none; }
 .ls-game .ls-body { display: flex; flex: 1; flex-direction: column; width: 100%; min-height: 0; padding: 0; }
 .ls-game .ls-body > * { flex: none; margin: 0; }
@@ -7,6 +7,10 @@
 .ls-game .gm-title { padding: 6px 20px 8px; font-size: 24px; text-wrap: balance; }
 .gm-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 5px 20px 7px; }
 .gm-top b { flex: none; color: #4d6176; font-size: 14px; }
+.gm-top h2 { margin-right: auto; }
+.gm-over { display: grid; flex: none; place-items: center; min-width: 40px; height: 40px; margin: -10px -10px -10px 0; padding: 0; border: 0; background: none; color: var(--tdk); font-size: 15px; font-weight: 700; cursor: pointer; align-self: center; }
+.gm-over i { font-size: 24px; line-height: 1; }
+.gm-over span { display: none; }
 .ls-game .ls-body > .gm-scene { position: relative; flex: 1; min-height: 0; background: #BFEEDB; overflow: hidden; }
 .gm-tell { container-type: size; }
 .gm-tell > img { position: absolute; inset: 0; width: 100%; height: 100%; }
@@ -14,16 +18,27 @@
 .gm-tell div { position: absolute; bottom: 0; left: 50%; width: min(100cqw, 130cqh); aspect-ratio: 1.3; transform: translateX(-50%); }
 .gm-tell div img { position: absolute; bottom: 6.7%; left: 16%; height: 70.7%; transform: translateX(-50%); }
 .gm-tell div img + img { left: 84.6%; transform: translateX(-50%) scaleX(-1); }
-.gm-dock { display: grid; gap: 8px; padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); background: #fff; }
-.gm-dock .ls-go { width: 100%; }
+.gm-dock { display: grid; gap: 8px; padding: 14px 20px calc(16px + env(safe-area-inset-bottom)); }
+.gm-dock:has(.ls-bar) { padding-bottom: 0; }
+.ls .gm-dock .ls-bar { padding-top: 12px; background: none; } /* the rest of the bar is in lesson.css */
 .gm-dock .ls-go[aria-disabled=true] { background: #DCE5EB; color: #3d5166; }
-.gm-dock .ls-link { justify-self: center; min-height: 36px; font-size: 15px; }
 .gm-about { padding: 9px 14px; border-radius: 14px; background: #FFF3D6; color: var(--navy); font-weight: 700; line-height: 1.35; text-align: center; text-wrap: balance; }
-.gm-chat { display: grid; gap: 8px; }
-.gm-chat p { width: fit-content; max-width: 88%; padding: 8px 14px; border-radius: 18px; background: #FFF3D6; color: var(--navy); font-weight: 600; line-height: 1.35; animation: gm-up .35s both; }
-.gm-chat p + p { margin-left: auto; background: #E7FAF1; animation-delay: .5s; }
-.gm-chat b { display: block; color: #7d5a10; font-size: 14px; }
-.gm-chat p + p b { color: var(--tdk); }
+.gm-chat { display: grid; gap: 10px; }
+.gm-chat p { display: flex; align-items: flex-end; gap: 12px; color: var(--navy); font-weight: 600; line-height: 1.35; animation: gm-up .45s cubic-bezier(.3, 1.4, .5, 1) both; }
+.gm-chat p + p { flex-direction: row-reverse; animation-delay: .7s; }
+.gm-chat img { flex: none; width: 56px; height: 56px; border: 2.5px solid var(--gold); border-radius: 50%; background: #FFF3D6; }
+.gm-chat p + p img { border-color: var(--teal); background: #E7FAF1; }
+/* the bubble, with its sharp corner towards the face */
+.gm-chat span { padding: 8px 14px; border-radius: 18px 18px 18px 4px; background: #FFECC2; }
+.gm-chat p + p span { border-radius: 18px 18px 4px 18px; background: #D3F3E5; }
+.gm-chat b { display: block; color: #6d4f10; font-size: 14px; }
+.gm-chat p + p b { color: #06534F; }
+/* the friends are alive: each hops when they speak, then they breathe */
+.gm-tell div img { transform-origin: bottom; animation: gm-hop .5s .15s, gm-breathe 3.6s 1.4s ease-in-out infinite; }
+.gm-tell div img + img { animation-delay: .85s, 2.2s; }
+@keyframes gm-hop { 40% { translate: 0 -4%; } }
+@keyframes gm-breathe { 50% { scale: 1 1.018; } }
+@media (max-width: 899px) and (min-height: 800px) { .ls-game .gm-title, .gm-top { padding-block: 12px; } .gm-dock { padding-top: 20px; } }
 @keyframes gm-up { from { opacity: 0; transform: translateY(12px); } }
 
 /* the friend behind the table */
@@ -103,32 +118,176 @@
 .gm-buckets .bad::after { content: '✕'; position: absolute; top: -34px; left: 50%; z-index: 5; width: 44px; height: 44px; margin-left: -22px; border-radius: 50%; background: #B3261E; box-shadow: 0 0 0 3px #fff; color: #fff; font-size: 24px; font-weight: 800; line-height: 44px; }
 @keyframes gm-look { 50% { transform: translateY(-9px); } }
 
-/* the choice */
-.ls-game .ls-body > .gm-pick { flex: 1; min-height: 0; padding: 6px 20px 10px; overflow: auto; }
-.gm-pick div { display: grid; gap: 8px; }
-.gm-pick button { display: flex; align-items: center; gap: 12px; min-height: 50px; padding: 3px 12px; border: 2px solid #C7D3DC; border-radius: 99px; background: #fff; color: var(--navy); font-size: 16px; font-weight: 700; text-align: left; cursor: pointer; }
-.gm-pick div:not(:has([aria-pressed=true])) button { border-color: var(--gold); }
-.gm-pick img { flex: none; width: 38px; height: 38px; object-fit: contain; }
-.gm-pick button i { flex: none; width: 24px; height: 24px; margin-left: auto; border: 2px solid #8fa3b3; border-radius: 50%; color: #fff; font-weight: 800; line-height: 20px; text-align: center; }
-.gm-pick [aria-pressed=true] i { border-color: var(--tdk); background: var(--tdk); }
-.gm-pick ul { margin: 10px 0 0; padding: 4px 14px; border: 1.5px solid #DCE5EB; border-radius: 18px; background: #fff; list-style: none; }
-.gm-pick li { display: grid; grid-template-columns: 1fr auto; gap: 0 10px; align-items: baseline; padding: 6px 0; font-size: 15px; line-height: 1.3; }
-.gm-pick li + li { border-top: 1px solid #DCE5EB; }
-.gm-pick li b { color: var(--navy); font-weight: 800; text-align: right; }
-.gm-pick .better { color: var(--tdk); }
-.gm-pick .harder { color: #B3261E; }
+/* paying the bills: a salary of coins by day, one jar at night (lesson 1's video) */
+.ls-game .ls-body > .gm-scene:is([data-place], .gm-doors) { container-type: size; }
+[data-place]::after { content: ''; position: absolute; inset: auto 0 0; height: 14cqh; background: #F3DFAA; }
+.ls-game .ls-body > [data-place=day] { background: #FCEFD2; }
+.ls-game .ls-body > [data-place=night] { background: radial-gradient(circle at 45cqw 10cqh, #FFF3D6 4cqh, #0000 4.3cqh), radial-gradient(#fff 1px, #0000 1.6px) 0 0 / 61px 47px, var(--navy); animation: pay-dark .7s; }
+[data-place=night]::after { background: #15304E; }
+@keyframes pay-dark { from { opacity: 0; } }
+.pay-arnav { position: absolute; bottom: 6cqh; left: 27cqw; z-index: 1; height: min(78cqh, 98cqw); transform: translateX(-50%); }
+.pay-left { position: absolute; top: 5cqh; right: 4cqw; z-index: 2; width: 48cqw; color: #4A5F73; font-size: 15px; font-weight: 700; text-align: center; }
+.pay-left b { display: block; color: var(--navy); font-size: clamp(30px, 12cqh, 46px); font-weight: 800; line-height: 1.1; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.pay-left.under, .pay-left.under b { color: #B3261E; }
+.pay-coins { position: absolute; bottom: 5cqh; left: 27cqw; z-index: 2; display: flex; gap: .8cqh; transform: translateX(-50%); }
+.pay-coins span { display: flex; flex-direction: column-reverse; width: min(9.4cqh, 7.6cqw); }
+.pay-coins i { height: 2.9cqh; border-radius: 1.4cqh; background: repeating-linear-gradient(90deg, #0000 0 1.4cqh, #8A6420 1.4cqh 1.7cqh), var(--gold); box-shadow: inset 0 -.9cqh 0 #B8862B; transition: transform .45s calc(var(--i) * 6ms) ease-in, opacity .2s calc(.3s + var(--i) * 6ms); animation: pay-fall .5s calc(var(--i) * -4ms + .35s) both; }
+.pay-coins .gone { opacity: 0; transform: translate(46cqw, -12cqh) rotate(200deg); }
+@keyframes pay-fall { from { opacity: 0; transform: translateY(-70cqh); } }
+.pay-row { display: flex; justify-content: center; gap: 6px; margin-top: 1.5cqh; --size: clamp(22px, 7.4cqh, 36px); }
+.pay-row i { position: relative; display: grid; place-items: center; width: var(--size); height: var(--size); border-radius: 9px; background: #ffffff8c; transition: background .3s .9s; }
+.pay-row img { width: 68%; height: 68%; object-fit: contain; opacity: .45; }
+.pay-row .now { background: #fff; box-shadow: 0 0 0 2.5px var(--gold); }
+.pay-row .done { background: #fff; }
+.pay-row :is(.now, .done) img { opacity: 1; }
+.pay-row .done::after { content: '✓'; position: absolute; right: -5px; bottom: -5px; width: 16px; height: 16px; border-radius: 50%; background: var(--tdk); color: #fff; font-size: 10px; font-weight: 800; line-height: 16px; text-align: center; animation: ls-pop .3s 1.1s both; }
+.pay-bill { --wide: clamp(118px, 34cqw, 160px); --head: var(--tdk); position: absolute; left: calc(72cqw - var(--wide) / 2); bottom: 13cqh; z-index: 3; display: flex; flex-direction: column; align-items: center; width: var(--wide); height: 46cqh; padding: 0 0 6px; border: 0; border-radius: 14px; background: linear-gradient(90deg, #fff 55%, #E3EBF2 55%); box-shadow: 0 4px 0 #0b1b3226; color: var(--navy); cursor: pointer; transition: scale .15s; animation: pay-in .65s cubic-bezier(.3, .8, .4, 1) both, pay-look 1.6s .7s infinite; }
+.pay-bill:not(:disabled):active { scale: .93; }
+@media (hover: hover) { .pay-bill:not(:disabled):hover { scale: 1.04; } }
+/* each bill has its own colour, so it is clear that a new one came */
+.pay-bill[data-bill='1'] { --head: #8A6420; }
+.pay-bill[data-bill='2'] { --head: #0B1B32; }
+.pay-bill[data-bill='3'] { --head: #A8452C; }
+.pay-bill[data-bill='4'] { --head: #4A6785; }
+.pay-bill > * { position: relative; z-index: 1; }
+.pay-bill span { display: grid; place-items: center; width: 100%; min-height: 30px; padding: 4px 6px; border-radius: 14px 14px 0 0; background: var(--head); color: #fff; font-size: 14px; font-weight: 800; line-height: 1.1; }
+.pay-bill img { height: 9cqh; margin-top: auto; }
+.pay-bill em { position: absolute; top: 34%; left: 50%; z-index: 2; padding: 2px 12px; border: 3px solid var(--tdk); border-radius: 10px; background: #E7FAF1; color: var(--tdk); font-size: 20px; font-style: normal; font-weight: 800; white-space: nowrap; transform: translate(-50%, -50%) rotate(-10deg); animation: pay-stamp .25s .4s both; }
+@keyframes pay-stamp { from { opacity: 0; transform: translate(-50%, -50%) rotate(-10deg) scale(2.2); } }
+.pay-bill b { margin-top: auto; font-size: 20px; font-weight: 800; letter-spacing: -.03em; }
+.pay-bill > i { width: 56px; height: 24px; margin-top: auto; transform: scale(1.35); background: radial-gradient(circle at 17px 11px, var(--navy) 4px, #fff 4.5px 9px, var(--navy) 9.5px 11px, #0000 11.5px), radial-gradient(circle at 41px 11px, var(--navy) 4px, #fff 4.5px 9px, var(--navy) 9.5px 11px, #0000 11.5px); }
+.pay-bill > i::after { content: ''; position: absolute; top: 25px; left: 21px; width: 15px; height: 7px; border-bottom: 3px solid var(--navy); border-radius: 0 0 50% 50%; }
+.pay-bill::before, .pay-bill::after { content: ''; position: absolute; top: calc(100% - 2px); left: 30%; width: 14px; height: 7cqh; border: solid var(--navy); border-width: 0 0 6px 6px; }
+.pay-bill::after { left: 58%; }
+/* up to its own place in the row of bills */
+.pay-bill.away { animation: pay-out .4s .85s ease-in both; }
+@keyframes pay-in { from { transform: translateX(60cqw); } 25% { transform: translate(42cqw, -5cqh) rotate(4deg); } 50% { transform: translate(24cqw, 0) rotate(-4deg); } 75% { transform: translate(9cqw, -4cqh) rotate(3deg); } }
+@keyframes pay-out { 20% { transform: translateY(2cqh); } 90% { opacity: 1; } to { opacity: 0; transform: translate(calc(var(--slot) * (clamp(22px, 7.4cqh, 36px) + 6px)), -36cqh) scale(.16); } }
+@keyframes pay-look { 50% { transform: translateY(-1.6cqh); } }
+.pay-hospital { position: absolute; right: 2cqw; bottom: 13cqh; z-index: 1; height: 44cqh; }
+.pay-late { position: absolute; top: 4cqh; right: 6cqw; z-index: 2; width: clamp(150px, 42cqw, 210px); padding-bottom: 7px; border-radius: 14px; background: #fff; color: var(--navy); text-align: center; animation: gm-come .6s cubic-bezier(.3, 1.5, .5, 1); }
+.pay-late span { display: block; padding: 4px; border-radius: 14px 14px 0 0; background: #B3261E; color: #fff; font-size: 14px; font-weight: 800; }
+.pay-late b { font-size: 24px; font-weight: 800; line-height: 1.3; }
+.ls-game .pay-late p { display: grid; grid-template-columns: repeat(5, 20px); gap: 4px 7px; justify-content: center; margin: 0; }
+.pay-late i, .pay-jar i { width: 20px; height: 20px; border-radius: 50%; font-size: 11px; font-weight: 800; line-height: 20px; text-align: center; }
+.pay-late i { border: 1.5px dashed #9fb0be; color: #0000; line-height: 17px; }
+.pay-late .full { border-color: #B8862B; border-style: solid; background: var(--gold); color: var(--navy); transition: all .2s calc(var(--i) * 70ms + .3s); }
+.pay-late .empty { border-color: #B3261E; background: #FCE4DE; transition: all .2s 1.1s; }
+.pay-jar { position: absolute; bottom: 9cqh; left: 37cqw; z-index: 3; width: 74px; height: 88px; padding: 0; border: 4px solid #fff; border-radius: 12px 12px 20px 20px; background: #ffffff2e; color: #fff; cursor: pointer; animation: pay-look 1.6s infinite; }
+.pay-jar:disabled { animation: none; }
+.pay-jar::before { content: ''; position: absolute; inset: -14px 2px auto; height: 12px; border-radius: 5px; background: #D9684A; }
+.pay-jar span { position: absolute; inset: auto 2px 3px; display: flex; flex-wrap: wrap-reverse; justify-content: center; gap: 1px; }
+.pay-jar i { background: var(--gold); box-shadow: inset 0 0 0 2px #B8862B; color: var(--navy); }
+.pay-jar .gone { opacity: 0; transform: translate(18cqw, -40cqh); transition: transform .45s calc(var(--i) * 70ms), opacity .15s calc(var(--i) * 70ms + .35s); }
+.pay-jar b { position: absolute; top: calc(100% + 5px); left: 50%; padding: 1px 9px; border-radius: 99px; background: #fff; color: var(--navy); font-size: 14px; font-weight: 800; transform: translateX(-50%); }
+
+/* the choice: three doors */
+/* --first: the middle of the first door. --step: from one door to the next. Both in cqw (which leaves out the padding), so Arnav can walk to a door */
+.ls-game .ls-body > .gm-doors { --first: 19.3; --step: 33.33; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 0 2.5%; background: linear-gradient(#CBDFE7 84%, var(--teal) 84%); }
+.gm-doors button { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 7px; min-width: 0; height: 92cqh; padding: 10px 1.5cqw 0; border: 0; background: none; color: var(--navy); cursor: pointer; }
+.gm-doors b { display: grid; place-items: center; width: 100%; min-height: 40px; padding: 4px 8px; border-radius: 16px; background: var(--navy); color: #fff; font-size: 14px; font-weight: 700; line-height: 1.15; text-wrap: balance; }
+.ls-game .gm-doors button { background: none; }
+.ls-game .gm-doors button i { border: 0; background-color: var(--tdk); }
+.ls-game .gm-doors button:nth-child(2) i { background-color: #B8862B; }
+.gm-doors [aria-pressed=true] b { background: var(--gold); color: var(--navy); }
+.gm-doors span { position: relative; flex: 0 1 440px; display: grid; justify-items: center; width: 100%; max-width: 124px; min-height: 0; border: 6px solid var(--navy); border-bottom: 0; background: #FFF3D6; perspective: 700px; overflow: hidden; }
+.gm-doors span img { width: 54%; height: 34%; margin-top: 14%; object-fit: contain; }
+.gm-doors i { position: absolute; inset: 0; background: radial-gradient(circle at 14% 54%, #FFF3D6 5px, #0000 5.5px), linear-gradient(#ffffff2b, #ffffff2b) 50% 14% / 66% 33% no-repeat, linear-gradient(#ffffff2b, #ffffff2b) 50% 86% / 66% 33% no-repeat, var(--tdk); transform-origin: right; transition: transform .5s cubic-bezier(.4, 0, .2, 1); }
+/* doors open inwards, so they never leave their frame */
+@media (hover: hover) { .gm-doors button:hover i { transform: rotateY(-16deg); } }
+.ls-game .gm-doors [aria-pressed=true] i { transform: rotateY(-80deg); }
+/* Arnav waits beside the doors, then walks into the open one. A phone has no room to wait, so he comes with the first pick */
+.gm-walker { position: absolute; bottom: 7cqh; left: 0; z-index: 3; height: 33cqh; pointer-events: none; transform-origin: bottom; transform: translateX(calc((var(--first) + var(--door) * var(--step)) * 1cqw - 50%)); transition: transform .6s .15s cubic-bezier(.4, 0, .2, 1), opacity .3s; }
+.gm-walker[data-waits=true] { opacity: 0; }
+.ls-game .ls-body > .gm-changes { margin: 0; padding: 4px 20px; border-bottom: 1.5px solid #DCE5EB; background: #fff; list-style: none; }
+.gm-changes li { display: grid; grid-template-columns: 1fr auto; gap: 0 10px; align-items: baseline; padding: 5px 0; font-size: 15px; line-height: 1.3; }
+.gm-changes li + li { border-top: 1px solid #DCE5EB; }
+.gm-changes b { color: var(--navy); font-weight: 800; text-align: right; }
+.gm-changes .better { color: var(--tdk); }
+.gm-changes .harder { color: #B3261E; }
 
 @media (max-height: 720px) {
+  .pay-bill img { height: 7cqh; }
+  .pay-bill > i { transform: scale(1.1); }
   .ls-game .gm-title { padding-block: 4px; font-size: 22px; }
-  .gm-dock { padding-block: 8px; }
+  .gm-dock { padding-top: 8px; }
+  .ls .gm-dock .ls-bar { padding-top: 4px; }
   .gm-cards img { height: 24px; }
   .gm-scene:has(+ .gm-dock .ls-go) .gm-cards img { display: none; }
   .gm-cards button:is(.paid, .on, .no)::after { top: -7px; right: -6px; width: 19px; height: 19px; font-size: 12px; line-height: 19px; }
-  .gm-pick div { gap: 6px; }
-  .gm-pick button { min-height: 44px; padding-block: 0; }
-  .gm-pick img { width: 32px; height: 32px; }
-  .gm-pick li { padding: 4px 0; }
+  .gm-changes li { padding: 2px 0; }
 }
 @media (min-width: 900px) {
+  .ls-game { max-height: 860px; }
   .ls-game .ls-body { max-width: 640px; }
+}
+
+@media (max-width: 389px) { .ls .gm-top { gap: 6px; } .ls .gm-top h2 { font-size: 21px; white-space: nowrap; } .gm-over { min-width: 32px; } }
+.gm-teller { display: none; }
+
+/* a computer: a wide scene, with the message, the results and the button beside it */
+@media (min-width: 900px) {
+  .ls-game { max-height: 940px; }
+  .ls-game .ls-body { display: grid; grid-template: auto 1fr auto / minmax(0, 1fr) clamp(300px, 32%, 380px); gap: 0 24px; align-content: start; max-width: 1200px; padding: 12px 40px 28px; }
+  .ls-game .gm-title, .gm-top { grid-column: 1 / -1; padding: 0 0 12px; font-size: 28px; }
+  .gm-top h2 { font-size: 28px; }
+  .gm-top b { font-size: 16px; }
+  .gm-over { display: flex; align-items: center; gap: 6px; margin-right: 0; }
+  .gm-over span { display: inline; text-decoration: underline; }
+  .ls-game .ls-body > .gm-scene { grid-area: 2 / 1 / 4 / 2; border-radius: 28px; }
+  .ls-game .ls-body { max-height: 760px; }
+  .ls-game .ls-body > .gm-changes { grid-area: 2 / 2; align-self: end; margin-bottom: 12px; padding: 8px 20px; border: 1.5px solid #DCE5EB; border-radius: 20px; }
+  .gm-changes li { padding: 9px 0; font-size: 16px; }
+  .gm-dock { grid-area: 2 / 2 / 4 / 3; align-content: center; gap: 14px; padding: 22px; border-radius: 28px; background: #fff; box-shadow: 0 0 0 1.5px #DCE5EB; }
+  .gm-dock:has(.ls-bar) { padding-bottom: 22px; }
+  .ls .gm-dock .ls-bar { flex-wrap: wrap; justify-content: center; position: static; padding: 0; }
+  .gm-dock .ls-bar .ls-go { flex: 1 0 100%; }
+  .gm-changes + .gm-dock { grid-area: 3 / 2; }
+  .gm-teller { display: block; justify-self: center; height: clamp(120px, 30vh, 260px); }
+  .gm-changes + .gm-dock .gm-teller { display: none; }
+  .gm-dock .ls-msg { padding: 14px 16px; font-size: 17px; }
+  .gm-chat p { font-size: 17px; }
+  .gm-friend { left: 2%; width: 44%; max-width: 380px; }
+  .gm-cards { right: 24px; width: 50%; max-height: 420px; }
+  .gm-cards img { flex-basis: 56px; }
+  .gm-cards > * { font-size: 16px; }
+  .gm-cards b { font-size: 19px; }
+  .gm-buckets { inset-inline: 24px; gap: 14px; }
+  .gm-two { inset-inline: 24px; }
+  .ls-game .ls-body:has(> .gm-doors) { grid-template-rows: auto auto 1fr; max-height: 660px; }
+  .ls-game .ls-body > .gm-doors { --first: 42.5; padding-left: 20%; }
+  .gm-doors b { min-height: 48px; font-size: 17px; }
+  .gm-walker { height: 42cqh; }
+  .gm-walker[data-waits=true] { opacity: 1; transform: translateX(calc(13.5cqw - 50%)) scale(1.3); }
+  .gm-doors span { max-width: 200px; }
+  .pay-left { font-size: 19px; }
+  .pay-left b { font-size: 64px; }
+  .pay-bill { --wide: 170px; height: 42cqh; }
+  .pay-bill span, .pay-late span { font-size: 17px; }
+  .pay-bill b { font-size: 26px; }
+  .pay-late { width: 240px; }
+  .ls-game .pay-late p { grid-template-columns: repeat(5, 28px); }
+  .pay-late i { width: 28px; height: 28px; font-size: 14px; line-height: 25px; }
+  .pay-jar { width: 96px; height: 116px; }
+  .pay-jar i { width: 25px; height: 25px; line-height: 25px; }
+}
+
+/* the story on a computer: a small box beside the scene, never a tall empty one */
+@media (min-width: 900px) {
+  .gm-tell + .gm-dock { align-self: center; }
+}
+/* with room, like a comic: the scene is full width and each friend talks beside their own head. The friends stand 130cqh apart, as in .gm-tell */
+@media (min-width: 1280px) {
+  .ls-game .ls-body:has(> .gm-tell) { grid-template: auto minmax(0, 420px) auto / 1fr auto auto 1fr; gap: 0 26px; }
+  .ls-game .ls-body > .gm-tell { grid-area: 2 / 1 / 3 / -1; }
+  .gm-tell + .gm-dock { display: contents; }
+  .gm-tell + .gm-dock .gm-chat { position: relative; z-index: 2; grid-area: 2 / 1 / 3 / -1; container-type: size; }
+  .gm-tell + .gm-dock .gm-chat p { display: block; position: absolute; top: 21%; right: calc(50% + 66cqh); max-width: min(280px, 50cqw - 66cqh - 20px); margin: 0; padding: 12px 18px; border-radius: 18px; background: #fff; box-shadow: 0 6px 18px #0b1b3226; font-size: 18px; }
+  .gm-tell + .gm-dock .gm-chat p + p { right: auto; left: calc(50% + 67cqh); }
+  .gm-tell + .gm-dock .gm-chat p::after { content: ''; position: absolute; top: 34px; right: -9px; border-block: 9px solid #0000; border-left: 11px solid #fff; }
+  .gm-tell + .gm-dock .gm-chat p + p::after { right: auto; left: -9px; border-right: 11px solid #fff; border-left: 0; }
+  .gm-chat img { display: none; } /* the friends themselves stand beside their words */
+  .gm-chat span { display: contents; }
+  .ls .gm-tell + .gm-dock .ls-bar { grid-area: 3 / 1 / 4 / -1; padding-top: 18px; }
+  .gm-tell + .gm-dock .ls-bar .ls-go { flex: none; min-width: 280px; }
 }

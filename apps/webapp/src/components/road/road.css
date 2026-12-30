@@ -29,12 +29,12 @@
 .ov .ov-bar small { color: #fff; }
 .ov-bar p b { display: block; font-size: 26px; font-weight: 800; line-height: 1; letter-spacing: -.05em; }
 .ov-bend { display: block; position: relative; height: 44px; }
-.ov-bend > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.ov-bend > svg { position: absolute; inset: 0 auto 0 17px; /* half a stop, so the road runs through the middle of each */ width: 100%; height: 100%; overflow: visible; }
 .ov-bend > svg path, .ov-line path { fill: none; vector-effect: non-scaling-stroke; stroke: var(--navy); }
-.ov-bend > svg path { stroke-width: 15px; }
+.ov-bend > svg path { stroke-width: 12px; stroke-linecap: round; }
 .ov-bend > svg .walked { stroke: var(--mint); }
-.ov-bend > svg path:last-child { stroke: var(--gold); stroke-width: 2px; stroke-dasharray: 7 7; }
-.ov-pin { position: absolute; left: 0; display: grid; place-items: center; width: 34px; height: 34px; margin-top: -17px; border: 3px solid var(--navy); border-radius: 50%; background: #fff; color: var(--navy); font-size: 15px; font-weight: 800; }
+.ov-bend > svg path:last-child { stroke: var(--gold); stroke-width: 2px; stroke-dasharray: 5 7; }
+.ov-pin { position: absolute; left: 0; display: grid; place-items: center; width: 34px; height: 34px; margin-top: -17px; border: 3px solid var(--navy); border-radius: 50%; background: #fff; color: var(--navy); font-size: 15px; font-weight: 800; transition: transform .3s, border-color .3s, background .3s; }
 .ov-pin svg { width: 17px; fill: var(--navy); }
 .ov-bar .done .ov-pin { background: var(--mint); }
 .ov-bar .here .ov-pin { background: var(--gold); }
@@ -92,7 +92,10 @@
 /* the ring fills up with the lessons done */
 .ov-module i { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; font-size: 14px; letter-spacing: -.03em; background: radial-gradient(#fff 58%, #0000 60%), conic-gradient(var(--teal) var(--part), #dfe6eb 0); color: var(--soft); font-weight: 800; }
 .ov small { display: block; margin-top: 2px; color: var(--soft); font-size: var(--small); font-weight: 600; }
-.ov-module em { margin-left: 10px; color: #76551a; }
+/* “Coming soon”, on a module, a lesson and the test. Soft gold: “Start here” stays the only solid one */
+.ov-modules em { flex: none; padding: 0 11px; border: 1.5px solid #E9CB8A; border-radius: 99px; background: #FFF3D6; color: #76551a; font-size: 14px; font-style: normal; font-weight: 700; line-height: 24px; white-space: nowrap; }
+.ov-module small:has(em) { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 10px; margin-top: 3px; }
+.ov-test em { margin-left: auto; background: #fff; }
 summary.ov-module { padding-right: 40px; border-radius: 20px; cursor: pointer; }
 summary.ov-module:hover { background: var(--wash); }
 [open] > summary.ov-module { border-radius: 20px 20px 0 0; }
@@ -126,6 +129,17 @@ summary.ov-module::after { content: ''; position: absolute; right: 18px; top: ca
 .ov-lessons a { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 52px; padding: 6px; color: var(--navy); font-size: 16px; line-height: 1.3; text-decoration: none; }
 .ov-lessons p { display: flex; justify-content: space-between; gap: 10px; padding: 13px 10px 9px; color: var(--navy); font-weight: 600; line-height: 1.3; }
 .ov-lessons li + li > :is(a, p) { box-shadow: 0 -1px var(--line); }
+/* locked until the lesson before it is done: a small lock, nothing more */
+.ov-lessons :is(.locked, .later) p { align-items: center; min-height: 52px; padding: 6px 10px; color: #4d6176; font-size: 16px; }
+.ov .ov-lessons .locked img { flex: none; width: 16px; height: 16px; }
+.ov-lessons :is(.locked, .later) b { font-weight: 600; }
+/* phones: the label goes under the name, so the name keeps its width */
+@media (max-width: 599px) {
+  .ov-lessons .later p { flex-direction: column; align-items: flex-start; gap: 4px; padding-block: 10px; }
+  .ov .ov-test { display: grid; grid-template-columns: 34px 1fr; gap: 4px 12px; }
+  .ov .ov-test img { grid-row: 1 / 3; }
+  .ov .ov-test em { grid-column: 2; justify-self: start; margin: 0; }
+}
 /* the test comes after the lessons and isn't one of them, so it has its own box and no circle */
 .ov-test { display: flex; align-items: center; gap: 12px; margin: 2px 14px 14px; padding: 10px 14px; border-radius: 16px; background: #FFF3D6; color: var(--navy); line-height: 1.3; }
 .ov .ov-test img { width: 34px; height: 34px; }
@@ -146,7 +160,6 @@ summary.ov-module::after { content: ''; position: absolute; right: 18px; top: ca
 .ov .ov-end h2, .ov-end b { color: #fff; }
 .ov-end p { margin-top: 10px; }
 .ov .ov-end img { height: 200px; width: calc(100% + 40px); max-width: none; margin: 20px -20px 0; object-fit: cover; object-position: bottom; }
-body:has(.ov) > footer { background: var(--tdk); color: #fff; }
 
 @media (min-width: 700px) {
   .ov-end .ov-go { margin-inline: auto; }
@@ -159,6 +172,7 @@ body:has(.ov) > footer { background: var(--tdk); color: #fff; }
   .ov-side { padding-inline: 40px; }
   .ov nav.ov-bar { gap: 24px; padding: 10px 40px; }
   .ov-bar p span { display: block; }
+  .ov-bend > svg path { stroke-width: 15px; }
   .ov-bar li b { display: block; margin: 8px 0 3px; white-space: nowrap; letter-spacing: -.03em; }
   .ov .ov-bar li small { display: block; margin: 0; }
   .ov .ov-bar p small { display: none; }

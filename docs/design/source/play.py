@@ -189,7 +189,7 @@ up=dict(L10=L10,B13=B13,S6=S6,F3=F3,S7=S7)
 page(PC,'My Finance Check',only(fc_css)+css+HCSS+TCSS+MIX,body,TJS+HJS+LAST+f"const RISE={RISE},CARD={CARD},CK={json.dumps(CK)},CV={json.dumps(curve('#fff'))},CN={json.dumps(curve(N))},NAV={json.dumps(NAV)},MH={json.dumps(svg('0 0 640 470',mhouse(0),'mh wet','Your money house'))},"+','.join(f"{k}='{v}'" for k,v in up.items())+';'+open('health.js').read().split('// ---- the form')[0]+open('report.js').read()+open('play.js').read())
 # the same page for the real website's /finance-check route, as three files in apps/website/check. Only what can't work there changes:
 # its links, its own copy of the font (so Google never sees visitors), and the words about saving and lessons that aren't open yet.
-SITES=['../../../apps/website/check/','../../../apps/website-new/src/check/'] # the live site, and the new one that will replace it
+SITE='../../../apps/website/check/'
 ROAD="h=pc==1&&les[0]=='W'?L10+go:`${F3+go}&go=l${pc}`"
 FONT=''.join(f"@font-face{{font-family:Manrope;font-weight:400 800;font-display:swap;src:url(/fonts/manrope-{n}.woff2) format('woff2');unicode-range:{u}}}" for n,u in (
  ('latin-ext','U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF'),
@@ -205,7 +205,7 @@ def scale(css):
     css=R.sub(r'font-size:clamp\([^)]*?([\d.]+)px\)',lambda m:f'font-size:var(--{BIG[m[1]]})',css)
     css=R.sub(r'font-size:([\d.]+)px',lambda m:'font-size:'+step(m[1]),css)
     return R.sub(r'font:(\d+) ([\d.]+)px',lambda m:f'font:{m[1]} {step(m[2])}',css)
-a,b=h.index('<style>')+7,h.index('</style>');LIVE=R.sub(r'/\*mix\*/.*?/\*xim\*/','',h,flags=R.S)
+a,b=h.index('<style>')+7,h.index('</style>')
 LINES=':where(.pg) h1{line-height:var(--h1-line)!important}#end h1{line-height:var(--h1-line)}#end h2{line-height:var(--h2-line)}#end h3{line-height:var(--h3-line)}.why{padding:13px 0;margin:-13px 0}@media(max-width:700px) and (max-height:680px){:where(.pg) h1{line-height:32px!important}.hnt{margin-top:0}}'
 h=h[:a]+TYPE+scale(h[a:b])+LINES+h[b:];open(OUT+PC,'w').write(h)
 def site(h):
@@ -218,15 +218,11 @@ def site(h):
   assert not R.search(r'\d\d[a-d]?-[a-z][\w-]+\.html|fonts\.g',h)
   m=R.fullmatch(r'.*?<style>(.*?)</style>\s*</head>\s*<body>(.*)<script>(.*)</script>\s*</body>\s*</html>\s*',h,R.S)
   return m.groups()
-for f,x,old in zip(('style.css','scenes.html','play.js'),site(h),site(LIVE)):
-    open(SITES[0]+f,'w').write(old) # the live site keeps its look until the new one takes its place
-    # the new site has accounts and lessons, so its result ends there. IN is the note the web app leaves after login.
+for f,x in zip(('style.css','scenes.html','play.js'),site(h)):
+    # the site has accounts and lessons, so its result ends there. IN is the note the web app leaves after login.
     if f=='play.js':
         for a,b in (('<a class="btn" href="${S7}">See the whole road</a>','<a class="btn" href="${IN?\'/learn/\':\'/learn/sign-up\'}">${IN?\'Continue learning\':\'Start learning free\'}</a><a class="lk0" style="display:inline-flex;align-items:center;min-height:44px" href="${S7}">See the whole road</a>'),
          ('Lessons and practice tools open soon. Until then, each link shows where the lesson is on the road.','The first lessons are open. Each link above shows where its lesson is on the road.')):
             assert x.count(a)==1,(a,x.count(a));x=x.replace(a,b)
         x="const IN=(()=>{try{return localStorage.getItem('pfg-member')==='yes'}catch{return false}})();"+x
-    # the new site counts visits, so only the answers can be promised
-    if f=='scenes.html':
-        a='Nothing is saved or sent.';assert x.count(a)==1;x=x.replace(a,'Your answers are never saved or sent.')
-    open(SITES[1]+f,'w').write(x)
+    open(SITE+f,'w').write(x)

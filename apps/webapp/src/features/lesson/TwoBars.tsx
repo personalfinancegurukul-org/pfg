@@ -1,6 +1,7 @@
 import { rupees } from '@pfg/brand'
 import type { TwoBars as Tool } from '@pfg/contracts'
 import { useState } from 'react'
+import { Bottom } from './Bottom'
 import { Bars } from './Bars'
 
 const MOST = 999_999_999 // what fits in the box
@@ -36,7 +37,7 @@ export function TwoBars({ tool: t, done }: { tool: Tool; done: () => void }) {
         ))}
         <button className="ls-link" onClick={() => setAmounts(t.inputs.map((x) => x.start))}>{t.reset}</button>
       </div>
-      <div className="ls-bar"><button className="ls-go" onClick={done}>Done</button></div>
+      <Bottom><button className="ls-go" onClick={done}>Finish</button></Bottom>
     </>
   )
 }

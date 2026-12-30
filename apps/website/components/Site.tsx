@@ -1,4 +1,7 @@
-import Link from 'next/link'
+'use client'
+// My Finance Check has its own root layout (app/(check)), so a link to it loads the page afresh and its script runs
+import { Link } from '@/components/Link'
+import { useMember } from '@/lib/member'
 
 function Logo() {
   return (
@@ -16,27 +19,35 @@ function Logo() {
   )
 }
 
-// My Finance Check has its own root layout (app/(check)), so a <Link> to it loads the page afresh and its script runs
 export function Nav() {
+  const member = useMember()
   return (
+    <>
     <div className="top0"><nav aria-label="Main">
       <Logo />
       <Link className="o x" href="/road">What you’ll learn</Link>
+      <Link className="o x" href="/how-it-works">How it works</Link>
       <Link className="o x" href="/our-story">Our story</Link>
       <Link className="o x" href="/guides">Money guides</Link>
-      <Link className="o lg" href="/sign-up">Log in</Link>
-      <Link className="btn s" href="/finance-check">Check my finances</Link>
+      {member
+        ? <><Link className="o x" href="/finance-check">Check my finances</Link><Link className="btn s in" href="/learn/"><i aria-hidden="true">{[...member][0].toUpperCase()}</i>Continue learning</Link></>
+        : <><Link className="o lg" href="/learn/log-in">Log in</Link><Link className="btn s" href="/finance-check">Check my finances</Link></>}
       <details className="mn">
         <summary>Menu</summary>
         <div>
+          {member && <Link href="/learn/">Continue learning</Link>}
           <Link href="/finance-check">My Finance Check</Link>
           <Link href="/road">What you’ll learn</Link>
+          <Link href="/how-it-works">How it works</Link>
           <Link href="/our-story">Our story</Link>
           <Link href="/guides">Money guides</Link>
-          <Link href="/sign-up">Log in</Link>
+          {!member && <><Link href="/learn/log-in">Log in</Link><Link href="/learn/sign-up">Sign up free</Link></>}
         </div>
       </details>
     </nav></div>
+    {/* phones have no room for the button in the menu bar */}
+    {member && <Link className="hi" href="/learn/"><i aria-hidden="true">{[...member][0].toUpperCase()}</i><span><strong>Hi {member}</strong>You’re logged in</span><b>Continue learning</b></Link>}
+    </>
   )
 }
 
@@ -55,13 +66,14 @@ export function Footer() {
             <Link href="/finance-check">My Finance Check</Link>
             <Link href="/#house">Your money house</Link>
             <Link href="/road">What you’ll learn</Link>
+            <Link href="/how-it-works">How it works</Link>
             <Link href="/guides">Money guides</Link>
           </div>
           <div>
             <h2>About</h2>
             <Link href="/our-story">Our story</Link>
-            <Link href="/privacy">Privacy</Link>
-            <Link href="/sign-up">Log in</Link>
+            <Link href="/learn/log-in">Log in</Link>
+            <Link href="/learn/sign-up">Sign up free</Link>
           </div>
           <div>
             <h2>Follow us</h2>
@@ -86,4 +98,11 @@ export function Curve({ fill }: { fill: string }) {
 
 export function Play() {
   return <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 14l28 18-28 18z" fill="#0B1B32" /></svg>
+}
+
+/** Under the main button: the way in for people who want to learn. */
+export function Join() {
+  return useMember()
+    ? null // the top of the page already says it
+    : <p className="join">Want the lessons? <Link href="/learn/sign-up">Sign up free</Link> or <Link href="/learn/log-in">log in</Link></p>
 }

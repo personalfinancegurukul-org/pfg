@@ -25,7 +25,26 @@
 .me li small { font-size: var(--small); font-weight: 600; }
 .me-never { margin-top: 18px; }
 
+/* change password */
+.me-shelter { display: none; } /* phones: the form comes first */
+.me-shelter img { display: block; width: 100%; height: auto; border-radius: 24px; background: #122945; }
+.me h2:focus { outline: 0; } /* moved to by the page, for screen readers. It isn't a button */
+.me-forgot a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+.me .me-rules { display: grid; gap: 6px; margin: 10px 0 14px; }
+.me .me-rules li { display: flex; align-items: center; gap: 10px; padding: 0; border: 0; font-weight: 600; }
+.me-rules i { display: grid; place-items: center; width: 24px; height: 24px; border: 2px solid #8fa3b3; border-radius: 50%; color: #fff; font-size: 14px; font-style: normal; font-weight: 800; }
+.me-rules .met { color: var(--tdk); }
+.me-rules .met i { border-color: var(--tdk); background: var(--tdk); }
+.me-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.me-others { margin-top: 10px; color: var(--soft); font-size: var(--small); }
+.me-tips { align-self: start; padding: 22px 22px 24px; border-radius: 24px; background: #FFF3D6; }
+.me .me-tips h2 { font-size: var(--h3); line-height: var(--h3-line); }
+.me .me-tips ul { display: grid; gap: 14px; margin-top: 14px; }
+.me .me-tips li { display: block; position: relative; padding: 0 0 0 32px; border: 0; color: var(--ink); font-size: var(--body); line-height: 1.5; }
+.me-tips li::before { content: '✓'; position: absolute; left: 4px; color: var(--tdk); font-weight: 800; }
+
 @media (min-width: 700px) {
+  .me-shelter { display: block; }
   .me-top { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 30px; align-items: end; padding: 24px 40px 44px; }
   .me-top > div:first-child { align-self: center; padding-bottom: 20px; }
   .me-scene { max-width: none; width: 100%; margin: 0; }

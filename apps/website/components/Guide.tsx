@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import { Link } from '@/components/Link'
 import type { ReactNode } from 'react'
-import { GUIDES, recommend, type Slug } from '@/lib/guides'
+import { CHECKED, GUIDES, recommend, type Slug } from '@/lib/guides'
 import { SITE } from '@/lib/share'
 import { GuideFrame } from './GuideFrame'
 
-export const guideMeta = (slug: Slug): Metadata => ({ title: GUIDES[slug].title, description: GUIDES[slug].about })
+export const guideMeta = (slug: Slug): Metadata => ({ title: GUIDES[slug].title, description: GUIDES[slug].about, robots: { index: CHECKED } })
 
 /** What Google reads about a guide. */
 export function ForSearch({ slug }: { slug: Slug }) {

@@ -1,5 +1,5 @@
 import { LogoMark } from '@pfg/brand'
-import type { ReactNode } from 'react'
+import { type ReactNode, useState } from 'react'
 import scene from '@/art/scene.svg?raw'
 import './account.css'
 
@@ -22,23 +22,22 @@ export function AccountPage({ title, about, children }: { title: string; about: 
         <div className="account-card">{children}</div>
         <div className="account-scene" aria-hidden="true" dangerouslySetInnerHTML={{ __html: scene }} />
       </main>
-      <footer>
-        <svg viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C240 0 460 0 720 48S1220 108 1440 24V101H0z" fill="var(--tdk)" /></svg>
-        <p>For learning only. Not investment advice. For adults aged 18 and over. Free to join.</p>
-      </footer>
     </div>
   )
 }
 
 type FieldProps = { label: string; name: string; error?: string; hint?: string } & React.ComponentProps<'input'>
 
-/** One question with its box, and the mistake under it if there is one. */
+/** One question with its box, and the mistake under it if there is one. Every password box has a Show button, so nobody types it twice. */
 export function Field({ label, name, error, hint, ...input }: FieldProps) {
+  const [shown, setShown] = useState(false)
+  const secret = input.type === 'password'
   return (
     <div className="account-field">
       <label htmlFor={name}>{label}</label>
       {hint && <small id={`${name}-hint`}>{hint}</small>}
-      <input id={name} name={name} aria-invalid={!!error} aria-describedby={`${hint ? `${name}-hint ` : ''}${name}-error`} {...input} />
+      <input id={name} name={name} aria-invalid={!!error} aria-describedby={`${hint ? `${name}-hint ` : ''}${name}-error`} {...input} type={secret && shown ? 'text' : input.type} />
+      {secret && <button type="button" className="account-show" aria-pressed={shown} aria-label={`Show ${label.toLowerCase()}`} onClick={() => setShown(!shown)}>{shown ? 'Hide' : 'Show'}</button>}
       <p className="account-error" id={`${name}-error`}>{error}</p>
     </div>
   )

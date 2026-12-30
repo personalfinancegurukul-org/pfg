@@ -7,7 +7,6 @@
   },
   "module": {
     "id": "financial-situation",
-    "open": true,
     "number": 1,
     "title": "Understand your financial situation",
     "problem": "I earn money every month, but I don’t know how much I actually have, spend or save.",
@@ -15,6 +14,7 @@
     "topics": [
       {
         "id": "financial-health",
+        "open": true,
         "number": 1,
         "title": "What does being financially healthy actually mean?",
         "shortTitle": "Are you financially healthy?",
@@ -44,16 +44,16 @@
               "scene": "hospital",
               "title": "11 at night. A ₹15,000 hospital bill.",
               "chat": [
-                "Rohan earns ₹80,000 a month. He’ll manage… won’t he?",
-                "Let’s live his month first. Then we’ll see."
+                "I earn ₹80,000 a month. I’ll manage… won’t I?",
+                "Let’s live your month first. Then we’ll see."
               ],
-              "start": "Pay Rohan’s bills",
+              "start": "Pay Arnav’s bills",
               "play": {
                 "kind": "pay",
-                "title": "Tap a bill to pay it",
+                "title": "Tap each bill to pay it",
                 "hint": [
-                  "It’s salary day: ₹80,000.",
-                  "Tap each bill to pay it."
+                  "Salary day: ₹80,000!",
+                  "Here comes the first bill. Tap it to pay."
                 ],
                 "piles": [
                   {
@@ -96,6 +96,10 @@
                   "₹2,000 short, and it’s only bills.",
                   "He puts it on the credit card. Then, at 11 at night…"
                 ],
+                "night": [
+                  "A ₹15,000 hospital bill.",
+                  "Tap the jar. It has all the money Arnav has in the bank."
+                ],
                 "late": {
                   "icon": "hospital",
                   "name": "Hospital bill",
@@ -106,7 +110,7 @@
                   "His ₹10,000 in the bank isn’t enough."
                 ]
               },
-              "ask": "Rohan is ₹5,000 short tonight. What should he do?",
+              "ask": "Arnav is ₹5,000 short tonight. What should he do?",
               "choices": [
                 {
                   "icon": "card",
@@ -160,7 +164,7 @@
                 },
                 {
                   "icon": "gift",
-                  "text": "Borrow from family",
+                  "text": "Borrow from a friend",
                   "changes": [
                     {
                       "name": "New money owed",
@@ -184,7 +188,7 @@
                   "then": "Kind, if they can wait for ₹1,000 a month. It’s still money he owes."
                 }
               ],
-              "remember": "Meena earns ₹35,000, but has ₹70,000 saved. She would have paid the same night. A salary is only one part of the picture."
+              "remember": "Meera earns ₹35,000, but has ₹70,000 saved. She would have paid the same night. A salary is only one part of the picture."
             }
           },
           {
@@ -263,13 +267,13 @@
               {
                 "id": "q2",
                 "type": "choice",
-                "question": "Rohan earns ₹80,000 and runs short every month. Meena earns ₹35,000 and saves ₹6,000. Who is in better shape today?",
+                "question": "Arnav earns ₹80,000 and runs short every month. Meera earns ₹35,000 and saves ₹6,000. Who is in better shape today?",
                 "options": [
-                  "Rohan, he earns more",
-                  "Meena, she has money left"
+                  "Arnav, he earns more",
+                  "Meera, she has money left"
                 ],
                 "answer": 1,
-                "why": "Meena’s month ends with money left. Rohan’s ends with more borrowing.",
+                "why": "Meera’s month ends with money left. Arnav’s ends with more borrowing.",
                 "concept": "health-vs-income",
                 "required": true,
                 "status": "draft",
@@ -289,6 +293,20 @@
                 "required": true,
                 "status": "draft",
                 "source": "script"
+              }
+            ]
+          },
+          {
+            "type": "play",
+            "items": [
+              {
+                "id": "play-1",
+                "tool": "finance-check",
+                "title": "My Finance Check",
+                "goal": "See where you stand with your own numbers, and what to fix first.",
+                "required": false,
+                "status": "draft",
+                "source": "claude"
               }
             ]
           }
@@ -649,9 +667,9 @@
             "story": {
               "helper": "gurpreet",
               "scene": "new-car",
-              "title": "Rohan has a new car. Is he rich?",
+              "title": "Arnav has a new car. Is he rich?",
               "chat": [
-                "Look at that car! Rohan must be rich.",
+                "Look at my new car! I must be rich.",
                 "We’ve only seen one thing. Let’s open the rest."
               ],
               "start": "Look closer",
@@ -716,7 +734,7 @@
                   "He owes more than he owns. The car hid it."
                 ]
               },
-              "ask": "Rohan gets a ₹50,000 bonus. What now?",
+              "ask": "Arnav gets a ₹50,000 bonus. What now?",
               "choices": [
                 {
                   "icon": "sack",
@@ -810,7 +828,7 @@
               {
                 "id": "sort-1",
                 "type": "sort",
-                "question": "Does Rohan own it, or owe it?",
+                "question": "Does Arnav own it, or owe it?",
                 "hint": "Things you own add to net worth. Money you owe takes away.",
                 "choices": [
                   "Own",
@@ -886,7 +904,7 @@
               {
                 "id": "q2",
                 "type": "choice",
-                "question": "Rohan’s net worth is −₹90,000. What does that tell us?",
+                "question": "Arnav’s net worth is −₹90,000. What does that tell us?",
                 "options": [
                   "He failed with money",
                   "Today he owes more than he owns",
@@ -923,12 +941,12 @@
                 "id": "play-1",
                 "tool": "net-worth-calculator",
                 "title": "Net worth calculator",
-                "goal": "Change what Rohan owns and owes. Watch when his net worth goes above zero.",
+                "goal": "Change what Arnav owns and owes. Watch when his net worth goes above zero.",
                 "required": false,
                 "status": "draft",
                 "source": "roadmap",
                 "twoBars": {
-                  "title": "Can you bring Rohan above zero?",
+                  "title": "Can you bring Arnav above zero?",
                   "lead": "These are his numbers. Change them, or try your own.",
                   "result": "Net worth",
                   "bars": [
@@ -980,7 +998,7 @@
                   "below": "{gap} more in savings, or {gap} less in loans, would reach zero. A negative number is a starting point, not a failure.",
                   "zero": "Exactly zero: what’s owned covers what’s owed.",
                   "above": "Above zero: more is owned than owed. This is one day’s picture. What matters is which way it moves.",
-                  "reset": "Back to Rohan’s numbers"
+                  "reset": "Back to Arnav’s numbers"
                 }
               }
             ]
@@ -1018,15 +1036,15 @@
               "scene": "wedding",
               "title": "It’s the 25th. A wedding card arrives.",
               "chat": [
-                "Rohan is already ₹2,000 short. The wedding will cost ₹6,000 more!",
-                "So he must find ₹8,000. Let’s look at his month."
+                "I’m already ₹2,000 short. The wedding will cost ₹6,000 more!",
+                "So you must find ₹8,000. Let’s look at your month."
               ],
               "start": "Find ₹8,000",
               "play": {
                 "kind": "trim",
-                "title": "Tap what Rohan can cut",
+                "title": "Tap what Arnav can cut",
                 "hint": [
-                  "Rohan needs ₹8,000 more.",
+                  "Arnav needs ₹8,000 more.",
                   "Tap a cut. Tap again to undo it."
                 ],
                 "need": 8000,
@@ -1244,12 +1262,12 @@
                 "id": "play-1",
                 "tool": "cash-flow-calculator",
                 "title": "Monthly cash flow calculator",
-                "goal": "Rohan runs short every month. Change one cost and bring him back above zero.",
+                "goal": "Arnav runs short every month. Change one cost and bring him back above zero.",
                 "required": false,
                 "status": "draft",
                 "source": "roadmap",
                 "twoBars": {
-                  "title": "Can you bring Rohan’s month above zero?",
+                  "title": "Can you bring Arnav’s month above zero?",
                   "lead": "These are his numbers. Change one cost, or try your own.",
                   "result": "Left this month",
                   "bars": [
@@ -1309,7 +1327,7 @@
                   "below": "{gap} short this month. The gap is often filled from savings, or by borrowing. Which cost could change?",
                   "zero": "Exactly zero: everything that comes in goes out. Nothing is left for a surprise.",
                   "above": "Above zero: money is left at the end of the month. Even a small amount adds up.",
-                  "reset": "Back to Rohan’s numbers"
+                  "reset": "Back to Arnav’s numbers"
                 }
               }
             ]
@@ -1347,10 +1365,10 @@
               "scene": "new-city",
               "title": "A job in a new city. Should she go?",
               "chat": [
-                "Meena’s pay goes from ₹35,000 to ₹50,000. She must go!",
+                "Meera’s pay goes from ₹35,000 to ₹50,000. She must go!",
                 "Maybe. Let’s read her page first, like a doctor."
               ],
-              "start": "Read Meena’s page",
+              "start": "Read Meera’s page",
               "play": {
                 "kind": "signs",
                 "title": "Healthy, or be careful?",
@@ -1393,7 +1411,7 @@
                   }
                 ]
               },
-              "ask": "What should Meena do about the job?",
+              "ask": "What should Meera do about the job?",
               "choices": [
                 {
                   "icon": "home",
@@ -1471,7 +1489,7 @@
                   "then": "She saves ₹24,000 more first. But the job may not wait."
                 }
               ],
-              "remember": "Read it in order: this month, savings, debts, net worth. Then pick the one thing to work on next. For Meena, it’s savings."
+              "remember": "Read it in order: this month, savings, debts, net worth. Then pick the one thing to work on next. For Meera, it’s savings."
             }
           },
           {
@@ -1581,6 +1599,15 @@
                 "status": "draft",
                 "source": "roadmap",
                 "inStory": true
+              },
+              {
+                "id": "play-2",
+                "tool": "finance-check",
+                "title": "My Finance Check",
+                "goal": "See where you stand with your own numbers, and what to fix first.",
+                "required": false,
+                "status": "draft",
+                "source": "claude"
               }
             ]
           }

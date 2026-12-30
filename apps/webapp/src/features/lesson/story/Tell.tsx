@@ -1,8 +1,9 @@
 import type { Story } from '@pfg/contracts'
+import { Bottom } from '../Bottom'
 import { FRIENDS } from '../friends'
 import { scene } from '../pictures'
 
-/** The problem: a scene, and two friends talking about it. */
+/** The practice opens with a problem: a scene, and two friends talking about it. */
 export function Tell({ story: s, play, skip }: { story: Story; play: () => void; skip: () => void }) {
   return (
     <>
@@ -13,11 +14,12 @@ export function Tell({ story: s, play, skip }: { story: Story; play: () => void;
       </div>
       <div className="gm-dock">
         <div className="gm-chat">
-          <p><b>{FRIENDS.arnav.name}</b>{s.chat[0]}</p>
-          <p><b>{FRIENDS[s.helper].name}</b>{s.chat[1]}</p>
+          {[FRIENDS.arnav, FRIENDS[s.helper]].map((who, i) => <p key={who.name}><img src={who.face} alt="" /><span><b>{who.name}</b>{s.chat[i]}</span></p>)}
         </div>
-        <button className="ls-go" onClick={play}>{s.start}</button>
-        <button className="ls-link" onClick={skip}>Skip the story</button>
+        <Bottom>
+          <button className="ls-go" onClick={play}>{s.start}</button>
+          <button className="ls-link" onClick={skip}>Skip to the quiz</button>
+        </Bottom>
       </div>
     </>
   )
