@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict'
 import { existsSync } from 'node:fs'
 import test from 'node:test'
+import { ARTICLES } from './articles/index.ts'
+import { GROUPS } from './group-names.ts'
 import { GUIDES } from './guides.ts'
 import { extraCost, monthly, once, pot, sweep, youPay } from './guide-sums.ts'
 
@@ -31,8 +33,17 @@ test('hospital bills', () => {
 })
 test('every guide has a page, a picture and a title Google can show', () => {
   for (const [slug, g] of Object.entries(GUIDES)) {
-    assert.ok(existsSync(`app/(site)/guides/${slug}/page.tsx`), slug)
+    assert.ok(slug in ARTICLES || existsSync(`app/(site)/guides/${slug}/page.tsx`), slug)
+    assert.ok(g.group in GROUPS, slug)
     assert.ok(existsSync(`public/art/${g.art}.svg`), g.art)
     assert.ok(g.title.endsWith(g.end) && g.title.length <= 36 && g.about.length <= 160, slug)
+  }
+})
+test('articles link to real guides and official pages', () => {
+  for (const [slug, a] of Object.entries(ARTICLES)) {
+    assert.ok(!existsSync(`app/(site)/guides/${slug}`), `${slug} has two pages`)
+    assert.ok(a.next.length && a.next.every((n) => n in GUIDES && n !== slug), `${slug}: ${a.next}`)
+    assert.ok(a.sources.length && a.sources.every(([, link]) => link.startsWith('https://')), slug)
+    assert.ok(!a.says || existsSync(`public/art/face-${a.says[0].toLowerCase()}.svg`), slug)
   }
 })

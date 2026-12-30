@@ -26,6 +26,7 @@ export function Guide({ slug, answer, demo, next, children }: { slug: Slug; answ
           <Nav />
           <div className="hg hs">
             <div>
+              <Link className="gx" href="/guides"><span aria-hidden="true">✕</span> Close, see all guides</Link>
               <h1>{title.slice(0, -end.length)}<em>{end}</em></h1>
               <p className="lead">{answer}</p>
             </div>
@@ -34,7 +35,7 @@ export function Guide({ slug, answer, demo, next, children }: { slug: Slug; answ
         </div>
         <Curve fill="#fff" />
       </header>
-      <main className="w prv">
+      <main className="w prv gd">
         {children}
         <section>
           <h2>What about the rest of your money?</h2>

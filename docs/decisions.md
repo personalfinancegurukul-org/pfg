@@ -6,6 +6,7 @@ Where Claude disagreed or saw a risk, what it suggested, and what was decided. N
 
 | Topic | Asked for | Claude's concern or suggestion | Outcome |
 |---|---|---|---|
+| All 150 topics as articles | Yes, all of them | Join near-copies (five topics are about auto sweep), as Google tends to skip pages that say the same. Every topic still has a home | Being built this way, not published |
 | Guides as tiles | Three in a row, nine more on scroll | On a phone, three across would be too small to read. One in a row there, two on a tablet | Built this way, not published |
 | Articles before videos | A blog for the 150 topics | Add them to Money guides instead of a separate blog, and join topics that are nearly the same. The guides are only on the old website, so this needs an exception to “add nothing new to it” | Agreed. “Money guides” takes the place of “Your money house” in the computer menu. First five built, not published. Expert check: **Open** |
 | Seven pages for Google searches | Fix the review's four points, including pages on seven topics | Seven money pages at once could repeat one mistake seven times, and some need facts checked by an expert. Suggested one first | The user asked for all of them. Built, not published. Expert check: **Open** |

@@ -1,7 +1,7 @@
 'use client'
 import { useState } from 'react'
+import type { Demo } from '@/lib/demo'
 
-type Pick = { button: string; says: string; list: string[]; note: string }
 // Each fact here is also in its guide, with the official page it came from: change both
 const DEMOS = {
   nominee: {
@@ -35,11 +35,11 @@ const DEMOS = {
       { button: 'Someone tricked me', says: 'Call 1930 right away.', list: ['Call your bank too, and ask it to block payments', 'Report it at cybercrime.gov.in'], note: 'Every minute matters. Don’t wait for the next day.' },
     ],
   },
-} satisfies Record<string, { ask: string; picks: Pick[] }>
+} satisfies Record<string, Demo>
 
 /** The box at the top of a guide: tap an answer, see what it means. All answers take the same space, so the page doesn't jump. */
-export function PickDemo({ kind }: { kind: keyof typeof DEMOS }) {
-  const { ask, picks }: { ask: string; picks: Pick[] } = DEMOS[kind]
+export function PickDemo({ kind, demo }: { kind?: keyof typeof DEMOS; demo?: Demo }) {
+  const { ask, picks }: Demo = demo ?? DEMOS[kind!]
   const [on, setOn] = useState(0)
   return (
     <div className="demo">

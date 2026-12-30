@@ -1,6 +1,9 @@
 import type { Metadata } from 'next'
 import { GuideList } from '@/components/GuideList'
 import { Curve, Footer, Nav } from '@/components/Site'
+import { GUIDES } from '@/lib/guides'
+
+const tiles = Object.entries(GUIDES).map(([slug, { group, title, art, about }]) => ({ slug, group, title, art, line: about.split('. ')[0].replace(/\.$/, '') + '.' }))
 
 export const metadata: Metadata = {
   title: 'Money guides in simple words',
@@ -13,7 +16,7 @@ export default function Guides() {
       <header className="nv top">
         <div className="w">
           <Nav />
-          <div className="crumb">
+          <div className="crumb gh">
             <h1>Money guides. <em>One question each.</em></h1>
             <p className="lead">Short answers, something to try and no hard words. Free, with nothing to sign up for.</p>
           </div>
@@ -21,7 +24,7 @@ export default function Guides() {
         <Curve fill="#fff" />
       </header>
       <main className="w">
-        <GuideList />
+        <GuideList tiles={tiles} />
       </main>
       <Curve fill="var(--navy)" />
       <Footer />
