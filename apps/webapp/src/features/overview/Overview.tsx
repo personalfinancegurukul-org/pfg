@@ -1,7 +1,7 @@
 import type { OverviewLevel, OverviewModule } from '@pfg/contracts'
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { Link } from '@tanstack/react-router'
-import { type CSSProperties, type ReactNode, useState } from 'react'
+import { type CSSProperties, type ReactNode, useEffect, useState } from 'react'
 import { overview } from './api'
 import home from './art/road-1.svg'
 import market from './art/road-2.svg?raw'
@@ -9,6 +9,7 @@ import bank from './art/road-3.svg?raw'
 import shelter from './art/road-4.svg'
 import family from './art/road-5.svg'
 import hilltop from './art/road-6.svg'
+import test from './art/test.svg'
 import welcome from './art/welcome.jpg'
 import evening from '@/art/evening.svg'
 import scene from '@/art/scene.svg?raw' // its trees and houses run on past its edges, which an <img> would cut
@@ -29,6 +30,9 @@ const PLACES: Record<string, { ground: string; night?: boolean; picture?: string
 export function Overview({ name }: { name: string }) {
   const { data, isError } = useQuery(overview)
   const queries = useQueryClient()
+  const ready = !!data
+  // /learn/#now is the module they are on. The router looks for it before the lessons are here, so look again.
+  useEffect(() => { if (ready && location.hash === '#now') document.getElementById('now')?.scrollIntoView() }, [ready])
 
   if (isError)
     return (
@@ -45,6 +49,7 @@ export function Overview({ name }: { name: string }) {
   const done = levels.reduce((n, l) => n + lessons(l, true), 0)
   const all = levels.reduce((n, l) => n + lessons(l), 0)
   const here = levels.find((l) => l.modules.some((m) => m.lessons.some((x) => x.id === next?.lessonId))) ?? levels.findLast((l) => lessons(l, true))
+  const active = levels.flatMap((l) => l.modules).find((m) => m.lessons.some((x) => x.id === next?.lessonId)) ?? here?.modules.findLast((m) => m.lessons.some((x) => x.done))
   const stops = [
     { id: 'welcome', name: 'Welcome', note: '5 min video', part: done ? 1 : 0 },
     ...levels.map((l) => ({ id: l.id, name: l.name, note: `${lessons(l, true)} of ${lessons(l)}`, part: lessons(l, true) / lessons(l), here: l === here })),
@@ -74,7 +79,7 @@ export function Overview({ name }: { name: string }) {
       </div>
       <RoadBar stops={stops}><b>{percent ? `${percent}%` : done}</b><span>{percent ? `${done} of ` : 'of '}{all} lessons</span><small>done</small></RoadBar>
       <Welcome />
-      {levels.map((l, i) => <Place key={l.id} level={l} at={i} last={i === levels.length - 1} here={l === here} next={next?.lessonId} label={go === 'Start' ? 'Start here' : go} />)}
+      {levels.map((l, i) => <Place key={l.id} level={l} at={i} last={i === levels.length - 1} here={l === here} next={next?.lessonId} active={active?.id} label={go === 'Start' ? 'Start here' : go} />)}
       <div className="ov-side">
         <h2>Side paths for your life</h2>
         <p>Extra paths next to the main road, for where you are in life.</p>
@@ -144,8 +149,8 @@ function Welcome() {
   )
 }
 
-type PlaceProps = { level: OverviewLevel; at: number; last: boolean; here: boolean; next?: string; label: string }
-function Place({ level: l, at, last, here, next, label }: PlaceProps) {
+type PlaceProps = { level: OverviewLevel; at: number; last: boolean; here: boolean; next?: string; active?: string; label: string }
+function Place({ level: l, at, last, here, next, active, label }: PlaceProps) {
   const [open, setOpen] = useState(here) // phones only: wider screens always show the modules
   const done = lessons(l, true), all = lessons(l)
   const { ground, night, picture, drawing } = PLACES[l.id] ?? { ground: '#fff' }
@@ -159,7 +164,7 @@ function Place({ level: l, at, last, here, next, label }: PlaceProps) {
         ? <><p className="ov-facts"><span className={here ? undefined : 'mint'}>{here ? 'You’re here' : done === all ? 'Finished' : 'Started'}</span><b>{done} of {all} lessons done</b></p><p className="ov-meter"><i aria-hidden="true"><u style={{ width: `${(done / all) * 100}%` }} /></i>{percentOf(done, all) > 0 && <b>{percentOf(done, all)}%</b>}</p></>
         : <p className="ov-facts"><span>{l.outcome}</span><b>{l.modules.length} modules, {all} lessons</b></p>}
       <button className="ov-show" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? 'Hide' : 'See'} the {l.modules.length} modules</button>
-      <ol className={open ? 'ov-modules on' : 'ov-modules'}>{l.modules.map((m, i) => <Module key={m.id} module={m} number={i + 1} next={next} label={label} />)}</ol>
+      <ol className={open ? 'ov-modules on' : 'ov-modules'}>{l.modules.map((m, i) => <Module key={m.id} module={m} number={i + 1} next={next} active={m.id === active} label={label} />)}</ol>
     </Band>
   )
 }
@@ -175,14 +180,14 @@ function Lamp({ lit }: { lit: boolean }) {
 }
 
 /** Every module opens to show its lessons. The circle has its number until the first lesson is done, then the percent. Open, it also shows the lamps. They are links once the module is ready. */
-function Module({ module: m, number, next, label }: { module: OverviewModule; number: number; next?: string; label: string }) {
+function Module({ module: m, number, next, active, label }: { module: OverviewModule; number: number; next?: string; active: boolean; label: string }) {
   const done = m.lessons.filter((x) => x.done).length
   const all = done === m.lessons.length
   const now = m.lessons.some((x) => x.id === next)
   return (
-    <li className={!m.open ? 'soon' : all ? 'done' : now ? 'now' : undefined}>
+    <li id={active ? 'now' : undefined} className={!m.open ? 'soon' : all ? 'done' : now ? 'now' : undefined}>
       <details open={now}>
-        <summary className="ov-module"><i aria-hidden="true" style={{ '--part': `${(done / m.lessons.length) * 100}%` } as CSSProperties}>{done ? `${percentOf(done, m.lessons.length)}%` : number}</i><span>{m.title}<small>{now ? `You’re here, ${done} of ${m.lessons.length}` : `${all ? 'All ' : done ? `${done} of ` : ''}${m.lessons.length} lessons${done ? ' done' : ''}`}{!m.open && <em>Coming soon</em>}</small>{(now || (done > 0 && !all)) && <span className="ov-lamps" aria-hidden="true">{m.lessons.map((x, i) => <Lamp key={x.id} lit={i < done} />)}</span>}</span></summary>
+        <summary className="ov-module"><i aria-hidden="true" style={{ '--part': `${(done / m.lessons.length) * 100}%` } as CSSProperties}>{done ? `${percentOf(done, m.lessons.length)}%` : number}</i><span>{m.title}<small>{done && !all ? `${done} of ${m.lessons.length} done` : `${all ? 'All ' : ''}${m.lessons.length} lessons${all ? ' done' : ''}`}{!m.open && <em>Coming soon</em>}</small>{(now || (done > 0 && !all)) && <span className="ov-lamps" aria-hidden="true">{m.lessons.map((x, i) => <Lamp key={x.id} lit={i < done} />)}</span>}</span></summary>
         <ol className="ov-lessons">
           {m.lessons.map((x) => (
             <li key={x.id} className={x.id === next ? 'next' : x.done ? 'done' : undefined}>
@@ -191,8 +196,8 @@ function Module({ module: m, number, next, label }: { module: OverviewModule; nu
                 : <p>{x.title}</p>}
             </li>
           ))}
-          {m.open && <li><p>Module test<small>Coming soon</small></p></li>}
         </ol>
+        {m.open && <p className="ov-test"><img src={test} alt="" /><span><b>Module test</b><small>Coming soon</small></span></p>}
       </details>
     </li>
   )

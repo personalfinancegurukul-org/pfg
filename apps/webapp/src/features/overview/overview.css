@@ -99,6 +99,8 @@ summary.ov-module { padding-right: 40px; border-radius: 20px; cursor: pointer; }
 summary.ov-module:hover { background: var(--wash); }
 [open] > summary.ov-module { border-radius: 20px 20px 0 0; }
 li:not(.soon) > details > .ov-module i { color: var(--navy); }
+/* /learn/#now stops here, below the bars that stay on screen */
+#now { scroll-margin-top: 80px; }
 .ov-modules > .now { border-color: var(--gold); }
 /* where the learner is: all gold, as in v9 */
 .ov .now > details > .ov-module i { background: radial-gradient(var(--gold) 53%, #fff 55% 57%, #0000 59%), conic-gradient(#8a641c var(--part), #ecdcb5 0); }
@@ -126,6 +128,10 @@ summary.ov-module::after { content: ''; position: absolute; right: 18px; top: ca
 .ov-lessons a { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 52px; padding: 6px; color: var(--navy); font-size: 16px; line-height: 1.3; text-decoration: none; }
 .ov-lessons p { display: flex; justify-content: space-between; gap: 10px; padding: 13px 10px 9px; color: var(--navy); font-weight: 600; line-height: 1.3; }
 .ov-lessons li + li > :is(a, p) { box-shadow: 0 -1px var(--line); }
+/* the test comes after the lessons and isn't one of them, so it has its own box and no circle */
+.ov-test { display: flex; align-items: center; gap: 12px; margin: 2px 14px 14px; padding: 10px 14px; border-radius: 16px; background: #FFF3D6; color: var(--navy); line-height: 1.3; }
+.ov .ov-test img { width: 34px; height: 34px; }
+.ov .ov-test small { color: #76551a; }
 .ov-lessons a { padding-inline: 10px; transition: background .15s; }
 .ov-lessons a:is(:hover, :active) { border-radius: 12px; background: var(--wash); box-shadow: none; }
 .ov-lessons li:has(> a:hover) + li > a { box-shadow: none; }
@@ -163,6 +169,7 @@ body:has(.ov) > footer { background: var(--tdk); color: #fff; }
   .ov-bar [aria-current] b { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
   .ov-place { margin-top: -80px; scroll-margin-top: 60px; }
   .ov-place .ov-curve { height: 80px; }
+  #now { scroll-margin-top: 126px; }
   .ov-show { display: none; }
   .ov .ov-modules { display: grid; }
 }

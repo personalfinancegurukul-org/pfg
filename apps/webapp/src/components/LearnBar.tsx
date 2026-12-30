@@ -18,8 +18,8 @@ import './learn-bar.css'
 // The side panel and top bar of v9 (appnav in docs/design/source/pages.py). A page that isn't built has no address and says "Soon".
 const PAGES = [
   { name: 'Home', icon: home },
-  { name: 'Learn', icon: learn, to: '/' },
-  { name: 'My Progress', icon: progress, to: '/progress' },
+  { name: 'Learn', icon: learn, to: '/', hash: 'now' },
+  { name: 'My Progress', icon: progress, to: '/progress', hash: undefined },
   { name: 'Practise', icon: practise },
   { name: 'Challenges', icon: challenges },
 ] as const
@@ -87,7 +87,7 @@ export function LearnBar({ user }: { user: Me }) {
           {PAGES.map((p) => {
             const inside = <><img src={p.icon} alt="" /><span>{p.name}</span></>
             return 'to' in p
-              ? <Link key={p.name} to={p.to} title={small ? p.name : undefined} activeOptions={{ exact: true }} onClick={close}>{inside}</Link>
+              ? <Link key={p.name} to={p.to} hash={p.hash} title={small ? p.name : undefined} activeOptions={{ exact: true }} onClick={close}>{inside}</Link>
               : <p key={p.name} title={small ? `${p.name}, coming soon` : undefined}>{inside}<small>Soon</small></p>
           })}
         </nav>

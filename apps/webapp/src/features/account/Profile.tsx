@@ -40,7 +40,7 @@ export function Profile({ user }: { user: Me }) {
         <div>
           <h1>{first}’s <em>profile</em></h1>
           <p>You’re at Home, the first place on the road.</p>
-          <Link to="/">Go to my road</Link>
+          <Link to="/" hash="now">Go to my road</Link>
         </div>
         <div className="me-scene" aria-hidden="true" dangerouslySetInnerHTML={{ __html: scene }} />
         <svg className="me-curve" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C240 0 460 0 720 48S1220 108 1440 24V101H0z" fill="#fff" /></svg>

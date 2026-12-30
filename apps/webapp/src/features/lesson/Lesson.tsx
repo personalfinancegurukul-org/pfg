@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from 'react'
 import { lesson } from './api'
 import { Quiz } from './Quiz'
 import { Hint } from './Hint'
+import { icon } from './pictures'
 import { Points } from './Points'
 import { TwoBars } from './TwoBars'
 import { Choose } from './story/Choose'
@@ -64,11 +65,14 @@ function Steps({ lesson: l }: { lesson: LessonPage }) {
   return (
     <main className={GAME.includes(now as Stage) ? 'ls ls-game' : 'ls'}>
       <div className="ls-top">
-        <Link to="/" aria-label="Back to your road">←</Link>
-        <b>Lesson {l.number} of {l.module.lessons}</b>
-        <h1>{l.title}</h1>
+        <Link to="/" hash="now" aria-label="Back to your road">←</Link>
+        <img src={icon('lesson')} alt="" />
+        <div>
+          <p>{l.module.title}</p>
+          <h1>{l.title}</h1>
+        </div>
       </div>
-      <ol className="ls-path" aria-label="Where you are in this lesson">
+      <ol className="ls-path" aria-label="Steps in this lesson">
         {stages.map((name, i) => {
           const done = step < 0 || i < step
           return <li key={name} style={{ flexGrow: name.length }} className={done ? 'done' : undefined} aria-current={i === step ? 'step' : undefined}><i>{i === step && <u style={{ width: `${part * 100}%` }} />}</i>{done && '✓ '}{name}</li>
@@ -109,7 +113,7 @@ function Finish({ lesson: l, score, go }: { lesson: LessonPage; score: number; g
       <div className="ls-bar">
         {l.next
           ? <Link className="ls-go" to="/lesson/$slug" params={{ slug: l.next.id }}>Next: {l.next.title}</Link>
-          : <Link className="ls-go" to="/">Back to your road</Link>}
+          : <Link className="ls-go" to="/" hash="now">Back to your road</Link>}
       </div>
     </>
   )

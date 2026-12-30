@@ -4,8 +4,10 @@
 /* the lesson is the parent, on its own strip. The path below it shows the stages: done is green, now is gold and fills up, the rest is grey */
 .ls-top { display: flex; align-items: center; gap: 10px; padding: 0 20px 0 8px; border-bottom: 1.5px solid #EAD9A8; background: #FFF3D6; color: var(--navy); }
 .ls-top a { display: grid; flex: none; place-items: center; width: 40px; height: 44px; color: var(--navy); font-size: 22px; font-weight: 700; text-decoration: none; }
-.ls-top b { flex: none; padding: 2px 12px; border-radius: 99px; background: var(--gold); font-size: 14px; font-weight: 800; }
-.ls-top h1 { min-width: 0; font-size: 15px; font-weight: 700; line-height: 1.2; letter-spacing: 0; text-wrap: balance; }
+.ls-top > img { flex: none; width: 34px; height: 34px; padding: 5px; border-radius: 11px; background: var(--gold); }
+.ls-top div { min-width: 0; padding: 5px 0; }
+.ls-top p { color: #7d5a10; font-size: 14px; font-weight: 600; line-height: 18px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ls-top h1 { font-size: 16px; font-weight: 800; line-height: 20px; letter-spacing: -.01em; }
 .ls-path { display: flex; gap: 5px; margin: 0; padding: 8px 20px 0; list-style: none; }
 .ls-path li { flex: 1 1 0; min-width: 0; color: #4d6176; font-size: 14px; font-weight: 600; line-height: 18px; white-space: nowrap; }
 .ls-path i { display: block; height: 6px; margin-bottom: 2px; border-radius: 9px; background: #DCE5EB; overflow: hidden; }
