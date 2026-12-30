@@ -30,18 +30,18 @@ function overview(items: Item[]): Overview {
   return { next: nextOf(levels, items), levels, sidePaths }
 }
 
-/** What one person has done: every open module, lesson by lesson, and how far along the whole road. */
+/** What one person has done: every place on the road, and its open modules lesson by lesson. */
 function myProgress(items: Item[], days: number): MyProgress {
   const { levels, next } = overview(items)
   return {
     days,
     next,
-    modules: modules.filter((f) => f.module.open).map(({ level, module: m }) => ({
-      id: m.id, number: `${level.number}.${m.number}`, title: m.title, lessons: m.topics.map((t) => ({ ...lesson(t, items), ...countOf(t, items) })),
-    })),
     places: levels.map((l) => {
       const lessons = l.modules.flatMap((m) => m.lessons)
-      return { id: l.id, name: l.name, lessons: lessons.length, done: lessons.filter((x) => x.done).length }
+      return {
+        id: l.id, number: l.number, name: l.name, title: l.title, lessons: lessons.length, done: lessons.filter((x) => x.done).length,
+        modules: modules.filter((f) => f.level.id === l.id && f.module.open).map(({ module: m }) => ({ id: m.id, number: m.number, title: m.title, lessons: m.topics.map((x) => ({ ...lesson(x, items), ...countOf(x, items) })) })),
+      }
     }),
   }
 }

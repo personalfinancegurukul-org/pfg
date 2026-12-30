@@ -28,8 +28,16 @@ export type OverviewModule = {
 export type MyProgress = {
   days: number // days they learned
   next: Overview['next']
-  modules: { id: string; number: string; title: string; lessons: LessonProgress[] }[] // the open ones
-  places: { id: string; name: string; lessons: number; done: number }[]
+  places: ProgressPlace[]
+}
+export type ProgressPlace = {
+  id: string
+  number: number
+  name: string
+  title: string
+  lessons: number
+  done: number
+  modules: { id: string; number: number; title: string; lessons: LessonProgress[] }[] // the open ones
 }
 /** right counts questions they got fully right in their best try. */
 export type LessonProgress = { id: string; title: string; minutes: number | null; done: boolean; questions: number; answered: number; right: number }
@@ -41,7 +49,7 @@ export type LessonPage = {
   title: string
   minutes: number | null
   module: { number: string; title: string; lessons: number }
-  videos: { title: string; url: string | null }[] // null until the video is ready: show keyPoints
+  videos: { title: string; url: string | null; sample: boolean }[] // null until the video is ready: show keyPoints. A sample stands in for it
   story: Story | null // comes before the main points and the quiz
   keyPoints: string[]
   concepts: { name: string; explanation: string }[]

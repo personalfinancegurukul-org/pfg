@@ -1,53 +1,25 @@
-/* My Progress, from docs/design/v9/08-my-progress.html. Phone first. Text sizes come from @pfg/brand's type.css. */
-.mp-top { position: relative; overflow: clip; padding: 22px 20px 50px; background: var(--navy); color: #dbe6ee; }
-.mp-top h1 { color: #fff; font-size: var(--h1); line-height: var(--h1-line); }
-.mp-top em { color: var(--mint); font-style: normal; }
-.mp-top h1 + p { margin-top: 8px; }
-.mp i { font-style: normal; }
-.mp :is(ol, ul) { margin: 0; padding: 0; list-style: none; }
+/* What only My Progress has. The rest of its look is the road's, in components/road/road.css. Phone first. */
 .mp .mp-numbers { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 12px; max-width: 420px; margin-top: 16px; font-size: var(--small); line-height: var(--small-line); }
 .mp-numbers b { display: block; color: #fff; font-size: 28px; font-weight: 800; line-height: 1.2; letter-spacing: -.04em; white-space: nowrap; }
-.mp-go { display: flex; align-items: center; justify-content: center; min-height: 52px; margin-top: 18px; padding: 8px 24px; border-radius: 28px; background: var(--tdk); color: #fff; font-weight: 700; line-height: 1.3; text-align: center; text-decoration: none; }
-.mp-go:hover { background: var(--teal); }
-.mp-scene { max-width: 280px; margin: 14px 0 0 auto; }
-.mp-scene svg { display: block; width: 100%; height: auto; overflow: visible; }
-.mp-curve { position: absolute; left: 0; bottom: -1px; width: 100%; height: 44px; }
-
-.mp-parts { display: grid; gap: 40px; padding: 14px 20px 48px; }
-.mp-parts > div { display: grid; align-content: start; gap: 36px; }
-.mp h2 { margin: 0; color: var(--navy); font-size: var(--h2); font-weight: 700; line-height: var(--h2-line); letter-spacing: -.035em; }
-.mp h2 + p { margin-top: 4px; color: var(--soft); }
-.mp-bar { display: block; overflow: hidden; height: 12px; margin-top: 10px; border-radius: 9px; background: var(--line); }
-.mp-bar i { display: block; height: 100%; border-radius: 9px; background: var(--tdk); }
-.mp .mp-lessons { margin-top: 12px; }
-.mp-lessons a { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; gap: 12px; align-items: center; min-height: 68px; padding: 8px 0; border-bottom: 1.5px solid var(--line); color: var(--soft); font-size: var(--small); font-weight: 600; text-decoration: none; }
-.mp-lessons a:hover b { text-decoration: underline; }
-.mp-lessons i { display: grid; place-items: center; width: 40px; height: 40px; border: 3px solid #9fb0be; border-radius: 50%; color: var(--navy); font-size: 16px; font-weight: 800; }
-.mp-lessons .half i { border-color: var(--gold); background: var(--cream); }
-.mp-lessons .done i { border-color: var(--tdk); background: var(--tdk); color: #fff; }
-.mp-lessons b { color: var(--navy); font-size: var(--h5); line-height: 1.3; }
-.mp-lessons small { display: block; color: var(--soft); font-size: var(--small); font-weight: 400; }
-.mp-lessons .done small { color: var(--tdk); }
-.mp-again { padding: 20px; border-radius: 22px; background: var(--cream); }
+.mp .ov-go { padding: 8px 24px; line-height: 1.3; text-align: center; }
+.mp .ov-scene { display: none; } /* the picked place has its own picture */
+.mp .ov-top { padding-bottom: 56px; }
+.mp .ov-place .ov-line { height: 85px; } /* the road stops at the marker */
+.mp-tip { order: -2; margin-bottom: 10px; color: var(--soft); font-size: var(--small); line-height: var(--small-line); }
+.mp .night .mp-tip { color: #dbe6ee; }
+.mp .ov-ground { animation: mp-in .25s ease-out; }
+@keyframes mp-in { from { opacity: 0; } }
+.mp-again { margin-top: 14px; padding: 16px 18px; border: 2px solid var(--gold); border-radius: 22px; background: var(--cream); color: var(--ink); }
+.mp-again h3 { margin: 0 0 4px; color: var(--navy); font-size: var(--h4); line-height: var(--h4-line); }
 .mp-again p b { display: block; color: var(--navy); }
-.mp-again a { display: inline-flex; align-items: center; min-height: 44px; margin-top: 4px; font-weight: 700; }
-.mp .mp-places { display: grid; gap: 14px; margin-top: 16px; }
-.mp-places li { display: grid; grid-template-columns: 1fr auto; color: var(--soft); font-size: var(--small); }
-.mp-places b { color: var(--navy); font-size: var(--h5); }
-.mp-places .mp-bar { grid-column: 1 / -1; height: 8px; margin-top: 4px; }
-.mp-note { margin-top: 14px; color: var(--soft); font-size: var(--small); line-height: var(--small-line); }
-
+.mp-again a, .mp-see { display: inline-flex; align-items: center; min-height: 44px; margin-top: 4px; font-weight: 700; }
+.mp .mp-see { width: fit-content; margin-top: 12px; color: var(--tdk); }
+.mp .night .mp-see { color: var(--mint); }
 @media (min-width: 700px) {
-  .mp-top { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 30px; align-items: end; padding: 24px 40px 44px; }
-  .mp-top > div:first-child { align-self: center; padding-bottom: 20px; }
+  .mp .ov-scene { display: block; }
+  .mp .ov-top { padding-bottom: 14px; }
   .mp .mp-numbers { justify-content: start; gap: 34px; max-width: none; }
   .mp-numbers b { font-size: 34px; }
-  .mp-go { width: fit-content; }
-  .mp-scene { max-width: none; width: 100%; margin: 0; }
-  .mp-parts { padding: 20px 40px 60px; }
 }
-@media (min-width: 1180px) {
-  .mp { --edge: max(40px, calc(50% - 580px)); }
-  .mp-top, .mp-parts { padding-inline: var(--edge); }
-  .mp-parts { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 76px; }
-}
+@media (min-width: 1180px) { .mp-tip { grid-column: 1 / -1; order: 0; margin: 0; } .mp .ov-place .ov-line { height: 178px; } }
+@media (prefers-reduced-motion: reduce) { .mp .ov-ground { animation: none; } }

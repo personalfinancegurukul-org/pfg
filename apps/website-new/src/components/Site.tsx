@@ -23,7 +23,7 @@ export function Nav() {
     <>
     <div className="top0"><nav aria-label="Main">
       <Logo />
-      <Link className="o x" href="/#house">Your money house</Link>
+      {!member && <Link className="o x" href="/#house">Your money house</Link>}{/* logged in, "Continue learning" needs its room; the footer has it too */}
       <Link className="o x" href="/road">What you’ll learn</Link>
       <Link className="o x" href="/how-it-works">How it works</Link>
       <Link className="o x" href="/our-story">Our story</Link>

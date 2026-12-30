@@ -1,3 +1,4 @@
+import { Video } from '@pfg/brand'
 import { createFileRoute } from '@tanstack/react-router'
 import { Link } from '@/components/Link'
 import type { CSSProperties, ReactNode } from 'react'
@@ -68,11 +69,7 @@ function Road() {
       <RoadBar stops={STOPS}><b>397</b>topics in all</RoadBar>
       <main>
         <Band id="welcome" ground="#fff" d="M50 0V20C50 40 62 36 62 52S50 74 50 86V100" mark={<Play />} picture={
-          // opens YouTube itself: playing it here would mean changing the privacy page first
-          <a className="vp" href="https://www.youtube.com/watch?v=KXWVNfcklgc" target="_blank" rel="noreferrer" aria-label="Play on YouTube: the welcome video, 5 min">
-            <img src="/art/welcome.jpg" alt="" width={1000} height={562} />
-            <span><Play />Play on YouTube<small>5 min</small></span>
-          </a>
+          <Video url="https://www.youtube.com/watch?v=KXWVNfcklgc&t=4s" title="The welcome video" note="5 min" picture="/art/welcome.jpg" />
         }>
           <h2>Welcome</h2>
           <h3>Before you start</h3>

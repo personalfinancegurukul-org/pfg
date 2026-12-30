@@ -31,6 +31,9 @@ export function countOf(l: Lesson, items: Item[]) {
   return { questions: questions.length, answered: answered.length, right: answered.filter((i) => i.score === 100).length }
 }
 
+/** Stands in for every lesson video that isn't ready (the user's choice, 30 December 2026). Before launch, make it null: those lessons then show only the main points. */
+const SAMPLE_VIDEO: string | null = 'https://www.youtube.com/watch?v=KXWVNfcklgc&t=4s'
+
 export function lessonPage(id: string, items: Item[]): LessonPage | undefined {
   const found = find(id)
   if (!found) return undefined
@@ -44,7 +47,7 @@ export function lessonPage(id: string, items: Item[]): LessonPage | undefined {
     title: t.shortTitle ?? t.title,
     minutes: t.durationMinutes,
     module: { number: `${level.number}.${m.number}`, title: m.title, lessons: m.topics.length },
-    videos: t.stages.flatMap((s) => (s.type === 'watch' ? s.items.map((v) => ({ title: v.title, url: v.video === 'upcoming' ? null : v.video })) : [])),
+    videos: t.stages.flatMap((s) => (s.type === 'watch' ? s.items.map((v) => (v.video === 'upcoming' ? { title: v.title, url: SAMPLE_VIDEO, sample: true } : { title: v.title, url: v.video, sample: false })) : [])),
     story: t.stages.flatMap((s) => (s.type === 'watch' && s.story ? [s.story] : []))[0] ?? null,
     keyPoints: t.keyPoints,
     concepts: t.stages.flatMap((s) => (s.type === 'quiz' ? s.concepts.map((c) => ({ name: c.name, explanation: c.explanation })) : [])),

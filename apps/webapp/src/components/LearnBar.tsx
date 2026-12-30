@@ -63,12 +63,16 @@ export function LearnBar({ user }: { user: Me }) {
           </svg>
         </button>
         <Link className="bar-logo" to="/" onClick={close} aria-label="Personal Finance Gurukul, your road"><LogoMark /><Short /></Link>
-        <label className="bar-language">
-          <img src={language} alt="" />
-          <select aria-label="Language"><option>English</option><option disabled>हिन्दी (coming soon)</option></select>
-        </label>
+        <button className="bar-language" popoverTarget="bar-languages" aria-label="Language: English"><img src={language} alt="" /><b>English</b></button>
         <button popoverTarget="bar-news" aria-label="Notifications"><img src={bell} alt="" /></button>
         <button className="bar-me" popoverTarget="bar-account" aria-label="Your account"><i aria-hidden="true">{initialsOf(user.name)}</i><b>{names[0]}</b></button>
+      </div>
+      <div className="bar-drop" id="bar-languages" popover="auto" role="region" aria-label="Language">
+        <b>Language</b>
+        <ul>
+          <li><button aria-pressed="true" onClick={() => document.getElementById('bar-languages')?.hidePopover()}>English</button></li>
+          <li><span><span lang="hi">हिन्दी</span><small>Coming soon</small></span></li>
+        </ul>
       </div>
       <div className="bar-drop" id="bar-news" popover="auto" role="region" aria-label="Notifications"><b>Notifications</b><p>Nothing new. We’ll tell you here.</p></div>
       <div className="bar-drop" id="bar-account" popover="auto" role="region" aria-label="Your account">

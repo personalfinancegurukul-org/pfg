@@ -36,11 +36,12 @@ export function Lesson({ id }: { id: string }) {
   return <Steps key={data.id} lesson={data} />
 }
 
-type Stage = 'Story' | 'Play' | 'Choose' | 'Remember' | 'Quiz'
+type Stage = 'Story' | 'Play' | 'Choose' | 'Watch' | 'Remember' | 'Quiz'
 const GAME: Stage[] = ['Story', 'Play', 'Choose'] // these fill one phone screen, without scrolling
 
 function Steps({ lesson: l }: { lesson: LessonPage }) {
-  const stages: Stage[] = l.story ? ['Story', 'Play', 'Choose', 'Remember', 'Quiz'] : ['Remember', 'Quiz']
+  const points: Stage = l.videos.some((v) => v.url) ? 'Watch' : 'Remember' // the same stage, named after what is in it
+  const stages: Stage[] = l.story ? ['Story', 'Play', 'Choose', points, 'Quiz'] : [points, 'Quiz']
   const half = l.answered.length > 0 && l.answered.length < l.questions.length
   const [now, setNow] = useState<Stage | 'Done' | 'Numbers'>(half ? 'Quiz' : stages[0]) // someone who left during the quiz goes on from there
   const [part, setPart] = useState(0) // how much of this stage is behind them, from 0 to 1
@@ -79,10 +80,10 @@ function Steps({ lesson: l }: { lesson: LessonPage }) {
         })}
       </ol>
       <section className="ls-body" ref={top} tabIndex={-1} aria-label={step < 0 ? 'After the lesson' : `Stage ${step + 1} of ${stages.length}: ${now}`}>
-        {s && now === 'Story' && <Tell story={s} play={() => go('Play')} skip={() => go('Remember')} />}
+        {s && now === 'Story' && <Tell story={s} play={() => go('Play')} skip={() => go(points)} />}
         {s && now === 'Play' && <Play story={s} fill={setPart} done={() => go('Choose')} />}
-        {s && now === 'Choose' && <Choose story={s} fill={setPart} done={() => go('Remember')} />}
-        {now === 'Remember' && <Points lesson={l} done={() => go('Quiz')} />}
+        {s && now === 'Choose' && <Choose story={s} fill={setPart} done={() => go(points)} />}
+        {now === points && <Points lesson={l} done={() => go('Quiz')} />}
         {now === 'Quiz' && <Quiz lesson={l} fill={setPart} done={(n) => {
           setScore(n)
           go('Done')
@@ -91,7 +92,7 @@ function Steps({ lesson: l }: { lesson: LessonPage }) {
         {now === 'Done' && <Finish lesson={l} score={score} go={go} />}
         {now === 'Numbers' && l.play && <TwoBars tool={l.play} done={() => go('Done')} />}
       </section>
-      {now !== 'Remember' && step >= 0 && <Hint key={now} />}
+      {now !== points && step >= 0 && <Hint key={now} />}
     </main>
   )
 }

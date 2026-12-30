@@ -81,6 +81,7 @@ test('progress is saved for one person, keeps the best score and moves the next 
   await answer('financial-health/questions/q1', [0]) // a worse try, after a right one
   assert.equal((await get('/lessons/financial-health')).answered.find((a: any) => a.id === 'q1').right, true)
 
+  await new Promise((r) => setTimeout(r, 5)) // the test database counts in milliseconds, and the latest answer decides what's next
   await answer('cash-flow/questions/q1', [0]) // jumped ahead and stopped: that one is next
   assert.deepEqual([(await get('/')).next.lessonId, (await get('/')).next.started], ['cash-flow', true])
 
@@ -110,7 +111,7 @@ test('a lesson brings its story and tool, and one without sliders still opens', 
 test('My Progress counts lessons, right answers and days for one person', async (t) => {
   const { db, get, answer } = await start(t)
   const empty = await get('/progress')
-  assert.deepEqual([empty.days, empty.modules[0].lessons[0].answered, empty.places.length], [0, 0, 6])
+  assert.deepEqual([empty.days, empty.places[0].modules[0].lessons[0].answered, empty.places.length], [0, 0, 6])
 
   await answer('financial-health/questions/sort-1', [0, 1, 0, 0]) // partly right doesn't count as right
   for (const [q, a] of [['q1', 1], ['q2', 1], ['q3', 0]] as const) await answer(`financial-health/questions/${q}`, [a])
@@ -119,7 +120,7 @@ test('My Progress counts lessons, right answers and days for one person', async 
   await db.query("update pfg_progress.item_progress set done_at = '2026-12-29T10:00:00Z', updated_at = '2026-12-29T10:00:00Z' where item_id <> 'q2'") // also the 29th
 
   const now = await get('/progress')
-  const [first, , worth] = now.modules[0].lessons
+  const [first, , worth] = now.places[0].modules[0].lessons
   assert.deepEqual([first.done, first.questions, first.answered, first.right], [true, 4, 4, 2])
   assert.deepEqual([worth.done, worth.answered, worth.right], [false, 1, 1])
   assert.deepEqual([now.days, now.places[0].done, now.places[0].lessons, now.next.lessonId], [1, 1, 51, (await get('/')).next.lessonId])
