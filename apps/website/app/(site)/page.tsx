@@ -69,7 +69,7 @@ export default function Home() {
               <p className="lead">Salary, business, rent or pension: check how ready you are, and what to fix first.</p>
               <div className="cta">
                 <Link className="btn" href="/finance-check">Check my finances</Link>
-                <span>Free. 5 minutes. No sign-up. Nobody else sees your numbers.</span>
+                <span style={{ flexBasis: '100%' }}>Free. 5 minutes. No sign-up. Nobody else sees your numbers.</span>
               </div>
             </div>
             <TankDemo />
