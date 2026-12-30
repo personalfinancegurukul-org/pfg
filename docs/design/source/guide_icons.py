@@ -1,5 +1,5 @@
 """One icon for each money guide on the website. Run: python3 guide_icons.py
-Writes apps/website/public/art/guide/SLUG.svg. A new guide needs a line in ICONS."""
+Writes apps/website/public/art/guide/SLUG.svg. A new guide needs a line in ICONS. The three welcome-... ones are for /welcome."""
 from pathlib import Path
 N, D, T, K, M, G, F, W, P, C = '#0B1B32', '#122945', '#0B9B91', '#087F78', '#75DDB8', '#D7A94B', '#B8862B', '#fff', '#DCE5EB', '#FFF3D6'
 r = lambda x, y, w, h, f, q=0: f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{q}" fill="{f}"/>'
@@ -61,6 +61,10 @@ duo = lambda left, right: at(-2, 14, .62, left) + at(48, 14, .62, right) + l('M6
 
 SWAP = l('M36 82c-14-3-20-12-20-22M10 66l6-8 8 6', N, 4)
 ICONS = {
+ # the welcome guide, /welcome
+ 'welcome-videos': r(24, 14, 72, 50, N, 7) + r(29, 19, 62, 40, T, 3) + p('M60 19h28a3 3 0 013 3v34a3 3 0 01-3 3H60z', K) + c(60, 39, 14, G) + p('M55 31l14 8-14 8z', N) + l('M46 76h28M60 64v12', N, 5),
+ 'welcome-lessons': p('M60 24C48 14 34 14 22 18v52c12-4 26-4 38 6z', W) + p('M60 24c12-10 26-10 38-6v52c-12-4-26-4-38 6z', P) + l('M31 32q10-2 20 3M31 44q10-2 20 3M31 56q10-2 20 3', N, 2.6) + l('M60 24v52', G, 4) + coin(80, 44, 11),
+ 'welcome-progress': chart() + b('tick'),
  # salary and saving
  'manage-monthly-salary': cal(coin(60, 57, 17)), '50-30-20-rule': pie(),
  'emergency-fund': l('M40 48l-6 34M80 48l6 34M37 66h46', F, 4) + r(36, 12, 48, 38, N, 6) + p('M36 28h48v16a6 6 0 01-6 6H42a6 6 0 01-6-6z', M) + p('M60 28h24v16a6 6 0 01-6 6H60z', T) + r(48, 6, 24, 7, G, 3) + r(30, 49, 60, 5, G, 2),

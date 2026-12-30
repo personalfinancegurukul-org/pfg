@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
-import { existsSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import test from 'node:test'
+import { GAINS } from './gains.ts'
 import { ARTICLES } from './articles/index.ts'
 import { GROUPS } from './group-names.ts'
 import { GUIDES, recommend } from './guides.ts'
@@ -92,4 +93,8 @@ test('recommended guides start with the chosen ones and never repeat', () => {
     assert.deepEqual(list.slice(0, a.next.length), a.next, slug)
     assert.ok(!list.includes(slug) && new Set(list).size === list.length && list.length >= 3, slug)
   }
+})
+test('the welcome guide says what each of the 48 modules gives', () => {
+  const road = JSON.parse(readFileSync('lib/road.json', 'utf8'))
+  assert.deepEqual(GAINS.map((g) => g.length), road.map((p: { modules: unknown[] }) => p.modules.length))
 })
