@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict'
+import { existsSync } from 'node:fs'
+import test from 'node:test'
+import { GUIDES } from './guides.ts'
+import { extraCost, monthly, once, pot, youPay } from './guide-sums.ts'
+
+const near = (a: number, b: number) => assert.ok(Math.abs(a - b) <= Math.abs(b) * 0.005, `${a} is not about ${b}`)
+
+test('the figures written in the guides', () => {
+  near(monthly(2000, 30), 3661000) // ₹36.6 lakh
+  near(monthly(2000, 20), 1336000) // ₹13.4 lakh
+  near(once(100000, 10, 8), 216000)
+  near(once(100000, 20) - once(100000, 19), 46300) // the 20th year alone
+  near(once(10000, 12, 3.5), 15100) // card dues, 12 months at 3.5% a month
+  near(extraCost(100000, 20), 94300)
+  near(pot(40000, 25, 6).then, 171700)
+  near(pot(40000, 25, 6).pot, 51500000) // ₹5.15 crore
+  assert.equal(pot(40000, 25, 6).today, 12000000)
+  assert.equal(12800 + 6500 + 1500 + 3000 + 6200, 30000)
+})
+test('hospital bills', () => {
+  assert.equal(youPay(800000, 500000), 300000)
+  assert.equal(youPay(200000, 500000), 0)
+  assert.equal(youPay(200000, 500000, 20), 40000)
+})
+test('every guide has a page, a picture and a title Google can show', () => {
+  for (const [slug, g] of Object.entries(GUIDES)) {
+    assert.ok(existsSync(`app/(site)/guides/${slug}/page.tsx`), slug)
+    assert.ok(existsSync(`public/art/${g.art}.svg`), g.art)
+    assert.ok(g.title.endsWith(g.end) && g.title.length <= 36 && g.about.length <= 160, slug)
+  }
+})

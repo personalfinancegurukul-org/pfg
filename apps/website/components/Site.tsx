@@ -31,6 +31,7 @@ export function Nav() {
         <div>
           <Link href="/finance-check">My Finance Check</Link>
           <Link href="/road">What you’ll learn</Link>
+          <Link href="/guides">Money guides</Link>
           <Link href="/our-story">Our story</Link>
           <Link href="/sign-up">Log in</Link>
         </div>
@@ -53,6 +54,7 @@ export function Footer() {
             <Link href="/finance-check">My Finance Check</Link>
             <Link href="/#house">Your money house</Link>
             <Link href="/road">What you’ll learn</Link>
+            <Link href="/guides">Money guides</Link>
           </div>
           <div>
             <h2>About</h2>
