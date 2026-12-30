@@ -1,10 +1,10 @@
 import { road, sidePaths } from '@pfg/content'
 import { type Lesson, modules } from '@pfg/content/lessons'
-import type { Overview } from '@pfg/contracts'
+import type { MyProgress, Overview } from '@pfg/contracts'
 import type { AuthEnv } from '@platform/auth'
 import { Hono } from 'hono'
 import type { Item, Progress } from '../progress/index.ts'
-import { isDone, lessonPage, mark } from './lesson.ts'
+import { countOf, isDone, lessonPage, mark } from './lesson.ts'
 
 const lesson = (t: Lesson, items: Item[]) => ({ id: t.id, title: t.shortTitle ?? t.title, minutes: t.durationMinutes, done: isDone(t, items) })
 
@@ -30,9 +30,30 @@ function overview(items: Item[]): Overview {
   return { next: nextOf(levels, items), levels, sidePaths }
 }
 
+/** What one person has done: every open module, lesson by lesson, and how far along the whole road. */
+function myProgress(items: Item[], days: number): MyProgress {
+  const { levels, next } = overview(items)
+  return {
+    days,
+    next,
+    modules: modules.filter((f) => f.module.open).map(({ level, module: m }) => ({
+      id: m.id, number: `${level.number}.${m.number}`, title: m.title, lessons: m.topics.map((t) => ({ ...lesson(t, items), ...countOf(t, items) })),
+    })),
+    places: levels.map((l) => {
+      const lessons = l.modules.flatMap((m) => m.lessons)
+      return { id: l.id, name: l.name, lessons: lessons.length, done: lessons.filter((x) => x.done).length }
+    }),
+  }
+}
+
 export const learningRoutes = (progress: Progress) =>
   new Hono<AuthEnv>()
     .get('/', async (c) => c.json(overview(await progress.of(c.get('user').id))))
+    .get('/progress', async (c) => {
+      const { id } = c.get('user')
+      const [items, days] = await Promise.all([progress.of(id), progress.days(id)])
+      return c.json(myProgress(items, days))
+    })
     .get('/lessons/:id', async (c) => {
       const page = lessonPage(c.req.param('id'), await progress.of(c.get('user').id))
       return page ? c.json(page) : c.json({ error: 'not-found' }, 404)

@@ -1,6 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
 import type { ReactNode } from 'react'
-import { Art } from '@/components/Art'
 import { Link } from '@/components/Link'
 import { Curve, Footer, Nav } from '@/components/Site'
 import { useMember } from '@/lib/member'
@@ -29,8 +28,8 @@ const STOPS: Stop[] = [
   },
   {
     title: 'Learn one idea',
-    text: 'A lesson takes about 8 to 10 minutes. Read the main points now. The videos are coming soon.',
-    picture: screen('lesson', 'The lesson “Are you financially healthy?” with its main points'),
+    text: 'A lesson takes about 8 to 10 minutes: a short chat, numbers to tap through and the main points. The videos are coming soon.',
+    picture: screen('lesson', 'The lesson “Are you financially healthy?”, which starts with a chat between Arnav and Thomas'),
   },
   {
     title: 'Answer a few questions',
@@ -38,15 +37,14 @@ const STOPS: Stop[] = [
     picture: screen('quiz', 'A question with the right answer marked and the reason below it'),
   },
   {
+    title: 'Try it with numbers',
+    text: 'Move the sliders and see what changes. Some lessons have this now, and more are coming. Your amounts are never saved.',
+    picture: screen('play', 'Sliders for what Rohan owns and owes, with his net worth above them'),
+  },
+  {
     title: 'See how far you’ve come',
     text: 'Each lesson you finish gets a tick. Log in on any phone or computer and carry on.',
     picture: screen('progress', 'Two of the five lessons are ticked, and the next one says Continue'),
-  },
-  {
-    title: 'Try it with numbers',
-    text: 'Test a choice with pretend money before you use your own.',
-    soon: true,
-    picture: <Art name="experiment" />,
   },
   {
     title: 'Take the module test',
@@ -76,7 +74,7 @@ function HowItWorks() {
       <main className="jr how">
         <div className="w">
           <h2>Seven stops. One idea at a time.</h2>
-          <p className="lead">Five are open today. Two are coming soon.</p>
+          <p className="lead">Six are open today. One is coming soon.</p>
           <ol>
             {STOPS.map((s, i) => (
               <li key={s.title} className={s.soon ? 'later' : undefined}>

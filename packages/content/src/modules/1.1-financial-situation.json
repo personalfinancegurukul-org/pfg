@@ -38,7 +38,80 @@
                 "script": "PFG_M01-1_V01_Financial_Health",
                 "required": true
               }
-            ]
+            ],
+            "story": {
+              "title": "₹80,000 a month. So he’s fine?",
+              "chat": [
+                {
+                  "who": "arnav",
+                  "text": "Rohan earns ₹80,000. Meena earns ₹35,000. Rohan is doing better, right?"
+                },
+                {
+                  "who": "thomas",
+                  "text": "What if both get a ₹15,000 hospital bill tomorrow?"
+                },
+                {
+                  "who": "arnav",
+                  "text": "Rohan will just pay it… won’t he?"
+                },
+                {
+                  "who": "thomas",
+                  "text": "Let’s look before we guess."
+                }
+              ],
+              "next": "See who is ready",
+              "heading": "One bill, two people",
+              "bars": [
+                "Ready money",
+                "The bill"
+              ],
+              "steps": [
+                {
+                  "say": "A ₹15,000 hospital bill comes.",
+                  "lines": [
+                    {
+                      "text": "Hospital bill",
+                      "bar": 1,
+                      "amount": 15000
+                    }
+                  ],
+                  "next": "Can Rohan pay?"
+                },
+                {
+                  "say": "Rohan has ₹10,000 in the bank. He’s ₹5,000 short, so he may have to borrow.",
+                  "lines": [
+                    {
+                      "text": "Rohan’s bank balance",
+                      "bar": 0,
+                      "amount": 10000
+                    }
+                  ],
+                  "next": "Can Meena pay?"
+                },
+                {
+                  "say": "Meena has ₹70,000 saved. She pays, and ₹55,000 is left.",
+                  "fresh": true,
+                  "lines": [
+                    {
+                      "text": "Meena’s savings",
+                      "bar": 0,
+                      "amount": 70000
+                    },
+                    {
+                      "text": "Hospital bill",
+                      "bar": 1,
+                      "amount": 15000
+                    }
+                  ],
+                  "next": "So what matters?"
+                },
+                {
+                  "say": "A salary is only one part of the picture.",
+                  "lines": [],
+                  "next": "See the main points"
+                }
+              ]
+            }
           },
           {
             "type": "quiz",
@@ -160,7 +233,78 @@
                 "script": "PFG_M01-1_V02_Income_Expenses_Assets_Liabilities",
                 "required": true
               }
-            ]
+            ],
+            "story": {
+              "title": "Who took ₹5,600?",
+              "chat": [
+                {
+                  "who": "arnav",
+                  "text": "My friend’s salary slip says ₹42,000. Only ₹36,400 reached the bank!"
+                },
+                {
+                  "who": "meera",
+                  "text": "Nobody stole it. Some of it went out first."
+                },
+                {
+                  "who": "arnav",
+                  "text": "So which one is the real salary?"
+                },
+                {
+                  "who": "meera",
+                  "text": "Plan the month with what reaches you. Let’s sort the rest."
+                }
+              ],
+              "next": "Open the salary slip",
+              "heading": "Where the ₹5,600 went",
+              "bars": [
+                "Salary",
+                "Taken out first"
+              ],
+              "steps": [
+                {
+                  "say": "The slip says ₹42,000.",
+                  "lines": [
+                    {
+                      "text": "Salary on the slip",
+                      "bar": 0,
+                      "amount": 42000
+                    }
+                  ],
+                  "next": "What went out first?"
+                },
+                {
+                  "say": "PF, professional tax and income tax go out: ₹5,600.",
+                  "lines": [
+                    {
+                      "text": "Provident fund (PF)",
+                      "bar": 1,
+                      "amount": 2600
+                    },
+                    {
+                      "text": "Professional tax",
+                      "bar": 1,
+                      "amount": 200
+                    },
+                    {
+                      "text": "Income tax",
+                      "bar": 1,
+                      "amount": 2800
+                    }
+                  ],
+                  "next": "What’s left?"
+                },
+                {
+                  "say": "₹36,400 reaches the bank. That’s the income to plan with.",
+                  "lines": [],
+                  "next": "And the PF?"
+                },
+                {
+                  "say": "The PF still belongs to the worker. It goes in the “own” bucket.",
+                  "lines": [],
+                  "next": "See the main points"
+                }
+              ]
+            }
           },
           {
             "type": "quiz",
@@ -619,7 +763,115 @@
                 "script": "PFG_M01-1_V04_Cash_Flow",
                 "required": true
               }
-            ]
+            ],
+            "story": {
+              "title": "A big house, an empty wallet",
+              "chat": [
+                {
+                  "who": "arnav",
+                  "text": "My neighbour’s house is worth ₹40 lakh. But on the 25th, he asked me for ₹500!"
+                },
+                {
+                  "who": "farida",
+                  "text": "He owns a lot. But what comes in and goes out each month?"
+                },
+                {
+                  "who": "arnav",
+                  "text": "Isn’t that the same thing?"
+                },
+                {
+                  "who": "farida",
+                  "text": "What you own is a photo. Your month is a video. You need both."
+                }
+              ],
+              "next": "Watch two months",
+              "heading": "Two people, one month each",
+              "bars": [
+                "Comes in",
+                "Goes out"
+              ],
+              "steps": [
+                {
+                  "say": "Meena’s pay is ₹35,000.",
+                  "lines": [
+                    {
+                      "text": "Meena’s pay",
+                      "bar": 0,
+                      "amount": 35000
+                    }
+                  ],
+                  "next": "See what goes out"
+                },
+                {
+                  "say": "₹29,000 goes out. ₹6,000 is left.",
+                  "lines": [
+                    {
+                      "text": "Rent",
+                      "bar": 1,
+                      "amount": 9000
+                    },
+                    {
+                      "text": "Groceries and bills",
+                      "bar": 1,
+                      "amount": 12000
+                    },
+                    {
+                      "text": "Transport",
+                      "bar": 1,
+                      "amount": 3000
+                    },
+                    {
+                      "text": "Other",
+                      "bar": 1,
+                      "amount": 5000
+                    }
+                  ],
+                  "next": "Now Rohan’s month"
+                },
+                {
+                  "say": "Rohan gets ₹80,000, but ₹82,000 goes out. He’s ₹2,000 short.",
+                  "fresh": true,
+                  "lines": [
+                    {
+                      "text": "Rohan’s pay",
+                      "bar": 0,
+                      "amount": 80000
+                    },
+                    {
+                      "text": "Rent",
+                      "bar": 1,
+                      "amount": 25000
+                    },
+                    {
+                      "text": "Car loan EMI",
+                      "bar": 1,
+                      "amount": 18000
+                    },
+                    {
+                      "text": "Personal loan EMI",
+                      "bar": 1,
+                      "amount": 9000
+                    },
+                    {
+                      "text": "Credit card bill",
+                      "bar": 1,
+                      "amount": 14000
+                    },
+                    {
+                      "text": "Everyday costs",
+                      "bar": 1,
+                      "amount": 16000
+                    }
+                  ],
+                  "next": "And in a year?"
+                },
+                {
+                  "say": "₹2,000 a month is ₹24,000 in a year, before card interest.",
+                  "lines": [],
+                  "next": "See the main points"
+                }
+              ]
+            }
           },
           {
             "type": "quiz",
@@ -723,9 +975,72 @@
                 "tool": "cash-flow-calculator",
                 "title": "Monthly cash flow calculator",
                 "goal": "Rohan runs short every month. Change one cost and bring him back above zero.",
-                "required": true,
-                "status": "to build",
-                "source": "roadmap"
+                "required": false,
+                "status": "draft",
+                "source": "roadmap",
+                "twoBars": {
+                  "title": "Can you bring Rohan’s month above zero?",
+                  "lead": "These are his numbers. Change one cost, or try your own.",
+                  "result": "Left this month",
+                  "bars": [
+                    "Comes in",
+                    "Goes out"
+                  ],
+                  "inputs": [
+                    {
+                      "id": "pay",
+                      "label": "Pay that reaches the bank",
+                      "bar": 0,
+                      "start": 80000,
+                      "max": 200000,
+                      "step": 1000
+                    },
+                    {
+                      "id": "rent",
+                      "label": "Rent",
+                      "bar": 1,
+                      "start": 25000,
+                      "max": 60000,
+                      "step": 1000
+                    },
+                    {
+                      "id": "car",
+                      "label": "Car loan EMI",
+                      "bar": 1,
+                      "start": 18000,
+                      "max": 60000,
+                      "step": 1000
+                    },
+                    {
+                      "id": "loan",
+                      "label": "Personal loan EMI",
+                      "bar": 1,
+                      "start": 9000,
+                      "max": 60000,
+                      "step": 1000
+                    },
+                    {
+                      "id": "card",
+                      "label": "Credit card bill",
+                      "bar": 1,
+                      "start": 14000,
+                      "max": 60000,
+                      "step": 1000
+                    },
+                    {
+                      "id": "daily",
+                      "label": "Everyday costs",
+                      "bar": 1,
+                      "start": 16000,
+                      "max": 60000,
+                      "step": 1000
+                    }
+                  ],
+                  "below": "{gap} short this month. The gap is often filled from savings, or by borrowing. Which cost could change?",
+                  "zero": "Exactly zero: everything that comes in goes out. Nothing is left for a surprise.",
+                  "above": "Above zero: money is left at the end of the month. Even a small amount adds up.",
+                  "reset": "Back to Rohan’s numbers"
+                }
               }
             ]
           }
@@ -756,7 +1071,89 @@
                 "script": "PFG_M01-1_V05_Where_Do_You_Stand",
                 "required": true
               }
-            ]
+            ],
+            "story": {
+              "title": "So, did I pass?",
+              "chat": [
+                {
+                  "who": "arnav",
+                  "text": "I wrote all my numbers on one page. Is my score good?"
+                },
+                {
+                  "who": "thomas",
+                  "text": "There’s no score. Read it like a health report."
+                },
+                {
+                  "who": "arnav",
+                  "text": "Where do I start?"
+                },
+                {
+                  "who": "thomas",
+                  "text": "With this month. Then savings, debts and net worth. Let’s read two."
+                }
+              ],
+              "next": "Read Meena’s page",
+              "heading": "Two pages, read calmly",
+              "bars": [
+                "Savings",
+                "One month’s costs"
+              ],
+              "steps": [
+                {
+                  "say": "This month: Meena has ₹6,000 left, as she does every month.",
+                  "lines": [
+                    {
+                      "text": "Meena’s savings",
+                      "bar": 0,
+                      "amount": 70000
+                    },
+                    {
+                      "text": "Meena’s costs in a month",
+                      "bar": 1,
+                      "amount": 29000
+                    }
+                  ],
+                  "next": "Next, her savings"
+                },
+                {
+                  "say": "Savings: her ₹70,000 could cover more than two months of costs.",
+                  "lines": [],
+                  "next": "Then debts and net worth"
+                },
+                {
+                  "say": "Debts and net worth: she owes nothing, and her net worth is ₹1,90,000.",
+                  "lines": [],
+                  "next": "Now read Rohan’s page"
+                },
+                {
+                  "say": "This month: Rohan is ₹2,000 short, as he is every month.",
+                  "fresh": true,
+                  "lines": [
+                    {
+                      "text": "Rohan’s bank balance",
+                      "bar": 0,
+                      "amount": 10000
+                    },
+                    {
+                      "text": "Rohan’s costs in a month",
+                      "bar": 1,
+                      "amount": 82000
+                    }
+                  ],
+                  "next": "Next, his savings"
+                },
+                {
+                  "say": "Savings: his ₹10,000 would last less than a week.",
+                  "lines": [],
+                  "next": "Then debts and net worth"
+                },
+                {
+                  "say": "Net worth: −₹90,000. It’s not a verdict. He could first look at where his month goes.",
+                  "lines": [],
+                  "next": "See the main points"
+                }
+              ]
+            }
           },
           {
             "type": "quiz",

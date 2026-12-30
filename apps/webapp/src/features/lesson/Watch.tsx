@@ -1,11 +1,8 @@
 import { rupees } from '@pfg/brand'
 import type { LessonPage, Story } from '@pfg/contracts'
 import { type ReactNode, useState } from 'react'
-import arnav from './art/face-arnav.svg'
-import gurpreet from './art/face-gurpreet.svg'
 import { Bars } from './Bars'
-
-const FRIENDS = { arnav: { name: 'Arnav', face: arnav }, gurpreet: { name: 'Gurpreet', face: gurpreet } }
+import { FRIENDS } from './friends'
 
 type WatchProps = { lesson: LessonPage; part: number; go: (part: number) => void; done: () => void }
 /** The friends' chat, then their numbers, then the main points: one on the screen at a time. A video takes the place of the numbers. */

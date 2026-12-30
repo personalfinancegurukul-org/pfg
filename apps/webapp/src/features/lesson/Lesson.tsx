@@ -53,8 +53,12 @@ function Steps({ lesson: l }: { lesson: LessonPage }) {
     <main className="ls">
       <div className={step || part ? 'ls-top ls-short' : 'ls-top'}>
         <Link to="/">Back to your road</Link>
+        <div className="ls-at">
+          <b>Lesson {l.number} of {l.module.lessons}</b>
+          <span aria-hidden="true">{Array.from({ length: l.module.lessons }, (_, i) => <i key={i} className={i < l.number ? 'on' : undefined} />)}</span>
+        </div>
         <h1>{l.title}</h1>
-        <p>Lesson {l.number} of {l.module.lessons} in “{l.module.title}”{l.minutes && <>. About {l.minutes}&nbsp;minutes</>}.{finished && ' You’ve finished it before.'}</p>
+        <p>In “{l.module.title}”{l.minutes && <>. About {l.minutes}&nbsp;minutes</>}.{finished && ' You’ve finished it before.'}</p>
         <ol aria-label="Steps in this lesson">
           {steps.map((s, i) => <li key={s} className={i < step ? 'done' : undefined} aria-current={i === step ? 'step' : undefined}><i>{i < step ? '✓' : i + 1}</i><span>{s}</span></li>)}
         </ol>

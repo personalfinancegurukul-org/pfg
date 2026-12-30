@@ -24,6 +24,16 @@ export type OverviewModule = {
   lessons: { id: string; title: string; minutes: number | null; done: boolean }[]
 }
 
+/** GET /api/v1/learn/progress. What this person has done, for My Progress. */
+export type MyProgress = {
+  days: number // days they learned
+  next: Overview['next']
+  modules: { id: string; number: string; title: string; lessons: LessonProgress[] }[] // the open ones
+  places: { id: string; name: string; lessons: number; done: number }[]
+}
+/** right counts questions they got fully right in their best try. */
+export type LessonProgress = { id: string; title: string; minutes: number | null; done: boolean; questions: number; answered: number; right: number }
+
 /** GET /api/v1/learn/lessons/:id. Holds no answers. Answers 404 while its module is closed. */
 export type LessonPage = {
   id: string
@@ -46,7 +56,7 @@ export type LessonPage = {
 /** A chat between two friends, then numbers to tap through until the video is ready. `bar` is 0 for the first bar, 1 for the second. */
 export type Story = {
   title: string
-  chat: { who: 'arnav' | 'gurpreet'; text: string }[]
+  chat: { who: 'arnav' | 'meera' | 'farida' | 'gurpreet' | 'thomas'; text: string }[] // the lead speaks first, then one helper
   next: string // each `next` is the words on the button
   heading: string
   bars: [string, string]

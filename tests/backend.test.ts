@@ -98,11 +98,30 @@ test('every lesson of an open module can be finished', async (t) => {
   assert.equal((await get('/')).next, null)
 })
 
-test('a lesson brings its story and tool, and one without them still opens', async (t) => {
+test('a lesson brings its story and tool, and one without a tool still opens', async (t) => {
   const { get } = await start(t)
   const worth = await get('/lessons/net-worth')
   const pile = (bar: number) => worth.play.inputs.reduce((n: number, x: any) => n + (x.bar === bar ? x.start : 0), 0)
   assert.deepEqual([pile(0), pile(1), worth.story.chat.length, worth.playgrounds], [420000, 510000, 4, []])
-  const cash = await get('/lessons/cash-flow')
-  assert.deepEqual([cash.story, cash.play, cash.playgrounds.length], [null, null, 1])
+  const buckets = await get('/lessons/four-buckets')
+  assert.deepEqual([buckets.play, buckets.playgrounds.length], [null, 1])
+})
+
+test('My Progress counts lessons, right answers and days for one person', async (t) => {
+  const { db, get, answer } = await start(t)
+  const empty = await get('/progress')
+  assert.deepEqual([empty.days, empty.modules[0].lessons[0].answered, empty.places.length], [0, 0, 6])
+
+  await answer('financial-health/questions/sort-1', [0, 1, 0, 0]) // partly right doesn't count as right
+  for (const [q, a] of [['q1', 1], ['q2', 1], ['q3', 0]] as const) await answer(`financial-health/questions/${q}`, [a])
+  await answer('net-worth/questions/q1', [1])
+  await db.query("update pfg_progress.item_progress set done_at = '2026-12-28T19:00:00Z', updated_at = '2026-12-28T19:00:00Z' where item_id = 'q2'") // 00:30 on the 29th in India
+  await db.query("update pfg_progress.item_progress set done_at = '2026-12-29T10:00:00Z', updated_at = '2026-12-29T10:00:00Z' where item_id <> 'q2'") // also the 29th
+
+  const now = await get('/progress')
+  const [first, , worth] = now.modules[0].lessons
+  assert.deepEqual([first.done, first.questions, first.answered, first.right], [true, 4, 4, 2])
+  assert.deepEqual([worth.done, worth.answered, worth.right], [false, 1, 1])
+  assert.deepEqual([now.days, now.places[0].done, now.places[0].lessons, now.next.lessonId], [1, 1, 51, (await get('/')).next.lessonId])
+  assert.equal((await get('/progress', ravi)).places[0].done, 0, 'nobody else sees it')
 })

@@ -20,7 +20,7 @@ export type Stage =
 /** A chat between two friends, then numbers to tap through until the video is ready. `bar` is 0 for the first bar, 1 for the second. */
 export type Story = {
   title: string
-  chat: { who: 'arnav' | 'gurpreet'; text: string }[]
+  chat: { who: 'arnav' | 'meera' | 'farida' | 'gurpreet' | 'thomas'; text: string }[] // the lead speaks first, then one helper
   next: string // each `next` is the words on the button
   heading: string
   bars: [string, string]

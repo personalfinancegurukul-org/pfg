@@ -2,8 +2,7 @@ import type { LessonPage, Marked, Question } from '@pfg/contracts'
 import { useQueryClient } from '@tanstack/react-query'
 import { useEffect, useRef, useState } from 'react'
 import { check, remember } from './api'
-import arnav from './art/full-arnav.svg'
-import gurpreet from './art/full-gurpreet.svg'
+import { FRIENDS } from './friends'
 
 /** One question at a time. The backend marks and saves each one, and gives the reason. */
 export function Quiz({ lesson, finish, done }: { lesson: LessonPage; finish: string; done: (score: number) => void }) {
@@ -21,6 +20,7 @@ export function Quiz({ lesson, finish, done }: { lesson: LessonPage; finish: str
       key={list[at].id}
       lessonId={lesson.id}
       question={list[at]}
+      friend={(list[at].type === 'sort' && lesson.story?.chat[1].who) || 'arnav'} // the lesson's helper asks the sorting question
       count={`Question ${all.indexOf(list[at]) + 1} of ${all.length}`}
       after={at === list.length - 1 ? finish : 'Next question'}
       next={(right) => {
@@ -33,8 +33,8 @@ export function Quiz({ lesson, finish, done }: { lesson: LessonPage; finish: str
   )
 }
 
-type AskProps = { lessonId: string; question: Question; count: string; after: string; next: (right: boolean) => void }
-function Ask({ lessonId, question: q, count, after, next }: AskProps) {
+type AskProps = { friend: keyof typeof FRIENDS; lessonId: string; question: Question; count: string; after: string; next: (right: boolean) => void }
+function Ask({ friend, lessonId, question: q, count, after, next }: AskProps) {
   const rows = q.type === 'sort' ? q.items : [q.question]
   const choices = q.type === 'sort' ? q.choices : q.options
   const [picked, setPicked] = useState<(number | undefined)[]>(() => rows.map(() => undefined))
@@ -67,7 +67,7 @@ function Ask({ lessonId, question: q, count, after, next }: AskProps) {
 
   return (
     <>
-      <img className="ls-friend" src={q.type === 'sort' ? gurpreet : arnav} alt="" />
+      <img className="ls-friend" src={FRIENDS[friend].full} alt="" />
       <p className="ls-count">{count}</p>
       <h2 ref={heading} tabIndex={-1}>{q.question}</h2>
       {q.type === 'sort' && <p className="note">{q.hint} Pick one for each.</p>}

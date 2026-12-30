@@ -24,6 +24,13 @@ export function isDone(l: Lesson, items: Item[]) {
   return questions.length > 0 && questions.every((q) => items.some((i) => i.lessonId === l.id && i.itemId === q.id))
 }
 
+/** How many questions a lesson has, how many they answered, and how many they got fully right in their best try. */
+export function countOf(l: Lesson, items: Item[]) {
+  const questions = quizOf(l).flatMap(question)
+  const answered = items.filter((i) => i.lessonId === l.id && questions.some((q) => q.id === i.itemId))
+  return { questions: questions.length, answered: answered.length, right: answered.filter((i) => i.score === 100).length }
+}
+
 export function lessonPage(id: string, items: Item[]): LessonPage | undefined {
   const found = find(id)
   if (!found) return undefined
