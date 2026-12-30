@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
-import { GUIDES, type Slug } from '@/lib/guides'
+import { GUIDES, recommend, type Slug } from '@/lib/guides'
 import { SITE } from '@/lib/share'
-import { Curve, Footer, Nav } from './Site'
+import { GuideFrame } from './GuideFrame'
 
 export const guideMeta = (slug: Slug): Metadata => ({ title: GUIDES[slug].title, description: GUIDES[slug].about })
 
@@ -21,35 +21,18 @@ export function Guide({ slug, answer, demo, next, children }: { slug: Slug; answ
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(forSearch) }} />
-      <header className="nv top">
-        <div className="w">
-          <Nav />
-          <div className="hg hs">
-            <div>
-              <Link className="gx" href="/guides"><span aria-hidden="true">✕</span> Close, see all guides</Link>
-              <h1>{title.slice(0, -end.length)}<em>{end}</em></h1>
-              <p className="lead">{answer}</p>
-            </div>
-            {demo}
-          </div>
+      <GuideFrame here={slug} recommended={recommend(slug, next)}>
+        <div className="gp nv">
+          <Link className="gx" href="/guides"><span aria-hidden="true">✕</span> Close, see all guides</Link>
+          <h1>{title.slice(0, -end.length)}<em>{end}</em></h1>
+          <p className="lead">{answer}</p>
+          {demo}
         </div>
-        <Curve fill="#fff" />
-      </header>
-      <main className="w prv gd">
-        {children}
-        <section>
-          <h2>What about the rest of your money?</h2>
-          <p>My Finance Check shows what to fix first. It takes 5 minutes, and your answers stay in your browser.</p>
-          <div className="cta"><Link className="btn" href="/finance-check">Check my finances</Link><Link href="/finance-check#sample">See a sample result</Link></div>
-        </section>
-        <section>
-          <h2>Read next</h2>
-          <ul>{next.map((s) => <li key={s}><Link href={`/guides/${s}`}>{GUIDES[s].title}</Link></li>)}<li><Link href="/guides">All money guides</Link></li></ul>
-        </section>
-        <small>For learning only. Not investment advice. Rules are as of December 2026 and can change.</small>
-      </main>
-      <Curve fill="var(--navy)" />
-      <Footer />
+        <div className="prv gd">
+          {children}
+          <small>For learning only. Not investment advice. Rules are as of December 2026 and can change.</small>
+        </div>
+      </GuideFrame>
     </>
   )
 }

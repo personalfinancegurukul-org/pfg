@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs'
 import test from 'node:test'
 import { ARTICLES } from './articles/index.ts'
 import { GROUPS } from './group-names.ts'
-import { GUIDES } from './guides.ts'
+import { GUIDES, recommend } from './guides.ts'
 import { extraCost, monthly, once, pot, sweep, youPay } from './guide-sums.ts'
 
 const near = (a: number, b: number) => assert.ok(Math.abs(a - b) <= Math.abs(b) * 0.005, `${a} is not about ${b}`)
@@ -85,4 +85,11 @@ test('sums in the articles are right', () => {
   assert.equal(800000 - 67240 - 50400, 682360)
   assert.equal(9e5 * .074 / 12, 5550)
   assert.equal(10e5 * .082 / 4, 20500)
+})
+test('recommended guides start with the chosen ones and never repeat', () => {
+  for (const [slug, a] of Object.entries(ARTICLES)) {
+    const list = recommend(slug, a.next)
+    assert.deepEqual(list.slice(0, a.next.length), a.next, slug)
+    assert.ok(!list.includes(slug) && new Set(list).size === list.length && list.length >= 3, slug)
+  }
 })

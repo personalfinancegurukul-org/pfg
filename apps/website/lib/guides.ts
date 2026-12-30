@@ -20,3 +20,6 @@ const PAGES = {
 } satisfies Record<string, Card>
 export const GUIDES: Record<string, Card> = { ...PAGES, ...ARTICLES }
 export type Slug = string
+/** Five guides to read after this one: the chosen ones first, then others on its topic. */
+export const recommend = (slug: Slug, next: Slug[]) =>
+  [...new Set([...next, ...Object.keys(GUIDES).filter((s) => s !== slug && GUIDES[s].group === GUIDES[slug].group)])].slice(0, 5)

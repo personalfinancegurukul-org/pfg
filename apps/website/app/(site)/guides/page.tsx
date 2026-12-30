@@ -1,9 +1,11 @@
 import type { Metadata } from 'next'
+import { GuideFrame } from '@/components/GuideFrame'
 import { GuideList } from '@/components/GuideList'
-import { Curve, Footer, Nav } from '@/components/Site'
 import { GUIDES } from '@/lib/guides'
 
 const tiles = Object.entries(GUIDES).map(([slug, { group, title, art, about }]) => ({ slug, group, title, art, line: about.split('. ')[0].replace(/\.$/, '') + '.' }))
+// Good first reads for anyone
+const START = ['track-your-spending', 'emergency-fund', 'check-all-nominees', 'bank-app-settings', 'money-checklist']
 
 export const metadata: Metadata = {
   title: 'Money guides in simple words',
@@ -12,22 +14,12 @@ export const metadata: Metadata = {
 
 export default function Guides() {
   return (
-    <>
-      <header className="nv top">
-        <div className="w">
-          <Nav />
-          <div className="crumb gh">
-            <h1>Money guides. <em>One question each.</em></h1>
-            <p className="lead">Short answers, something to try and no hard words. Free, with nothing to sign up for.</p>
-          </div>
-        </div>
-        <Curve fill="#fff" />
-      </header>
-      <main className="w">
-        <GuideList tiles={tiles} />
-      </main>
-      <Curve fill="var(--navy)" />
-      <Footer />
-    </>
+    <GuideFrame recommended={START}>
+      <div className="gp nv">
+        <h1>Money guides. <em>One question each.</em></h1>
+        <p className="lead">Short answers, something to try and no hard words. Free, with nothing to sign up for.</p>
+      </div>
+      <GuideList tiles={tiles} />
+    </GuideFrame>
   )
 }
