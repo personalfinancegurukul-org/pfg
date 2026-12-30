@@ -16,6 +16,10 @@ PersonalFinanceGurukul: an India-first platform that teaches adults (18+) about 
 
 `docs/design/v9` is the reference for how every page looks.
 
+## Branches
+
+`master` is the source of truth (the user, 30 December 2026): work there. `new-platform` was joined into it that day, so it has the website, web app and backend too. `master-backup-2026-12-30` keeps `master` as it was before. A push to `master` publishes the live site, so push only when the user asks.
+
 ## Sources, in order
 
 1. `docs/product-flow/overall_roadmap.html` is the source of truth for content (6 levels, 48 modules, 397 topics, 42 tools). It and `module_phase_1.html` are the user's originals: never edit them. `docs/design/source/roadmap_text.txt` is the roadmap as searchable text.
