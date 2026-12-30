@@ -1,0 +1,121 @@
+import type { Article } from './index.ts'
+import { PAPERS, PREPAY } from './links.ts'
+
+export const home: Record<string, Article> = {
+  'before-you-buy-a-flat': {
+    group: 'home', title: 'Buying a flat: costs and checks', end: 'costs and checks', art: 'place-4', covers: 'T123 T126 T132',
+    about: 'A ₹60 lakh flat can cost ₹70 lakh or more. See stamp duty, GST and the other costs, and the papers to check before you pay a rupee.',
+    answer: 'The price isn’t the price. **Add 10% to 20%** for stamp duty, GST, fees and making it liveable. And check the papers before you pay even a small “booking” amount.',
+    demo: { ask: 'A flat for ₹60 lakh. A made-up example.', picks: [
+      { button: 'Government', says: 'About ₹4.2 lakh', list: ['Stamp duty and registration, here 7%', 'It differs in each state'], note: 'Some states ask less if a woman is the owner.' },
+      { button: 'If it isn’t finished', says: 'About ₹3 lakh more', list: ['5% GST while it’s being built', '1% for small, low-price homes', 'None once it has its completion certificate'], note: 'Ask what the GST is counted on.' },
+      { button: 'The rest', says: 'About ₹4 lakh', list: ['Agent, lawyer, loan fees', 'Parking, club, deposit for upkeep', 'Lights, cupboards, moving'], note: 'Ask for each one in writing.' },
+      { button: 'Together', says: 'About ₹71.2 lakh', list: ['60 + 4.2 + 3 + 4'], note: 'The bank usually lends only for the price, so the rest is yours to pay.' },
+    ] },
+    parts: [
+      ['Papers to check', { steps: ['Is the project on your state’s RERA website? Read the dates and complaints.', 'Does the seller really own it? Look at the sale deeds back to the first owner.', 'Get the encumbrance certificate, which shows loans on it.', 'Is the building plan approved? Is there a completion certificate?', 'Are property tax, water and upkeep paid?', 'Ask **your own** lawyer to read it all.'] }, 'A bank’s yes to your loan helps, but the bank checks for itself, not for you.'],
+      ['What is stamp duty?', 'A state tax for putting the house in your name. Without it, and without registration, **you’re not the owner by law**. You find the rate on your state’s registration website.'],
+      ['If the price is ₹50 lakh or more', 'You must hold back **1% as TDS** and pay it to the tax office yourself. If the seller lives abroad, the rule is different and it’s much more. Ask a tax expert.'],
+      ['How big is it really?', 'Ask for the **carpet area**: the floor you can walk on. “Super built-up” also counts the stairs and the lobby. Divide the price by the carpet area to compare.'],
+    ],
+    says: ['Farida', 'I compared four flats on one page. The cheapest one was third, once I added everything.'],
+    mistakes: [['Paying a token because “someone else is coming”', 'Someone else is always coming. Read first.'], ['Paying part of it in cash', 'It’s against the law, and you have no proof.']],
+    asks: [['How much can I borrow?', 'Up to 90% of the price for loans up to ₹30 lakh, 80% up to ₹75 lakh and 75% above. Stamp duty isn’t counted.'], ['Is a power of attorney enough?', 'No. You need a registered sale deed.']],
+    sources: [['GST on a flat that isn’t finished, explained by CalcGuru', 'https://calcguru.in/gst-on-under-construction-flat/', ''], ['Home loan limits, explained by Bajaj Finserv (a lender)', 'https://www.bajajfinserv.in/insights/rbi-guidelines-for-home-loan', '']], next: ['encumbrance-certificate', 'rent-or-buy'],
+  },
+  'home-loan-balance-transfer': {
+    group: 'home', title: 'Move your home loan to save money?', end: 'to save money?', art: 'train', covers: 'T124',
+    about: 'A 1% lower rate on ₹25 lakh can save over ₹2.5 lakh in 15 years. See the costs, when it is not worth it, and ask your own bank first.',
+    answer: 'It can be worth it if the rate is clearly lower and **many years are left**. But first ask your own bank for a better rate. That’s one letter and a small fee.',
+    demo: { ask: '₹25 lakh left, 15 years to go, 9.25% now.', picks: [
+      { button: 'Stay', says: 'EMI ₹25,730', list: ['Nothing changes'], note: 'New customers may be paying less than you.' },
+      { button: 'Ask your bank', says: 'At 8.75%: EMI ₹24,986', list: ['You save about ₹1.34 lakh in 15 years', 'Often a small fee'], note: 'A made-up offer. No new papers.' },
+      { button: 'Move', says: 'At 8.25%: EMI ₹24,254', list: ['You save about ₹2.66 lakh in 15 years', 'Take away costs of perhaps ₹30,000'], note: 'Assumed: the rates stay the same.' },
+    ] },
+    parts: [
+      ['What it costs', ['a fee at the new bank', 'a lawyer and a valuer', 'stamp duty on the new loan papers in some states', 'your time, and a few visits'], 'Your old bank **can’t charge you** for leaving, if it’s a floating rate and the loan isn’t for business.'],
+      ['When it isn’t worth it', ['fewer than about five years are left: most of the interest is paid', 'the difference is small, below about 0.5%', 'the new loan starts again at 20 years', 'they want to sell you insurance or a “top-up” with it']],
+      ['Step by step', { steps: ['Ask your bank: “What rate do new customers get? Can I have it?”', 'Get two other offers in writing, with all costs.', 'Compare the **total** for the same number of years.', 'Move, and keep paying the old EMI until it’s closed.', 'Check that your house papers reach the new bank.'] }],
+    ],
+    says: ['Meera', 'I wrote one email: “I’m thinking of leaving.” They found a better rate in two days.'],
+    mistakes: [['Looking only at the EMI', 'With more years, it always gets smaller, and you pay more in all.'], ['Moving for the first year’s low rate', 'Ask what it’s tied to and what comes after.']],
+    asks: [['When do I get my house papers after the last EMI?', 'Within 30 days. If it’s the bank’s fault that it takes longer, it owes you ₹5,000 for each day.'], ['Does moving hurt my credit score?', 'A new loan request shows for a while. It’s small if you pay on time.']],
+    sources: [PREPAY, PAPERS], next: ['prepay-home-loan', 'home-loan-insurance-or-term'],
+  },
+  'home-loan-insurance-or-term': {
+    group: 'home', title: 'Home loan insurance or term plan?', end: 'or term plan?', art: 'place-0', covers: 'T125',
+    about: 'Loan insurance pays the bank and shrinks with the loan. A term plan pays your family and stays the same. You do not have to buy the bank’s.',
+    answer: 'Both can clear the loan if you die. Loan insurance **pays the bank, and gets smaller** as the loan does. A term plan **pays your family, and stays the same**. Compare the price of both.',
+    demo: { ask: 'A ₹40 lakh loan. You die after ten years, with ₹28 lakh left.', picks: [
+      { button: 'Loan insurance', says: 'The bank gets about ₹28 lakh.', list: ['The house is free', 'The family usually gets nothing on top'], note: 'A made-up example.' },
+      { button: 'Term plan, ₹40 lakh', says: 'The family gets ₹40 lakh.', list: ['They can pay the ₹28 lakh', '₹12 lakh is left to live on'], note: 'And you can take it with you to another bank.' },
+      { button: 'Nothing', says: 'The family owes the EMI or loses the house.', list: ['They may have to sell it in a hurry'], note: 'One of the two is far better than none.' },
+    ] },
+    parts: [
+      ['“You have to buy it with the loan”', 'Ask for that in writing. You need to protect the loan, but you **don’t have to buy it from the bank**. If you already have enough life cover, show it.'],
+      ['Look at the price properly', { steps: ['Is it paid once, at the start?', 'Is it added to the loan? Then you pay interest on it for 20 years.', 'What happens if you pay the loan off early? Do you get part of it back?', 'Ask for the price of a term plan for the same amount and years.'] }, '₹80,000 added to a 20-year loan at 8.5% costs about ₹1,66,600 in the end.'],
+      ['When loan insurance makes sense', 'If a term plan is refused or very expensive because of your health, the bank’s group cover may still take you. Read what’s not covered.'],
+    ],
+    says: ['Thomas', 'I wanted my wife to have the money and the choice. So, a term plan.'],
+    mistakes: [['Finding it on the loan paper afterwards', 'Read each fee before you sign. You have 30 days to give a new policy back.'], ['Mixing it up with house insurance', 'That one is for fire and floods. It’s cheap, and you need it as well.']],
+    asks: [['We’re two borrowers. Who needs cover?', 'Both, for the part each one pays.'], ['Can the bank take the term money?', 'Only if you signed the policy over to it. Otherwise it goes to your nominee.']],
+    sources: [['Is home loan insurance compulsory? (TaxGuru)', 'https://taxguru.in/finance/home-loan-insurance-mandatory-rbi-guidelines-2026.html', '2026']], next: ['term-or-endowment', 'loans-after-death'],
+  },
+  'rent-or-buy': {
+    group: 'home', title: 'Rent or buy a home: which is better?', end: 'which is better?', art: 'evening', covers: 'T127',
+    about: 'Compare the money you never see again, not rent with EMI. A ₹60 lakh example, and five questions that matter more than the sums.',
+    answer: 'Neither is always better. If you’ll stay **less than about seven years**, renting often wins. If you’ll stay long and can pay the EMI easily, buying can be right.',
+    demo: { ask: 'The same flat: ₹60 lakh to buy, ₹15,000 to rent.', picks: [
+      { button: 'Rent', says: '₹1,80,000 a year is gone.', list: ['₹15,000 × 12', 'You keep your ₹12 lakh and can move'], note: 'The rent will rise over the years.' },
+      { button: 'Buy', says: 'About ₹4,58,000 is gone in the first year.', list: ['Interest: about ₹4,05,000', 'Upkeep and tax: about ₹53,000'], note: '₹48 lakh loan at 8.5% for 20 years. EMI about ₹41,660. Stamp duty not counted.' },
+      { button: 'Later on', says: 'Buying gets better each year.', list: ['Interest falls, rent rises', 'The house may gain value, or not'], note: 'Nobody can promise that prices go up.' },
+    ] },
+    parts: [
+      ['Compare the right things', 'Don’t compare rent with the EMI. Part of the EMI comes back to you as a house. Compare **what you never see again**: rent on one side, interest, upkeep, tax and stamp duty on the other.'],
+      ['Five questions before the sums', { steps: ['Will I live in this city for seven years or more?', 'Is my job steady enough for 20 years of EMIs?', 'Do I still have emergency money after the down payment?', 'Is the EMI under a third of what reaches my bank?', 'Do I want to look after a house?'] }],
+      ['“Rent is money thrown away”', 'You get something for it: a roof, and the freedom to go. Interest is also money you never see again. Renting is only a waste if you don’t save the difference.'],
+    ],
+    says: ['Gurpreet', 'I rent. My aunt asks each Diwali when I’ll buy. I ask her each Diwali for the down payment.'],
+    mistakes: [['Buying because everyone does', 'Their job, their city, their parents’ money. Not yours.'], ['Using all your savings for the down payment', 'The first broken pipe then goes on a card.']],
+    asks: [['Don’t I save tax with a home loan?', 'For the house you live in, mostly only in the old tax system. Don’t buy for that.'], ['Is a plot better?', 'It has its own risks: papers, fences and no rent. Check it even more carefully.']],
+    sources: [], next: ['before-you-buy-a-flat', 'prepay-home-loan'],
+  },
+  'encumbrance-certificate': {
+    group: 'home', title: 'What is an encumbrance certificate?', end: 'certificate?', art: 'style-3', covers: 'T128',
+    about: 'It shows registered sales and loans on a property. See how to get one from your state, how to read it, and what it does not show.',
+    answer: 'It’s a list of **registered sales and loans** on a property. If it shows a loan that isn’t closed, the house isn’t free yet. Get it before you pay.',
+    demo: { ask: 'What does it say?', picks: [
+      { button: 'Nothing found', says: 'Good, but not enough.', list: ['No registered deals in those years', 'Ask for a longer time: 13 to 30 years'], note: 'It doesn’t show what was never registered.' },
+      { button: 'Sold twice', says: 'Read each name.', list: ['Does each seller appear as the buyer before?', 'A gap needs an answer'], note: 'Show it to your lawyer.' },
+      { button: 'A loan', says: 'Ask for proof that it’s paid.', list: ['The bank’s letter that nothing is due', 'And the entry that closes it'], note: 'If it’s still running, pay through the bank, not the seller.' },
+    ] },
+    parts: [
+      ['How to get it', { steps: ['Find your state’s registration website. Many give it online.', 'Enter the district, the office, and the survey or flat number.', 'Choose the years.', 'Pay the small fee.', 'Compare the address and the size with the sale deed.'] }, 'If it isn’t online in your state, go to the sub-registrar’s office where the house is. Names differ: some states call it a search report or Index II.'],
+      ['What it doesn’t show', ['loans or promises that weren’t registered', 'family fights and court cases', 'unpaid property tax or upkeep', 'whether the building was allowed']],
+      ['So check these too', 'The sale deeds back to the first owner, a search for court cases, tax receipts and the RERA website. A lawyer’s report costs a small part of the price.'],
+    ],
+    says: ['Farida', 'The seller said “no loan”. The paper said “loan”. I believed the paper.'],
+    mistakes: [['Taking the copy the seller gives you', 'Get your own. It’s cheap.'], ['Asking only for the last few years', 'Old loans and old owners matter.']],
+    asks: [['I’ve paid off my loan. Do I need one?', 'Yes. Check that the bank’s claim is gone. The bank must take it off within 30 days after full payment.'], ['Is it proof that someone owns the house?', 'No. The registered sale deed and the chain behind it are.']],
+    sources: [PAPERS], next: ['before-you-buy-a-flat', 'joint-property-after-death'],
+  },
+  'joint-property-after-death': {
+    group: 'home', title: 'Joint house: what if one owner dies?', end: 'one owner dies?', art: 'road-5', covers: 'T129',
+    about: 'Usually the share goes to that person’s heirs, not to the other owner. See an example with a couple, the papers, and what to do now.',
+    answer: 'The other owner usually **doesn’t get it all**. The share of the person who died goes to **their** heirs, or to whoever is in their will. Many couples don’t know this.',
+    demo: { ask: 'A couple own a flat, half each. The husband dies without a will.', picks: [
+      { button: 'Wife, two children', says: 'Wife 4/6, children 1/6 each.', list: ['She keeps her own half', 'His half is shared by three'], note: 'An example under Hindu law, if his mother isn’t alive. Other laws differ.' },
+      { button: 'His mother is alive', says: 'She gets a share too.', list: ['His half is shared by four', 'The wife then has 5/8 of the flat'], note: 'An example under Hindu law.' },
+      { button: 'There’s a will', says: 'His half goes as he wrote.', list: ['It can go to his wife alone', 'He can only give his own half'], note: 'This is why a will matters.' },
+    ] },
+    parts: [
+      ['Is it always like this?', 'Unless the deed clearly says that the last one alive gets everything. That’s rare in India. **Read your deed**, or ask a lawyer to.'],
+      ['What the family does', { steps: ['Get the death certificate and the sale deed.', 'Find out who the heirs are. There may be a will.', 'If the others want to give up their share, they sign a registered release deed.', 'Change the name in the city’s or village’s records (mutation).', 'Tell the housing society and the bank.'] }, 'A nominee in the housing society looks after the flat for the heirs. That alone doesn’t make them the owner.'],
+      ['Do this now', ['Both of you write a will.', 'Check whose names are on the deed, and with which share.', 'Keep the papers in the family folder.']],
+    ],
+    says: ['Thomas', 'My wife said, “It’s our house.” The lawyer said, “Half.” We made two wills that week.'],
+    mistakes: [['Selling before all heirs have signed', 'One missing signature can stop the sale years later.'], ['Thinking mutation makes you the owner', 'It’s for paying tax. The deed, the will and the law decide.']],
+    asks: [['What if there’s a home loan?', 'It goes on. See our guide on loans after a death.'], ['Is the law the same for everyone?', 'No. It depends on religion and sometimes on the state. Ask a lawyer about your family.']],
+    sources: [['Joint owners in Indian law, explained by iPleaders (a law blog)', 'https://blog.ipleaders.in/joint-tenancy-vs-tenancy-in-common-in-india/', '']], next: ['nominee-or-legal-heir', 'make-a-simple-will'],
+  },
+}

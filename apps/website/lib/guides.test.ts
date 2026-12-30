@@ -43,7 +43,7 @@ test('articles link to real guides and official pages', () => {
   for (const [slug, a] of Object.entries(ARTICLES)) {
     assert.ok(!existsSync(`app/(site)/guides/${slug}`), `${slug} has two pages`)
     assert.ok(a.next.length && a.next.every((n) => n in GUIDES && n !== slug), `${slug}: ${a.next}`)
-    assert.ok(a.sources.length && a.sources.every(([, link]) => link.startsWith('https://')), slug)
+    assert.ok(a.sources.every(([, link]) => link.startsWith('https://')), slug)
     assert.ok(!a.says || existsSync(`public/art/face-${a.says[0].toLowerCase()}.svg`), slug)
   }
 })
@@ -56,4 +56,33 @@ test('credit card bill of ₹20,000 at 3.5% a month', () => {
   for (let i = 0; i < 12; i++) { owed *= 1.035; paid += owed * 0.05; owed *= 0.95 }
   near(owed, 16300)
   near(paid, 11300)
+})
+// Topics the first guides in lib/guides.ts answer
+const FIRST = 'T001 T004 T006 T009 T021 T022 T023 T025 T030 T058 T059 T073 T074 T080 T095 T144 T146'
+test('every one of the 150 topics has a guide', () => {
+  const done = [FIRST, ...Object.values(ARTICLES).map((a) => a.covers)].join(' ').split(' ')
+  const missing = Array.from({ length: 150 }, (_, i) => `T${String(i + 1).padStart(3, '0')}`).filter((t) => !done.includes(t))
+  assert.deepEqual(missing, [])
+})
+test('sums in the articles are right', () => {
+  const emi = (loan: number, rate: number, months: number) => (loan * rate / 12) / (1 - (1 + rate / 12) ** -months)
+  const newTax = (income: number) => income <= 12e5 ? 0 : 1.04 * [0, .05, .1, .15, .2, .25, .3].reduce((sum, rate, i) => sum + rate * Math.max(0, Math.min(income, i < 6 ? (i + 1) * 4e5 : income) - i * 4e5), 0)
+  const yearly = (amount: number, rate: number, years: number) => amount * ((1 + rate) ** years - 1) / rate * (1 + rate)
+  const near = (got: number, said: number, by: number) => assert.ok(Math.abs(got - said) <= by, `${got}, article says ${said}`)
+  near(emi(30e5, .085, 240), 26035, 1)
+  near(emi(1e5, .14, 12) * 12, 107700, 60)
+  near(emi(1e5, .14, 36), 3420, 5)
+  near(emi(3e4, .16, 12) * 12, 32660, 10)
+  near(emi(25e5, .0925, 180), 25730, 1)
+  near(emi(25e5, .0825, 180), 24254, 1)
+  near(emi(48e5, .085, 240), 41660, 10)
+  near(newTax(1425000), 97500, 1)
+  near(newTax(1525000) - newTax(1425000), 15600, 1)
+  near(newTax(3025000) - newTax(2925000), 31200, 1)
+  near(yearly(60000, .071, 15), 16.3e5, 5000)
+  near(yearly(60000, .065 * .792, 15), 13.8e5, 5000)
+  near(yearly(60000, .082, 15) * 1.082 ** 6, 28.7e5, 5000)
+  assert.equal(800000 - 67240 - 50400, 682360)
+  assert.equal(9e5 * .074 / 12, 5550)
+  assert.equal(10e5 * .082 / 4, 20500)
 })

@@ -29,12 +29,12 @@ export default async function ArticlePage({ params }: Props) {
       ))}
       <section><h2>Mistakes to avoid</h2><Taps items={a.mistakes} /></section>
       <section><h2>Questions people ask</h2><Taps items={a.asks} /></section>
-      <section>
+      {a.sources.length > 0 && <section>
         <h2>Where these rules come from</h2>
         <p>We read these pages on 30 December 2026:</p>
         <ul>{a.sources.map(([name, link, date]) => <li key={link}><a href={link}>{name}</a>{date && ` (${date})`}</li>)}</ul>
         <p>This is general information, not legal or tax advice.</p>
-      </section>
+      </section>}
     </Guide>
   )
 }

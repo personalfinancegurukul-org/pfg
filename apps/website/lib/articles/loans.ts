@@ -4,7 +4,7 @@ const CARDS: [string, string, string] = ['RBI: rules for credit cards and debit 
 
 export const loans: Record<string, Article> = {
   'credit-card-minimum-due': {
-    group: 'loans', title: 'Minimum due: the credit card trap', end: 'the credit card trap', art: 'evening',
+    group: 'loans', title: 'Minimum due: the credit card trap', end: 'the credit card trap', art: 'evening', covers: 'T063',
     about: 'Paying only the minimum keeps the late fee away, but interest runs on the rest and on new spending. See the cost of a ₹20,000 bill.',
     answer: 'The minimum keeps the late fee away. **It doesn’t stop the interest.** The rest of the bill keeps growing, and even new spending starts to cost interest. Tap to compare.',
     demo: { ask: 'Your bill is ₹20,000. What do you pay?', picks: [
@@ -25,7 +25,7 @@ export const loans: Record<string, Article> = {
     next: ['missed-card-payment', 'compound-interest'],
   },
   'missed-card-payment': {
-    group: 'loans', title: 'Missed a credit card payment?', end: 'card payment?', art: 'style-1',
+    group: 'loans', title: 'Missed a credit card payment?', end: 'card payment?', art: 'style-1', covers: 'T064',
     about: 'Pay it today. Up to three days late, the bank can’t charge a late fee or report you. See what happens after that and how to stop it.',
     answer: 'Pay it today, even a part. **If you’re three days late or less**, the bank can’t charge a late fee or report you for it. Tap to see where you stand.',
     demo: { ask: 'How late are you?', picks: [
@@ -45,7 +45,7 @@ export const loans: Record<string, Article> = {
     next: ['credit-card-minimum-due', 'close-credit-card'],
   },
   'close-credit-card': {
-    group: 'loans', title: 'Should you close an old credit card?', end: 'old credit card?', art: 'learn',
+    group: 'loans', title: 'Should you close an old credit card?', end: 'old credit card?', art: 'learn', covers: 'T065 T066',
     about: 'If it has a yearly fee you don’t use, probably. If it’s free and old, maybe not. See how to decide and how fast the bank must close it.',
     answer: 'It depends on what it costs you. If you ask, the bank must close it **within seven working days**, once your dues are paid. Tap what fits your card.',
     demo: { ask: 'What is your old card like?', picks: [

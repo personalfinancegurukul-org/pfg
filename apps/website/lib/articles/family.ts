@@ -7,7 +7,7 @@ const BANK: [string, string, string] = ['RBI: nominees for accounts and lockers'
 
 export const family: Record<string, Article> = {
   'ppf-nominee': {
-    group: 'family', title: 'PPF nominee: why you need one', end: 'why you need one', art: 'grow',
+    group: 'family', title: 'PPF nominee: why you need one', end: 'why you need one', art: 'grow', covers: 'T003',
     about: 'You can name up to four people for your PPF. Without a nominee, a family may need a court paper for more than ₹5 lakh. See how it works.',
     answer: 'You can name up to **four people** for your PPF. Without a nominee, your family may need a paper from a court. After 15 years of saving, that’s a hard way to end. Tap to compare.',
     demo: { ask: 'Is there a nominee on the PPF?', picks: [
@@ -27,7 +27,7 @@ export const family: Record<string, Article> = {
     next: ['nominee-or-legal-heir', 'check-all-nominees'],
   },
   'demat-mutual-fund-nominee': {
-    group: 'family', title: 'Nominee for shares and mutual funds', end: 'and mutual funds', art: 'style-3',
+    group: 'family', title: 'Nominee for shares and mutual funds', end: 'and mutual funds', art: 'style-3', covers: 'T005 T015',
     about: 'You can name up to three people for a demat account or mutual fund. The rules changed on 1 September 2026. See how to add one online.',
     answer: 'You can name up to **three people** for a demat account or a mutual fund folio. You only need their name and how they’re related to you. It’s online, and it takes a few minutes.',
     demo: { ask: 'What kind of account is it?', picks: [
@@ -48,7 +48,7 @@ export const family: Record<string, Article> = {
     next: ['nominee-or-legal-heir', 'mutual-funds'],
   },
   'check-all-nominees': {
-    group: 'family', title: 'Check all your nominees in one go', end: 'in one go', art: 'road-1',
+    group: 'family', title: 'Check all your nominees in one go', end: 'in one go', art: 'road-1', covers: 'T007 T008 T010 T150',
     about: 'Bank, PF, PPF, shares and insurance each have their own nominee. Use this short list to check them all, and see when to change a name.',
     answer: 'One nominee doesn’t cover everything. **Each account, fund and policy has its own.** Tap to see what each one allows, then go down the list once.',
     demo: { ask: 'What are you checking?', picks: [

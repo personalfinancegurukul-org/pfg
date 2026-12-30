@@ -5,7 +5,7 @@ const ARREST: [string, string, string] = ['Home Ministry: alert on “digital ar
 
 export const safe: Record<string, Article> = {
   'money-stolen-from-bank': {
-    group: 'safe', title: 'Money stolen from your bank account?', end: 'your bank account?', art: 'full-arnav-worried',
+    group: 'safe', title: 'Money stolen from your bank account?', end: 'your bank account?', art: 'full-arnav-worried', covers: 'T106 T110',
     about: 'Call your bank and 1930 at once. From 1 January 2027, RBI has new refund rules, and the first five days matter most. See what to do.',
     answer: 'Call your bank and **1930** right now, then read on. From 1 January 2027 there are new refund rules, and **reporting within five days** matters a lot. Tap to see what you could get back.',
     demo: { ask: 'How did the money go?', picks: [
@@ -26,7 +26,7 @@ export const safe: Record<string, Article> = {
     next: ['digital-arrest-scam', 'wrong-upi-payment'],
   },
   'digital-arrest-scam': {
-    group: 'safe', title: 'Digital arrest: it’s always a scam', end: 'it’s always a scam', art: 'style-0',
+    group: 'safe', title: 'Digital arrest: it’s always a scam', end: 'it’s always a scam', art: 'style-0', covers: 'T105',
     about: 'No police officer can arrest you on a video call. See how the trick works, what to say, and what to do if you have already paid.',
     answer: 'A “police officer” on a video call says you’re under arrest and must pay. **It’s a trick, every time.** Nobody can arrest you over a call. Tap to see what to do.',
     demo: { ask: 'Where are you now?', picks: [

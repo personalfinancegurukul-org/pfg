@@ -7,7 +7,7 @@ const tiles = Object.entries(GUIDES).map(([slug, { group, title, art, about }]) 
 
 export const metadata: Metadata = {
   title: 'Money guides in simple words',
-  description: 'Short guides for adults in India: bank nominees, old accounts, UPI, salary, the 50/30/20 rule, emergency fund, compound interest, mutual funds, health insurance and retirement.',
+  description: 'Short guides for adults in India on salary, bank accounts, scams, nominees, insurance, loans, PF and pension, investing, tax, buying a home and government schemes.',
 }
 
 export default function Guides() {
