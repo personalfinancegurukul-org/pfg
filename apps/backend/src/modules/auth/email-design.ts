@@ -42,7 +42,7 @@ export function emailPage(email: Email, origin: string, pictures = `${origin}/em
 
   // Sign-up is the start of the journey, so its road goes across the whole email. The others have a friend beside the words.
   const top = email.kind === 'verify-email'
-    ? row('background:#0B1B32;padding:12px 20px 0', heading, NAVY) + row('background:#0B1B32;padding:0;font-size:0;line-height:0', image(look.picture, 478, look.alt, 'display:block;width:100%;height:auto'), NAVY)
+    ? row('background:#0B1B32;padding:12px 20px 0', heading, NAVY) + row('background:#0B1B32;padding:0;font-size:0;line-height:0', image(look.picture, 558, look.alt, 'display:block;width:100%;height:auto'), NAVY)
     : row('background:#0B1B32;padding:4px 12px 0 20px', table(`<tr>${cell('padding:0 0 10px', heading, 'valign="middle"')}<td width="104" valign="bottom">${image(look.picture, 104, look.alt, 'display:block')}</td></tr>`), NAVY)
 
   const button = (to: string, inside: string) => `<a href="${origin}/learn/${to}" style="display:inline-block;padding:10px 22px;border-radius:99px;background:#087F78;color:#ffffff;font-size:15px;line-height:20px;font-weight:700;text-decoration:none">${inside}</a>`
@@ -51,18 +51,21 @@ export function emailPage(email: Email, origin: string, pictures = `${origin}/em
     ? `<div style="font-size:14px;font-weight:700;color:#4d6176;padding-bottom:10px">Your code</div>${boxes(email.code)}<div style="padding-top:12px">${button(`copy#${email.code}`, `${image('copy', 18, '', 'vertical-align:-4px;margin-right:8px')}Copy code`)}</div><div style="${SMALL};padding-top:10px">Works for <b style="color:#15263A">10 minutes</b>. Don’t share it.</div>`
     : button('log-in', 'Log in')
 
-  const body = table(
+  const mail = table(
     row('background:#0B1B32;padding:14px 20px 0', logo, NAVY) + top +
-    row('padding:18px 20px 12px;font-size:16px;line-height:1.45;color:#15263A', look.line) +
-    row('padding:0 20px', table(row('padding:14px 16px', card), 'background:#E7FAF1;border-radius:14px', 'width="100%" bgcolor="#E7FAF1"')) +
-    row(`padding:12px 20px 14px;${SMALL}`, look.safe) +
-    row(`padding:10px 20px 12px;border-top:1px solid #DCE5EB;${SMALL}`, `<a href="${origin}" style="color:#087F78;font-weight:700;text-decoration:none">${new URL(origin).host}</a>`),
-    'max-width:480px;margin:0 auto;background:#ffffff;border:1px solid #DCE5EB;border-radius:16px;overflow:hidden', 'width="100%" align="center" bgcolor="#ffffff"')
+    row('padding:18px 20px 12px;text-align:center;font-size:16px;line-height:1.45;color:#15263A', look.line) +
+    row('padding:0 20px', table(row('padding:14px 16px;text-align:center', card), 'background:#E7FAF1;border-radius:14px', 'width="100%" bgcolor="#E7FAF1"')) +
+    row(`padding:12px 20px 14px;text-align:center;${SMALL}`, look.safe) +
+    row(`padding:10px 20px 12px;text-align:center;border-top:1px solid #DCE5EB;${SMALL}`, `<a href="${origin}" style="color:#087F78;font-weight:700;text-decoration:none">${new URL(origin).host}</a>`),
+    'max-width:560px;margin:0 auto;background:#ffffff;border:1px solid #DCE5EB;border-radius:16px;overflow:hidden', 'width="100%" align="center" bgcolor="#ffffff"')
+
+  // Mint fills the sides on a computer, so the card doesn't look lost on a wide white screen.
+  const body = table(`<tr><td align="center" style="padding:20px 8px">${mail}</td></tr>`, 'background:#E7FAF1', 'width="100%" bgcolor="#E7FAF1"')
 
   // The hidden line is what an inbox shows after the subject.
   return `<!DOCTYPE html>
 <html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PersonalFinanceGurukul</title></head>
-<body style="margin:0;padding:12px;background:#ffffff"><div style="display:none;max-height:0;overflow:hidden">${'code' in email ? 'It works for 10 minutes.' : 'You can log in with it.'}</div>
+<body style="margin:0;padding:0;background:#E7FAF1"><div style="display:none;max-height:0;overflow:hidden">${'code' in email ? 'It works for 10 minutes.' : 'You can log in with it.'}</div>
 ${body}
 </body></html>
 `
