@@ -35,7 +35,7 @@ export function LogIn({ next }: { next: string }) {
   }
 
   return (
-    <AccountPage title="Welcome back." about="Your road is just as you left it.">
+    <AccountPage title={<>Good to see you <em>again.</em></>} about="Everything is just as you left it." points={['Your place on the road is saved', 'Your points and best scores are safe', 'You can do any finished lesson again']}>
       {step === 'password' ? (
         <form ref={form} method="post" noValidate onSubmit={submit}>
           <h2 ref={heading} tabIndex={-1}>Log in</h2>

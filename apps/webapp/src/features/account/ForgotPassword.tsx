@@ -30,7 +30,7 @@ export function ForgotPassword() {
   }
 
   return (
-    <AccountPage title="It happens to everyone." about="Set a new password and carry on.">
+    <AccountPage title={<>It happens to <em>everyone.</em></>} about="Set a new password and carry on." points={['We email you a 6-digit code', 'You choose a new password', 'Your lessons and points stay safe']}>
       {step === 'email' && (
         <form ref={form} method="post" noValidate onSubmit={sendEmail}>
           <p className="account-step">Step 1 of 2</p>

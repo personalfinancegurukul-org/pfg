@@ -33,7 +33,7 @@ export function SignUp() {
 
   // method="post" keeps the password out of the address if someone sends the form before the page has finished loading.
   return (
-    <AccountPage title="Save your place on the road." about="Carry on from any phone or computer.">
+    <AccountPage title={<>Save your place <em>on the road.</em></>} about="Carry on from any phone or computer.">
       {step === 'details' && (
         <form ref={form} method="post" noValidate onSubmit={submit}>
           <p className="account-step">Step 1 of 2</p>

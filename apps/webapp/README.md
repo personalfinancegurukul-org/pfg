@@ -22,6 +22,7 @@ A page in `routes/_in` sends people to log in first. That only guides them: the 
 | `src/features/NAME/` | One feature: its screens, styles and calls to the backend. Features never import each other |
 | `src/components/` | What several features use: the menu (`LearnBar.tsx`) and the road (`road/`) |
 | `src/lib/` | Small rules used in several places, such as points |
+| `src/art/` | Drawings several pages use. From 900px, log in, sign up and forgot password stand on `street.svg` with `friends.svg`; phones keep `scene.svg` |
 | `src/styles/learn.css` | The app's own basics. Colours and fonts come from `packages/brand` |
 
 `src/routeTree.gen.ts` is made by the build: don't edit it.
