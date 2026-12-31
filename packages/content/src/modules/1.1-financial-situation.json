@@ -76,15 +76,15 @@
                       {
                         "icon": "gas",
                         "name": "Cooking gas",
-                        "turns": "up",
-                        "says": "₹50 more",
-                        "why": "Its price follows world fuel prices. It can change when the price is next set."
+                        "turns": "maybe",
+                        "says": "Maybe later",
+                        "why": "It follows world prices, but the government may hold the price for homes."
                       },
                       {
                         "icon": "groceries",
                         "name": "Vegetables",
                         "turns": "up",
-                        "says": "₹150 more",
+                        "says": "₹200 more",
                         "why": "Trucks bring them to the shop, and trucks run on diesel."
                       },
                       {
@@ -129,7 +129,7 @@
                         "name": "Fixed-rate loan",
                         "turns": "same",
                         "says": "Stays the same",
-                        "why": "This is her scooter loan. Its rate was agreed at the start."
+                        "why": "This is her scooter loan. Its rate was agreed for the whole loan."
                       },
                       {
                         "icon": "lock",
@@ -285,7 +285,7 @@
               {
                 "id": "fixed-or-changing-rate",
                 "name": "Fixed or changing rate",
-                "explanation": "A fixed rate stays the same till the loan ends. A changing (floating) rate can go up or down."
+                "explanation": "A fixed rate usually stays the same till the loan ends, but some are reset after a few years. A changing (floating) rate can go up or down."
               },
               {
                 "id": "financial-health",
@@ -324,7 +324,7 @@
                   {
                     "text": "Gurpreet’s bike loan, with a fixed rate",
                     "answer": 2,
-                    "why": "Fixed means the same EMI till it ends."
+                    "why": "His rate is fixed for the whole loan, so his EMI stays the same."
                   }
                 ],
                 "concept": "fixed-or-changing-rate",
