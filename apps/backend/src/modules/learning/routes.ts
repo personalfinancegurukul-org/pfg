@@ -7,7 +7,7 @@ import type { Item, Progress } from '../progress/index.ts'
 import { countOf, isDone, lessonPage, lockOf, mark } from './lesson.ts'
 
 /** A closed lesson never counts as done. The answers of someone who took it stay saved, and count again when it opens. */
-const lesson = (t: Lesson, items: Item[]) => ({ id: t.id, title: t.shortTitle ?? t.title, minutes: t.durationMinutes, soon: !t.open, done: !!t.open && isDone(t, items), locked: !!lockOf(t.id, items) })
+const lesson = (t: Lesson, items: Item[]) => ({ id: t.id, title: t.shortTitle ?? t.title, minutes: t.durationMinutes, soon: !t.open, done: !!t.open && isDone(t, items), locked: !!lockOf(t.id, items), subtitle: t.subtitle ?? null })
 
 /** The lesson they are in the middle of, or the first one on the road that isn't done. */
 function nextOf(levels: Overview['levels'], items: Item[]): Overview['next'] {

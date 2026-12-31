@@ -1,6 +1,8 @@
 import type { Story } from '@pfg/contracts'
 import { useState } from 'react'
 import { StartOver } from './Board'
+import { Chain } from './Chain'
+import { News } from './News'
 import { Pay } from './Pay'
 import { Scale } from './Scale'
 import { Signs } from './Signs'
@@ -17,6 +19,8 @@ export function Play(props: Props) {
 function Game({ story, ...rest }: Props) {
   const p = { ...rest, helper: story.helper }
   const g = story.play
+  if (g.kind === 'chain') return <Chain game={g} {...p} />
+  if (g.kind === 'news') return <News game={g} {...p} />
   if (g.kind === 'pay') return <Pay game={g} {...p} />
   if (g.kind === 'sort') return <Sort game={g} {...p} />
   if (g.kind === 'scale') return <Scale game={g} {...p} />

@@ -30,12 +30,13 @@ type BoardProps = {
   message: Message
   about?: string // one line about the thing in play
   next?: () => void // set when the game is over
+  button?: { text: string; off?: boolean; press: () => void } // the main button while the game goes on
   table?: 'navy' | 'shop'
   place?: 'day' | 'night' // a scene of its own, without the friend at the table
   children: ReactNode
 }
-/** The screen all five games share: the task on top, the friend and the game in the middle, the message below. */
-export function Board({ title, count, part, fill, helper, nods, message, about, next, table, place, children }: BoardProps) {
+/** The screen all the games share: the task on top, the friend and the game in the middle, the message below. */
+export function Board({ title, count, part, fill, helper, nods, message, about, next, button: act, table, place, children }: BoardProps) {
   const friend = useRef<HTMLImageElement>(null)
   const button = useRef<HTMLButtonElement>(null)
   const over = !!next
@@ -55,6 +56,7 @@ export function Board({ title, count, part, fill, helper, nods, message, about, 
         <img className="gm-teller" src={FRIENDS[place ? helper : 'arnav'].full} alt="" />{/* computers only: there is room */}
         {about && !over && <p className="gm-about" aria-live="polite">{about}</p>}
         <Say {...message} />
+        {act && !over && <Bottom><button className="ls-go" aria-disabled={act.off} onClick={act.press}>{act.text}</button></Bottom>}
         {over && <Bottom><button ref={button} className="ls-go" onClick={next}>Now you choose</button></Bottom>}
       </div>
     </>

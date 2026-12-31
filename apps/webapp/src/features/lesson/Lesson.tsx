@@ -12,6 +12,7 @@ import { FRIENDS } from './friends'
 import { Hint } from './Hint'
 import { icon } from './pictures'
 import { Points } from './Points'
+import { Tank } from './tank/Tank'
 import { TwoBars } from './TwoBars'
 import { useCount } from './useCount'
 import { Choose } from './story/Choose'
@@ -75,7 +76,7 @@ function savedSteps(id: string): string[] {
 /** Watch, Practise, Quiz, Your numbers (the user's order, 30 December 2026). The story is always about our characters; the learner's own name comes only when the lesson is done and with their own numbers. The lesson is done after the quiz; the last step is extra. */
 function Steps({ lesson: l, name }: { lesson: LessonPage; name: string }) {
   const watch: Stage = l.videos.some((v) => v.url) ? 'Watch' : 'Read' // the same step, named after what is in it
-  const stages: Stage[] = [watch, ...(l.story ? ['Practise' as const] : []), 'Quiz', ...(l.play || l.financeCheck ? ['Your numbers' as const] : [])]
+  const stages: Stage[] = [watch, ...(l.story ? ['Practise' as const] : []), 'Quiz', ...(l.play || l.tank || l.financeCheck ? ['Your numbers' as const] : [])]
   const [done, setDone] = useState<Stage[]>(() => {
     const saved = savedSteps(l.id)
     const quiz = stages.indexOf('Quiz')
@@ -127,13 +128,13 @@ function Steps({ lesson: l, name }: { lesson: LessonPage; name: string }) {
   const s = l.story
   const open = ended ? undefined : now // nothing is open while we say what they finished
   return (
-    <main className={open === 'Practise' ? 'ls ls-game' : 'ls'}>
+    <main className={open === 'Practise' || (open === 'Your numbers' && l.tank) ? 'ls ls-game' : 'ls'} data-first={open === watch || undefined}>
       <div className="ls-top">
         <Link className="ls-back" to="/" hash="now" aria-label="Back to your road">←</Link>
         <img src={icon('lesson')} alt="" />
         <div>
-          <nav aria-label="Where you are"><Link to="/">Learn</Link><span aria-hidden="true">›</span><Link to="/" hash="now">{l.module.title}</Link></nav>
-          <h1>{l.title}</h1>
+          <nav aria-label="Where you are"><Link to="/">Learn</Link><span aria-hidden="true">/</span><Link to="/" hash="now">{l.module.title}</Link></nav>
+          <h1>{l.title}{l.subtitle && <small>{l.subtitle}</small>}</h1>
         </div>
       </div>
       <div className="ls-path">
@@ -141,11 +142,11 @@ function Steps({ lesson: l, name }: { lesson: LessonPage; name: string }) {
         <ol aria-label="Steps in this lesson">
           {stages.map((name, i) => {
             const ticked = done.includes(name)
+            const opens = i !== step && (ticked || i < step || done.includes('Quiz')) // steps they have been to, and all of them once the quiz is done
             const stop = <><i style={{ '--part': `${i === step ? part * 100 : 0}%` } as CSSProperties}><img src={icon(ICONS[name])} alt="" />{ticked && <u aria-label="Done">✓</u>}</i><span>{name}</span></>
             return (
-              <li key={name} className={ticked ? 'done' : undefined} aria-current={i === step ? 'step' : undefined}>
-                {/* a step they have been to opens again */}
-                {i !== step && (ticked || i < step) ? <button onClick={() => go(name)}>{stop}</button> : stop}
+              <li key={name} className={ticked ? 'done' : opens || i === step ? undefined : 'later'} aria-current={i === step ? 'step' : undefined}>
+                {opens ? <button onClick={() => go(name)}>{stop}</button> : stop}
               </li>
             )
           })}
@@ -167,11 +168,12 @@ function Steps({ lesson: l, name }: { lesson: LessonPage; name: string }) {
           if (l.next) queries.removeQueries({ queryKey: lesson(l.next.id).queryKey }) // it was locked until now
           queries.invalidateQueries({ queryKey: ['learn'], exact: true, refetchType: 'all' }) // the road shows the tick at once
         }} />}
-        {open === 'Your numbers' && <p className="ls-yours">{name && `${name}, `}{name ? 'now' : 'Now'} it’s your turn</p>}
-        {open === 'Your numbers' && (l.play ? <TwoBars tool={l.play} done={() => finish('Your numbers')} /> : <OwnCheck friend={l.story?.helper ?? 'arnav'} done={() => finish('Your numbers')} />)}
+        {open === 'Your numbers' && l.tank && <Tank tool={l.tank} name={name} done={() => finish('Your numbers')} />}
+        {open === 'Your numbers' && !l.tank && <p className="ls-yours">{name && `${name}, `}{name ? 'now' : 'Now'} it’s your turn</p>}
+        {open === 'Your numbers' && !l.tank && (l.play ? <TwoBars tool={l.play} done={() => finish('Your numbers')} /> : <OwnCheck friend={l.story?.helper ?? 'arnav'} done={() => finish('Your numbers')} />)}
         {open === 'Done' && <Finish lesson={l} name={fresh ? name : ''} fresh={fresh} score={score} points={best} stages={stages} go={go} />}
       </section>
-      {(ended || open === 'Practise' || (open === 'Quiz' && (!done.includes('Quiz') || retry))) && <Hint key={`${now}${scene}${ended}`} />}
+      {(ended || open === 'Practise' || (open === 'Your numbers' && l.tank) || (open === 'Quiz' && (!done.includes('Quiz') || retry))) && <Hint key={`${now}${scene}${ended}`} />}
     </main>
   )
 }
@@ -286,7 +288,7 @@ function Finish({ lesson: l, name, fresh, score, points, stages, go }: FinishPro
       <Bottom>
         {l.next
           ? <Link className="ls-go" to="/lesson/$slug" params={{ slug: l.next.id }}>Next: {l.next.title}</Link>
-          : <Link className="ls-go" to="/" hash="now">Back to your road</Link>}
+          : <Link className="ls-go" to="/" hash="now"><span aria-hidden="true">←&nbsp;&nbsp;</span>Back to your road</Link>}
       </Bottom>
     </div>
   )

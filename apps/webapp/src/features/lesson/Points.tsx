@@ -2,6 +2,7 @@ import { Video } from '@pfg/brand'
 import type { LessonPage } from '@pfg/contracts'
 import welcome from '@/components/road/art/welcome.jpg'
 import { Bottom } from './Bottom'
+import { cover } from './pictures'
 
 /** The first step: the video, which tells the story, and its main points. Nobody has to watch: the points say the same. */
 export function Points({ lesson: l, done }: { lesson: LessonPage; done: () => void }) {
@@ -13,7 +14,7 @@ export function Points({ lesson: l, done }: { lesson: LessonPage; done: () => vo
           <h2>Watch, or read the main points</h2>
           {ready.map((v) => v.sample
             ? <Video key={v.title} url={v.url!} title="Sample video for now" note="This lesson’s own video is coming soon." picture={welcome} />
-            : <Video key={v.title} url={v.url!} title={v.title} />)}
+            : <Video key={v.title} url={v.url!} title={v.title} picture={cover(v.picture)} />)}
         </div>
       )}
       <div>

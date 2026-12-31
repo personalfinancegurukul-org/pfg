@@ -16,282 +16,399 @@
         "id": "financial-health",
         "open": true,
         "number": 1,
-        "title": "What does being financially healthy actually mean?",
+        "title": "Are you financially healthy? First understand banks, interest and the economy",
         "shortTitle": "Are you financially healthy?",
-        "durationMinutes": 8,
+        "subtitle": "First understand banks, interest and the economy",
+        "durationMinutes": 13,
         "keyPoints": [
-          "Financial health is wider than income. It also covers cash flow, savings, debts and how well you can handle a shock.",
-          "Someone who earns ₹35,000 and saves can be healthier than someone who earns ₹80,000 and runs short every month.",
-          "It describes your position today. It does not judge you."
+          "Prices rise, RBI raises its rate, and banks change theirs. That’s how costly dal can reach your EMI.",
+          "Interest is rent for using someone else’s money.",
+          "Financial health is not how much you earn. It’s how ready you are.",
+          "You’ll see this in daily life: a bigger grocery bill, a message about your loan rate, a new rate on deposits."
         ],
-        "takeaway": "I need to understand my whole financial picture, not just my salary.",
-        "action": "Write down one money worry and one thing that is already going well.",
-        "reflect": "What does \"doing well with money\" mean in your family?",
+        "takeaway": "I can’t stop prices or rates from moving, but I can be ready.",
+        "action": "Open your loan app or last statement and find three things: the EMI, the rate and the months left. No loan? Compare a grocery bill with one from last year.",
+        "reflect": "If your income stopped today, how long could your home manage?",
         "stages": [
           {
             "type": "watch",
             "items": [
               {
                 "id": "video-1",
-                "title": "What does being financially healthy actually mean?",
-                "video": "upcoming",
-                "script": "PFG_M01-1_V01_Financial_Health",
+                "title": "Are you financially healthy? First understand banks, interest and the economy",
+                "video": "https://www.youtube.com/watch?v=c6uUJ_SLqpw",
+                "picture": "the-300-rupees",
+                "script": "PFG_M01-1_V01_The_300_that_shook_the_street",
                 "required": true
               }
             ],
             "story": {
-              "helper": "thomas",
-              "scene": "hospital",
-              "title": "11 at night. A ₹15,000 hospital bill.",
+              "helper": "meera",
+              "decides": "meera",
+              "scene": "street",
+              "title": "Oil went up far away. Meera’s bills did too.",
               "chat": [
-                "I earn ₹80,000 a month. I’ll manage… won’t I?",
-                "Let’s live your month first. Then we’ll see."
+                "Oil got costly far away. So what?",
+                "Look at my bills, Arnav!"
               ],
-              "start": "Pay Arnav’s bills",
+              "start": "See the news",
               "play": {
-                "kind": "pay",
-                "title": "Tap each bill to pay it",
+                "kind": "news",
+                "title": "What changes at home?",
                 "hint": [
-                  "Salary day: ₹80,000!",
-                  "Here comes the first bill. Tap it to pay."
-                ],
-                "piles": [
-                  {
-                    "name": "Salary left",
-                    "amount": 80000
-                  },
-                  {
-                    "name": "In the bank",
-                    "amount": 10000
-                  }
+                  "What do you think?",
+                  "Tap one or more, then check."
                 ],
                 "cards": [
                   {
-                    "icon": "home",
-                    "name": "Rent",
-                    "amount": 25000
+                    "from": "Example news",
+                    "headline": "Oil prices go up around the world",
+                    "text": "Petrol now costs ₹5 more a litre.",
+                    "ask": "Which of Meera’s bills go up first?",
+                    "bills": [
+                      {
+                        "icon": "bike",
+                        "name": "Petrol",
+                        "turns": "up",
+                        "says": "₹100 more",
+                        "why": "She uses 20 litres a month, and each one costs ₹5 more."
+                      },
+                      {
+                        "icon": "gas",
+                        "name": "Cooking gas",
+                        "turns": "up",
+                        "says": "₹50 more",
+                        "why": "Its price follows world fuel prices. It can change when the price is next set."
+                      },
+                      {
+                        "icon": "groceries",
+                        "name": "Vegetables",
+                        "turns": "up",
+                        "says": "₹150 more",
+                        "why": "Trucks bring them to the shop, and trucks run on diesel."
+                      },
+                      {
+                        "icon": "lamp",
+                        "name": "Electricity",
+                        "turns": "maybe",
+                        "says": "Maybe later",
+                        "why": "In India most power comes from coal, not oil. So it moves slower, or not at all."
+                      },
+                      {
+                        "icon": "phone",
+                        "name": "Phone plan",
+                        "turns": "same",
+                        "says": "Stays the same",
+                        "why": "Its price doesn’t follow the price of oil."
+                      },
+                      {
+                        "icon": "emi",
+                        "name": "Loan EMI",
+                        "turns": "maybe",
+                        "says": "Maybe later",
+                        "why": "Oil doesn’t change it. A higher repo rate can. That’s next."
+                      }
+                    ],
+                    "end": "₹300 more for the same things. That’s inflation: ₹2,000 left is now ₹1,700."
                   },
                   {
-                    "icon": "car",
-                    "name": "Car loan EMI",
-                    "amount": 18000
+                    "from": "Example news",
+                    "headline": "RBI raises the repo rate by 0.50%",
+                    "text": "Why? Most prices kept rising.",
+                    "ask": "What could change for Meera now?",
+                    "bills": [
+                      {
+                        "icon": "home",
+                        "name": "Changing-rate loan",
+                        "turns": "up",
+                        "says": "Can cost more",
+                        "why": "This is her home loan. Its rate follows the market, so her EMI or her months can go up."
+                      },
+                      {
+                        "icon": "bike",
+                        "name": "Fixed-rate loan",
+                        "turns": "same",
+                        "says": "Stays the same",
+                        "why": "This is her scooter loan. Its rate was agreed at the start."
+                      },
+                      {
+                        "icon": "lock",
+                        "name": "Fixed deposit she has",
+                        "turns": "same",
+                        "says": "Stays the same",
+                        "why": "Its rate was locked on the day she opened it."
+                      },
+                      {
+                        "icon": "deposit",
+                        "name": "New fixed deposit",
+                        "turns": "good",
+                        "says": "May earn more",
+                        "why": "Banks may offer a higher rate to new deposits."
+                      }
+                    ],
+                    "end": "That’s RBI’s brake: loans cost more, people buy less, and prices may slow down."
                   },
                   {
-                    "icon": "sack",
-                    "name": "Personal loan EMI",
-                    "amount": 9000
-                  },
-                  {
-                    "icon": "card",
-                    "name": "Credit card bill",
-                    "amount": 14000
-                  },
-                  {
-                    "icon": "plate",
-                    "name": "Everyday costs",
-                    "amount": 16000
+                    "from": "Example message from the bank",
+                    "headline": "“Your rate is now 8.5%. Your EMI stays the same.”",
+                    "text": "Sounds like good news?",
+                    "ask": "What could still grow for Meera?",
+                    "bills": [
+                      {
+                        "icon": "emi",
+                        "name": "EMI each month",
+                        "turns": "same",
+                        "says": "Stays the same",
+                        "why": "The bank kept it the same. But that isn’t the whole story."
+                      },
+                      {
+                        "icon": "every-month",
+                        "name": "Months to pay",
+                        "turns": "up",
+                        "says": "More months",
+                        "why": "More of each EMI now goes to interest, so the loan takes longer to end."
+                      },
+                      {
+                        "icon": "chart",
+                        "name": "Total interest",
+                        "turns": "up",
+                        "says": "Much more",
+                        "why": "She pays interest for more months, and at a higher rate."
+                      },
+                      {
+                        "icon": "loan",
+                        "name": "Money she borrowed",
+                        "turns": "same",
+                        "says": "Stays the same",
+                        "why": "She borrowed nothing new. Only the cost of it changed."
+                      }
+                    ],
+                    "end": "Same EMI, longer loan. When rates change, ask your bank how many months are left."
                   }
-                ],
-                "short": [
-                  "₹2,000 short, and it’s only bills.",
-                  "He puts it on the credit card. Then, at 11 at night…"
-                ],
-                "night": [
-                  "A ₹15,000 hospital bill.",
-                  "Tap the jar. It has all the money Arnav has in the bank."
-                ],
-                "late": {
-                  "icon": "hospital",
-                  "name": "Hospital bill",
-                  "amount": 15000
-                },
-                "end": [
-                  "₹5,000 short tonight.",
-                  "His ₹10,000 in the bank isn’t enough."
                 ]
               },
-              "ask": "Arnav is ₹5,000 short tonight. What should he do?",
+              "ask": "Meera’s loan rate went up. What should she do?",
               "choices": [
                 {
-                  "icon": "card",
-                  "text": "Use the credit card",
+                  "icon": "emi",
+                  "text": "Pay ₹940 more",
                   "changes": [
                     {
-                      "name": "New money owed",
-                      "from": 0,
-                      "to": 5000,
+                      "name": "Left each month",
+                      "from": 1700,
+                      "to": 760,
                       "feels": "harder"
                     },
                     {
-                      "name": "Next month",
-                      "from": -2000,
-                      "to": -7000,
-                      "feels": "harder"
+                      "name": "Years to pay",
+                      "from": "20 years",
+                      "to": "20 years",
+                      "feels": "same"
                     },
                     {
-                      "name": "Extra cost",
-                      "from": "None",
-                      "to": "Interest, if he’s late",
+                      "name": "Total interest",
+                      "from": "₹30.2 lakh",
+                      "to": "₹32.5 lakh",
                       "feels": "harder"
                     }
                   ],
-                  "then": "Fast. But next month he must find ₹7,000 more than he earns."
+                  "then": "Costs the least in the end. But with ₹760 left, one small surprise can hurt."
                 },
                 {
-                  "icon": "hospital",
-                  "text": "Ask to pay in two parts",
+                  "icon": "scale",
+                  "text": "Pay ₹500 more",
                   "changes": [
                     {
-                      "name": "New money owed",
-                      "from": 0,
-                      "to": 5000,
+                      "name": "Left each month",
+                      "from": 1700,
+                      "to": 1200,
                       "feels": "harder"
                     },
                     {
-                      "name": "Next month",
-                      "from": -2000,
-                      "to": -4500,
+                      "name": "Years to pay",
+                      "from": "20 years",
+                      "to": "almost 21",
                       "feels": "harder"
                     },
                     {
-                      "name": "Extra cost",
-                      "from": "None",
-                      "to": "None",
-                      "feels": "same"
+                      "name": "Total interest",
+                      "from": "₹30.2 lakh",
+                      "to": "₹34.3 lakh",
+                      "feels": "harder"
                     }
                   ],
-                  "then": "Not every hospital agrees, but asking is free. Next month is still tight."
+                  "then": "A middle way. About ₹1.8 lakh more interest than door 1."
                 },
                 {
-                  "icon": "gift",
-                  "text": "Borrow from a friend",
+                  "icon": "every-month",
+                  "text": "Keep the same EMI",
                   "changes": [
                     {
-                      "name": "New money owed",
-                      "from": 0,
-                      "to": 5000,
-                      "feels": "harder"
-                    },
-                    {
-                      "name": "Next month",
-                      "from": -2000,
-                      "to": -3000,
-                      "feels": "harder"
-                    },
-                    {
-                      "name": "Extra cost",
-                      "from": "None",
-                      "to": "None",
+                      "name": "Left each month",
+                      "from": 1700,
+                      "to": 1700,
                       "feels": "same"
+                    },
+                    {
+                      "name": "Years to pay",
+                      "from": "20 years",
+                      "to": "over 22",
+                      "feels": "harder"
+                    },
+                    {
+                      "name": "Total interest",
+                      "from": "₹30.2 lakh",
+                      "to": "₹36.7 lakh",
+                      "feels": "harder"
                     }
                   ],
-                  "then": "Kind, if they can wait for ₹1,000 a month. It’s still money he owes."
+                  "then": "Easy today. But about 26 more months, and ₹4.2 lakh more interest than door 1."
                 }
               ],
-              "remember": "Meera earns ₹35,000, but has ₹70,000 saved. She would have paid the same night. A salary is only one part of the picture."
+              "note": "Example: ₹30 lakh, 20 years left, 8% to 8.5%.",
+              "remember": "Meera’s home earns ₹1,20,000 and has ₹760 left. Gurpreet earns ₹45,000 and has ₹8,700 left. What counts is how ready you are."
             }
           },
           {
             "type": "quiz",
             "concepts": [
               {
-                "id": "health-vs-income",
-                "name": "Financial health vs income level",
-                "explanation": "A high income with high debt can be weaker than a modest income with savings."
+                "id": "inflation",
+                "name": "Inflation",
+                "explanation": "Prices rise almost everywhere. The same ₹5,000 basket now costs ₹5,300."
+              },
+              {
+                "id": "repo-rate",
+                "name": "Repo rate",
+                "explanation": "What banks pay to borrow from RBI for a short time. When it goes up, loans usually cost more."
+              },
+              {
+                "id": "fixed-or-changing-rate",
+                "name": "Fixed or changing rate",
+                "explanation": "A fixed rate stays the same till the loan ends. A changing (floating) rate can go up or down."
+              },
+              {
+                "id": "financial-health",
+                "name": "Financial health",
+                "explanation": "How ready you are: money left each month, savings, cover, and room to choose."
               }
             ],
             "items": [
               {
-                "id": "sort-1",
+                "id": "sort-2",
                 "type": "sort",
-                "question": "Good sign or warning sign?",
-                "hint": "Look past the salary.",
+                "question": "RBI raises the repo rate. How does it feel for each friend?",
+                "clue": "Is the rate fixed, or can it change? And who earns interest?",
+                "hint": "Think of who borrows and who saves.",
                 "choices": [
-                  "Good sign",
-                  "Warning sign"
+                  "Harder",
+                  "Better",
+                  "No change"
                 ],
                 "items": [
                   {
-                    "text": "Money is left at the end of every month",
+                    "text": "Meera’s home loan, with a rate that can change",
                     "answer": 0,
-                    "why": "More comes in than goes out."
+                    "why": "She pays more each month, or for longer."
                   },
                   {
-                    "text": "A credit card pays for the last week of the month",
-                    "answer": 1,
-                    "why": "The month costs more than it brings in."
-                  },
-                  {
-                    "text": "Money is set aside for emergencies",
+                    "text": "Farida wants a new loan for her shop",
                     "answer": 0,
-                    "why": "A sudden bill won’t need a loan."
+                    "why": "New loans cost more now."
                   },
                   {
-                    "text": "A new loan pays off an old one",
+                    "text": "Thomas wants to open a new deposit",
                     "answer": 1,
-                    "why": "The debt moves, but it doesn’t go away."
+                    "why": "A new deposit may pay him more."
+                  },
+                  {
+                    "text": "Gurpreet’s bike loan, with a fixed rate",
+                    "answer": 2,
+                    "why": "Fixed means the same EMI till it ends."
                   }
                 ],
-                "concept": "health-vs-income",
+                "concept": "fixed-or-changing-rate",
                 "required": true,
-                "status": "draft",
+                "status": "ready",
                 "source": "script",
                 "icons": {
                   "choices": [
-                    "sign-good",
-                    "sign-warning"
+                    "sign-minus",
+                    "sign-plus",
+                    "scale"
                   ],
                   "items": [
-                    "chart",
-                    "card",
-                    "jar",
-                    "loan"
+                    "home",
+                    "bag",
+                    "deposit",
+                    "bike"
                   ]
                 }
               },
               {
-                "id": "q1",
+                "id": "q4",
                 "type": "choice",
-                "question": "A higher income always means better financial health.",
+                "question": "Arnav still earns ₹30,000, but prices went up. What changed for him?",
+                "clue": "Think of his shopping bag. Does the same money still fill it?",
                 "options": [
-                  "True",
-                  "False"
+                  "Nothing, his salary is the same",
+                  "His salary buys less",
+                  "His salary buys more"
                 ],
                 "answer": 1,
-                "why": "Cash flow, savings, debts and your ability to handle a shock matter just as much.",
-                "concept": "health-vs-income",
+                "why": "Same money, higher prices. It works like a small pay cut.",
+                "concept": "inflation",
                 "required": true,
                 "status": "ready",
-                "source": "roadmap"
-              },
-              {
-                "id": "q2",
-                "type": "choice",
-                "question": "Arnav earns ₹80,000 and runs short every month. Meera earns ₹35,000 and saves ₹6,000. Who is in better shape today?",
-                "options": [
-                  "Arnav, he earns more",
-                  "Meera, she has money left"
-                ],
-                "answer": 1,
-                "why": "Meera’s month ends with money left. Arnav’s ends with more borrowing.",
-                "concept": "health-vs-income",
-                "required": true,
-                "status": "draft",
                 "source": "script"
               },
               {
-                "id": "q3",
+                "id": "q5",
                 "type": "choice",
-                "question": "Your salary is ₹80,000. How much can you freely spend?",
+                "question": "You hear “repo rate” in the news. What is it?",
+                "clue": "RBI is the banks’ bank. Who borrows from it?",
                 "options": [
-                  "All ₹80,000",
-                  "What’s left after rent, EMIs and bills"
+                  "What you pay for a home loan",
+                  "What a shop adds to its prices",
+                  "What banks pay to borrow from RBI"
+                ],
+                "answer": 2,
+                "why": "Banks borrow from RBI for a short time. When that costs more, your loan can cost more too.",
+                "concept": "repo-rate",
+                "required": true,
+                "status": "ready",
+                "source": "script"
+              },
+              {
+                "id": "q6",
+                "type": "choice",
+                "question": "Loan rates went up, but your EMI is the same. What should you check?",
+                "clue": "The extra interest has to go somewhere. Where?",
+                "options": [
+                  "How many months are left",
+                  "Nothing, all is fine"
+                ],
+                "answer": 0,
+                "why": "The bank may have added months. You’d pay longer, and more interest.",
+                "concept": "fixed-or-changing-rate",
+                "required": true,
+                "status": "ready",
+                "source": "script"
+              },
+              {
+                "id": "q7",
+                "type": "choice",
+                "question": "Meera’s home earns ₹1,20,000 and has ₹760 left. Gurpreet earns ₹45,000, has ₹8,700 left and four months saved. Who is more ready for a surprise?",
+                "clue": "Imagine a ₹5,000 hospital bill tomorrow.",
+                "options": [
+                  "Meera, her home earns more",
+                  "Gurpreet, he has more room"
                 ],
                 "answer": 1,
-                "why": "Part of your salary is already promised to someone else.",
-                "concept": "health-vs-income",
+                "why": "Income is only one part. Money left and savings make you ready.",
+                "concept": "financial-health",
                 "required": true,
-                "status": "draft",
+                "status": "ready",
                 "source": "script"
               }
             ]
@@ -299,6 +416,46 @@
           {
             "type": "play",
             "items": [
+              {
+                "id": "play-2",
+                "tool": "water-tank",
+                "title": "Your water tank",
+                "goal": "Guess how long your home could manage without income, then see.",
+                "required": false,
+                "status": "draft",
+                "source": "claude",
+                "tank": {
+                  "friend": "meera",
+                  "ask": "If your income stopped, how long could your home manage?",
+                  "need": {
+                    "id": "need",
+                    "ask": "What does your home need in a month?",
+                    "label": "Each month",
+                    "note": "Only what you can’t skip. A rough number is fine. It’s never saved.",
+                    "start": 0,
+                    "max": 150000,
+                    "step": 1000
+                  },
+                  "have": {
+                    "id": "have",
+                    "ask": "How much could you use today?",
+                    "label": "Savings",
+                    "note": "Cash and money in the bank. Not gold, PF or shares. It’s never saved.",
+                    "start": 0,
+                    "max": 500000,
+                    "step": 5000
+                  },
+                  "more": {
+                    "id": "more",
+                    "ask": "What if you saved a little each month?",
+                    "label": "Save each month",
+                    "note": "",
+                    "start": 2000,
+                    "max": 20000,
+                    "step": 500
+                  }
+                }
+              },
               {
                 "id": "play-1",
                 "tool": "finance-check",

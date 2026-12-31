@@ -36,7 +36,158 @@
                 "script": "PFG_M01-2_V01_Why_does_salary_disappear",
                 "required": true
               }
-            ]
+            ],
+            "story": {
+              "helper": "thomas",
+              "scene": "hospital",
+              "title": "11 at night. A ₹15,000 hospital bill.",
+              "chat": [
+                "I earn ₹80,000 a month. I’ll manage… won’t I?",
+                "Let’s live your month first. Then we’ll see."
+              ],
+              "start": "Pay Arnav’s bills",
+              "play": {
+                "kind": "pay",
+                "title": "Tap each bill to pay it",
+                "hint": [
+                  "Salary day: ₹80,000!",
+                  "Here comes the first bill. Tap it to pay."
+                ],
+                "piles": [
+                  {
+                    "name": "Salary left",
+                    "amount": 80000
+                  },
+                  {
+                    "name": "In the bank",
+                    "amount": 10000
+                  }
+                ],
+                "cards": [
+                  {
+                    "icon": "home",
+                    "name": "Rent",
+                    "amount": 25000
+                  },
+                  {
+                    "icon": "car",
+                    "name": "Car loan EMI",
+                    "amount": 18000
+                  },
+                  {
+                    "icon": "sack",
+                    "name": "Personal loan EMI",
+                    "amount": 9000
+                  },
+                  {
+                    "icon": "card",
+                    "name": "Credit card bill",
+                    "amount": 14000
+                  },
+                  {
+                    "icon": "plate",
+                    "name": "Everyday costs",
+                    "amount": 16000
+                  }
+                ],
+                "short": [
+                  "₹2,000 short, and it’s only bills.",
+                  "He puts it on the credit card. Then, at 11 at night…"
+                ],
+                "night": [
+                  "A ₹15,000 hospital bill.",
+                  "Tap the jar. It has all the money Arnav has in the bank."
+                ],
+                "late": {
+                  "icon": "hospital",
+                  "name": "Hospital bill",
+                  "amount": 15000
+                },
+                "end": [
+                  "₹5,000 short tonight.",
+                  "His ₹10,000 in the bank isn’t enough."
+                ]
+              },
+              "ask": "Arnav is ₹5,000 short tonight. What should he do?",
+              "choices": [
+                {
+                  "icon": "card",
+                  "text": "Use the credit card",
+                  "changes": [
+                    {
+                      "name": "New money owed",
+                      "from": 0,
+                      "to": 5000,
+                      "feels": "harder"
+                    },
+                    {
+                      "name": "Next month",
+                      "from": -2000,
+                      "to": -7000,
+                      "feels": "harder"
+                    },
+                    {
+                      "name": "Extra cost",
+                      "from": "None",
+                      "to": "Interest, if he’s late",
+                      "feels": "harder"
+                    }
+                  ],
+                  "then": "Fast. But next month he must find ₹7,000 more than he earns."
+                },
+                {
+                  "icon": "hospital",
+                  "text": "Ask to pay in two parts",
+                  "changes": [
+                    {
+                      "name": "New money owed",
+                      "from": 0,
+                      "to": 5000,
+                      "feels": "harder"
+                    },
+                    {
+                      "name": "Next month",
+                      "from": -2000,
+                      "to": -4500,
+                      "feels": "harder"
+                    },
+                    {
+                      "name": "Extra cost",
+                      "from": "None",
+                      "to": "None",
+                      "feels": "same"
+                    }
+                  ],
+                  "then": "Not every hospital agrees, but asking is free. Next month is still tight."
+                },
+                {
+                  "icon": "gift",
+                  "text": "Borrow from a friend",
+                  "changes": [
+                    {
+                      "name": "New money owed",
+                      "from": 0,
+                      "to": 5000,
+                      "feels": "harder"
+                    },
+                    {
+                      "name": "Next month",
+                      "from": -2000,
+                      "to": -3000,
+                      "feels": "harder"
+                    },
+                    {
+                      "name": "Extra cost",
+                      "from": "None",
+                      "to": "None",
+                      "feels": "same"
+                    }
+                  ],
+                  "then": "Kind, if they can wait for ₹1,000 a month. It’s still money he owes."
+                }
+              ],
+              "remember": "Meera earns ₹35,000, but has ₹70,000 saved. She would have paid the same night. A salary is only one part of the picture."
+            }
           },
           {
             "type": "quiz",
@@ -45,6 +196,11 @@
                 "id": "cash-flow-management",
                 "name": "Cash flow management",
                 "explanation": "Timing bills and spending so the money lasts until the next salary."
+              },
+              {
+                "id": "health-vs-income",
+                "name": "Financial health vs income level",
+                "explanation": "A high income with high debt can be weaker than a modest income with savings."
               }
             ],
             "items": [
@@ -56,6 +212,99 @@
                 "required": true,
                 "status": "needs options",
                 "source": "roadmap"
+              },
+              {
+                "id": "sort-1",
+                "type": "sort",
+                "question": "Good sign or warning sign?",
+                "hint": "Look past the salary.",
+                "choices": [
+                  "Good sign",
+                  "Warning sign"
+                ],
+                "items": [
+                  {
+                    "text": "Money is left at the end of every month",
+                    "answer": 0,
+                    "why": "More comes in than goes out."
+                  },
+                  {
+                    "text": "A credit card pays for the last week of the month",
+                    "answer": 1,
+                    "why": "The month costs more than it brings in."
+                  },
+                  {
+                    "text": "Money is set aside for emergencies",
+                    "answer": 0,
+                    "why": "A sudden bill won’t need a loan."
+                  },
+                  {
+                    "text": "A new loan pays off an old one",
+                    "answer": 1,
+                    "why": "The debt moves, but it doesn’t go away."
+                  }
+                ],
+                "concept": "health-vs-income",
+                "required": true,
+                "status": "draft",
+                "source": "script",
+                "icons": {
+                  "choices": [
+                    "sign-good",
+                    "sign-warning"
+                  ],
+                  "items": [
+                    "chart",
+                    "card",
+                    "jar",
+                    "loan"
+                  ]
+                }
+              },
+              {
+                "id": "q4",
+                "type": "choice",
+                "question": "A higher income always means better financial health.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "Cash flow, savings, debts and your ability to handle a shock matter just as much.",
+                "concept": "health-vs-income",
+                "required": true,
+                "status": "ready",
+                "source": "roadmap"
+              },
+              {
+                "id": "q2",
+                "type": "choice",
+                "question": "Arnav earns ₹80,000 and runs short every month. Meera earns ₹35,000 and saves ₹6,000. Who is in better shape today?",
+                "options": [
+                  "Arnav, he earns more",
+                  "Meera, she has money left"
+                ],
+                "answer": 1,
+                "why": "Meera’s month ends with money left. Arnav’s ends with more borrowing.",
+                "concept": "health-vs-income",
+                "required": true,
+                "status": "draft",
+                "source": "script"
+              },
+              {
+                "id": "q3",
+                "type": "choice",
+                "question": "Your salary is ₹80,000. How much can you freely spend?",
+                "options": [
+                  "All ₹80,000",
+                  "What’s left after rent, EMIs and bills"
+                ],
+                "answer": 1,
+                "why": "Part of your salary is already promised to someone else.",
+                "concept": "health-vs-income",
+                "required": true,
+                "status": "draft",
+                "source": "script"
               }
             ]
           }

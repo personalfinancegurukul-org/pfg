@@ -7,18 +7,26 @@ import { FRIENDS } from './friends'
 import { icon } from './pictures'
 import { Say } from './Say'
 
+/** The questions they got wrong in their latest try. */
+export const missedIn = (l: LessonPage) => l.questions.filter((q) => {
+  const a = l.answered.find((x) => x.id === q.id)
+  return a && !(a.last ? a.last.score === 100 : a.right)
+})
+
 /** One question at a time. The backend marks and saves each one, and gives the reason. */
 export function Quiz({ lesson, fill, done }: { lesson: LessonPage; fill: (part: number) => void; done: (score: number) => void }) {
   const [at, setAt] = useState(0)
   const all = lesson.questions
-  // Someone who left halfway gets the questions that are left. Everyone else gets all of them. Fixed when the quiz opens.
-  const [{ list, before }] = useState(() => {
+  // Someone who left halfway gets the questions that are left. Who tries again gets only the ones they missed last time, with a hint, or all of them if they missed none. Fixed when the quiz opens.
+  const [{ list, before, again }] = useState(() => {
     const left = all.filter((q) => !lesson.answered.some((a) => a.id === q.id))
-    return left.length ? { list: left, before: lesson.answered.filter((a) => a.right).length } : { list: all, before: 0 }
+    if (left.length) return { list: left, before: lesson.answered.filter((a) => a.right).length, again: false }
+    const missed = missedIn(lesson)
+    return missed.length ? { list: missed, before: all.length - missed.length, again: true } : { list: all, before: 0, again: false }
   })
   const [score, setScore] = useState(before)
   const number = list[at] ? all.indexOf(list[at]) : 0
-  useEffect(() => { if (all.length) fill(number / all.length) }, [number])
+  useEffect(() => { if (all.length) fill(again ? at / list.length : number / all.length) }, [number])
   if (!list[at]) return <><p>The questions are coming soon.</p><Bottom><button className="ls-go" onClick={() => done(0)}>Go on</button></Bottom></>
   return (
     <Ask
@@ -26,7 +34,8 @@ export function Quiz({ lesson, fill, done }: { lesson: LessonPage; fill: (part: 
       lessonId={lesson.id}
       question={list[at]}
       friend={lesson.story?.helper ?? 'arnav'} // the lesson's helper asks. Arnav is often in the question
-      count={`Question ${number + 1} of ${all.length}`}
+      count={again ? `Try again: ${at + 1} of ${list.length}` : `Question ${number + 1} of ${all.length}`}
+      clue={again ? list[at].clue : null}
       after={at === list.length - 1 ? 'Finish the quiz' : 'Next question'}
       next={(right) => {
         const total = score + (right ? 1 : 0)
@@ -46,8 +55,8 @@ function split(text: string) {
 /** An answer about one of our friends shows their face. The others get a letter. */
 const faceOf = (answer: string) => Object.values(FRIENDS).find((f) => answer.startsWith(f.name))?.face
 
-type AskProps = { friend: keyof typeof FRIENDS; lessonId: string; question: Question; count: string; after: string; next: (right: boolean) => void }
-function Ask({ friend, lessonId, question: q, count, after, next }: AskProps) {
+type AskProps = { friend: keyof typeof FRIENDS; lessonId: string; question: Question; count: string; clue: string | null; after: string; next: (right: boolean) => void }
+function Ask({ friend, lessonId, question: q, count, clue, after, next }: AskProps) {
   const rows = q.type === 'sort' ? q.items : [q.question]
   const choices = q.type === 'sort' ? q.choices : q.options
   const { facts, question } = split(q.question)
@@ -93,7 +102,8 @@ function Ask({ friend, lessonId, question: q, count, after, next }: AskProps) {
         <div>
           <p className="ls-count">{count}</p>
           <h2 ref={heading} tabIndex={-1}>{facts && <small>{facts} </small>}{question}</h2>
-          {q.type === 'sort' && <p className="note">{q.hint} Pick one for each. Tap again to undo.</p>}
+          {clue && <p className="ls-clue"><b>Hint</b> {clue}</p>}
+          {q.type === 'sort' && <p className="note">{!clue && `${q.hint} `}Pick one for each. Tap again to undo.</p>}
         </div>
       </div>
       <div className={q.type === 'sort' ? 'ls-sort' : 'ls-choice'} data-answers={choices.length}>

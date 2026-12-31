@@ -13,8 +13,8 @@ const quizOf = (l: Lesson) => l.stages.flatMap((s) => (s.type === 'quiz' ? s.ite
 
 /** Names each field to send, so an answer can't slip out with a new field in the JSON. */
 function question(q: QuizItem): Question[] {
-  if (q.type === 'choice') return [{ id: q.id, type: q.type, question: q.question, options: q.options }]
-  if (q.type === 'sort') return [{ id: q.id, type: q.type, question: q.question, hint: q.hint, choices: q.choices, items: q.items.map((i) => i.text), icons: q.icons ?? null }]
+  if (q.type === 'choice') return [{ id: q.id, type: q.type, question: q.question, clue: q.clue ?? null, options: q.options }]
+  if (q.type === 'sort') return [{ id: q.id, type: q.type, question: q.question, clue: q.clue ?? null, hint: q.hint, choices: q.choices, items: q.items.map((i) => i.text), icons: q.icons ?? null }]
   return []
 }
 
@@ -58,9 +58,10 @@ export function lessonPage(id: string, items: Item[]): LessonPage | undefined {
     id: t.id,
     number: t.number,
     title: t.shortTitle ?? t.title,
+    subtitle: t.subtitle ?? null,
     minutes: t.durationMinutes,
     module: { number: `${level.number}.${m.number}`, title: m.title, lessons: m.topics.length, others: m.topics.filter((x) => x.id !== id && x.open && isDone(x, items)).length },
-    videos: t.stages.flatMap((s) => (s.type === 'watch' ? s.items.map((v) => (v.video === 'upcoming' ? { title: v.title, url: SAMPLE_VIDEO, sample: true } : { title: v.title, url: v.video, sample: false })) : [])),
+    videos: t.stages.flatMap((s) => (s.type === 'watch' ? s.items.map((v) => (v.video === 'upcoming' ? { title: v.title, url: SAMPLE_VIDEO, sample: true, picture: null } : { title: v.title, url: v.video, sample: false, picture: v.picture ?? null })) : [])),
     story: t.stages.flatMap((s) => (s.type === 'watch' && s.story ? [s.story] : []))[0] ?? null,
     keyPoints: t.keyPoints,
     concepts: t.stages.flatMap((s) => (s.type === 'quiz' ? s.concepts.map((c) => ({ name: c.name, explanation: c.explanation })) : [])),
@@ -71,8 +72,9 @@ export function lessonPage(id: string, items: Item[]): LessonPage | undefined {
       return { id: i.itemId, right: i.score === 100, last: marked ? { answers: i.answers, ...marked } : key ? { answers: null, right: key.right, why: key.why, score: i.score ?? 0 } : null }
     }),
     play: tools.find((p) => p.twoBars)?.twoBars ?? null,
+    tank: tools.find((p) => p.tank)?.tank ?? null,
     financeCheck: tools.some((p) => p.tool === 'finance-check'),
-    playgrounds: tools.filter((p) => !p.twoBars && !p.inStory && p.tool !== 'finance-check').map((p) => p.title),
+    playgrounds: tools.filter((p) => !p.twoBars && !p.tank && !p.inStory && p.tool !== 'finance-check').map((p) => p.title),
     takeaway: t.takeaway,
     action: t.action,
     next: next ? { id: next.id, title: next.shortTitle ?? next.title } : null,

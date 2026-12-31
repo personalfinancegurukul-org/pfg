@@ -1,0 +1,53 @@
+/* The water tank: their own numbers. It uses the game screens' layout (story.css): the scene fills what is left. */
+.ls .gm-top .tk-ask { font-size: 24px; white-space: normal; line-height: 1.25; text-wrap: balance; animation: gm-up .5s both; }
+.ls-game .ls-body > .tk-scene { container-type: size; background: linear-gradient(#BFEEDB 88%, var(--teal) 88%); }
+.tk-tank { position: absolute; right: 1cqw; bottom: 5cqh; width: min(62cqw, 104cqh); max-height: 92cqh; overflow: visible; }
+.tk-friend { position: absolute; bottom: 5cqh; left: 3cqw; height: min(80cqh, 56cqw); animation: tk-hop .45s; }
+@keyframes tk-hop { 40% { translate: 0 -4%; } }
+.ls-game .tk-says { position: absolute; top: 3cqh; left: 3cqw; z-index: 3; width: 37cqw; margin: 0; padding: 8px 10px; overflow-wrap: anywhere; border-radius: 16px 16px 16px 4px; background: #fff; color: var(--navy); font-size: 15px; font-weight: 700; line-height: 1.3; }
+.tk-scene:has(.tk-says) .tk-friend { height: min(62cqh, 50cqw); }
+.tk-tank text { fill: var(--navy); font: 700 19px 'Manrope Variable', sans-serif; }
+.tk-line path { fill: none; stroke: var(--navy); stroke-width: 4; stroke-linecap: round; }
+.tk-line.met text { fill: #06534F; font-weight: 800; }
+.tk-line.next text { font-weight: 800; }
+.tk-line.next path { stroke: var(--gold); stroke-width: 8; }
+.tk-guess { animation: tk-drop .5s cubic-bezier(.3, 1.5, .5, 1); }
+.tk-guess path { fill: none; stroke: var(--navy); stroke-width: 4; stroke-dasharray: 2 9; stroke-linecap: round; }
+.tk-guess rect { fill: var(--gold); }
+.tk-guess text { font-size: 16px; font-weight: 800; text-anchor: middle; }
+@keyframes tk-drop { from { opacity: 0; transform: translateY(-60px); } }
+.tk-water { transition: transform .5s; }
+.tk-water.slow { transition: transform 2.6s cubic-bezier(.25, .6, .3, 1); }
+.tk-wave { animation: tk-wave 2.4s linear infinite; }
+.tk-wave.back { animation-duration: 3.4s; animation-direction: reverse; }
+@keyframes tk-wave { to { transform: translateX(84px); } }
+.tk-cover, .tk-lid { transition: transform .8s cubic-bezier(.5, 0, .7, .4), opacity .5s .35s; }
+.tk-cover text { fill: #fff; font-size: 84px; font-weight: 800; text-anchor: middle; }
+.tk-cover.off { opacity: 0; transform: translateY(-190px) rotate(-6deg); }
+.tk-lid.off { opacity: 0; transform: translate(60px, -90px) rotate(24deg); }
+.tk-drops path { animation: tk-pour .45s ease-in both; }
+.tk-drops path:nth-child(2) { animation-delay: .1s; }
+.tk-drops path:nth-child(3) { animation-delay: .05s; }
+@keyframes tk-pour { from { opacity: 1; transform: translateY(-34px); } 80% { opacity: 1; } to { opacity: 0; transform: translateY(22px); } }
+
+/* the question comes alone. The answers follow, so people think first */
+.tk-guesses { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.tk-guesses button { min-height: 54px; padding: 6px 10px; border: 2px solid #C7D3DC; border-radius: 18px; background: #fff; box-shadow: 0 3px 0 #C7D3DC; color: var(--navy); font-size: 16px; font-weight: 700; cursor: pointer; animation: gm-up .45s calc(1.4s + var(--n, 0) * .15s) both; }
+.tk-guesses button:nth-child(2) { --n: 1; }
+.tk-guesses button:nth-child(3) { --n: 2; }
+.tk-guesses button:nth-child(4) { --n: 3; }
+.tk-guesses [aria-pressed=true] { box-shadow: 0 3px 0 var(--tdk); }
+a.ls-link { display: inline-flex; align-items: center; justify-content: center; }
+.tk-slide .ls-slide { margin-top: 0; }
+.ls-game .tk-slide p { margin: 0; color: var(--soft); font-size: 14px; line-height: 1.35; }
+.ls-game .tk-slide ul { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0 0 8px; padding: 0; list-style: none; }
+.tk-slide li { display: grid; justify-items: center; color: var(--navy); font-size: 14px; font-weight: 600; }
+.tk-slide li img { width: 34px; height: 34px; }
+@media (max-width: 899px) and (max-height: 720px) { .ls .gm-top .tk-ask { font-size: 20px; } .tk-slide li img { width: 26px; height: 26px; } .tk-guesses button { min-height: 48px; } }
+@media (min-width: 900px) {
+  .ls .gm-top .tk-ask { font-size: 28px; }
+  .tk-friend { left: 8cqw; }
+  .tk-tank { right: 6cqw; width: min(62cqw, 94cqh); }
+  .ls-game .tk-says { left: 4cqw; width: auto; max-width: 32cqw; padding: 12px 18px; font-size: 18px; }
+  .tk-slide li img { width: 44px; height: 44px; }
+}

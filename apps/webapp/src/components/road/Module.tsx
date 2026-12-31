@@ -15,7 +15,7 @@ export function Lamp({ lit }: { lit: boolean }) {
   )
 }
 
-type Props = { title: string; number: number; open: boolean; next?: string; id?: string; shown?: boolean; testNote?: string; lessons: { id: string; title: string; soon: boolean; done: boolean; locked: boolean; note?: string | null }[] }
+type Props = { title: string; number: number; open: boolean; next?: string; id?: string; shown?: boolean; testNote?: string; lessons: { id: string; title: string; soon: boolean; done: boolean; locked: boolean; subtitle?: string | null; note?: string | null }[] }
 /** Every module opens to show its lessons. The circle has its number until the first lesson is done, then the percent. Open, it also shows the lamps. They are links once the module is ready and the lesson before is done. */
 export function Module({ title, number, open, next, id, shown, testNote, lessons }: Props) {
   const done = lessons.filter((x) => x.done).length
@@ -28,7 +28,7 @@ export function Module({ title, number, open, next, id, shown, testNote, lessons
         <ol className="ov-lessons">
           {lessons.map((x, i) => (
             <li key={x.id} className={x.id === next ? 'next' : x.done ? 'done' : open && x.soon ? 'later' : open && x.locked ? 'locked' : undefined}>
-              {open && x.soon ? <p><b>{x.title}</b><em className="coming-soon">Coming soon</em></p> : open && x.locked ? <p><b>{x.title}</b><img src={lock} alt={i ? `Locked. Opens after lesson ${i}` : 'Locked. Opens after the module before it'} /></p> : open ? <Link to="/lesson/$slug" params={{ slug: x.id }}><b>{x.title}</b><small>{x.note}</small></Link> : <p>{x.title}</p>}
+              {open && x.soon ? <p><b>{x.title}</b><em className="coming-soon">Coming soon</em></p> : open && x.locked ? <p><b>{x.title}</b><img src={lock} alt={i ? `Locked. Opens after lesson ${i}` : 'Locked. Opens after the module before it'} /></p> : open ? <Link to="/lesson/$slug" params={{ slug: x.id }}><b>{x.title}{x.subtitle && <span>{x.subtitle}</span>}</b><small>{x.note}</small></Link> : <p>{x.title}</p>}
             </li>
           ))}
         </ol>

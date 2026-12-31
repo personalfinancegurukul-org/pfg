@@ -43,7 +43,7 @@ export function TwoBars({ tool: t, done }: { tool: Tool; done: () => void }) {
 }
 
 /** The exact amount. Commas come back when the person leaves the box, so they never jump while typing. */
-function Amount({ id, value, change }: { id: string; value: number; change: (n: number) => void }) {
+export function Amount({ id, value, change }: { id: string; value: number; change: (n: number) => void }) {
   const [typing, setTyping] = useState(false)
   return (
     <span className="ls-amount">₹<input id={id} inputMode="numeric" autoComplete="off" value={typing ? value || '' : rupees(value).slice(1)}

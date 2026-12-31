@@ -1,7 +1,6 @@
 import { rupees } from '@pfg/brand'
 import type { Change, Story } from '@pfg/contracts'
 import { type CSSProperties, useRef, useState } from 'react'
-import arnav from '../art/full-arnav.svg'
 import { Bottom } from '../Bottom'
 import { FRIENDS } from '../friends'
 import { Say } from '../Say'
@@ -26,10 +25,10 @@ export function Choose({ story: s, fill, done }: { story: Story; fill: (part: nu
       <h2 className="gm-title">{s.ask}</h2>
       <div className="gm-scene gm-doors" ref={list}>
         {s.choices.map((c, i) => <button key={c.text} data-tap="below" aria-pressed={i === picked} onClick={() => pick(i)}><b>{c.text}</b><span aria-hidden="true"><Icon name={c.icon} /><i /></span></button>)}
-        <img className="gm-walker" src={arnav} alt="" data-waits={picked === undefined} style={{ '--door': picked ?? 0 } as CSSProperties} />
+        <img className="gm-walker" src={FRIENDS[s.decides ?? 'arnav'].full} alt="" data-waits={picked === undefined} style={{ '--door': picked ?? 0 } as CSSProperties} />
       </div>
       {/* the same rows from the start, so nothing jumps when a door opens */}
-      <ul className="gm-changes" aria-live="polite">{(choice ?? s.choices[0]).changes.map((c) => <li key={c.name}><span>{c.name}</span><b className={choice && c.feels}>{choice ? words(c) : '?'}</b></li>)}</ul>
+      <ul className="gm-changes" aria-live="polite">{(choice ?? s.choices[0]).changes.map((c) => <li key={c.name}><span>{c.name}</span><b className={choice && c.feels}>{choice ? words(c) : '?'}</b></li>)}{s.note && <li className="gm-note">{s.note}</li>}</ul>
       <div className="gm-dock">
         <img className="gm-teller" src={FRIENDS[s.helper].full} alt="" />
         <Say {...(choice ? { sign: '=', line: ['', choice.then] } : { sign: '?', line: ['Open a door and see what happens.', 'No choice is wrong.'] })} />

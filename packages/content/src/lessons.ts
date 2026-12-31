@@ -1,4 +1,4 @@
-import type { Story, TwoBars } from '@pfg/contracts'
+import type { Story, Tank, TwoBars } from '@pfg/contracts'
 import m1_1 from './modules/1.1-financial-situation.json' with { type: 'json' }
 import m1_2 from './modules/1.2-salary.json' with { type: 'json' }
 import m1_3 from './modules/1.3-first-savings.json' with { type: 'json' }
@@ -56,6 +56,7 @@ export type Lesson = {
   number: number
   title: string
   shortTitle: string | null
+  subtitle?: string // a second, smaller line under the short title
   durationMinutes: number | null
   keyPoints: string[]
   takeaway: string
@@ -63,12 +64,12 @@ export type Lesson = {
   stages: Stage[]
 }
 export type Stage =
-  | { type: 'watch'; items: { id: string; title: string; video: string }[]; story?: Story } // video is a link, or 'upcoming'
+  | { type: 'watch'; items: { id: string; title: string; video: string; picture?: string }[]; story?: Story } // video is a link, or 'upcoming'. picture: our own cover, a file in the web app's lesson/art/covers
   | { type: 'quiz'; concepts: { id: string; name: string; explanation: string }[]; items: QuizItem[] }
-  | { type: 'play'; items: { id: string; tool: string; title: string; twoBars?: TwoBars; inStory?: boolean }[] } // inStory: the story's game does this. With neither, a tool says "Coming soon"
+  | { type: 'play'; items: { id: string; tool: string; title: string; twoBars?: TwoBars; tank?: Tank; inStory?: boolean }[] } // inStory: the story's game does this. With neither, a tool says "Coming soon"
 export type QuizItem =
-  | { id: string; type: 'choice'; question: string; options: string[]; answer: number; why: string }
-  | { id: string; type: 'sort'; question: string; hint: string; choices: string[]; items: { text: string; answer: number; why: string }[]; icons?: { choices: string[]; items: string[] } }
+  | { id: string; type: 'choice'; question: string; clue?: string; options: string[]; answer: number; why: string }
+  | { id: string; type: 'sort'; question: string; clue?: string; hint: string; choices: string[]; items: { text: string; answer: number; why: string }[]; icons?: { choices: string[]; items: string[] } }
   | { id: string; type: 'open'; question: string; answer: string } // waits for options, so it isn't shown
 export type ModuleFile = {
   level: { id: string; number: number; name: string; title: string }

@@ -49,7 +49,7 @@ export function ChangePassword({ email }: { email: string }) {
             <>
               <h2 ref={heading} tabIndex={-1}>Your password is changed</h2>
               <p>Use the new one next time you log in. Your other devices will be logged out within 10 minutes.</p>
-              <Link className="account-button" to="/" hash="now">Back to your road</Link>
+              <Link className="account-button" to="/" hash="now"><span aria-hidden="true">←&nbsp;&nbsp;</span>Back to your road</Link>
             </>
           ) : (
             <form ref={form} method="post" noValidate onSubmit={save}>

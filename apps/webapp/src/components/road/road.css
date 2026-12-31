@@ -200,3 +200,6 @@ summary.ov-module::after { content: ''; position: absolute; right: 18px; top: ca
   .ov-mark { position: sticky; left: auto; top: 260px; justify-self: center; width: 76px; height: 76px; margin-top: 100px; border-width: 5px; font-size: 28px; }
   .flip .ov-text { order: 3; } .flip .ov-mark { order: 2; } .flip .ov-picture { order: 1; }
 }
+/* a lesson’s second line */
+.ov-lessons a b span { display: block; color: var(--soft); font-size: 14px; font-weight: 500; line-height: 1.35; }
+@media (max-width: 640px) { .ov-lessons a:has(b span) { flex-wrap: wrap; } .ov-lessons a:has(b span) b { flex: 1 0 100%; } }

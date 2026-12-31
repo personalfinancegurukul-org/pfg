@@ -28,8 +28,13 @@ A page in `routes/_in` sends people to log in first. That only guides them: the 
 ## Lessons
 
 - The words, numbers and answers are in `packages/content/src/modules`, not here. After a change there, run `python3 packages/content/sync.py`.
+- A lesson can have a second, smaller title line: `subtitle`. On a phone only the first step and the road show it.
+- When a video is ready, put its link in `video` and the name of our own cover in `picture` (1000 x 562, in `src/features/lesson/art/covers`). YouTube is asked for nothing until someone taps play.
+- When a question changes, give it a new ID. Never reuse an old one: people’s answers are saved under it.
+- A question can have a `clue`: a hint shown only when someone tries it again. “Try these again” asks only the questions missed in the latest try (`missedIn` in `Quiz.tsx`).
+- Lesson 1's game is example news (`story/News.tsx`). The dominoes (`story/Chain.tsx`) are not in any lesson now.
 - To open a lesson, add `"open": true` to it in its module's JSON.
-- Steps: Watch, Practise, Quiz, Your numbers. `Lesson.tsx` puts them together; the games are in `story/`.
+- Steps: Watch, Practise, Quiz, Your numbers. `Lesson.tsx` puts them together; the games are in `story/`. Your numbers is a water tank (`tank/`: a guess first, then two amounts, then the answer), sliders (`TwoBars.tsx`) or a link to My Finance Check, whichever the lesson's JSON has. What people type there is never saved or sent. Meera's moods in `art/moods` come from the video puppet in `docs/design/source`.
 - Every screen has a top, a middle and a bottom. The main button goes inside `<Bottom>`, and the layout is at the start of `lesson.css`. A test checks this.
 - Money amounts people type stay on the screen. Never send or save them.
 
