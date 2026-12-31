@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as InRouteImport } from './routes/_in'
+import { Route as CopyRouteImport } from './routes/copy'
 import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
 import { Route as LogInRouteImport } from './routes/log-in'
 import { Route as SignUpRouteImport } from './routes/sign-up'
@@ -21,6 +22,11 @@ import { Route as InLessonSlugRouteImport } from './routes/_in/lesson.$slug'
 
 const InRoute = InRouteImport.update({
   id: '/_in',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CopyRoute = CopyRouteImport.update({
+  id: '/copy',
+  path: '/copy',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
@@ -66,6 +72,7 @@ const InLessonSlugRoute = InLessonSlugRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof InIndexRoute
+  '/copy': typeof CopyRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/log-in': typeof LogInRoute
   '/sign-up': typeof SignUpRoute
@@ -75,6 +82,7 @@ export interface FileRoutesByFullPath {
   '/lesson/$slug': typeof InLessonSlugRoute
 }
 export interface FileRoutesByTo {
+  '/copy': typeof CopyRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/log-in': typeof LogInRoute
   '/sign-up': typeof SignUpRoute
@@ -87,6 +95,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/_in': typeof InRouteWithChildren
+  '/copy': typeof CopyRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/log-in': typeof LogInRoute
   '/sign-up': typeof SignUpRoute
@@ -100,6 +109,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/copy'
     | '/forgot-password'
     | '/log-in'
     | '/sign-up'
@@ -109,6 +119,7 @@ export interface FileRouteTypes {
     | '/lesson/$slug'
   fileRoutesByTo: FileRoutesByTo
   to:
+    | '/copy'
     | '/forgot-password'
     | '/log-in'
     | '/sign-up'
@@ -120,6 +131,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/_in'
+    | '/copy'
     | '/forgot-password'
     | '/log-in'
     | '/sign-up'
@@ -132,6 +144,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   InRoute: typeof InRouteWithChildren
+  CopyRoute: typeof CopyRoute
   ForgotPasswordRoute: typeof ForgotPasswordRoute
   LogInRoute: typeof LogInRoute
   SignUpRoute: typeof SignUpRoute
@@ -144,6 +157,13 @@ declare module '@tanstack/react-router' {
       path: ''
       fullPath: '/'
       preLoaderRoute: typeof InRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/copy': {
+      id: '/copy'
+      path: '/copy'
+      fullPath: '/copy'
+      preLoaderRoute: typeof CopyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/forgot-password': {
@@ -225,6 +245,7 @@ const InRouteWithChildren = InRoute._addFileChildren(InRouteChildren)
 
 const rootRouteChildren: RootRouteChildren = {
   InRoute: InRouteWithChildren,
+  CopyRoute: CopyRoute,
   ForgotPasswordRoute: ForgotPasswordRoute,
   LogInRoute: LogInRoute,
   SignUpRoute: SignUpRoute,

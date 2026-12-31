@@ -26,6 +26,10 @@ The only part that touches saved data. Built with Hono, at `/api/v1`. How to run
 
 `GET /status` says if the backend is up. Everything below `requireUser` in `server.ts` needs login.
 
+## Emails
+
+`modules/auth/email.ts` has the subjects and plain words, and sends them; `email-design.ts` beside it is how they look. Change both together. To see them, run `node docs/design/emails/build.mjs` and open `docs/design/emails/index.html` (style A). Their pictures are PNG files in `apps/website/public/email`: old emails keep using them, so never rename or delete one. On your own computer only the plain words are written, to `emails.log`.
+
 ## Add a module
 
 1. Make `src/modules/NAME/` with an `index.ts`: the only file others may import.

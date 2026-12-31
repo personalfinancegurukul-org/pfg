@@ -2,17 +2,19 @@ import { appendFile } from 'node:fs/promises'
 import type { Email } from '@platform/auth'
 import { createTransport } from 'nodemailer'
 import { live, settings } from '../../settings.ts'
+import { emailPage } from './email-design.ts'
 
 const file = new URL('../../../emails.log', import.meta.url)
 
-const words = (email: Email) => {
+/** The subject, and the plain words for mail apps that don't show the design. The code comes first, so a notification shows it. */
+export const words = (email: Email) => {
   switch (email.kind) {
     case 'verify-email':
-      return ['Your code for PersonalFinanceGurukul', `Your code is ${email.code}. It works for 10 minutes.\nIf you didn’t sign up, ignore this email.`]
+      return [`${email.code} is your PersonalFinanceGurukul verification code`, `Your code is ${email.code}. It works for 10 minutes.\nIf you didn’t sign up, ignore this email.`]
     case 'reset-password':
-      return ['Set a new password', `Your code is ${email.code}. It works for 10 minutes.\nIf you didn’t ask for this, ignore this email. Your password hasn’t changed.`]
+      return [`${email.code} is your password reset code`, `Your code is ${email.code}. It works for 10 minutes.\nIf you didn’t ask for this, ignore this email. Your password hasn’t changed.`]
     case 'already-joined':
-      return ['You already have an account', `Someone tried to sign up with this email, but you already have an account.\nLog in here: ${settings.origin}/learn/log-in`]
+      return ['You already have a PersonalFinanceGurukul account', `Someone tried to sign up with this email, but you already have an account.\nLog in here: ${settings.origin}/learn/log-in`]
   }
 }
 
@@ -30,7 +32,7 @@ const mailer = live
 export async function sendEmail(email: Email) {
   const [subject, text] = words(email)
   if (mailer) {
-    await mailer.sendMail({ from, to: email.to, subject, text })
+    await mailer.sendMail({ from, to: email.to, subject, text, html: emailPage(email, settings.origin) })
     return
   }
   await appendFile(file, `${new Date().toLocaleString('en-IN')}\nTo: ${email.to}\nSubject: ${subject}\n\n${text}\n\n---\n`)

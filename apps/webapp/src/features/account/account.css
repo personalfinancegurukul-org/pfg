@@ -27,6 +27,7 @@
 .account-field input[aria-invalid=true] { border-color: #A33A22; }
 .account-field .account-error:not(:empty) { margin-top: 6px; }
 .account-error { color: #A33A22; font-size: 16px; font-weight: 600; }
+.account-card .account-code { margin: 14px 0; color: var(--navy); font-size: 40px; font-weight: 800; line-height: 1.2; letter-spacing: .14em; user-select: all; -webkit-user-select: all; }
 .account-check { display: flex; align-items: center; gap: 13px; min-height: 44px; margin-top: 10px; color: var(--navy); font-weight: 600; cursor: pointer; }
 .account-check input { flex: none; width: 26px; height: 26px; margin: 0; accent-color: var(--tdk); }
 .account-button { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 54px; margin-top: 10px; border: 0; border-radius: 99px; background: var(--tdk); color: #fff; font: 700 18px 'Manrope Variable', sans-serif; text-decoration: none; cursor: pointer; }
