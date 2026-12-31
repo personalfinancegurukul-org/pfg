@@ -1,7 +1,8 @@
-// Takes pictures of the video frames in Chrome. film.py runs it: node film.mjs PAGE OUTDIR PORT FROM TO
+// Takes pictures of the video frames in Chrome, or in Brave when there is no Chrome. film.py runs it: node film.mjs PAGE OUTDIR PORT FROM TO
 import fs from 'fs';import {spawn} from 'child_process';
 const [,,page,out,port,from,to,width=1920,height=1080]=process.argv,wait=ms=>new Promise(r=>setTimeout(r,ms));
-const chrome=spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',['--headless=new','--hide-scrollbars','--user-data-dir='+out+'/chrome'+port,'--remote-debugging-port='+port,'file://'+encodeURI(page)],{stdio:'ignore'});
+const app=['Google Chrome','Brave Browser'].map(n=>`/Applications/${n}.app/Contents/MacOS/${n}`).find(p=>fs.existsSync(p));if(!app)throw Error('Install Chrome or Brave');
+const chrome=spawn(app,['--headless=new','--hide-scrollbars','--user-data-dir='+out+'/chrome'+port,'--remote-debugging-port='+port,'file://'+encodeURI(page)],{stdio:'ignore'});
 process.on('exit',()=>chrome.kill());
 let tab;for(let k=0;k<60&&!tab;k++){await wait(300);try{tab=(await(await fetch(`http://127.0.0.1:${port}/json`)).json()).find(x=>x.type=='page'&&x.url.startsWith('file'))}catch{}}
 if(!tab)throw Error('Chrome did not start');
