@@ -12,19 +12,19 @@ const KINDS = { join: 'verify-email', reset: 'reset-password', back: 'already-jo
 
 const emails = {
   join: {
-    name: 'Sign-up code', subject: `${CODE} is your PersonalFinanceGurukul code`,
+    name: 'Sign-up code', subject: `${CODE} is your PersonalFinanceGurukul verification code`,
     title: 'Welcome! One small step to growth.', line: 'Type this code to check your email.',
     friend: 'Arnav', hello: 'Hi, I’m Arnav. Type this code and we can start.',
     code: CODE, safe: 'Didn’t sign up? Ignore this email.',
   },
   reset: {
-    name: 'New password code', subject: `${CODE} is your OTP to reset your password`,
+    name: 'New password code', subject: `${CODE} is your password reset code`,
     title: 'Let’s set a new password.', line: 'Type this code, then choose a new password.',
     friend: 'Gurpreet', hello: 'Forgot it? It happens. Type this code, then choose a new password.',
     code: CODE, safe: 'Didn’t ask for this? Ignore this email. Your password hasn’t changed.',
   },
   back: {
-    name: 'Already have an account', subject: 'You already have an account',
+    name: 'Already have an account', subject: 'You already have a PersonalFinanceGurukul account',
     title: 'You’re already with us.', line: 'Someone tried to sign up with this email, but it already has an account.',
     friend: 'Thomas', hello: 'Someone tried to sign up with this email, but you already have an account.',
     safe: 'Wasn’t you? Ignore this email. Nothing has changed.',
