@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PFG standards: design and code</title>
+<!-- The colours, text sizes and the "Coming soon" label come from the real file, so this page can't get old. -->
+<link rel="stylesheet" href="../packages/brand/src/brand.css">
+<style>
+@font-face { font-family: 'Manrope Variable'; font-weight: 200 800; src: url('../apps/website/public/fonts/manrope-latin.woff2') format('woff2'); }
+body { font-variant-ligatures: none; font-feature-settings: 'liga' 0, 'calt' 0, 'dlig' 0; } /* keeps the two dashes of --gold apart */
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+.w { max-width: 1120px; margin: auto; padding-inline: 20px; }
+header { background: var(--navy); color: #fff; padding: 44px 0 36px; }
+header h1 { color: #fff; font-size: var(--display); line-height: var(--display-line); }
+header p { margin-top: 10px; max-width: 62ch; color: #dbe6ee; }
+nav { position: sticky; top: 0; z-index: 2; background: #fff; border-bottom: 1.5px solid var(--line); }
+nav .w { display: flex; gap: 4px 20px; overflow-x: auto; }
+nav a { flex: none; padding: 13px 0; font-size: 15px; font-weight: 700; text-decoration: none; }
+section { padding: 40px 0 8px; }
+h2 { display: flex; align-items: center; gap: 12px; margin: 0 0 6px; color: var(--navy); font-size: var(--h2); line-height: var(--h2-line); font-weight: 800; letter-spacing: -.03em; }
+h2 i { display: grid; place-items: center; flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--gold); font-size: 17px; font-style: normal; letter-spacing: 0; }
+h3 { margin: 26px 0 8px; color: var(--navy); font-size: 18px; line-height: 26px; }
+section > .w > p { max-width: 72ch; }
+code { padding: 1px 6px; border-radius: 6px; background: var(--paper); color: var(--navy); font-size: 14px; overflow-wrap: anywhere; }
+.part { margin-top: 44px; padding: 18px 0; background: var(--wash); color: var(--tdk); font-size: 20px; font-weight: 800; }
+table { width: 100%; margin-top: 12px; border-collapse: collapse; }
+th { padding: 8px 14px 8px 0; color: var(--soft); font-size: 14px; text-align: left; }
+td { padding: 11px 14px 11px 0; border-top: 1.5px solid var(--line); vertical-align: top; }
+td:first-child { color: var(--navy); font-weight: 700; }
+.sw { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin-top: 14px; }
+.sw div { overflow: hidden; border: 1.5px solid var(--line); border-radius: 18px; font-size: 14px; line-height: 20px; }
+.sw u { display: grid; place-items: center; height: 74px; font-size: 22px; font-weight: 800; text-decoration: none; }
+.sw p { padding: 10px 14px 12px; }
+.sw b { display: block; color: var(--navy); font-size: 16px; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; margin-top: 14px; }
+.box { padding: 18px 20px; border: 1.5px solid var(--line); border-radius: 20px; }
+.box h3 { margin-top: 0; }
+.box ul { margin: 0; padding-left: 20px; } .box li { padding: 3px 0; }
+.yes h3::before { content: '✓ '; color: var(--tdk); } .no h3::before { content: '✕ '; color: var(--bad); }
+.show { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 68px; padding: 0 20px; border-radius: 16px; font-weight: 600; }
+.go { display: inline-flex; align-items: center; min-height: 54px; padding: 0 30px; border: 0; border-radius: 99px; background: var(--tdk); color: #fff; font: 700 18px 'Manrope Variable', sans-serif; }
+.pill { display: inline-block; padding: 0 11px; border-radius: 99px; background: var(--gold); color: var(--navy); font-size: 14px; font-weight: 700; line-height: 26px; }
+.phone { display: grid; grid-template-rows: auto 1fr auto; width: 210px; height: 340px; overflow: hidden; border: 6px solid var(--navy); border-radius: 28px; text-align: center; font-size: 14px; font-weight: 700; }
+.phone > * { display: grid; place-items: center; padding: 14px; }
+@media (max-width: 640px) { #ct tr { grid-template-columns: 1fr 1fr; align-items: center; gap: 0 12px; } .sw { grid-template-columns: 1fr 1fr; } thead { display: none; } tr { display: grid; padding: 10px 0; border-top: 1.5px solid var(--line); } td { padding: 2px 0; border: 0; } }
+</style>
+</head>
+<body>
+<header><div class="w">
+<h1>One standard for design and code</h1>
+<p>Look here before you build a screen or an address. If something isn't here, use the closest thing that is. If a rule changes, change it here and in the code on the same day.</p>
+</div></header>
+<nav aria-label="On this page"><div class="w">
+<a href="#look">Look</a><a href="#colours">Colours</a><a href="#soon">Coming soon</a><a href="#labels">Labels</a><a href="#text">Fonts and text</a><a href="#shapes">Buttons and shapes</a><a href="#screens">Screens</a><a href="#words">Words</a><a href="#where">Where code goes</a><a href="#answers">Backend answers</a><a href="#data">Data and safety</a><a href="#check">Checklist</a>
+</div></nav>
+
+<p class="part"><span class="w" style="display:block">Part A. What people see</span></p>
+
+<section id="look"><div class="w">
+<h2><i>1</i>The look</h2>
+<p>Light, calm and friendly. Phone first. The full brand guide is <code>docs/design/source/logo.html</code>; it leads if the two ever differ.</p>
+<div class="two">
+<div class="box yes"><h3>Our style</h3><ul><li>Big drawn scenes with our five friends.</li><li>Few boxes, a lot of space, wavy edges between sections.</li><li>A navy opening, then a light page.</li><li>Gold only for the one thing that matters most.</li><li>Real Indian money moments: rent, EMI, a wedding.</li><li>Movement is slow and smooth.</li></ul></div>
+<div class="box no"><h3>Not our style</h3><ul><li>No piles of cash, rockets or men in suits with graphs.</li><li>No shiny effects, strong shadows or many colours at once.</li><li>Never redraw, recolour or stretch the logo.</li><li>No green or gold to hint at sure profit.</li><li>No new characters without a yes.</li></ul></div>
+</div>
+</div></section>
+
+<section id="colours"><div class="w">
+<h2><i>2</i>Colours</h2>
+<p>Each colour has a job. Use its name, such as <code>var(--gold)</code>, never the number. The names are in <code>packages/brand/src/brand.css</code>.</p>
+<div class="sw" id="sw"></div>
+<h3>Which colour can words have?</h3>
+<p>Words need a contrast of at least <b>4.5</b> with what is behind them. Big words (24px, or 19px in bold) need <b>3</b>. This table is worked out from the real colours.</p>
+<table><thead><tr><th>Words</th><th>Behind</th><th>Sample</th><th>Contrast</th><th>Use it?</th></tr></thead><tbody id="ct"></tbody></table>
+</div></section>
+
+<section id="soon"><div class="w">
+<h2><i>3</i>“Coming soon”</h2>
+<p>One look everywhere. The background decides which of the two you use.</p>
+<table><thead><tr><th>Background</th><th>Colour</th><th>What to write</th></tr></thead><tbody>
+<tr><td>Dark: navy, deep blue</td><td><b>First choice.</b> Gold words, no label</td><td><code>className="coming-soon on-dark"</code></td></tr>
+<tr><td>Light: white, mint, cream</td><td><b>Second choice.</b> Brown words on a soft gold label, because gold words are too pale here</td><td><code>className="coming-soon"</code></td></tr>
+</tbody></table>
+<div class="two">
+<div class="show" style="background:var(--navy);color:#c9d7e2">Practise <em class="coming-soon on-dark">Coming soon</em></div>
+<div class="show" style="background:#fff;border:1.5px solid var(--line)">Group nickname <em class="coming-soon">Coming soon</em></div>
+<div class="show" style="background:var(--wash)">Build your emergency fund <em class="coming-soon">Coming soon</em></div>
+<div class="show" style="background:var(--cream)">Module test <em class="coming-soon" style="background:#fff">Coming soon</em></div>
+</div>
+<div class="two">
+<div class="box yes"><h3>Do</h3><ul><li>Write “Coming soon”, always these two words.</li><li>Put it at the end of the line, or under the name on a small phone.</li><li>On cream, make the label white, as above.</li></ul></div>
+<div class="box no"><h3>Don't</h3><ul><li>Don't write “Soon”, a date or “Launching”.</li><li>Don't make it solid gold. That means “Start here”.</li><li>Don't make it a link or a button. Nothing opens yet.</li></ul></div>
+</div>
+</div></section>
+
+<section id="labels"><div class="w">
+<h2><i>4</i>Labels and states</h2>
+<p>Never use colour alone. Each state also has a word or a sign.</p>
+<table><thead><tr><th>State</th><th>Look</th><th>Colour</th></tr></thead><tbody>
+<tr><td>Do this now</td><td><span class="pill">Start here</span></td><td>Solid gold. Only one on a screen</td></tr>
+<tr><td>Done, right</td><td><b style="color:var(--tdk)">✓ 4 of 4 right</b></td><td>Dark teal, with a tick</td></tr>
+<tr><td>Wrong, a mistake</td><td><b style="color:var(--bad)">✕ Not quite</b></td><td><code>--bad</code>, and <code>--bad-fill</code> behind it</td></tr>
+<tr><td>Not built yet</td><td><em class="coming-soon">Coming soon</em></td><td>Soft gold, see 3</td></tr>
+<tr><td>Locked</td><td>A small lock</td><td>Grey. It says which lesson opens it</td></tr>
+</tbody></table>
+</div></section>
+
+<section id="text"><div class="w">
+<h2><i>5</i>Fonts and text</h2>
+<table><thead><tr><th>For</th><th>Font</th><th>Good to know</th></tr></thead><tbody>
+<tr><td>Everything in English, and numbers</td><td><b>Manrope</b></td><td>Comes from our own address, never from Google. In code: <code>'Manrope Variable', system-ui, sans-serif</code></td></tr>
+<tr><td>Hindi, later</td><td><b>Mukta</b></td><td>From the brand guide. Not added yet: add it when Hindi pages are built</td></tr>
+</tbody></table>
+<h3>Thickness</h3>
+<table><tbody>
+<tr><td style="font-weight:800">800</td><td style="font-weight:800">Know your money</td><td>The logo, the top line, a page's title</td></tr>
+<tr><td style="font-weight:700">700</td><td style="font-weight:700">Know your money</td><td>Smaller titles, buttons, bold words, amounts of money</td></tr>
+<tr><td style="font-weight:600">600</td><td style="font-weight:600">Know your money</td><td>Labels</td></tr>
+<tr><td style="font-weight:400">400</td><td style="font-weight:400">Know your money</td><td>Reading</td></tr>
+</tbody></table>
+<h3>Sizes</h3>
+<p>Use the names in <code>packages/brand/src/type.css</code>, with nothing in between. They grow by themselves on a computer.</p>
+<table><thead><tr><th>Name</th><th>Sample</th><th>Use it for</th></tr></thead><tbody id="ty"></tbody></table>
+</div></section>
+
+<section id="shapes"><div class="w">
+<h2><i>6</i>Buttons and shapes</h2>
+<p style="margin:14px 0"><button class="go">The main button</button></p>
+<table><thead><tr><th>Thing</th><th>Standard</th></tr></thead><tbody>
+<tr><td>Main button</td><td>Dark teal, white words, fully round, 52 to 54px tall. One on a screen</td></tr>
+<tr><td>Second choice</td><td>An underlined link in dark teal, or mint on navy</td></tr>
+<tr><td>Anything to tap</td><td>At least 44px tall</td></tr>
+<tr><td>Corners</td><td>Cards 18 to 22px. Boxes to type in 14 to 16px. Buttons and labels fully round (99px)</td></tr>
+<tr><td>Lines</td><td>1.5 to 2px in <code>--line</code></td></tr>
+<tr><td>Space</td><td>Steps of 4: 8, 12, 16, 20, 24, 32. Page edge on a phone 16 to 20px</td></tr>
+<tr><td>Icons</td><td>Solid shapes with a light and a dark half</td></tr>
+</tbody></table>
+</div></section>
+
+<section id="screens"><div class="w">
+<h2><i>7</i>Screens</h2>
+<div class="two">
+<div><h3 style="margin-top:0">Every lesson screen has three areas</h3><div class="phone"><div style="background:var(--cream)">Top: lesson and steps</div><div>Middle: the content</div><div style="background:var(--tdk);color:#fff">Bottom: the main button</div></div></div>
+<div><table style="margin-top:0"><thead><tr><th>Size</th><th>From</th></tr></thead><tbody>
+<tr><td>Phone</td><td>Start here. Check at 360×640 and 390×740</td></tr>
+<tr><td>Tablet</td><td><code>min-width: 700px</code></td></tr>
+<tr><td>Lessons and text go wide</td><td><code>min-width: 900px</code></td></tr>
+<tr><td>Laptop, menu stays open</td><td><code>min-width: 1100px</code></td></tr>
+<tr><td>Two columns on the road</td><td><code>min-width: 1180px</code>. Check at 1512×738</td></tr>
+</tbody></table></div>
+</div>
+<div class="two">
+<div class="box yes"><h3>Do</h3><ul><li>One main thing to do on each screen.</li><li>Always show which step this is, and what comes next.</li><li>In lessons, put the main button in <code>&lt;Bottom&gt;</code>.</li><li>Turn movement off for people who ask their phone for less of it.</li></ul></div>
+<div class="box no"><h3>Don't</h3><ul><li>No sliding sideways.</li><li>No tours, pop-ups, timers or dark screens.</li><li>No fix for one screen only, when the layout is shared.</li><li>No empty page: say what will be here, and give a button.</li></ul></div>
+</div>
+</div></section>
+
+<section id="words"><div class="w">
+<h2><i>8</i>Words</h2>
+<table><thead><tr><th>Write</th><th>Not</th></tr></thead><tbody>
+<tr><td>Short, simple words</td><td>Bank or computer words without a meaning beside them</td></tr>
+<tr><td>₹1,00,000</td><td>Rs 100000, ₹100,000</td></tr>
+<tr><td>“That email and password don't match.”</td><td>“Error 401”, “Invalid credentials”</td></tr>
+<tr><td>What went wrong, and what to do next</td><td>Only “Something went wrong”</td></tr>
+<tr><td>“For learning only. Not investment advice.” on every website page</td><td>Product tips or promised returns</td></tr>
+</tbody></table>
+</div></section>
+
+<p class="part"><span class="w" style="display:block">Part B. How it is built</span></p>
+
+<section id="where"><div class="w">
+<h2><i>9</i>Where code goes</h2>
+<table><thead><tr><th>If it…</th><th>Put it in</th></tr></thead><tbody>
+<tr><td>Touches saved data</td><td><code>apps/backend/src/modules/NAME</code></td></tr>
+<tr><td>Is used by one app</td><td>That app, in <code>src/features/NAME</code></td></tr>
+<tr><td>Must match in two apps</td><td><code>packages/brand</code>, <code>content</code> or <code>contracts</code></td></tr>
+<tr><td>Is about login</td><td><code>platform/auth</code>. Read its <code>README.md</code> first</td></tr>
+</tbody></table>
+<h3>One backend module</h3>
+<table><thead><tr><th>File</th><th>Its one job</th></tr></thead><tbody>
+<tr><td><code>index.ts</code></td><td>The front door. Other code imports only this</td></tr>
+<tr><td><code>routes.ts</code></td><td>Addresses: checks what came in, and answers</td></tr>
+<tr><td><code>NAME.ts</code></td><td>Rules and SQL. Knows nothing about addresses</td></tr>
+<tr><td><code>tables/001_NAME.sql</code></td><td>Its own tables, in its own schema <code>pfg_NAME</code></td></tr>
+</tbody></table>
+<div class="two">
+<div class="box yes"><h3>Do</h3><ul><li>Add a feature as a new folder, plus one line to connect it.</li><li>Write in <code>WHY.md</code> why each new part or library is needed.</li></ul></div>
+<div class="box no"><h3>Don't</h3><ul><li>No folder called utils, common, helpers or shared.</li><li>No feature that imports another feature.</li><li>No module that reads another module's tables.</li></ul></div>
+</div>
+</div></section>
+
+<section id="answers"><div class="w">
+<h2><i>10</i>Backend answers</h2>
+<table><thead><tr><th>Thing</th><th>Standard</th></tr></thead><tbody>
+<tr><td>Address</td><td><code>/api/v1/NAME</code>, small letters with dashes: <code>/auth/change-password</code></td></tr>
+<tr><td>Verbs</td><td><code>GET</code> reads. <code>POST</code> adds or does something. <code>PATCH</code> changes a part</td></tr>
+<tr><td>Names</td><td><code>lessonId</code> in JSON, <code>lesson_id</code> in the database</td></tr>
+<tr><td>Shape</td><td>Written once, in <code>packages/contracts</code>. Add fields freely. Never rename or remove one in use</td></tr>
+<tr><td>A mistake</td><td><code>{ "error": "wrong-field", "field": "email" }</code>. A short code; the app chooses the words people read</td></tr>
+</tbody></table>
+<h3>Which number to answer with</h3>
+<table><thead><tr><th>Number</th><th>Means</th><th>Codes in use</th></tr></thead><tbody>
+<tr><td>200</td><td>It worked</td><td></td></tr>
+<tr><td>400</td><td>What was sent is wrong</td><td><code>wrong-field</code> <code>code-refused</code> <code>wrong-password</code></td></tr>
+<tr><td>401</td><td>We don't know who you are</td><td><code>not-logged-in</code> <code>login-refused</code></td></tr>
+<tr><td>403</td><td>We know you, but not this, or not yet</td><td><code>not-allowed</code> <code>locked</code> <code>email-not-verified</code> <code>wrong-site</code></td></tr>
+<tr><td>404</td><td>There is no such thing</td><td><code>not-found</code></td></tr>
+<tr><td>409</td><td>It clashes with what is there</td><td><code>code-taken</code> <code>protected</code> <code>own-role</code> <code>own-account</code> <code>no-password</code></td></tr>
+<tr><td>429</td><td>Too many tries</td><td><code>too-many-tries</code></td></tr>
+<tr><td>500</td><td>Our mistake</td><td>Never show the details to people</td></tr>
+</tbody></table>
+</div></section>
+
+<section id="data"><div class="w">
+<h2><i>11</i>Data and safety</h2>
+<div class="two">
+<div class="box yes"><h3>Always</h3><ul><li>Check everything in the backend. Hiding a button is only looks.</li><li>Send values to SQL as <code>$1, $2</code>.</li><li>Save things that belong together in one transaction.</li><li>Turn on row level security for every table.</li><li>Keep passwords and keys in the settings of Vercel or in <code>.env</code> files, which git ignores.</li></ul></div>
+<div class="box no"><h3>Never</h3><ul><li>Never save or track money amounts people type in lessons.</li><li>Never log passwords, codes, tokens or keys.</li><li>Never edit a table file that has run. Add the next number.</li><li>Never rename a lesson or quiz ID: people's progress hangs on it.</li><li>Never send quiz answers to the browser before someone answers.</li></ul></div>
+</div>
+</div></section>
+
+<section id="check"><div class="w">
+<h2><i>12</i>Checklist before a release</h2>
+<table><tbody>
+<tr><td>1</td><td>Looked at on a phone (360 and 390px) and a laptop (1512px). Nothing slides sideways</td></tr>
+<tr><td>2</td><td>Every new colour and text size has a name from this page</td></tr>
+<tr><td>3</td><td>It says what to do when there is nothing to show, when it is loading and when it fails</td></tr>
+<tr><td>4</td><td>It works with the keyboard, and each picture with a meaning has words for it</td></tr>
+<tr><td>5</td><td><code>npm run check</code> passes</td></tr>
+<tr><td>6</td><td>New table file? Back up, then <code>npm run db:live</code> <b>before</b> the push</td></tr>
+<tr><td>7</td><td><code>TODO.md</code> and <code>docs/decisions.md</code> are up to date</td></tr>
+</tbody></table>
+<h3>Older code that doesn't follow this yet</h3>
+<p style="padding-bottom:60px">Fix these when you work on that screen, not all at once: text sizes written as numbers (13, 15, 17 and 19px are common in lessons), four separate styles for the main button, two reds that are almost <code>--bad</code>, and a few screen sizes that aren't in the table in 7.</p>
+</div></section>
+
+<script>
+const css = getComputedStyle(document.documentElement), v = (n) => n.startsWith('#') ? n : css.getPropertyValue(n).trim()
+const light = (hex) => { const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => c <= .04045 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4); return .2126 * r + .7152 * g + .0722 * b }
+const contrast = (a, b) => { const [x, y] = [light(v(a)), light(v(b))].sort((p, q) => q - p); return (x + .05) / (y + .05) }
+sw.innerHTML = [
+  ['--navy', 'Titles, dark openings, the menu'], ['--deep', 'Night scenes, cards on navy'], ['--tdk', 'Buttons, links, right answers'], ['--teal', 'Bars, drawings and big words'],
+  ['--mint', 'Links and big words on navy'], ['--gold', 'Do this now. First choice for words on navy'], ['--cream', 'A soft box that asks for a look'], ['--wash', 'A quiet green background'],
+  ['--ink', 'Reading text'], ['--soft', 'Notes and small text'], ['--line', 'Borders'], ['--bad', 'Wrong answers and mistakes'], ['--bad-fill', 'Behind --bad'], ['--soon-text', 'Words of the Coming soon label'], ['--soon-fill', 'Behind them'], ['--soon-line', 'The border of the label'],
+].map(([n, use]) => `<div><u style="background:var(${n});color:${contrast(n, '#ffffff') > contrast(n, '#0B1B32') ? '#fff' : '#0B1B32'}">Aa</u><p><b>${n}</b>${v(n).toUpperCase()}<br>${use}</p></div>`).join('')
+ct.innerHTML = [['--gold', '--navy'], ['--gold', '#ffffff'], ['--soon-text', '--soon-fill'], ['--soon-text', '#ffffff'], ['--mint', '--navy'], ['--tdk', '#ffffff'], ['--tdk', '--wash'], ['--teal', '#ffffff'], ['--soft', '#ffffff'], ['--bad', '--bad-fill'], ['#ffffff', '--tdk']]
+  .map(([a, b]) => { const c = contrast(a, b), name = (n) => n.startsWith('#') ? 'white' : n, of = (n) => n.startsWith('#') ? n : `var(${n})`; return `<tr><td>${name(a)}</td><td>${name(b)}</td><td><span style="display:inline-block;padding:2px 14px;border:1.5px solid var(--line);border-radius:10px;background:${of(b)};color:${of(a)};font-weight:700">Coming soon</span></td><td>${(Math.floor(c * 10) / 10).toFixed(1)}</td><td><b style="color:var(${c >= 4.5 ? '--tdk' : c >= 3 ? '--ink' : '--bad'})">${c >= 4.5 ? '✓ Yes' : c >= 3 ? 'Big words only' : '✕ Not for words'}</b></td></tr>` }).join('')
+ty.innerHTML = [['display', 'The top line of the home page only', 800], ['h1', 'A page’s title, or the question', 800], ['h2', 'A section, or an amount of money', 700], ['h3', 'A card', 700], ['h4', 'A smaller card', 700], ['body', 'Reading, labels, buttons', 400], ['small', 'Notes. Nothing people must read is smaller', 400]]
+  .map(([n, use, w]) => `<tr><td>--${n}<br><small style="color:var(--soft);font-weight:400">${v('--' + n)} on this screen</small></td><td style="font-size:var(--${n});line-height:var(--${n}-line);font-weight:${w};color:var(--navy)">Know your money</td><td>${use}</td></tr>`).join('')
+</script>
+</body>
+</html>

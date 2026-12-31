@@ -24,15 +24,15 @@ export function Module({ title, number, open, next, id, shown, testNote, lessons
   return (
     <li id={id} className={!open ? 'soon' : all ? 'done' : now ? 'now' : undefined}>
       <details open={now || shown || !!id}>
-        <summary className="ov-module"><i aria-hidden="true" style={{ '--part': `${(done / lessons.length) * 100}%` } as CSSProperties}>{done ? `${percentOf(done, lessons.length)}%` : number}</i><span>{title}<small>{done && !all ? `${done} of ${lessons.length} done` : `${all ? 'All ' : ''}${lessons.length} lessons${all ? ' done' : ''}`}{!open && <em>Coming soon</em>}</small>{(now || (done > 0 && !all)) && <span className="ov-lamps" aria-hidden="true">{lessons.map((x, i) => <Lamp key={x.id} lit={i < done} />)}</span>}</span></summary>
+        <summary className="ov-module"><i aria-hidden="true" style={{ '--part': `${(done / lessons.length) * 100}%` } as CSSProperties}>{done ? `${percentOf(done, lessons.length)}%` : number}</i><span>{title}<small>{done && !all ? `${done} of ${lessons.length} done` : `${all ? 'All ' : ''}${lessons.length} lessons${all ? ' done' : ''}`}{!open && <em className="coming-soon">Coming soon</em>}</small>{(now || (done > 0 && !all)) && <span className="ov-lamps" aria-hidden="true">{lessons.map((x, i) => <Lamp key={x.id} lit={i < done} />)}</span>}</span></summary>
         <ol className="ov-lessons">
           {lessons.map((x, i) => (
             <li key={x.id} className={x.id === next ? 'next' : x.done ? 'done' : open && x.soon ? 'later' : open && x.locked ? 'locked' : undefined}>
-              {open && x.soon ? <p><b>{x.title}</b><em>Coming soon</em></p> : open && x.locked ? <p><b>{x.title}</b><img src={lock} alt={i ? `Locked. Opens after lesson ${i}` : 'Locked. Opens after the module before it'} /></p> : open ? <Link to="/lesson/$slug" params={{ slug: x.id }}><b>{x.title}</b><small>{x.note}</small></Link> : <p>{x.title}</p>}
+              {open && x.soon ? <p><b>{x.title}</b><em className="coming-soon">Coming soon</em></p> : open && x.locked ? <p><b>{x.title}</b><img src={lock} alt={i ? `Locked. Opens after lesson ${i}` : 'Locked. Opens after the module before it'} /></p> : open ? <Link to="/lesson/$slug" params={{ slug: x.id }}><b>{x.title}</b><small>{x.note}</small></Link> : <p>{x.title}</p>}
             </li>
           ))}
         </ol>
-        {open && <p className="ov-test"><img src={test} alt="" /><span><b>Module test</b>{testNote && <small>{testNote}</small>}</span><em>Coming soon</em></p>}
+        {open && <p className="ov-test"><img src={test} alt="" /><span><b>Module test</b>{testNote && <small>{testNote}</small>}</span><em className="coming-soon">Coming soon</em></p>}
       </details>
     </li>
   )

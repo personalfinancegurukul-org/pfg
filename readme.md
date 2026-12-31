@@ -1,6 +1,6 @@
 # PersonalFinanceGurukul
 
-Three separate apps standing on three shared packages. Phone first. Pages say “This page isn’t built yet” until they are.
+Three separate apps standing on three shared packages. Phone first. Live at https://personalfinancegurukul.com.
 
 ```sh
 npm install && npm install --prefix apps/website      # needs Node 22.18 or newer
@@ -28,29 +28,24 @@ In the project: **Root Directory** stays empty. Add these under Environment Vari
 | `EMAIL_KEY` | An app password made for that mailbox, not its normal password |
 | `EMAIL_FROM` | `PersonalFinanceGurukul <noreply@personalfinancegurukul.com>` |
 
-The test site gets its own database, so made-up accounts never mix with real people. A release never changes the tables: run `npm run db:live` first.
+The test site gets its own database, so made-up accounts never mix with real people. A release never changes the tables: run `npm run db:live` first. The tables and the rules for changing them are in `apps/backend/README.md`.
 
-## The tables
+## Where to read more
 
-Each part keeps its own tables, and one command runs every file in the right order.
+**True for the whole project: `docs/`. Only about one service: the `README.md` beside its code.** Write each rule once, and link to it from elsewhere. A service gets its own `docs/` folder only when its README is too long to scan.
 
-| Schema | Tables | File |
-|---|---|---|
-| `platform_auth` | `users`, `one_time_codes`, `linked_accounts`, `user_devices`, `sessions`, `security_events`, `roles`, `permissions`, `role_permissions` | `platform/auth/tables/001_auth.sql` |
-| `pfg_profile` | `profiles`, `privacy_agreements` | `apps/backend/src/modules/profile/tables/001_profile.sql` |
-| `pfg_progress` | `item_progress` | `apps/backend/src/modules/progress/tables/001_progress.sql`, `002_answers.sql` |
-| `pfg_tracking` | `consents`, `visits`, `page_views`, `events` | `apps/backend/src/modules/tracking/tables/001_tracking.sql` |
-| `pfg_experiments` | `features`, `assignments` | `apps/backend/src/modules/experiments/tables/001_experiments.sql` |
-| `pfg_database` | `table_files`: which files ran | made by the command |
-
-Rules once people use the live site:
-
-1. **Never edit a file that has run.** Add the next number, such as `002_test_scores.sql`. The command stops if an old file changed.
-2. **Add first, remove later.** Add the new column, release the code that uses it, and remove the old column in a later release. Never rename or remove a column that the live code still reads.
-3. **Back up first, then run it on your own computer, then stage, then live.** `npm run db:stage` and `npm run db:live` show what will run and ask first. Their settings are in `apps/backend/.env.stage` and `.env.live` (copy `.env.live.example`).
-4. **Never paste the files into Supabase's SQL page.** The command wouldn't know they ran.
-
-`npm run make-admin -- name@example.com` makes someone the first Super Administrator, after they have signed up.
+| I want to know | Read |
+|---|---|
+| Colours, fonts, screens, backend answers | `docs/standards.html` (open it in a browser) |
+| How the parts fit together | `docs/architecture.html` |
+| What we decided, and why | `docs/decisions.md` |
+| Why a part or library exists | `WHY.md` |
+| What to do next | `TODO.md` |
+| The page designs, and the roadmap | `docs/design`, `docs/product-flow` |
+| The website | `apps/website/README.md` |
+| The web app | `apps/webapp/README.md` |
+| The backend, its addresses and tables | `apps/backend/README.md` |
+| Login | `platform/auth/README.md` |
 
 ## The parts
 
@@ -90,5 +85,3 @@ Rules once people use the live site:
 `routeTree.gen.ts` files are made by the build. Don’t edit them.
 
 `apps/website` isn't a workspace: it has its own `npm install`, package list and tests. The main commands above include it.
-
-Designs are in `docs/design`, the roadmap in `docs/product-flow`, the to-do list in `TODO.md` and the decision log in `docs/decisions.md`.

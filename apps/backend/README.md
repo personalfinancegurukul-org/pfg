@@ -1,0 +1,66 @@
+# Backend
+
+The only part that touches saved data. Built with Hono, at `/api/v1`. How to run everything is in the main `readme.md`; the standard for addresses and error codes is in `docs/standards.html`, parts 9 to 11.
+
+## Folders
+
+| Where | What |
+|---|---|
+| `src/server.ts` | Connects the modules, one line each |
+| `src/start.ts` | Starts it on your own computer |
+| `src/settings.ts` | Reads the settings, and stops if one is missing |
+| `src/hosting.ts` | Everything that depends on Vercel |
+| `src/database/` | The connection, and the command that adds new tables |
+| `src/modules/NAME/` | One module: its rules, addresses and tables |
+
+## Modules
+
+| Module | What it does | Addresses |
+|---|---|---|
+| `auth` | Gives the shared login our settings and emails | `/auth/...`, listed in `platform/auth/README.md` |
+| `learning` | Levels, modules, lessons and marking quizzes | `GET /learn`, `GET /learn/progress`, `GET /learn/lessons/:id`, `POST /learn/lessons/:id/questions/:questionId` |
+| `progress` | Remembers what each person finished | None: `learning` uses it |
+| `tracking` | Counts visits, with no name or IP | `POST /tracking/visits` |
+| `profile` | What only PFG knows about a learner | None yet |
+| `experiments` | Shows a feature to some people first | None yet |
+
+`GET /status` says if the backend is up. Everything below `requireUser` in `server.ts` needs login.
+
+## Add a module
+
+1. Make `src/modules/NAME/` with an `index.ts`: the only file others may import.
+2. Put its tables in `tables/001_NAME.sql`, in the schema `pfg_NAME`, with row level security on.
+3. Put the shape of its answers in `packages/contracts`.
+4. Connect it with one line in `server.ts`, and give its reason in `WHY.md`.
+5. Add a test in `tests/backend.test.ts`.
+
+## The tables
+
+Each part keeps its own tables, and one command runs every file in the right order.
+
+| Schema | Tables | File |
+|---|---|---|
+| `platform_auth` | `users`, `one_time_codes`, `linked_accounts`, `user_devices`, `sessions`, `security_events`, `roles`, `permissions`, `role_permissions` | `platform/auth/tables/001_auth.sql` |
+| `pfg_profile` | `profiles`, `privacy_agreements` | `apps/backend/src/modules/profile/tables/001_profile.sql` |
+| `pfg_progress` | `item_progress` | `apps/backend/src/modules/progress/tables/001_progress.sql`, `002_answers.sql` |
+| `pfg_tracking` | `consents`, `visits`, `page_views`, `events` | `apps/backend/src/modules/tracking/tables/001_tracking.sql` |
+| `pfg_experiments` | `features`, `assignments` | `apps/backend/src/modules/experiments/tables/001_experiments.sql` |
+| `pfg_database` | `table_files`: which files ran | made by the command |
+
+Rules once people use the live site:
+
+1. **Never edit a file that has run.** Add the next number, such as `002_test_scores.sql`. The command stops if an old file changed.
+2. **Add first, remove later.** Add the new column, release the code that uses it, and remove the old column in a later release. Never rename or remove a column that the live code still reads.
+3. **Back up first, then run it on your own computer, then stage, then live.** `npm run db:stage` and `npm run db:live` show what will run and ask first. Their settings are in `apps/backend/.env.stage` and `.env.live` (copy `.env.live.example`).
+4. **Never paste the files into Supabase's SQL page.** The command wouldn't know they ran.
+
+`npm run make-admin -- name@example.com` makes someone the first Super Administrator, after they have signed up.
+
+## Commands, from the main folder
+
+| Command | What it does |
+|---|---|
+| `npm run db` | Starts your own database and adds new tables |
+| `npm run db:reset` | **Deletes everything** in your own database and starts again |
+| `npm run db:stage`, `npm run db:live` | Adds new tables on the test or live database. Asks first |
+| `npm run visits` | Shows the visit count |

@@ -99,3 +99,21 @@ test('every lesson screen has the same bottom area', () => {
   const loose = lesson.flatMap((f) => (f.text.replace(/<Bottom>[\s\S]*?<\/Bottom>/g, '').match(/<button[^>]*className="ls-go"/g) ?? []).map(() => f.path))
   assert.deepEqual(loose, [], 'the main button goes inside <Bottom>')
 })
+
+test('“Coming soon” looks the same everywhere (docs/standards.html)', () => {
+  const walk = (dir: string, end: RegExp) => readdirSync(dir, { recursive: true, encoding: 'utf8' }).filter((f) => end.test(f) && !/node_modules|\.next|^out\//.test(f)).map((f) => ({ path: join(dir, f), text: readFileSync(join(dir, f), 'utf8') }))
+  const screens = [...walk('apps/webapp/src', /\.tsx$/), ...walk('apps/website/components', /\.tsx$/)]
+  const own = screens.filter((f) => [...f.text.matchAll(/<(?:em|small|span|b|i)([^<>]*)>(?:Coming )?[Ss]oon</g)].some(([, tag]) => !tag.includes('coming-soon')))
+  assert.deepEqual(own.map((f) => f.path), [], 'use <em className="coming-soon">')
+  const label = (path: string) => [...readFileSync(path, 'utf8').matchAll(/^\.coming-soon \{.*\}$|--soon-\w+: ?#\w+/gm)].map(([s]) => s.replaceAll(' ', ''))
+  assert.equal(label('packages/brand/src/brand.css').length, 4)
+  assert.deepEqual(label('apps/website/app/globals.css').sort(), label('packages/brand/src/brand.css').sort(), 'the website keeps its own copy')
+})
+
+test('every service has its own guide, and the main readme links to it', () => {
+  const main = readFileSync('readme.md', 'utf8')
+  for (const guide of ['apps/website', 'apps/webapp', 'apps/backend', 'platform/auth'].map((dir) => `${dir}/README.md`)) {
+    assert.ok(readFileSync(guide, 'utf8').length > 500, `${guide} is empty`)
+    assert.ok(main.includes(guide), `readme.md doesn't mention ${guide}`)
+  }
+})

@@ -6,6 +6,9 @@
   color-scheme: light;
   --navy: #0B1B32; --deep: #122945; --teal: #0B9B91; --tdk: #087F78; --mint: #75DDB8; --gold: #D7A94B;
   --paper: #F5F8FA; --wash: #E7FAF1; --ink: #15263A; --soft: #4d6176; --line: #DCE5EB; --cream: #FFF3D6;
+  /* What a colour is for. The guide is docs/standards.html */
+  --bad: #B3261E; --bad-fill: #FCE4DE; /* a wrong answer, a mistake in a form */
+  --soon-fill: #FFF3D6; --soon-line: #E9CB8A; --soon-text: #76551A;
 }
 * { box-sizing: border-box; min-width: 0; }
 body { margin: 0; background: #fff; color: var(--ink); font: 400 17px/1.55 'Manrope Variable', system-ui, sans-serif; overflow-x: clip; }
@@ -19,3 +22,6 @@ a { color: var(--tdk); }
 .logo > * { flex: none; }
 .logo img { margin-right: 8px; }
 .logo .p { color: var(--mint); } .logo .f { color: var(--gold); } .logo .g { color: var(--teal); }
+/* “Coming soon”, everywhere. On navy: plain gold words (add on-dark). On white and light colours gold is too pale to read, so: a soft gold label. */
+.coming-soon { display: inline-block; flex: none; padding: 0 11px; border: 1.5px solid var(--soon-line); border-radius: 99px; background: var(--soon-fill); color: var(--soon-text); font-size: 14px; font-style: normal; font-weight: 700; line-height: 24px; white-space: nowrap; }
+.coming-soon.on-dark { padding: 0; border: 0; background: none; color: var(--gold); }

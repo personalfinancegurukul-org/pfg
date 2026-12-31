@@ -92,8 +92,6 @@
 /* the ring fills up with the lessons done */
 .ov-module i { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; font-size: 14px; letter-spacing: -.03em; background: radial-gradient(#fff 58%, #0000 60%), conic-gradient(var(--teal) var(--part), #dfe6eb 0); color: var(--soft); font-weight: 800; }
 .ov small { display: block; margin-top: 2px; color: var(--soft); font-size: var(--small); font-weight: 600; }
-/* “Coming soon”, on a module, a lesson and the test. Soft gold: “Start here” stays the only solid one */
-.ov-modules em { flex: none; padding: 0 11px; border: 1.5px solid #E9CB8A; border-radius: 99px; background: #FFF3D6; color: #76551a; font-size: 14px; font-style: normal; font-weight: 700; line-height: 24px; white-space: nowrap; }
 .ov-module small:has(em) { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 10px; margin-top: 3px; }
 .ov-test em { margin-left: auto; background: #fff; }
 summary.ov-module { padding-right: 40px; border-radius: 20px; cursor: pointer; }

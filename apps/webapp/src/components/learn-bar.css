@@ -1,4 +1,4 @@
-/* The side panel and top bar of v9. The panel is 248px wide, or 76px when folded. */
+/* The side panel and top bar of v9. The panel is 264px wide, or 76px when folded. */
 body:has(.bar) { --side: 0px; padding: 56px 0 0 var(--side); }
 html:has(.bar) { scroll-padding-top: 56px; }
 
@@ -30,17 +30,17 @@ html:has(.bar) { scroll-padding-top: 56px; }
 .bar-drop [aria-pressed=true] { background: var(--wash); }
 .bar-drop [aria-pressed=true]::after { content: ''; width: 7px; height: 13px; margin: 0 4px 4px 0; border: solid #087F78; border-width: 0 3px 3px 0; transform: rotate(45deg); }
 
-.side { position: fixed; inset: 0 auto 0 0; z-index: 30; flex-direction: column; gap: 16px; width: 248px; height: 100dvh; max-height: none; margin: 0; padding: 20px 14px 12px; border: 0; border-right: 1px solid #24405f; background: var(--navy); color: #c9d7e2; }
+.side { position: fixed; inset: 0 auto 0 0; z-index: 30; flex-direction: column; gap: 16px; width: 264px; height: 100dvh; max-height: none; margin: 0; padding: 20px 14px 12px; border: 0; border-right: 1px solid #24405f; background: var(--navy); color: #c9d7e2; }
 .side:popover-open { display: flex; }
 .side::backdrop { background: #0b1b3299; }
 .side .bar-logo { padding: 0 8px; }
 .side nav { display: grid; gap: 2px; }
 .side nav > * { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px; border-radius: 12px; color: #c9d7e2; font-size: 15px; font-weight: 500; text-decoration: none; }
-.side nav img { width: 22px; height: 22px; }
+.side nav img { flex: none; width: 22px; height: 22px; }
 .side nav a:hover { background: #15304e; color: #fff; }
 .side nav [aria-current] { background: #1b3a5c; color: #fff; font-weight: 700; }
 .side nav [aria-current]::after { content: ''; width: 8px; height: 8px; margin-left: auto; border-radius: 50%; background: var(--gold); }
-.side nav small { margin-left: auto; font-size: 13px; }
+.side nav em { margin-left: auto; letter-spacing: -.02em; }
 
 @media (max-width: 600px) {
   .bar .bar-logo .logo > span { display: none; }
@@ -52,7 +52,7 @@ html:has(.bar) { scroll-padding-top: 56px; }
   :is(.bar-me, .bar-language)::after { content: ''; width: 7px; height: 7px; margin: 0 3px 3px 0; border: solid #c9d7e2; border-width: 0 2px 2px 0; transform: rotate(45deg); }
 }
 @media (min-width: 1100px) {
-  body:has(.bar) { --side: 248px; }
+  body:has(.bar) { --side: 264px; }
   body:has(.side.small) { --side: 76px; }
   .side { display: flex; }
   .bar .bar-logo, .bar-phone { display: none; }
@@ -63,6 +63,6 @@ html:has(.bar) { scroll-padding-top: 56px; }
   .small .logo img { margin: 0; }
   .small .short { display: flex; font-size: 17px; line-height: 1.1; }
   .small nav > * { position: relative; justify-content: center; padding: 0; }
-  .small nav :is(span, small) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .small nav :is(span, em) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .small nav [aria-current]::after { position: absolute; top: 4px; right: 4px; margin: 0; }
 }

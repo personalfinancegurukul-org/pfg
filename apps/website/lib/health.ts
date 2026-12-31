@@ -166,7 +166,7 @@ export function assess(a: Answers) {
 
 // ---- who had the same problem, and how we help. place: which of the six places on the road (0 is Home)
 export const ADVICE: Record<Key, { friend: string; says: string; today: string; lesson: string; place: number; tool: string }> = {
-  month: { friend: 'Arnav', says: 'Mine was gone by the 20th. I only found out where when I wrote it all down.', today: 'Write down every spend for seven days. Don’t change anything yet.', lesson: 'Where does your salary go?', place: 0, tool: 'Monthly budget builder' },
+  month: { friend: 'Arnav', says: 'Mine was gone by the 20th. I only found out where when I wrote it all down.', today: 'Write down every spend for seven days. Don’t change anything yet.', lesson: 'Where does your money go?', place: 0, tool: 'Monthly budget builder' },
   card: { friend: 'Arnav', says: 'I stopped using the card, then paid more than the minimum each month. The bill finally moved.', today: 'Put the card away. Before the due date, pay more than the minimum, as much as you can.', lesson: 'Understand debt and borrowing', place: 0, tool: 'Debt repayment planner' },
   emergency: { friend: 'Gurpreet', says: 'I started with one small jar. In good months I fill it, and in slow months it carries me.', today: 'Keep this money separate from your spending. Move the first ₹500 today, or whatever you can.', lesson: 'Build your emergency fund', place: 0, tool: 'Savings challenge' },
   health: { friend: 'Meera', says: 'I sat down with our policy and one cup of tea. Now I know who it covers and for how much.', today: 'Find your policy, or ask HR. Who is covered, for how much, and until when?', lesson: 'Understand health insurance', place: 3, tool: 'Health insurance simulator' },

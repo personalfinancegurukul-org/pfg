@@ -16,7 +16,7 @@ export const QUESTIONS: { q: string; options: [string, number][] }[] = [
 type Lesson = { title: string; place: number }
 export const SCAM_LESSON: Lesson = { title: 'Protect against fraud and financial scams', place: 3 }
 export const STYLES: { name: string; about: string; strength: string; watch: string; lesson: Lesson }[] = [
-  { name: 'The Free Spirit', about: 'You enjoy today and don’t let money rule your life.', strength: 'You’re generous and relaxed about money.', watch: 'Small daily spends can add up quietly.', lesson: { title: 'Where does your salary go?', place: 0 } },
+  { name: 'The Free Spirit', about: 'You enjoy today and don’t let money rule your life.', strength: 'You’re generous and relaxed about money.', watch: 'Small daily spends can add up quietly.', lesson: { title: 'Where does your money go?', place: 0 } },
   { name: 'The Steady Keeper', about: 'You plan, save and keep your family’s money safe.', strength: 'You’re careful and consistent.', watch: 'Money that sits still can lose value as prices rise.', lesson: { title: 'Understand the value of money', place: 1 } },
   { name: 'The Bold Builder', about: 'You try things, take chances and learn by doing.', strength: 'You act when others only talk.', watch: 'Loans and quick decisions can cost more than they seem.', lesson: { title: 'Understand debt and borrowing', place: 0 } },
   { name: 'The Long Planner', about: 'You think years ahead before you decide.', strength: 'You stay calm and patient.', watch: 'Waiting for the perfect plan can delay a good one.', lesson: { title: 'Understand the investment landscape', place: 2 } },

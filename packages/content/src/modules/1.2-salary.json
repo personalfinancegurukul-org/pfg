@@ -8,7 +8,7 @@
   "module": {
     "id": "salary",
     "number": 2,
-    "title": "Where does your salary go?",
+    "title": "Where does your money go?",
     "problem": "I receive my salary, but by the end of the month, I have almost nothing left.",
     "outcome": "You understand your spending behaviour and can create a realistic budget.",
     "topics": [

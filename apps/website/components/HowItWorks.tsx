@@ -74,7 +74,7 @@ export function HowItWorks() {
               <li key={s.title} className={s.soon ? 'later' : undefined}>
                 <span className="no" aria-hidden="true">{i + 1}</span>
                 <div className="tx">
-                  {s.soon && <span className="chip">Coming soon</span>}
+                  {s.soon && <em className="coming-soon">Coming soon</em>}
                   <h3>{s.title}</h3>
                   <p>{s.text}</p>
                   {s.more}

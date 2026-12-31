@@ -8,16 +8,14 @@ import { initialsOf } from '@/features/account/initials'
 import { leaveNote } from '@/features/account/note'
 import bell from './icons/bell.svg'
 import challenges from './icons/challenges.svg'
-import home from './icons/home.svg'
 import language from './icons/language.svg'
 import learn from './icons/learn.svg'
 import progress from './icons/my-progress.svg'
 import practise from './icons/practise.svg'
 import './learn-bar.css'
 
-// The side panel and top bar of v9 (appnav in docs/design/source/pages.py). A page that isn't built has no address and says "Soon".
+// The side panel and top bar of v9 (appnav in docs/design/source/pages.py). A page that isn't built has no address and says "Coming soon". Home (the dashboard) comes back when it is built.
 const PAGES = [
-  { name: 'Home', icon: home },
   { name: 'Learn', icon: learn, to: '/', hash: 'now' },
   { name: 'My Progress', icon: progress, to: '/progress', hash: undefined },
   { name: 'Practise', icon: practise },
@@ -71,7 +69,7 @@ export function LearnBar({ user }: { user: Me }) {
         <b>Language</b>
         <ul>
           <li><button aria-pressed="true" onClick={() => document.getElementById('bar-languages')?.hidePopover()}>English</button></li>
-          <li><span><span lang="hi">हिन्दी</span><small>Coming soon</small></span></li>
+          <li><span><span lang="hi">हिन्दी</span><em className="coming-soon">Coming soon</em></span></li>
         </ul>
       </div>
       <div className="bar-drop" id="bar-news" popover="auto" role="region" aria-label="Notifications"><b>Notifications</b><p>Nothing new. We’ll tell you here.</p></div>
@@ -92,7 +90,7 @@ export function LearnBar({ user }: { user: Me }) {
             const inside = <><img src={p.icon} alt="" /><span>{p.name}</span></>
             return 'to' in p
               ? <Link key={p.name} to={p.to} hash={p.hash} title={small ? p.name : undefined} activeOptions={{ exact: true }} onClick={close}>{inside}</Link>
-              : <p key={p.name} title={small ? `${p.name}, coming soon` : undefined}>{inside}<small>Soon</small></p>
+              : <p key={p.name} title={small ? `${p.name}, coming soon` : undefined}>{inside}<em className="coming-soon on-dark">Coming soon</em></p>
           })}
         </nav>
       </aside>

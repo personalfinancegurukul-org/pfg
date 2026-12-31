@@ -12,7 +12,7 @@ PersonalFinanceGurukul: an India-first platform that teaches adults (18+) about 
 
 1. `apps/website` (Next.js, at `/`): public pages, the only website. It isn't a workspace and has its own `npm install`.
 2. `apps/webapp` (TanStack Start and Query, at `/learn`): sign-up, lessons, progress.
-3. `apps/backend` (Hono, at `/api`): modules `auth`, `profile`, `progress`, `tracking`, `experiments`. Login is our own, in `platform/auth`, which knows nothing about PFG: read its `README.md` before any login work. The database is plain Postgres (Docker on your own computer, Supabase for the live one, only as a database; it can move to AWS later). The tables are listed in `readme.md` with the rules for changing them: once live, never edit a table file that has run, only add the next number. Never run `npm run db:live` unless the user asks. Auth's schema is `platform_auth`, because Supabase has its own `auth`. Tracking records actions, never money amounts; the privacy page and consent come first. Each module stands alone: its own `tables` folder of SQL, its own schema (`pfg_NAME`), and no links to another module's tables.
+3. `apps/backend` (Hono, at `/api`): modules `auth`, `profile`, `progress`, `tracking`, `experiments`. Login is our own, in `platform/auth`, which knows nothing about PFG: read its `README.md` before any login work. The database is plain Postgres (Docker on your own computer, Supabase for the live one, only as a database; it can move to AWS later). The tables are listed in `apps/backend/README.md` with the rules for changing them: once live, never edit a table file that has run, only add the next number. Never run `npm run db:live` unless the user asks. Auth's schema is `platform_auth`, because Supabase has its own `auth`. Tracking records actions, never money amounts; the privacy page and consent come first. Each module stands alone: its own `tables` folder of SQL, its own schema (`pfg_NAME`), and no links to another module's tables.
 
 `docs/design/v9` is the reference for how every page looks.
 
@@ -30,30 +30,16 @@ PersonalFinanceGurukul: an India-first platform that teaches adults (18+) about 
 
 `docs/design/v9` is current: v8 plus a new landing page (money styles are part of the money house section there) and the money health check. `apps/website` follows it. `v1` to `v8` are frozen: never change them. Small changes go into the current version. For a big change of direction, ask, then copy to a new version folder and change `OUT` in `source/pages.py` and the `v9` paths in `source/check.sh`.
 
-## The public website, `apps/website`
+## Each service's own guide
 
-```sh
-npm install        # once
-npm run dev        # http://localhost:3000
-npm test           # the health check's sums, the Money Check and the road's 48 modules and 397 topics
-npm run typecheck
-npm run build      # writes plain files to out/
-```
+**Read a service's `README.md` before you change it, and update it in the same change:** `apps/website/README.md`, `apps/webapp/README.md`, `apps/backend/README.md` and `platform/auth/README.md`. What is true for the whole project goes in `docs/`; write each rule once (the user, 31 December 2026). The ones that matter most:
 
-- Live at https://personalfinancegurukul.com (Vercel, since 28 December 2026; the old https://pfg-beta.vercel.app no longer works). Pushing to `master` on GitHub (`personalfinancegurukul-org/pfg`) publishes it in about a minute, so push only when the user asks. The build is a static export: no server code. Sign-up and login are in the web app at `/learn`.
-- To run all three apps at http://localhost:3000, use `npm run dev` in the main folder: the web app's server passes everything that isn't `/learn` or `/api` to the website on 3001. `npm run dev` in this folder runs the website alone, without login.
-- `/learn` is another app, so link to it with `components/Link.tsx`. `lib/member.ts` knows if someone is logged in (a note the web app leaves), and the menu then shows “Continue learning”. `components/Visit.tsx` counts a visit once, with no name or IP. `components/Video.tsx` plays YouTube inside the page, only after a tap.
-- `vercel.json` in the main folder says which address opens which app. Vercel keeps `/learn` in the address inside the web app, so its build copies the files to `dist/site/learn` (a test checks). An app's build tools must be in its own `package.json`, as Vercel installs each app alone. It also sends the old address `/finance-check.html` to `/finance-check`, for links people already shared.
-- Netlify is no longer used. `personal-finance-gurukul.netlify.app` (in the user's account, publishing locked) still shows the 24 December 2026 version. Don't publish to it.
-- `/finance-check` (My Finance Check, playable; the landing page, menu and footer open it) is `app/(check)/finance-check/page.tsx`. It shows the three files in `check/`, which `docs/design/source/play.py` writes together with the v9 page, changing only links, the font (kept in `public/fonts`, so Google isn't called) and words about saving: never edit them by hand. Test it with `./check.sh site http://localhost:3000`. `/health-check` still works but nothing links to it.
-- `app/(site)` and `app/(check)` each have their own root layout, because the check's short class names clash with `globals.css`. The names in brackets aren't part of the address.
-- Pages: `/` (v9 landing page), `/health-check` (ten steps, then a report), `/our-story` (the channel's aim, the five friends, and one worry solved in five scenes to show how lessons work; no dates or yearly plan, the user's choice), `/road` (every module and topic, in the look of v9's `02-learning-path.html` but with no progress, which is in the web app; the bar that stays on screen is `components/RoadBar.tsx`), `/how-it-works` (what a learner does, with pictures of the real app in `public/how`), `/sign-up` (an old address that opens `/learn/sign-up`), `/guides` and seven guides for people searching on Google (listed in `lib/guides.ts`; words from the module scripts in `docs/Lessons/`; shared parts in `components/Guide.tsx` and `GuideDemo.tsx`; sums in `lib/guide-sums.ts`, tested. Rates and rules in them were checked on 30 December 2026), `/privacy` (hidden: nothing links to it until the user approves the new words, see `TODO.md`).
-- `public/opengraph-image.png` is the picture for shared links. `SITE` in `lib/share.ts` is the live address, used for that picture, each page's main address, `app/robots.ts` and `app/sitemap.ts`: change it there if the site moves. Add new pages to the list in `app/sitemap.ts`. `/health-check`, `/sign-up` and `/privacy` are kept out of Google on purpose, and so are the guides until a finance expert has read them: then make `CHECKED` true in `lib/guides.ts`.
-- Only lesson 1 of module 1.1 is open, to people with an account (the user, 31 December 2026); the others say “Coming soon”. To open one, add `"open": true` to it in its module's JSON. Say “the first lesson is open”, and don't promise the rest as ready. `/finance-check#sample` opens the sample result.
-- `lib/health.ts` holds the health check's sums, advice and sample; its rules are also listed for visitors in `components/HealthReport.tsx`, so change both. Answers live in memory only: never store them, send them or put them in a link. `components/MoneyHouse.tsx` is the house drawing.
-- `lib/money.ts` holds the Money Style Quiz (called Money Check until 26 December 2026)'s questions and results. `lib/road.json` came from the roadmap, and must stay the same as the one in `packages/content` (a test checks).
-- Drawings in `public/art` are image files, so they can't use the page's colours or font: write real colours in them. Drawings with words in them are in `art/` and go inside the page through `components/Art.tsx`.
-- `app/globals.css` is the design's CSS. Compare a changed page with its v9 page at 390 and 1440 px.
+- A push to `master` publishes the live site, https://personalfinancegurukul.com, so push only when the user asks.
+- Never edit `apps/website/check` by hand: `docs/design/source/play.py` writes it.
+- The health check's answers live in memory only: never store them, send them or put them in a link.
+- Only lesson 1 of module 1.1 is open, to people with an account. Say “the first lesson is open”, and don't promise the rest as ready.
+- Guides stay out of Google until a finance expert has read them (`CHECKED` in `lib/guides.ts`), and nothing links to `/privacy` until the user approves the new words.
+- `lib/road.json` in the website must stay the same as the one in `packages/content` (a test checks).
 
 ## Design commands
 
@@ -102,6 +88,10 @@ Each builder imports everything from the one before it, so running the last one 
 - `pages.py` cuts the salary demo's CSS and script and the landing page questions out of `landing_v3.py` as text, and the logo out of `logo.html`. Those files are inputs, not something to run.
 - `map.py` embeds pictures from `shots/`. After changing a screen on the flow map, take its picture again or the map shows the old one.
 - A new learner's state travels in the URL hash: `n` name, `s` money style (0 to 3), `l` suggested lesson, `d` first-day progress, `m` lessons done in the module, `p` step to open, `r` first test score, `w=1` welcome video watched, `go` place to scroll to on Learn, `t` budget opened from Practise. `SD_JS` adds it to links and leaves the cleaned `m`, `won` and `r` in `<html>`'s dataset. Without it, app pages show Arnav's sample progress (66 topics, score 74, at the Market). Keep his numbers the same on every page.
+
+## Standards
+
+`docs/standards.html` is the one page for colours, labels, text, screens and backend answers (the user, 31 December 2026). Read it before building a screen or an address, use the names in `packages/brand/src/brand.css` and `type.css` instead of numbers, and change the page when a rule changes. “Coming soon” is always `<em className="coming-soon">`, with `on-dark` on navy: gold words there, a soft gold label on light colours. The website has its own copy of that label in `app/globals.css`; a test checks they match.
 
 ## Design rules the user has chosen
 
