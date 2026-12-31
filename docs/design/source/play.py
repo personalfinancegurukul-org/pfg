@@ -1,6 +1,7 @@
 # My Finance Check as scenes you play instead of a form. The sums and advice are the first half of health.js.
 # Writes v9/20-finance-check-play.html (PC), which the landing page opens. Script: play.js
 from finance import * # also rebuilds v9. its styles and report.js give the result page
+import base64
 from house import brolly,mhouse,drop,HCSS,HJS
 RISE,CARD=6,3.5 # the same as in health.py
 ends=lambda y:re(-4000,y,3402,90,K)+re(988,y,4000,90,K) # the ground goes on past the curve on wide screens
@@ -142,7 +143,23 @@ WHY=dict(age='Your age changes the advice. It tells us how many years of income 
 hint=lambda t,i:f'<p class="hnt">{t} <button type="button" class="why" popovertarget="tp-y-{i}">Why we ask</button></p><span class="tpp" id="tp-y-{i}" popover><b>Why we ask</b>{WHY[i]}</span>'
 lb=lambda t,i='':f'<p class="lb"{f" id={i}" if i else ""}>{t}</p>'
 rows=''.join(f'<li><button type="button" data-jump="{i}">{ic(ICON[k])}<span><b>{t}</b><small data-ask="{q}">{q}</small></span><em></em></button></li>' for i,(k,t,q) in enumerate(SEVEN))
-over=f'''<section class="pg dk new" id="all" style="background:var(--navy)"><div class="a-nav">{NAV}</div><div class="a-grid"><div class="a-house">{svg('0 0 640 470',mhouse(0),'hs')}<p id="ac"></p></div><div class="a-list"><h1 tabindex="-1" id="ah">My Finance Check</h1><p class="hnt" id="at"></p><div class="ovr"><ol>{rows}</ol></div><div class="dkp"><div><div class="go" style="margin-top:0"><button type="button" class="btn" id="ag"></button></div><button type="button" class="rmv" id="smp">See a sample result</button><p class="fin">Your answers stay in your browser. We never see them. For learning only. Not investment advice.</p></div></div></div></div></section>'''
+# "How to use it" (the user's video, 31 December 2026): a picture beside the money house. Nothing loads from YouTube until it is tapped, and closing takes it away.
+# Phone: full screen, with Start under it. Computer: in the place of the house. A new video: change YT0 and the picture, shots/check-cover.jpg.
+YT0='yny3oGFt-sI'
+jpg=lambda n:'data:image/jpeg;base64,'+base64.b64encode(open(f'shots/check-{n}.jpg','rb').read()).decode()
+SEEN=f'''<a class="seen" id="vo" href="https://www.youtube.com/shorts/{YT0}" target="_blank" rel="noopener" aria-label="How to use it. Play the video, 1:20"><span class="im"><img src="{jpg('cover')}" alt=""><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="{G}"/><path d="M9.500 7l8 5-8 5z" fill="{N}"/></svg><span class="tm">1:20</span><i></i></span><span class="t">How to use it</span></a>'''
+PLAYER='<div class="vd" role="group" aria-label="Video: how to use My Finance Check"><div class="vt"><span>How to use it</span><button type="button" id="vx">Close video</button></div><div class="vf" id="vf"></div><button type="button" class="btn" id="vs">Start my check</button></div>'
+VID='''
+.vd,.seen{display:none}.seen{color:var(--navy);font-weight:800;text-decoration:none;flex:none;text-align:center;border-radius:16px;overflow:hidden;border:3px solid var(--gold);background:var(--gold)}.seen .im{display:block;position:relative;overflow:hidden}.seen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:0 20%}.seen .pl{position:absolute;right:16%;top:calc(50% - 25px);width:50px;height:50px;border-radius:50%;animation:pls 1.6s ease-out 1s 4}@keyframes pls{from{box-shadow:0 0 0 0 rgba(215,169,75,.7)}to{box-shadow:0 0 0 20px rgba(215,169,75,0)}}
+.seen .tm{position:absolute;right:6px;bottom:9px;background:rgba(0,0,0,.8);color:#fff;font-weight:700;font-size:var(--small);line-height:1;padding:3px 5px;border-radius:5px}.seen .im i{position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,var(--gold) 22%,rgba(255,255,255,.45) 22%)}.seen .t{display:block;padding:6px 4px 5px;line-height:1.2;white-space:nowrap}.seen:hover .t{background:#fff}
+.vt{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#fff;font-weight:700}#vx{border:0;background:none;color:#fff;font-weight:700;text-decoration:underline;min-height:44px;padding:0 4px}.vf{aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#000}.vf iframe{display:block;width:100%;height:100%;border:0}
+@media(max-width:960px){.new .a-house{display:flex;align-items:stretch;gap:14px;max-width:460px;width:100%;margin:0 auto}.new .a-house .hs{flex:1;width:0;min-width:0}.seen .pl{right:8px;top:calc(50% - 34px)}.seen img{object-position:22% 20%}.new .seen{display:flex;flex-direction:column;width:min(196px,53%);font-size:var(--body)}.seen .im{flex:1;min-height:0}}
+@media(max-width:960px) and (max-height:680px){.seen .pl{width:40px;height:40px;top:calc(50% - 22px)}.seen .tm{display:none}.seen .t{padding:3px}}
+@media(max-width:960px){.playing .vd{display:flex;flex-direction:column;gap:8px;position:fixed;inset:0;z-index:50;background:var(--navy);padding:8px 20px 16px}.vf{flex:1;min-height:0;margin:0 auto;max-width:100%}.vd .btn{width:100%;flex:none}}
+@media(min-width:961px){.new .a-house{display:flex;flex-direction:column;align-items:center;gap:14px}.new .seen{display:block;width:min(420px,100%,52vh)}.seen .im{aspect-ratio:16/9}.seen .pl{width:84px;height:84px;top:calc(50% - 42px)}.seen .t{font-size:var(--h3);line-height:1.2;padding:9px}.new .a-house .hs{width:min(300px,34vh)}.new .a-house p{margin:0}
+#all.playing .a-house{display:block}#all.playing .a-house>:not(.vd){display:none}.playing .vd{display:block;width:fit-content;margin:auto}.vf{height:min(640px,100vh - 230px)}.vd .btn{display:none}}
+'''
+over=f'''<section class="pg dk new" id="all" style="background:var(--navy)"><div class="a-nav">{NAV}</div><div class="a-grid"><div class="a-house">{SEEN}{svg('0 0 640 470',mhouse(0),'hs')}<p id="ac"></p>{PLAYER}</div><div class="a-list"><h1 tabindex="-1" id="ah">My Finance Check</h1><p class="hnt" id="at"></p><div class="ovr"><ol>{rows}</ol></div><div class="dkp"><div><div class="go" style="margin-top:0"><button type="button" class="btn" id="ag"></button></div><button type="button" class="rmv" id="smp">See a sample result</button><p class="fin">Your answers stay in your browser. We never see them. For learning only. Not investment advice.</p></div></div></div></div></section>'''
 nav=lambda t='Next',b=1:'<p class="nt" role="alert"></p><div class="go">'+('<button class="b2" data-nav="-1" aria-label="Back">←</button>' if b else '')+f'<button class="btn" data-nav="1">{t}</button></div>'
 def amount(i,after,l,tp=''):return f'<p class="am"><label>₹<input id="{i}" inputmode="numeric" autocomplete="off" aria-label="{l}, in rupees"></label><span>{after}</span>{tp}</p>'
 def money(i,after,l,tp='',v='',rm=''):return (f'<div class="lbr">{lb(v or l,i+"-l")}<button type="button" class="rmv" data-rm="{rm}">Remove</button></div>' if rm else lb(v or l,i+'-l'))+amount(i,after,l,tp)+f'<input type="range" id="{i}-r" min="0" step="1" aria-label="{l}">'
@@ -186,7 +203,7 @@ def only(css,want=R.compile(r'#rp|\.(rt|fx0|pb|hw|lt0|ru|mo|na|hn|mh|cv|vh|np)(?
         i=e
     return out
 up=dict(L10=L10,B13=B13,S6=S6,F3=F3,S7=S7)
-page(PC,'My Finance Check',only(fc_css)+css+HCSS+TCSS+MIX,body,TJS+HJS+LAST+f"const RISE={RISE},CARD={CARD},CK={json.dumps(CK)},CV={json.dumps(curve('#fff'))},CN={json.dumps(curve(N))},NAV={json.dumps(NAV)},MH={json.dumps(svg('0 0 640 470',mhouse(0),'mh wet','Your money house'))},"+','.join(f"{k}='{v}'" for k,v in up.items())+';'+open('health.js').read().split('// ---- the form')[0]+open('report.js').read()+open('play.js').read())
+page(PC,'My Finance Check',only(fc_css)+css+HCSS+TCSS+MIX+VID,body,TJS+HJS+LAST+f"const RISE={RISE},CARD={CARD},CK={json.dumps(CK)},CV={json.dumps(curve('#fff'))},CN={json.dumps(curve(N))},NAV={json.dumps(NAV)},MH={json.dumps(svg('0 0 640 470',mhouse(0),'mh wet','Your money house'))},"+','.join(f"{k}='{v}'" for k,v in up.items())+';'+open('health.js').read().split('// ---- the form')[0]+open('report.js').read()+open('play.js').read())
 # the same page for the real website's /finance-check route, as three files in apps/website/check. Only what can't work there changes:
 # its links, its own copy of the font (so Google never sees visitors), and the words about saving and lessons that aren't open yet.
 SITE='../../../apps/website/check/'
@@ -219,6 +236,9 @@ def site(h):
   m=R.fullmatch(r'.*?<style>(.*?)</style>\s*</head>\s*<body>(.*)<script>(.*)</script>\s*</body>\s*</html>\s*',h,R.S)
   return m.groups()
 for f,x in zip(('style.css','scenes.html','play.js'),site(h)):
+    if f=='scenes.html': # the picture as a file
+        for n in ('cover',):
+            assert x.count(jpg(n))==1;x=x.replace(jpg(n),f'/art/check-{n}.jpg');open(f'../../../apps/website/public/art/check-{n}.jpg','wb').write(open(f'shots/check-{n}.jpg','rb').read())
     # the site has accounts and lessons, so its result ends there. IN is the note the web app leaves after login.
     if f=='play.js':
         for a,b in (('<a class="btn" href="${S7}">See the whole road</a>','<a class="btn" href="${IN?\'/learn/\':\'/learn/sign-up\'}">${IN?\'Continue learning\':\'Start learning free\'}</a><a class="lk0" style="display:inline-flex;align-items:center;min-height:44px" href="${S7}">See the whole road</a>'),

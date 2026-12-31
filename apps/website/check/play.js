@@ -231,7 +231,7 @@ const NAMES=all('.ovr b').map(e=>e.textContent);
 // words inside a drawing keep their size when the drawing gets smaller
 const fit=()=>{const s=document.querySelector('.pg:not([hidden]) .sc>svg');if(s){/*mix*/if(s.closest('#age')){const b=s.parentNode,w=clamp(345*b.clientWidth/b.clientHeight,285,390);s.setAttribute('viewBox',`${195-w/2} -300 ${w} 330`)}/*xim*/const v=clamp(1/s.getScreenCTM().a,.75,1.8);SC[s.closest('.pg').id]=v;s.style.setProperty('--k',v)}};{const o=new ResizeObserver(()=>{fit();if(!$('gol').hidden)wind();if(!$('ins').hidden)heaps()});all('.sc').forEach(e=>o.observe(e))}
 const stage=x=>{const p=PARTS.findIndex(l=>l.includes(x)),l=shown(p);$(x).querySelector('.whr i').textContent=l.length>1?`, ${l.indexOf(x)+1} of ${l.length}`:''};
-const go=x=>{hush();const was=document.querySelector('.pg:not([hidden])')?.id;if(STOP[was]&&STOP[was]())seen.delete(was); // an amount is missing, so that part is open again
+const go=x=>{hush();shut();const was=document.querySelector('.pg:not([hidden])')?.id;if(STOP[was]&&STOP[was]())seen.delete(was); // an amount is missing, so that part is open again
  all('.pg').forEach(s=>s.hidden=s.id!=x);if(x=='all')list();else if(x!='end'){const p=PARTS.findIndex(l=>l.includes(x)),f=first();stage(x);$(x).querySelectorAll('.stg button').forEach((b,i)=>{b.classList.toggle('ok',ready(i));b.disabled=!ready(i)&&i!=f&&i!=p;b.setAttribute('aria-label',NAMES[i]+(ready(i)?', done':''))})}
  fit();all(`#${x} .am input,#${x} .bk label input`).forEach(e=>wide(e.id));IN2[x]&&IN2[x]();fit();$('end').scrollTop=0;$(x).querySelector('h1').focus({preventScroll:true})};
 // chosen, but no amount yet: what to ask, and which amount it is about
@@ -247,6 +247,10 @@ all('[data-nav]').forEach(b=>b.onclick=()=>{const x=b.closest('.pg').id,l=['all'
  if(x==shown(PARTS.findIndex(p=>p.includes(x))).at(-1)){const f=first();return go(f<0?'all':shown(f).find(y=>!seen.has(y)))}}go(l[l.indexOf(x)+n]||'all')});
 all('[data-jump]').forEach(b=>b.onclick=()=>{go(shown(+b.dataset.jump)[0])});
 all('[data-all]').forEach(b=>b.onclick=()=>go('all'));
+// the video. YouTube refuses pages opened as files, so there the link opens YouTube instead
+const shut=()=>{$('all').classList.remove('playing');$('vf').replaceChildren()};
+$('vo').onclick=e=>{if(!/^http/.test(location.protocol)||e.metaKey||e.ctrlKey)return;e.preventDefault();const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+$('vo').pathname.split('/').at(-1)+'?autoplay=1&playsinline=1&rel=0';f.title='How to use My Finance Check';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';$('vf').replaceChildren(f);$('all').classList.add('playing');$('vx').focus()};
+$('vx').onclick=()=>{shut();$('vo').focus()};$('vs').onclick=()=>$('ag').click();addEventListener('keydown',e=>{if(e.key=='Escape'&&$('vf').firstChild)$('vx').click()});
 $('ag').onclick=()=>{const f=first();if(f<0)return go('end');go(shown(f).find(x=>!seen.has(x)))};
 table();month();list();if(location.hash=='#sample')$('smp').onclick();document.fonts?.ready.then(()=>{all('.pg:not([hidden]) .am input').forEach(e=>wide(e.id))});
 }
