@@ -1,5 +1,0 @@
-{
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "git": { "deploymentEnabled": { "website-fixes": false } },
-  "redirects": [{ "source": "/finance-check.html", "destination": "/finance-check", "permanent": false }]
-}

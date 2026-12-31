@@ -191,7 +191,7 @@ Each step is tried by the user before the next one starts.
 
 1. Permanent IDs, and the Learn page with the standard road.
 2. Save 18+ and the privacy agreement.
-3. Bring the finance check into `apps/website-new`. It is only on the old website today, which can't share a login with the new app.
+3. Done on 30 December 2026: the finance check is in `apps/website`, at the same address as the app.
 4. `plan` tables and addresses, then "Save and make my plan".
 5. Lesson pages, lesson progress and quizzes.
 
