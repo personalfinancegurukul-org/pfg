@@ -4,6 +4,8 @@ Last updated 31 December 2026. **The site is live** at https://personalfinancegu
 
 **Ask the user before starting anything on this list.**
 
+What is left to clean up in the project is in `clean-up.md`.
+
 ## Now, before we invite people
 - [ ] **Before real people sign up: the privacy page.** Hidden on 29 December 2026 (the user's choice): it still says there is no sign-up. Write new words about accounts and saved progress, get the user's yes, then put the links back in the website's footer and the app's account menu. It must also name Vercel, Supabase, Zoho and YouTube. **Urgent: sign-up has been open on the live site since 31 December 2026.**
 - [ ] **Before launch:** the welcome video stands in for every lesson video (`SAMPLE_VIDEO` in `apps/backend/src/modules/learning/lesson.ts`, 30 December 2026). A real link in a lesson's JSON replaces it by itself. Make it null for lessons still without one, and add YouTube to the privacy page, as videos now play inside our pages (`Video` in `packages/brand`; nothing loads from YouTube before a tap).
