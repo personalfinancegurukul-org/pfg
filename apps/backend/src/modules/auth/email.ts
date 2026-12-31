@@ -12,7 +12,7 @@ export const words = (email: Email) => {
     case 'verify-email':
       return [`${email.code} is your PersonalFinanceGurukul code`, `Your code is ${email.code}. It works for 10 minutes.\nIf you didn’t sign up, ignore this email.`]
     case 'reset-password':
-      return [`${email.code} is your code to set a new password`, `Your code is ${email.code}. It works for 10 minutes.\nIf you didn’t ask for this, ignore this email. Your password hasn’t changed.`]
+      return [`${email.code} is your OTP to reset your password`, `Your code is ${email.code}. It works for 10 minutes.\nIf you didn’t ask for this, ignore this email. Your password hasn’t changed.`]
     case 'already-joined':
       return ['You already have an account', `Someone tried to sign up with this email, but you already have an account.\nLog in here: ${settings.origin}/learn/log-in`]
   }

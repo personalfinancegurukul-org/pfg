@@ -18,7 +18,7 @@ const emails = {
     code: CODE, safe: 'Didn’t sign up? Ignore this email.',
   },
   reset: {
-    name: 'New password code', subject: `${CODE} is your code to set a new password`,
+    name: 'New password code', subject: `${CODE} is your OTP to reset your password`,
     title: 'Let’s set a new password.', line: 'Type this code, then choose a new password.',
     friend: 'Gurpreet', hello: 'Forgot it? It happens. Type this code, then choose a new password.',
     code: CODE, safe: 'Didn’t ask for this? Ignore this email. Your password hasn’t changed.',
@@ -97,10 +97,14 @@ for (const [key, style] of Object.entries(styles)) {
     // The hidden line is what the inbox shows after the subject.
     writeFileSync(new URL(`${key}-${kind}.html`, import.meta.url), page(e.subject,
       `<body style="margin:0;padding:12px;background:#ffffff"><div style="display:none;max-height:0;overflow:hidden">${e.code ? 'It works for 10 minutes.' : 'You can log in with it.'}</div>\n${html}\n</body>`))
-    list += `<div class="mail"><b>${e.name}</b><small>Subject: ${e.subject}</small>${html}<a href="${key}-${kind}.html">Open alone</a></div>`
+    // The chosen design is shown as on a computer and as on a phone; the old ideas only as on a phone.
+    list += key === 'a'
+      ? `<div class="pair"><h3>${e.name}</h3><small>Subject: ${e.subject}</small><div class="row"><div class="wide"><b>On a computer</b>${html}</div><div class="mail"><b>On a phone</b>${html}</div></div><a href="${key}-${kind}.html">Open alone</a></div>`
+      : `<div class="mail"><b>${e.name}</b><small>Subject: ${e.subject}</small>${html}<a href="${key}-${kind}.html">Open alone</a></div>`
   }
   list += '</div></section>'
 }
-writeFileSync(new URL('index.html', import.meta.url), page('Email samples', `<body><h1>Email samples</h1><p>Three styles, at the width of a phone. The code is a sample.</p>${list}</body>`, `<style>
+writeFileSync(new URL('index.html', import.meta.url), page('Email samples', `<body><h1>Email samples</h1><p>A is the design our real emails use. B and C are older ideas we didn’t choose. The code is a sample.</p>${list}</body>`, `<style>
 body{margin:0;padding:24px 16px;background:#F5F8FA;color:#15263A;font:16px/1.5 Manrope,system-ui,sans-serif}h1,h2{color:#0B1B32;margin:0}section{margin-top:36px}p{margin:4px 0 14px;max-width:640px}
+.pair{width:100%;margin-bottom:28px}.pair h3{margin:0;color:#0B1B32}.pair small{display:block;margin-bottom:10px;color:#4d6176}.pair>a{display:inline-block;margin-top:8px;color:#087F78;font-size:14px}.wide{flex:1 1 620px;min-width:0}.wide>b,.mail>b{display:block;margin-bottom:6px;font-size:14px}
 .row{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}.mail{width:100%;max-width:360px}.mail>small{display:block;color:#4d6176;margin-bottom:8px}.mail>a{display:inline-block;margin-top:8px;color:#087F78;font-size:14px}</style>`))
