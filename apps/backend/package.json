@@ -17,10 +17,12 @@
     "@pfg/content": "*",
     "@pfg/contracts": "*",
     "@platform/auth": "*",
+    "@types/node": "^26.6.12",
     "@vercel/functions": "^4.0.9",
     "hono": "^5.0.6",
     "nodemailer": "^11.4.1",
-    "pg": "^8.23.1"
+    "pg": "^8.23.1",
+    "typescript": "^7.1.2"
   },
   "devDependencies": {
     "@types/nodemailer": "^8.0.2",
