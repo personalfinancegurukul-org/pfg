@@ -45,6 +45,7 @@ What is left to clean up in the project is in `clean-up.md`.
 
 ## Behind the scenes, later
 - [ ] **Stage site, later:** Vercel project `pfgstage`. Ready: `npm run db:stage` and `apps/backend/.env.stage` (login checked, no tables yet). Its Supabase project is in Tokyo, not Mumbai, so it is slower than live. Still to do: run `npm run db:stage`, make the Vercel project with its own branch and its own eight settings.
+- [ ] **New look for the emails** is built (31 December 2026), with the `/learn/copy` page. Once it is live, send a real code to Gmail on a phone and look at it, also in dark mode.
 - [ ] If more than a few hundred codes a day are sent, move to a service for automatic email, such as ZeptoMail: only the settings change. The mail records for Zoho are in place (31 December 2026).
 - [ ] **Choose what people must verify**, in auth's settings (`apps/backend/src/modules/auth/index.ts`): `mustVerify: ['email']` now, `['email', 'mobile']` later. Build it with the first of Google login or SMS. Google already checks the email, so those people skip the email code, but still verify a mobile if the list has it.
 - [ ] The rest of login: the list is at the end of `platform/auth/README.md`.

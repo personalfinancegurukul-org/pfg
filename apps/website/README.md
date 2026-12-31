@@ -22,5 +22,6 @@ npm run build      # writes plain files to out/
 - Only lesson 1 of module 1.1 is open, to people with an account (the user, 31 December 2026); the others say “Coming soon”. To open one, add `"open": true` to it in its module's JSON. Say “the first lesson is open”, and don't promise the rest as ready. `/finance-check#sample` opens the sample result.
 - `lib/health.ts` holds the health check's sums, advice and sample; its rules are also listed for visitors in `components/HealthReport.tsx`, so change both. Answers live in memory only: never store them, send them or put them in a link. `components/MoneyHouse.tsx` is the house drawing.
 - `lib/money.ts` holds the Money Style Quiz (called Money Check until 26 December 2026)'s questions and results. `lib/road.json` came from the roadmap, and must stay the same as the one in `packages/content` (a test checks).
+- `public/email` has the pictures in our emails (`apps/backend/README.md`). Emails already sent use them, so never rename or delete one.
 - Drawings in `public/art` are image files, so they can't use the page's colours or font: write real colours in them. Drawings with words in them are in `art/` and go inside the page through `components/Art.tsx`.
 - `app/globals.css` is the design's CSS. Compare a changed page with its v9 page at 390 and 1440 px.

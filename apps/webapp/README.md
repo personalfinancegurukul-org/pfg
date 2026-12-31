@@ -7,6 +7,7 @@ Where people sign up, learn and see their progress, at `/learn`. Built with TanS
 | Address | File | Login? |
 |---|---|---|
 | `/learn/sign-up`, `/learn/log-in`, `/learn/forgot-password` | `src/routes/` | No |
+| `/learn/copy#123456` | `src/routes/copy.tsx`: the “Copy code” button in our emails opens it | No |
 | `/learn` (the road) | `src/routes/_in/index.tsx` | Yes |
 | `/learn/lesson/ID` | `src/routes/_in/lesson.$slug.tsx` | Yes |
 | `/learn/progress`, `/learn/profile`, `/learn/change-password` | `src/routes/_in/` | Yes |
