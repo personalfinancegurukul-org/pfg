@@ -21,3 +21,7 @@ videos/**/*.wav
 
 # Growth plans and our numbers: the repository is public
 growth/
+
+# Hindi voices: only on this computer until the user decides about the ElevenLabs voices (docs/decisions.md, 31 December 2026)
+docs/design/source/voice/box-hi-*.mp3
+videos/**/box-hi-*.mp3

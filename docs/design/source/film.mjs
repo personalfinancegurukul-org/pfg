@@ -10,6 +10,7 @@ ws.onmessage=e=>{const d=JSON.parse(e.data);reply[d.id]?.(d)};
 const send=(method,params={})=>new Promise((ok,no)=>{reply[++id]=d=>{const x=d.error||d.result.exceptionDetails;x?no(Error(JSON.stringify(x))):ok(d.result)};ws.send(JSON.stringify({id,method,params}))});
 const run=expression=>send('Runtime.evaluate',{expression,awaitPromise:true});
 await send('Emulation.setDeviceMetricsOverride',{width:+width,height:+height,deviceScaleFactor:1,mobile:false});
+for(let k=0;k<100;k++){try{if((await run('typeof frame')).result.value=='function')break}catch{}await wait(200)} // on a busy computer the page itself can come late
 await run('new Promise(r=>document.readyState=="complete"?r():onload=r).then(()=>document.fonts.ready).then(()=>window.ready)');
 await run(`for(let f=0;f<${from};f++)frame(f)`); // catch up without taking pictures
 for(let f=+from;f<+to;f++){await run(`frame(${f})`);fs.writeFileSync(`${out}/${String(f).padStart(5,'0')}.jpg`,Buffer.from((await send('Page.captureScreenshot',{format:'jpeg',quality:95})).data,'base64'))}

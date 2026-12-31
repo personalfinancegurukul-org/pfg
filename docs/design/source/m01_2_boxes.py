@@ -1,7 +1,9 @@
 # Module 1, video 2, "The four money boxes": the whole film without the coin intro and ending. The words: videos/m01-2-four-boxes/02-script/script-v2.md
-# Run: python3 -B m01_2_boxes.py OUT.mp4, or FOLDER 12 30 / FOLDER L28+1.5 / FOLDER all for pictures (see m01_1_street.py, which has the shared drawings and helpers).
+# Run: python3 -B m01_2_boxes.py OUT.mp4, or FOLDER 12 30 / FOLDER L28+1.5 / FOLDER all for pictures (see m01_1_street.py, which has the shared drawings and helpers). Add --hi for the Hindi film.
 from m01_1_street import *
-LINES=json.load(open('m01_2_boxes.json'));assert [l['n'] for l in LINES]==list(range(1,46))
+HI='--hi' in sys.argv # the Hindi film: words, voices and names from m01_2_boxes_hi.py, everything else the same
+if HI:sys.argv.remove('--hi');import m01_2_boxes_hi as hi
+LINES=json.load(open('m01_2_boxes_hi.json' if HI else 'm01_2_boxes.json'));assert [l['n'] for l in LINES]==list(range(1,46))
 # the sums on screen, in thousands of rupees a month and in lakh
 SP=[25,10,12,8,25];OWN,OWE=[2,3,5,40],[30,5]
 assert sum(SP)==80 and 100-sum(SP)==20 and sum(OWN)==50 and sum(OWE)==35 and sum(OWN)-sum(OWE)==15 and 40-30==10 and 3+4+10-1==16 and 50-35==15
@@ -15,6 +17,7 @@ NUM=[('one lakh','₹1 lakh'),('One lakh','₹1 lakh'),('earns fifty thousand','
 def cap(x):
     for a,b in NUM:x=x.replace(a,b)
     return x
+if HI:SPK=hi.SPK;cap=hi.cap
 CAP=[]
 for l in LINES:
     for i,(x,o) in enumerate(l['c']):CAP.append([SPK[l['w']],cap(x),round(max(0,AT[l['n']]+o-.05),2),round(AT[l['n']]+(l['c'][i+1][1]-.06 if i+1<len(l['c']) else l['d']+.25),2)])
@@ -29,11 +32,12 @@ NEW=dict(
  pencil=p('M0 0L16 -34H-16z',CR)+p('M0 0l6 -13H-6z',N)+re(-16,-190,32,156,G)+re(0,-190,16,156,F)+re(-16,-208,32,22,RD,6))
 body=body.replace('<defs>','<defs>'+''.join(f'<g id="d-{k}">{v}</g>' for k,v in NEW.items()),1)
 src=open('m01_1_street.js').read()
-js='const AT=__AT__,EN=__EN__,QS=__QS__,WHO=__WHO__,V=__V__,CAP=__CAP__,STOP=__STOP__,CUT=__CUT__,FPS=__FPS__;'+own+src[:src.index('// ==== 1. the dominoes')]+open('m01_2_boxes.js').read()+src[src.index('const WX_=[800'):]
+js='const AT=__AT__,EN=__EN__,QS=__QS__,WHO=__WHO__,V=__V__,CAP=__CAP__,STOP=__STOP__,CUT=__CUT__,FPS=__FPS__;'+own+src[:src.index('// ==== 1. the dominoes')]+(hi.words if HI else str)(open('m01_2_boxes.js').read())+src[src.index('const WX_=[800'):]
 for a,b in dict(AT=AT,EN=END,QS={l['n']:[round(AT[l['n']]+o,3) for _,o in l['c']] for l in LINES},WHO={l['n']:l['w'] for l in LINES},V={l['n']:loud(l) for l in LINES},CAP=CAP,STOP=STOP,CUT=CUT,FPS=FPS).items():js=js.replace(f'__{a}__',json.dumps(b,ensure_ascii=False))
+if HI:css+=hi.CSS;body=hi.body(body);js=hi.fonts(js)
 if __name__=="__main__":
     def sounds():
         sys.modules["m01_2_boxes"]=sys.modules["__main__"]
         import m01_2_boxes_sound as s
         return s.sounds()
-    make('The four money boxes',css,body,js,STOP,CUT,CAP,AT,sounds)
+    make('पैसों के चार डिब्बे' if HI else 'The four money boxes',css,body,js,STOP,CUT,CAP,AT,sounds)

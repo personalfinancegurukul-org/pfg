@@ -58,6 +58,7 @@ if opt.board:HANDS='armTo("t",1,-74,-318,20);armTo("t",0,32,-130,12)'
 if opt.glass:HANDS='raise("t",1,"meera")'
 if opt.dominoes and opt.who!='arnav':HANDS=f'raise("t",.9,"{opt.who}")'
 if opt.rival:HANDS+=''';put('f-r',1085,985,2,2);raise('r',.95,'gurpreet');face('r',{c:1,o:.5,brow:1.2,eye:1.1,tilt:-4,look:-1})'''
+if any('ऀ'<=c<='ॿ' for c in ' '.join(opt.words)):from m01_2_boxes_hi import FACE;css+=FACE+'.stg text{font-family:Manrope,Mukta,sans-serif!important;letter-spacing:-.01em!important}' # Hindi words
 own=js[js.index('const cl='):js.index('// ---- scene 1')]+f'''function frame(){{put('f-t',{fx},{fy},{fs},-2);{HANDS};face('t',{json.dumps(dict(MOOD,look=1 if opt.rival else -1))});
 const w=[...document.querySelectorAll('.w')],fit=(e,z,m)=>{{e.setAttribute('font-size',z);const b=e.getComputedTextLength();if(b>m){{z*=m/b;e.setAttribute('font-size',z)}}return z}};
 const z=Math.min(...w.map(e=>fit(e,{ws},{wide})));let y={ty+(64*s if opt.tag else 0)}+z;w.forEach(e=>{{e.setAttribute('font-size',z);e.setAttribute('y',y);y+=z*1.08}});
