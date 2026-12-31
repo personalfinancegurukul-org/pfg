@@ -36,7 +36,7 @@
       "root": "apps/webapp",
       "framework": "vite",
       "buildCommand": "npm run build",
-      "outputDirectory": "dist/client",
+      "outputDirectory": "dist/site",
       "headers": [
         {
           "source": "/(.*)",
@@ -62,8 +62,8 @@
       ],
       "rewrites": [
         {
-          "source": "/((?!assets/).*)",
-          "destination": "/_shell.html"
+          "source": "/learn/((?!assets/).*)",
+          "destination": "/learn/_shell.html"
         }
       ]
     },
@@ -123,15 +123,13 @@
     {
       "source": "/learn",
       "destination": {
-        "service": "webapp",
-        "path": "/"
+        "service": "webapp"
       }
     },
     {
       "source": "/learn/(.*)",
       "destination": {
-        "service": "webapp",
-        "path": "/$1"
+        "service": "webapp"
       }
     },
     {

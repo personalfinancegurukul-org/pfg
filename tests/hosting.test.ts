@@ -24,6 +24,12 @@ test('one address opens all three apps, near the database', () => {
   assert.deepEqual(regions, ['bom1']) // Mumbai
   assert.deepEqual(rewrites.map((r: any) => [r.source, r.destination.service]), [['/api/(.*)', 'backend'], ['/learn', 'webapp'], ['/learn/(.*)', 'webapp'], ['/(.*)', 'website']])
   assert.deepEqual(Object.values<any>(services).map((s) => s.root), ['apps/website', 'apps/webapp', 'apps/backend'])
+  // Vercel keeps /learn in the address inside the web app, so its files must sit in a folder called learn, and code files must never get the empty page.
+  assert.equal(services.webapp.outputDirectory, 'dist/site')
+  assert.match(JSON.parse(readFileSync('apps/webapp/package.json', 'utf8')).scripts.build, /cp -R dist\/client dist\/site\/learn$/)
+  const [{ source, destination }] = services.webapp.rewrites
+  assert.equal(destination, '/learn/_shell.html')
+  assert.deepEqual(['/learn/lesson/financial-health', '/learn/assets/index.js'].map((path) => new RegExp(`^${source}$`).test(path)), [true, false])
 })
 
 test('the road is the same on the website and in the web app', () => assert.equal(readFileSync('apps/website/lib/road.json', 'utf8'), readFileSync('packages/content/src/road.json', 'utf8')))
