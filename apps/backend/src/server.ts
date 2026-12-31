@@ -1,6 +1,7 @@
 import type { Status } from '@pfg/contracts'
 import { Hono } from 'hono'
 import { auth } from './modules/auth/index.ts'
+import { contact } from './modules/contact/index.ts'
 import { experiments } from './modules/experiments/index.ts'
 import { learning } from './modules/learning/index.ts'
 import { profile } from './modules/profile/index.ts'
@@ -13,6 +14,7 @@ export const server = new Hono()
   .use(auth.sameSite)
   .route('/auth', auth.routes)
   .route('/tracking', tracking) // visitors without an account
+  .route('/contact', contact)
   .use(auth.requireUser) // everything below needs login
   .route('/experiments', experiments)
   .route('/learn', learning)

@@ -17,3 +17,6 @@ export const SHARE = {
     alt: 'Make money make sense. Arnav, Meera, Farida, Gurpreet and Thomas together on an evening street.',
   }],
 }
+
+/** Where people write to us. The backend sends messages to the same one (modules/contact/messages.ts). */
+export const EMAIL = 'contact@personalfinancegurukul.com'

@@ -12,6 +12,7 @@ Every app, shared package, backend module and outside library has one line here.
 | `packages/contracts` | One agreed data format between apps and backend | Saving breaks when one side changes |
 | `platform/auth` | One login for every product we make | Each product builds its own login |
 | `modules/auth` | Gives the shared login PFG's settings | PFG's emails end up in the shared login |
+| `modules/contact` | Passes a visitor's message to our mailbox | People without a mail app can't reach us |
 | `modules/profile` | Keeps what only PFG knows about a learner | Money styles end up in the shared login |
 | `modules/experiments` | Shows a feature to some users first | Every change reaches everyone at once |
 | `modules/learning` | Gives the app its levels, modules and lessons | Quiz answers end up in the browser |

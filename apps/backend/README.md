@@ -10,6 +10,7 @@ The only part that touches saved data. Built with Hono, at `/api/v1`. How to run
 | `src/start.ts` | Starts it on your own computer |
 | `src/settings.ts` | Reads the settings, and stops if one is missing |
 | `src/hosting.ts` | Everything that depends on Vercel |
+| `src/mailer.ts` | Sends every email |
 | `src/database/` | The connection, and the command that adds new tables |
 | `src/modules/NAME/` | One module: its rules, addresses and tables |
 
@@ -21,6 +22,7 @@ The only part that touches saved data. Built with Hono, at `/api/v1`. How to run
 | `learning` | Levels, modules, lessons and marking quizzes | `GET /learn`, `GET /learn/progress`, `GET /learn/lessons/:id`, `POST /learn/lessons/:id/questions/:questionId` |
 | `progress` | Remembers what each person finished | None: `learning` uses it |
 | `tracking` | Counts visits, with no name or IP | `POST /tracking/visits` |
+| `contact` | Sends a visitor's message to contact@personalfinancegurukul.com. Saves only the time it came | `POST /contact/messages` |
 | `profile` | What only PFG knows about a learner | None yet |
 | `experiments` | Shows a feature to some people first | None yet |
 
@@ -28,7 +30,7 @@ The only part that touches saved data. Built with Hono, at `/api/v1`. How to run
 
 ## Emails
 
-`modules/auth/email.ts` has the subjects and plain words, and sends them; `email-design.ts` beside it is how they look. Change both together. To see them, run `node docs/design/emails/build.mjs` and open `docs/design/emails/index.html` (style A). Their pictures are PNG files in `apps/website/public/email`: old emails keep using them, so never rename or delete one. On your own computer only the plain words are written, to `emails.log`.
+`modules/auth/email.ts` has the subjects and plain words of the login emails, and `src/mailer.ts` sends them; `email-design.ts` beside it is how they look. Change both together. To see them, run `node docs/design/emails/build.mjs` and open `docs/design/emails/index.html` (style A). Their pictures are PNG files in `apps/website/public/email`: old emails keep using them, so never rename or delete one. On your own computer only the plain words are written, to `emails.log`.
 
 ## Add a module
 
@@ -48,6 +50,7 @@ Each part keeps its own tables, and one command runs every file in the right ord
 | `pfg_profile` | `profiles`, `privacy_agreements` | `apps/backend/src/modules/profile/tables/001_profile.sql` |
 | `pfg_progress` | `item_progress` | `apps/backend/src/modules/progress/tables/001_progress.sql`, `002_answers.sql` |
 | `pfg_tracking` | `consents`, `visits`, `page_views`, `events` | `apps/backend/src/modules/tracking/tables/001_tracking.sql` |
+| `pfg_contact` | `sent`: only times, for the limit | `apps/backend/src/modules/contact/tables/001_contact.sql` |
 | `pfg_experiments` | `features`, `assignments` | `apps/backend/src/modules/experiments/tables/001_experiments.sql` |
 | `pfg_database` | `table_files`: which files ran | made by the command |
 

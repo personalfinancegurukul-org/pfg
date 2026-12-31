@@ -1,5 +1,7 @@
 'use client'
 // My Finance Check has its own root layout (app/(check)), so a link to it loads the page afresh and its script runs
+import { type ReactNode, useEffect, useRef } from 'react'
+import { Contact } from '@/components/Contact'
 import { Link } from '@/components/Link'
 import { useMember } from '@/lib/member'
 
@@ -19,6 +21,25 @@ function Logo() {
   )
 }
 
+/** The menu on phones. It closes on a second tap, a tap anywhere else, a link inside it, or Esc. */
+function Menu({ children }: { children: ReactNode }) {
+  const menu = useRef<HTMLDetailsElement>(null)
+  useEffect(() => {
+    const close = () => { if (menu.current) menu.current.open = false }
+    const outside = (e: PointerEvent) => { if (!menu.current?.contains(e.target as Node)) close() }
+    const esc = (e: KeyboardEvent) => { if (e.key === 'Escape' && menu.current?.open) { close(); menu.current.querySelector('summary')?.focus() } }
+    document.addEventListener('pointerdown', outside)
+    document.addEventListener('keydown', esc)
+    return () => { document.removeEventListener('pointerdown', outside); document.removeEventListener('keydown', esc) }
+  }, [])
+  return (
+    <details className="mn" ref={menu}>
+      <summary>Menu<i aria-hidden="true" /></summary>
+      <div onClick={(e) => { if ((e.target as Element).closest('a') && menu.current) menu.current.open = false }}>{children}</div>
+    </details>
+  )
+}
+
 export function Nav() {
   const member = useMember()
   return (
@@ -32,9 +53,7 @@ export function Nav() {
       {member
         ? <><Link className="o x" href="/finance-check">Check my finances</Link><Link className="btn s in" href="/learn/"><i aria-hidden="true">{[...member][0].toUpperCase()}</i>Continue learning</Link></>
         : <><Link className="o lg" href="/learn/log-in">Log in</Link><Link className="btn s" href="/finance-check">Check my finances</Link></>}
-      <details className="mn">
-        <summary>Menu</summary>
-        <div>
+      <Menu>
           {member && <Link href="/learn/">Continue learning</Link>}
           <Link href="/finance-check">My Finance Check</Link>
           <Link href="/road">What you’ll learn</Link>
@@ -42,8 +61,7 @@ export function Nav() {
           <Link href="/our-story">Our story</Link>
           <Link href="/guides">Money guides</Link>
           {!member && <><Link href="/learn/log-in">Log in</Link><Link href="/learn/sign-up">Sign up free</Link></>}
-        </div>
-      </details>
+      </Menu>
     </nav></div>
     {/* phones have no room for the button in the menu bar */}
     {member && <Link className="hi" href="/learn/"><i aria-hidden="true">{[...member][0].toUpperCase()}</i><span><strong>Hi {member}</strong>You’re logged in</span><b>Continue learning</b></Link>}
@@ -55,6 +73,7 @@ export function Footer() {
   return (
     <footer className="nv">
       <div className="w">
+        <Contact />
         <div>
           <Logo />
           <p className="fs">Money in simple words, for adults in India.</p>

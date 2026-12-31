@@ -53,7 +53,7 @@ The test site gets its own database, so made-up accounts never mix with real peo
 |---|---|---|
 | `apps/website` | Public pages, no login (Next.js) | `/` |
 | `apps/webapp` | Sign-up, lessons, quizzes, progress (TanStack Start and Query) | `/learn` |
-| `apps/backend` | `auth`, `profile`, `progress`, `tracking`, `experiments` (Hono) | `/api/v1` |
+| `apps/backend` | `auth`, `contact`, `profile`, `progress`, `tracking`, `experiments` (Hono) | `/api/v1` |
 | `platform/auth` | Login for any application. See its `README.md` | `/api/v1/auth` |
 | `packages/brand` | Colours, font, logo, characters, ₹ format | |
 | `packages/content` | Modules, topics, lessons, quizzes, health check sums | |

@@ -15,6 +15,8 @@ What is left to clean up in the project is in `clean-up.md`.
 - [ ] Each backend module can remove one learner's data, called together when an account is deleted.
 - [ ] Deleting an account must also clear `pfg_progress.item_progress`.
 - [ ] **3. Profile**: "where you're logged in" (your details and change password are done). Also save the 18+ tick from sign-up (today it is checked on the page but not saved) and the agreement to the privacy page.
+- [ ] **Merge `lesson-1-dominoes` into `master`** (new home page, “Talk to us” window, log-in page) once the user's friend has looked at it. Do the next line first.
+- [ ] **Before the “Talk to us” window goes live:** run `npm run db:live` (it adds `pfg_contact`), send a test email to contact@personalfinancegurukul.com, then push. Until the table is there, the window says the message didn't go through and shows our address. The hidden privacy page has new words about it, for the user's yes.
 - [ ] Add a contact email to the privacy page, and check that page against what Vercel keeps.
 - [ ] Add a contact email to the footer when the user sends it.
 
