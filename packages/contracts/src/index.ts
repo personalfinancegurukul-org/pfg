@@ -5,7 +5,7 @@
 export type Status = { ok: boolean }
 
 /** POST /api/v1/contact/messages, from the website's “Talk to us” window. Answers 204, 400 with wrong-field, 429 when too many came, or 502 when the email couldn't go. */
-export type ContactMessage = { about: 'question' | 'mistake' | 'topic'; name: string; email: string; message: string; website: string } // website: a hidden box people never see. Only robots fill it
+export type ContactMessage = { about: 'question' | 'mistake' | 'topic'; name: string; email: string; phone?: string; message: string; website: string } // phone: empty for most people. website: a hidden box people never see. Only robots fill it
 
 /** GET /api/v1/auth/me. Answers 401 when nobody is logged in. */
 export type Me = { id: string; name: string; email: string; language: 'en' | 'hi' }

@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import { Manrope } from 'next/font/google'
 import type { ReactNode } from 'react'
 import { ContactForm } from '@/components/Contact'
+import { HelpButton } from '@/components/HelpButton'
 import { MoneyCheck } from '@/components/MoneyCheck'
-import { ToTop } from '@/components/ToTop'
 import { Visit } from '@/components/Visit'
 import { SHARE, SITE } from '@/lib/share'
 import '../globals.css'
@@ -24,7 +24,7 @@ export default function Layout({ children }: { children: ReactNode }) {
       <body>
         {children}
         <MoneyCheck />
-        <ToTop />
+        <HelpButton />
         <ContactForm />
         <Visit />
       </body>

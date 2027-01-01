@@ -43,7 +43,7 @@ export function Contact() {
   )
 }
 
-type Wrong = { email?: string; message?: string }
+type Wrong = { email?: string; phone?: string; message?: string }
 type State = 'write' | 'sending' | 'sent' | 'busy' | 'failed'
 
 export function ContactForm() {
@@ -65,15 +65,19 @@ export function ContactForm() {
     const form = e.currentTarget
     const box = new FormData(form)
     const text = (name: string) => String(box.get(name) ?? '').trim()
-    const email = text('email'), message = text('message')
+    const email = text('email'), phone = text('phone'), message = text('message')
     const bad: Wrong = {}
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) bad.email = 'Check your email, such as asha@example.com'
     if (message.length < 5) bad.message = 'Write a few words first'
+    // the backend has the same check
+    const digits = phone.replace(/[\s().-]/g, '')
+    if (digits && !/^(?:(?:\+?91|0)?[6-9]\d{9}|\+(?!91)[1-9]\d{7,14})$/.test(digits)) bad.phone = 'Check the number: 10 digits, such as 98765 43210. Or leave it empty'
     setWrong(bad)
-    if (bad.email || bad.message) { (form.elements.namedItem(bad.message ? 'message' : 'email') as HTMLElement).focus(); return }
+    const first = bad.message ? 'message' : bad.email ? 'email' : bad.phone && 'phone'
+    if (first) { setState('write'); (form.elements.namedItem(first) as HTMLElement).focus(); return }
     setState('sending')
     // the same shape as ContactMessage in packages/contracts
-    const reply = await fetch('/api/v1/contact/messages', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ about, name: text('name'), email, message, website: text('extra') }) }).catch(() => null)
+    const reply = await fetch('/api/v1/contact/messages', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ about, name: text('name'), email, phone, message, website: text('extra') }) }).catch(() => null)
     setTo(email)
     setState(reply?.ok ? 'sent' : reply?.status === 429 ? 'busy' : 'failed')
   }
@@ -100,18 +104,20 @@ export function ContactForm() {
             <textarea name="message" rows={4} maxLength={2000} placeholder={ABOUT.find((a) => a.id === about)?.hint} aria-invalid={!!wrong.message} aria-describedby="cf-m" />
           </label>
           <p className="er" id="cf-m">{wrong.message}</p>
-          <div className="cf-two">
-            <label className="fl"><span>Your name <i>(if you like)</i></span><input name="name" autoComplete="given-name" maxLength={80} /></label>
-            <label className="fl"><span>Your email</span><input name="email" type="email" inputMode="email" autoComplete="email" maxLength={254} aria-invalid={!!wrong.email} aria-describedby="cf-e" /></label>
-          </div>
+          <label className="fl">Your email<input name="email" type="email" inputMode="email" autoComplete="email" maxLength={254} aria-invalid={!!wrong.email} aria-describedby="cf-e" /></label>
           <p className="er" id="cf-e">{wrong.email}</p>
+          <div className="cf-two">
+            <label className="fl">Your name<input name="name" autoComplete="given-name" maxLength={80} placeholder="Optional" /></label>
+            <label className="fl">Phone number<input name="phone" type="tel" inputMode="tel" autoComplete="tel" maxLength={24} placeholder="Optional" aria-invalid={!!wrong.phone} aria-describedby="cf-p" /></label>
+          </div>
+          <p className="er" id="cf-p">{wrong.phone}</p>
           <input className="cf-x" name="extra" tabIndex={-1} autoComplete="off" aria-hidden="true" />
           <p className="er" role="alert">
             {state === 'busy' && <>We’ve had a lot of messages today. Please write to <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.</>}
             {state === 'failed' && <>It didn’t go through. Your words are still here. Try again, or write to <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.</>}
           </p>
           <button className="btn" type="submit" aria-disabled={state === 'sending'}>{state === 'sending' ? 'Sending…' : 'Send message'}</button>
-          <p className="cf-note">We use your email only to reply. Never write your bank details, PIN or OTP.</p>
+          <p className="cf-note">We use your email and phone only to reply. Never write your bank details, PIN or OTP.</p>
         </form>
       )}
     </dialog>

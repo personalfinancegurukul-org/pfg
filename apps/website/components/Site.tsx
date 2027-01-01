@@ -6,7 +6,7 @@ import { Link } from '@/components/Link'
 import { useHere } from '@/lib/here'
 import { useMember } from '@/lib/member'
 
-const Help = ({ className }: { className?: string }) => (
+export const Help = ({ className }: { className?: string }) => (
   <ContactButton about="question" className={className}>
     <svg viewBox="0 0 24 24" width={22} height={22} fill="none" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 4.500h16v12h-9l-5 4v-4H4zM9.800 9a2.200 2.200 0 113.300 1.900c-.7.400-1.100.700-1.100 1.300M12 14.100v.1" /></svg>
     Help

@@ -27,6 +27,18 @@ test('a message reaches our mailbox, Reply goes to the person, and only the time
   assert.deepEqual(Object.keys((await db.query<any>('select * from pfg_contact.sent')).rows[0]), ['sent_at'])
 })
 
+test('a phone number is optional, and reaches only our mailbox', async (t) => {
+  const { db, mails, send } = await start(t)
+  for (const [typed, sent] of [['98765 43210', '+919876543210'], ['+91 98765-43210', '+919876543210'], ['09876543210', '+919876543210'], ['9198765432', '+919198765432'], ['+44 7911 123456', '+447911123456']]) {
+    assert.equal(await send({ phone: typed }), 204, typed)
+    assert.ok(mails.at(-1)?.text.includes(`\nPhone: ${sent}\n`), typed)
+  }
+  assert.equal(await send({ phone: '' }), 204)
+  assert.doesNotMatch(mails.at(-1)!.text, /Phone/)
+  for (const wrong of ['12345', '12345 67890', '+91 12345 67890', '98765 43210\nBcc: x', 'call me']) assert.equal(await send({ phone: wrong }), 400, wrong)
+  assert.deepEqual(Object.keys((await db.query<any>('select * from pfg_contact.sent')).rows[0]), ['sent_at'])
+})
+
 test('wrong fields are refused, and a robot’s message goes nowhere', async (t) => {
   const { mails, send } = await start(t)
   for (const wrong of [{ email: 'asha' }, { email: 'a@b.com\nBcc: c@d.com' }, { email: 'a@b.com, c@d.com' }, { message: ' hi ' }, { message: 'x'.repeat(2001) }, { about: 'toString' }, { about: 1 }, { email: null }]) assert.equal(await send(wrong), 400, JSON.stringify(wrong).slice(0, 60))
