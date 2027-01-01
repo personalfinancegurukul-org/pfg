@@ -38,7 +38,7 @@ td:first-child { color: var(--navy); font-weight: 700; }
 .box ul { margin: 0; padding-left: 20px; } .box li { padding: 3px 0; }
 .yes h3::before { content: '✓ '; color: var(--tdk); } .no h3::before { content: '✕ '; color: var(--bad); }
 .show { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 68px; padding: 0 20px; border-radius: 16px; font-weight: 600; }
-.go { display: inline-flex; align-items: center; min-height: 54px; padding: 0 30px; border: 0; border-radius: 99px; background: var(--tdk); color: #fff; font: 700 18px 'Manrope Variable', sans-serif; }
+.go { display: inline-flex; align-items: center; min-height: 54px; padding: 0 30px; border: 0; border-radius: 99px; background: var(--tdk); color: #fff; font: 700 18px 'Manrope Variable', sans-serif; box-shadow: inset 0 1.5px 0 #ffffff47, 0 4px 0 #04524d, 0 9px 14px #0b1b3238; }
 .pill { display: inline-block; padding: 0 11px; border-radius: 99px; background: var(--gold); color: var(--navy); font-size: 14px; font-weight: 700; line-height: 26px; }
 .phone { display: grid; grid-template-rows: auto 1fr auto; width: 210px; height: 340px; overflow: hidden; border: 6px solid var(--navy); border-radius: 28px; text-align: center; font-size: 14px; font-weight: 700; }
 .phone > * { display: grid; place-items: center; padding: 14px; }
@@ -127,13 +127,32 @@ td:first-child { color: var(--navy); font-weight: 700; }
 <h2><i>6</i>Buttons and shapes</h2>
 <p style="margin:14px 0"><button class="go">The main button</button></p>
 <table><thead><tr><th>Thing</th><th>Standard</th></tr></thead><tbody>
-<tr><td>Main button</td><td>Dark teal, white words, fully round, 52 to 54px tall. One on a screen</td></tr>
+<tr><td>Main button</td><td>Dark teal, white words, fully round, 52 to 54px tall. One on a screen. On the website it is raised: a darker edge below (4px, 3px on a small one) and a soft shadow, and a press pushes it down (the user, 1 January 2027)</td></tr>
 <tr><td>Second choice</td><td>An underlined link in dark teal, or mint on navy</td></tr>
+<tr><td>Opens and closes</td><td>A round mint + that turns into a dark teal −, on the right. No arrows (the user, 1 January 2027)</td></tr>
+<tr><td>Back to top</td><td>A round white button, an up arrow over “Top”, bottom right, 20px from the edge on a phone and 28px on a computer. It comes after two screens of scrolling</td></tr>
+<tr><td>Help</td><td>In the top menu, and last in the phone’s Menu. Opens “Talk to us”</td></tr>
+<tr><td>The page you are on</td><td>In the top menu: mint words on a soft blue pill. In a side menu: white words on dark teal</td></tr>
 <tr><td>Anything to tap</td><td>At least 44px tall</td></tr>
 <tr><td>Corners</td><td>Cards 18 to 22px. Boxes to type in 14 to 16px. Buttons and labels fully round (99px)</td></tr>
 <tr><td>Lines</td><td>1.5 to 2px in <code>--line</code></td></tr>
 <tr><td>Space</td><td>Steps of 4: 8, 12, 16, 20, 24, 32. Page edge on a phone 16 to 20px</td></tr>
 <tr><td>Icons</td><td>Solid shapes with a light and a dark half</td></tr>
+</tbody></table>
+<h3>Pages to read</h3>
+<p>White, with a 2px line between parts, not a box around each one. Steps get a number in a dark teal circle, sums a table with a mint total, and questions one box that opens on a tap, with a round mint + that turns into a dark teal −. See any guide (<code>.gd</code> in the website's <code>app/globals.css</code>).</p>
+<h3>Cards</h3>
+<p>One family in two sizes: one big, then small (the user, 1 January 2027). See them on <code>/guides</code>. In the website use <code>components/GuideCard.tsx</code>; the styles start with <code>.gc</code> in <code>app/globals.css</code>. New cards follow this; older ones change when we work on their page.</p>
+<table><thead><tr><th>Thing</th><th>Standard</th></tr></thead><tbody>
+<tr><td>What it is for</td><td>One card, one thing to open. The whole card is the link. No “Read more”, no second button, no date</td></tr>
+<tr><td>Big card</td><td>The best one to start with, one for each block: picture on top, then the title and a short line. On the guides page the choice is <code>BEST</code> in <code>lib/guides.ts</code></td></tr>
+<tr><td>Small card</td><td>All the rest, and “Recommended”: picture on the left, then the title and a short line</td></tr>
+<tr><td>Title</td><td>Navy, 700, never underlined. 22px on a big card, 16px on a small one. Up to about 35 letters, so it fits on two lines</td></tr>
+<tr><td>Line</td><td>The point of it in a few words, 26 letters at most, so it stays on one line. No full stop. Grey (<code>--soft</code>), 14px on a small card, 16px on a big one. For guides: <code>lib/guide-lines.ts</code></td></tr>
+<tr><td>Picture</td><td>4:3, a solid shape with a light and a dark half. The colour behind it is the picture’s own soft colour, and fills that side of the card</td></tr>
+<tr><td>Shape</td><td>White, 20px corners, a 2px line in <code>--line</code>. At least 88px tall. 12px between cards on a phone, 16px on a computer</td></tr>
+<tr><td>States</td><td>Mouse over: the line turns dark teal, with a light shadow. Keyboard: a gold ring. Not built yet: the “Coming soon” label from 3, and no link</td></tr>
+<tr><td>No holes</td><td>The last cards of a block get wider, so a row is always full. A card that is alone takes the full width</td></tr>
 </tbody></table>
 </div></section>
 

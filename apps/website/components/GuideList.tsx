@@ -1,45 +1,30 @@
-'use client'
-import { Link } from '@/components/Link'
-import { useEffect, useRef, useState } from 'react'
+import type { CSSProperties } from 'react'
 import { GROUPS, type Group } from '@/lib/group-names'
+import { BEST, GUIDES } from '@/lib/guides'
+import { GuideCard } from './GuideCard'
 
-const STEP = 9
-export type Tile = { slug: string; group: Group; title: string; line: string }
+/** The last cards of a block are wider, so it never ends in a hole. In three columns, two cards stand beside each row of the big one, three rows at most, and then three in a row. In two columns only an odd last card is wider (`odd`). */
+const sizeOf = (i: number, small: number) => {
+  const last = i === small - 1, left = small % 3
+  const wider = small < 6 ? last && small % 2 && 'rest' : i >= small - left && (left === 1 ? 'wide' : 'half')
+  return [wider, last && small % 2 && 'odd'].filter((x) => typeof x === 'string')
+}
 
-/** Every guide as a tile, under its group. Nine show at first, nine more each time the end comes into view. The rest are hidden, not missing, so Google still finds their links. */
-export function GuideList({ tiles }: { tiles: Tile[] }) {
-  const groups = (Object.keys(GROUPS) as Group[]).map((id) => ({ id, guides: tiles.filter((g) => g.group === id) })).filter((g) => g.guides.length)
-  const [shown, setShown] = useState(STEP)
-  const end = useRef<HTMLButtonElement>(null)
-  const more = () => setShown((n) => n + STEP)
-  useEffect(() => {
-    if (!end.current) return
-    const see = new IntersectionObserver(([e]) => e.isIntersecting && more())
-    see.observe(end.current)
-    return () => see.disconnect()
-  }, [shown])
-  let before = 0
-  return (
-    <>
-      {groups.map(({ id, guides }) => {
-        const from = before
-        before += guides.length
-        return (
-          <section key={id} hidden={from >= shown}>
-            <h2 className="glh">{GROUPS[id][1]}</h2>
-            <ul className="gl">
-              {guides.map(({ slug, title, line }, i) => (
-                <li key={slug} hidden={from + i >= shown}>
-                  <img src={`/art/guide/${slug}.svg`} alt="" loading="lazy" width={120} height={90} />
-                  <h3><Link href={`/guides/${slug}`}>{title}</Link></h3>
-                  <p>{line}</p>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )
-      })}
-      {shown < tiles.length && <button ref={end} type="button" className="btn glm" onClick={more}>Show more guides</button>}
-    </>
-  )
+/** Every guide under its topic: one big card, the best to start with, then small ones. The menu links to each block by its id. */
+export function GuideList() {
+  return (Object.keys(GROUPS) as Group[]).map((id) => {
+    const all = Object.keys(GUIDES).filter((s) => GUIDES[s].group === id)
+    if (!all.length) return null
+    const best = BEST[id] ?? all[0]
+    const rest = all.filter((s) => s !== best)
+    return (
+      <section key={id} id={id} className="gb" aria-labelledby={`${id}-name`}>
+        <h2 id={`${id}-name`}>{GROUPS[id][1]}</h2>
+        <ul className={rest.length ? 'gcs' : 'gcs one'} style={{ '--rows': Math.min(3, Math.ceil(rest.length / 2)) || 1 } as CSSProperties}>
+          <GuideCard slug={best} sizes={['big']} />
+          {rest.map((s, i) => <GuideCard key={s} slug={s} sizes={sizeOf(i, rest.length)} />)}
+        </ul>
+      </section>
+    )
+  })
 }

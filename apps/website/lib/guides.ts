@@ -24,6 +24,8 @@ const PAGES = {
 export const CHECKED = false
 export const GUIDES: Record<string, Card> = { ...PAGES, ...ARTICLES }
 export type Slug = string
+/** The big card of each topic on /guides: the best guide to start with. A topic that isn't here shows its first guide. */
+export const BEST: Partial<Record<Group, Slug>> = { bank: 'bank-app-settings', family: 'check-all-nominees', invest: 'mutual-funds', tax: 'ctc-and-in-hand', schemes: 'find-government-schemes' }
 /** Five guides to read after this one: the chosen ones first, then others on its topic. */
 export const recommend = (slug: Slug, next: Slug[]) =>
   [...new Set([...next, ...Object.keys(GUIDES).filter((s) => s !== slug && GUIDES[s].group === GUIDES[slug].group)])].slice(0, 5)

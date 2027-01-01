@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Manrope } from 'next/font/google'
+import { ContactForm } from '@/components/Contact'
 import { Link } from '@/components/Link'
 import { Curve, Footer, Nav } from '@/components/Site'
 import './globals.css'
@@ -20,6 +21,7 @@ export default function NotFound() {
         </main>
         <Curve fill="var(--navy)" />
         <Footer />
+        <ContactForm />
       </body>
     </html>
   )

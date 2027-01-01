@@ -1,9 +1,17 @@
 'use client'
 // My Finance Check has its own root layout (app/(check)), so a link to it loads the page afresh and its script runs
 import { type ReactNode, useEffect, useRef } from 'react'
-import { Contact } from '@/components/Contact'
+import { Contact, ContactButton } from '@/components/Contact'
 import { Link } from '@/components/Link'
+import { useHere } from '@/lib/here'
 import { useMember } from '@/lib/member'
+
+const Help = ({ className }: { className?: string }) => (
+  <ContactButton about="question" className={className}>
+    <svg viewBox="0 0 24 24" width={22} height={22} fill="none" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 4.500h16v12h-9l-5 4v-4H4zM9.800 9a2.200 2.200 0 113.300 1.900c-.7.400-1.100.700-1.100 1.300M12 14.100v.1" /></svg>
+    Help
+  </ContactButton>
+)
 
 function Logo() {
   return (
@@ -35,32 +43,34 @@ function Menu({ children }: { children: ReactNode }) {
   return (
     <details className="mn" ref={menu}>
       <summary>Menu<i aria-hidden="true" /></summary>
-      <div onClick={(e) => { if ((e.target as Element).closest('a') && menu.current) menu.current.open = false }}>{children}</div>
+      <div onClick={(e) => { if ((e.target as Element).closest('a, button') && menu.current) menu.current.open = false }}>{children}</div>
     </details>
   )
 }
 
 export function Nav() {
   const member = useMember()
+  const here = useHere()
   return (
     <>
     <div className="top0"><nav aria-label="Main">
       <Logo />
-      <Link className="o x" href="/road">What you’ll learn</Link>
-      <Link className="o x" href="/how-it-works">How it works</Link>
-      <Link className="o x" href="/our-story">Our story</Link>
-      <Link className="o x" href="/guides">Money guides</Link>
+      <Link className="o x" href="/road" aria-current={here('/road')}>What you’ll learn</Link>
+      <Link className="o x" href="/how-it-works" aria-current={here('/how-it-works')}>How it works</Link>
+      <Link className="o x" href="/our-story" aria-current={here('/our-story')}>Our story</Link>
+      <Link className="o x" href="/guides" aria-current={here('/guides')}>Money guides</Link>
       {member
-        ? <><Link className="o x" href="/finance-check">Check my finances</Link><Link className="btn s in" href="/learn/"><i aria-hidden="true">{[...member][0].toUpperCase()}</i>Continue learning</Link></>
-        : <><Link className="o lg" href="/learn/log-in">Log in</Link><Link className="btn s" href="/finance-check">Check my finances</Link></>}
+        ? <><Link className="o x" href="/finance-check">Check my finances</Link><Help className="o x hp" /><Link className="btn s in" href="/learn/"><i aria-hidden="true">{[...member][0].toUpperCase()}</i><span>Continue<span className="cl"> learning</span></span></Link></>
+        : <><Link className="o lg" href="/learn/log-in">Log in</Link><Help className="o x hp" /><Link className="btn s" href="/finance-check">Check my finances</Link></>}
       <Menu>
           {member && <Link href="/learn/">Continue learning</Link>}
           <Link href="/finance-check">My Finance Check</Link>
-          <Link href="/road">What you’ll learn</Link>
-          <Link href="/how-it-works">How it works</Link>
-          <Link href="/our-story">Our story</Link>
-          <Link href="/guides">Money guides</Link>
+          <Link href="/road" aria-current={here('/road')}>What you’ll learn</Link>
+          <Link href="/how-it-works" aria-current={here('/how-it-works')}>How it works</Link>
+          <Link href="/our-story" aria-current={here('/our-story')}>Our story</Link>
+          <Link href="/guides" aria-current={here('/guides')}>Money guides</Link>
           {!member && <><Link href="/learn/log-in">Log in</Link><Link href="/learn/sign-up">Sign up free</Link></>}
+          <Help />
       </Menu>
     </nav></div>
     {/* phones have no room for the button in the menu bar */}

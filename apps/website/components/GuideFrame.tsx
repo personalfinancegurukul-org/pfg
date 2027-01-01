@@ -1,6 +1,7 @@
 import { Link } from '@/components/Link'
 import type { ReactNode } from 'react'
 import { GUIDES, type Slug } from '@/lib/guides'
+import { GuideCard } from './GuideCard'
 import { GuideMenu } from './GuideMenu'
 import { Curve, Footer, Nav } from './Site'
 
@@ -15,9 +16,9 @@ export function GuideFrame({ here, recommended, children }: { here?: Slug; recom
         <GuideMenu items={items} here={here} />
         <main>{children}</main>
         <aside aria-label="Recommended">
-          <section>
+          <section className="gr">
             <h2>Recommended</h2>
-            <ul>{recommended.map((s) => <li key={s}><img src={`/art/guide/${s}.svg`} alt="" loading="lazy" width={64} height={48} /><Link href={`/guides/${s}`}>{GUIDES[s].title}</Link></li>)}</ul>
+            <ul>{recommended.map((s) => <GuideCard key={s} slug={s} heading="p" />)}</ul>
           </section>
           <section>
             <h2>What about the rest of your money?</h2>
