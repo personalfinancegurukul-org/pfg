@@ -70,7 +70,7 @@
     "backend": {
       "root": "apps/backend",
       "framework": "hono",
-      "buildCommand": "npm run build -w @platform/auth --prefix ../..",
+      "buildCommand": "npm run build -w @platform/auth -w @platform/visitors --prefix ../..",
       "entrypoint": "src/server.ts",
       "headers": [
         {

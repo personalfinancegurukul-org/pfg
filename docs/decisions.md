@@ -2,6 +2,20 @@
 
 Where Claude disagreed or saw a risk, what it suggested, and what was decided. Newest first. **Open** means the user hasn't decided yet.
 
+## 2 January 2027
+
+| Topic | Asked for | Claude's concern or suggestion | Outcome |
+|---|---|---|---|
+| Hashed IP | Save a hash of the IP, not the encrypted IP | Agrees: less harm if the database leaks. It still shows that two visits shared an IP, so the privacy page must mention it. The real IP is still used for a moment, to find the place | `saveIp: 'hash'`, with a secret key. Old local rows were converted |
+| Asking before counting | Count everyone by default, without a yes/no question | Advised against for the live site: it saves the IP, a one-year cookie and the link to an account, and India's data protection law is built on a clear yes. Suggested asking, or counting without the IP, cookie and link | Built without the question. No consent record is written, because nobody agreed. A lawyer should confirm: **Open** |
+| Going live before the privacy page | Deploy now, as the site has almost no visitors, and keep the privacy page hidden | Advised the privacy page first: it says we save no IP, can't tell who came and set no cookies, which stops being true | Goes live. The page's new words: **Open**, urgent |
+
+## 1 January 2027
+
+| Topic | Asked for | Claude's concern or suggestion | Outcome |
+|---|---|---|---|
+| Visitors for every product | The visitor tracking from `VISCP.pages` as its own platform, like auth, with the IP, and the place from ipgeolocation.io, remembered in memory | Agrees with a separate platform. Suggested leaving the IP out, and using only Vercel's place, because a lookup gives the IP to another company. The memory is separate in each copy of the backend. The privacy page and consent come first | `platform/visitors`, connected. The IP is saved only as a hash since 2 January 2027. Vercel's place first, then ipgeolocation.io. `modules/tracking` runs until this replaces it. Answers the open row below |
+
 ## 30 December 2026
 
 | Topic | Asked for | Claude's concern or suggestion | Outcome |

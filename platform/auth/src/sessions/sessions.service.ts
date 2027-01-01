@@ -126,13 +126,15 @@ export function createSessions(settings: Settings) {
     deleteCookie(c, jwtCookie, cookieOptions)
   }
 
-  async function logout(c: Context) {
+  /** Returns who was logged in, if anyone. */
+  async function logout(c: Context): Promise<UserId | undefined> {
     const token = getCookie(c, cookie)
     forget(c)
-    if (!token) return
-    await database.transaction(async (db) => {
+    if (!token) return undefined
+    return database.transaction(async (db) => {
       const { rows } = await db.query('update platform_auth.sessions set ended_at = now() where token_hash = $1 and ended_at is null returning user_id, session_id', [hashOf(token)])
       if (rows[0]) await note(db, 'logged-out', rows[0].user_id, { ...visitorOf(c, settings), sessionId: rows[0].session_id })
+      return rows[0]?.user_id
     })
   }
 

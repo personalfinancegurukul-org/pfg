@@ -46,6 +46,7 @@ The test site gets its own database, so made-up accounts never mix with real peo
 | The web app | `apps/webapp/README.md` |
 | The backend, its addresses and tables | `apps/backend/README.md` |
 | Login | `platform/auth/README.md` |
+| Visitors and visits | `platform/visitors/README.md` |
 
 ## The parts
 
@@ -55,6 +56,7 @@ The test site gets its own database, so made-up accounts never mix with real peo
 | `apps/webapp` | Sign-up, lessons, quizzes, progress (TanStack Start and Query) | `/learn` |
 | `apps/backend` | `auth`, `contact`, `profile`, `progress`, `tracking`, `experiments` (Hono) | `/api/v1` |
 | `platform/auth` | Login for any application. See its `README.md` | `/api/v1/auth` |
+| `platform/visitors` | Visitors, visits and events for any application. See its `README.md` | `/api/v1/visitors` |
 | `packages/brand` | Colours, font, logo, characters, ₹ format | |
 | `packages/content` | Modules, topics, lessons, quizzes, health check sums | |
 | `packages/contracts` | Data formats and tracking names | |

@@ -7,6 +7,7 @@ import { modules } from '../packages/content/src/lessons.ts'
 import { learningRoutes } from '../apps/backend/src/modules/learning/routes.ts'
 import { createProgress } from '../apps/backend/src/modules/progress/progress.ts'
 import { server } from '../apps/backend/src/server.ts'
+import { settings } from '../apps/backend/src/settings.ts'
 
 const asha = '00000000-0000-4000-8000-000000000001'
 const ravi = '00000000-0000-4000-8000-000000000002'
@@ -195,4 +196,35 @@ test('the news in lesson 1 can be answered, and its sums are right', async (t) =
   assert.deepEqual([old + 500, old].map((e) => Math.round(months(e)) - 240), [11, 26])
   assert.deepEqual(l.story.choices.map((c: any) => c.changes[0].to), [760, 1200, 1700])
   assert.deepEqual([l.videos[0].sample, l.videos[0].picture], [false, 'the-300-rupees'])
+})
+
+test('visitors: only our own site can send an answer, and it must be yes or no', async () => {
+  const send = (origin: string) => server.request('/api/v1/visitors/consent', { method: 'POST', headers: { origin }, body: '{}' })
+  assert.equal((await send('https://evil.test')).status, 403)
+  assert.equal((await send('http://localhost:3000')).status, 400)
+})
+
+test('a lesson counts as started and completed once', async (t) => {
+  const { db } = await start(t)
+  const counted: string[] = []
+  const routes = learningRoutes(createProgress(db), (what, id) => void counted.push(`${what} ${id}`))
+  const me = new Hono<any>().use(async (c, next) => { c.set('user', { id: asha }); await next() }).route('/', routes)
+  const id = first[0].id, page: any = await (await me.request(`/lessons/${id}`)).json()
+  const answerAll = async () => { for (const q of page.questions) await me.request(`/lessons/${id}/questions/${q.id}`, { method: 'POST', body: JSON.stringify({ answers: (q.items ?? [q]).map(() => 0) }) }) }
+  await answerAll()
+  await answerAll()
+  await me.request(`/lessons/${id}`)
+  assert.deepEqual(counted, [`started ${id}`, `completed ${id}`])
+})
+
+test('the tracking limit comes from the environment, and a typing mistake can’t stop the backend', (t) => {
+  const name = 'VISITORS_REQUESTS_PER_MINUTE', before = process.env[name]
+  t.after(() => { if (before === undefined) delete process.env[name]; else process.env[name] = before })
+  t.mock.method(console, 'error', () => {})
+  delete process.env[name]
+  assert.equal(settings.visitors.requestsPerMinute, 300)
+  for (const [typed, used] of [['50', 50], [' 50 ', 50], ['', 300], ['0', 300], ['-5', 300], ['fifty', 300], ['5.5', 300]] as const) {
+    process.env[name] = typed
+    assert.equal(settings.visitors.requestsPerMinute, used, typed)
+  }
 })

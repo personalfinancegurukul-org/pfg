@@ -24,11 +24,33 @@ function authSecret() {
   return secret
 }
 
+function visitorsSecret() {
+  const secret = process.env.VISITORS_SECRET
+  if (live && secret?.startsWith('only-for')) throw new Error('VISITORS_SECRET is still the example one')
+  return secret
+}
+
+/** How many tracking requests one IP may send in a minute. A typing mistake gives the normal 300: it must never stop the backend, and login with it. */
+function requestsPerMinute() {
+  const typed = process.env.VISITORS_REQUESTS_PER_MINUTE?.trim()
+  if (!typed) return 300
+  if (/^[1-9]\d{0,5}$/.test(typed)) return Number(typed)
+  console.error('VISITORS_REQUESTS_PER_MINUTE must be a whole number above 0, such as 300. Using 300')
+  return 300
+}
+
 export const settings = {
   origin: need('SITE_ORIGIN'),
   databaseUrl: db.url,
   databaseIsLocal: db.local,
   get authSecret() { return authSecret() },
+  /** Counting visitors is off without the secret. TEST_IP stands in for a real IP, which your own computer doesn't have. */
+  visitors: {
+    get secret() { return visitorsSecret() },
+    ipgeoKey: process.env.IPGEO_KEY,
+    testIp: process.env.TEST_IP,
+    get requestsPerMinute() { return requestsPerMinute() },
+  },
   /** Only on a real address. EMAIL_FROM is such as: PersonalFinanceGurukul <noreply@example.com> */
   email: {
     get host() { return need('EMAIL_HOST') },

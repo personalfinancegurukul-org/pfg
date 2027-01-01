@@ -4,10 +4,10 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs'
 const root = new URL('../../../../', import.meta.url)
 type Query = { query(sql: string, values?: unknown[]): Promise<{ rows: any[] }>; exec?(sql: string): Promise<unknown> }
 
-/** Every table file: auth first, then each module. Each is run once, in this order. */
+/** Every table file: the platform first, then each module. Each is run once, in this order. */
 export function tableFiles() {
   const modules = readdirSync(new URL('apps/backend/src/modules/', root)).sort().map((m) => `apps/backend/src/modules/${m}/tables/`)
-  return ['platform/auth/tables/', ...modules]
+  return ['platform/auth/tables/', 'platform/visitors/tables/', ...modules]
     .filter((folder) => existsSync(new URL(folder, root)))
     .flatMap((folder) => readdirSync(new URL(folder, root)).filter((f) => f.endsWith('.sql')).sort().map((f) => folder + f))
     .map((file) => {

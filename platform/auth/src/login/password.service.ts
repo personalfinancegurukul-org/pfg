@@ -103,10 +103,10 @@ export function createPasswords(settings: Settings, { startSession }: Sessions) 
   }
 
   /**
-   * Returns the token of the new session, or false. Asks for the password too: otherwise a stranger could sign up with
+   * Returns the token of the new session and whose it is, or false. Asks for the password too: otherwise a stranger could sign up with
    * your email and their password, and your code would open the account for them.
    */
-  async function verifyEmail({ email, code, password }: { email: string; code: string; password: string }, visitor: Visitor): Promise<string | false> {
+  async function verifyEmail({ email, code, password }: { email: string; code: string; password: string }, visitor: Visitor): Promise<{ token: string; userId: UserId } | false> {
     const user = await findByEmail(database, email)
     if (!user || user.email_verified_at) return refuseCode(user?.user_id ?? null, visitor, 'nothing-to-verify')
 
@@ -125,10 +125,10 @@ export function createPasswords(settings: Settings, { startSession }: Sessions) 
       return startSession(db, user.user_id, visitor)
     })
     if (!token) return refuseCode(user.user_id, visitor, 'changed-meanwhile')
-    return token
+    return { token, userId: user.user_id }
   }
 
-  async function logIn({ email, password }: { email: string; password: string }, visitor: Visitor): Promise<{ token: string } | { error: 'login-refused' | 'email-not-verified' }> {
+  async function logIn({ email, password }: { email: string; password: string }, visitor: Visitor): Promise<{ token: string; userId: UserId } | { error: 'login-refused' | 'email-not-verified' }> {
     const user = await findByEmail(database, email)
     if (!user?.password_hash) {
       await verify(await nobody, password)
@@ -150,7 +150,7 @@ export function createPasswords(settings: Settings, { startSession }: Sessions) 
       return { message: (await mayEmail(db, user.user_id)) ? await prepareCode(db, user.user_id, email, 'verify-email', visitor) : undefined }
     })
     if (result.refused) return refuseLogin(user.user_id, visitor, 'switched-off-or-changed')
-    if (result.token) return { token: result.token }
+    if (result.token) return { token: result.token, userId: user.user_id }
     send(result.message)
     return { error: 'email-not-verified' } // only someone with the right password sees this
   }
@@ -165,8 +165,8 @@ export function createPasswords(settings: Settings, { startSession }: Sessions) 
     send(message)
   }
 
-  /** Doesn't log in. The person logs in with the new password next. */
-  async function resetPassword({ email, code, password: newPassword }: { email: string; code: string; password: string }, visitor: Visitor): Promise<boolean> {
+  /** Doesn't log in. The person logs in with the new password next. firstCode: they had never checked their email, so this finishes the sign-up. */
+  async function resetPassword({ email, code, password: newPassword }: { email: string; code: string; password: string }, visitor: Visitor): Promise<{ userId: UserId; firstCode: boolean } | false> {
     const user = await findByEmail(database, email)
     if (!user) return refuseCode(null, visitor, 'unknown-email')
     const codeId = await checkCode(database, secret, user.user_id, 'reset-password', code)
@@ -185,7 +185,7 @@ export function createPasswords(settings: Settings, { startSession }: Sessions) 
       await endSessionsOf(db, user.user_id, visitor)
       return true
     })
-    return done || refuseCode(user.user_id, visitor, 'used-code')
+    return done ? { userId: user.user_id, firstCode: !user.email_verified_at } : refuseCode(user.user_id, visitor, 'used-code')
   }
 
   /** For someone logged in. Asks for the old password, so a phone left open isn't enough. This login stays, all others end. */

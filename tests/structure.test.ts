@@ -112,7 +112,7 @@ test('“Coming soon” looks the same everywhere (docs/standards.html)', () => 
 
 test('every service has its own guide, and the main readme links to it', () => {
   const main = readFileSync('readme.md', 'utf8')
-  for (const guide of ['apps/website', 'apps/webapp', 'apps/backend', 'platform/auth'].map((dir) => `${dir}/README.md`)) {
+  for (const guide of ['apps/website', 'apps/webapp', 'apps/backend', 'platform/auth', 'platform/visitors'].map((dir) => `${dir}/README.md`)) {
     assert.ok(readFileSync(guide, 'utf8').length > 500, `${guide} is empty`)
     assert.ok(main.includes(guide), `readme.md doesn't mention ${guide}`)
   }

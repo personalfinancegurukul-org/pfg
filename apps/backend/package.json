@@ -9,6 +9,7 @@
     "db:stage": "node --env-file=.env.stage --conditions=source src/database/update.ts --stage",
     "db:live": "node --env-file=.env.live --conditions=source src/database/update.ts --live",
     "visits": "node --env-file=.env.example --env-file-if-exists=.env --conditions=source src/modules/tracking/show-visits.ts",
+    "visitors": "node --env-file=.env.example --env-file-if-exists=.env --conditions=source src/modules/visitors/show-visitors.ts",
     "typecheck": "tsc --noEmit",
     "make-admin": "node --env-file=.env.example --env-file-if-exists=.env --conditions=source src/modules/auth/make-admin.ts"
   },
@@ -17,6 +18,7 @@
     "@pfg/content": "*",
     "@pfg/contracts": "*",
     "@platform/auth": "*",
+    "@platform/visitors": "*",
     "@types/node": "^26.6.12",
     "@vercel/functions": "^4.0.9",
     "hono": "^5.0.6",

@@ -13,7 +13,7 @@ test('all table files run once, next to a host’s own auth schema', async (t) =
 
   const { rows } = await db.query<{ name: string; locked: boolean }>(`select n.nspname || '.' || c.relname as name, c.relrowsecurity as locked from pg_class c join pg_namespace n on n.oid = c.relnamespace
     where c.relkind = 'r' and n.nspname not in ('pg_catalog', 'information_schema', 'auth')`)
-  assert.equal(rows.length, 20)
+  assert.equal(rows.length, 26)
   assert.deepEqual(rows.filter((r) => !r.locked || r.name.startsWith('public.')), [])
   assert.equal((await db.query('select column_name from information_schema.columns where table_schema = $1', ['auth'])).rows.length, 2, 'the host’s own tables are untouched')
 

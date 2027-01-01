@@ -22,6 +22,7 @@ The only part that touches saved data. Built with Hono, at `/api/v1`. How to run
 | `learning` | Levels, modules, lessons and marking quizzes | `GET /learn`, `GET /learn/progress`, `GET /learn/lessons/:id`, `POST /learn/lessons/:id/questions/:questionId` |
 | `progress` | Remembers what each person finished | None: `learning` uses it |
 | `tracking` | Counts visits, with no name or IP | `POST /tracking/visits` |
+| `visitors` | Gives the shared visitor counting our settings. Off without `VISITORS_SECRET` | `/visitors/...`, listed in `platform/visitors/README.md` |
 | `contact` | Sends a visitor's message to contact@personalfinancegurukul.com. Saves only the time it came | `POST /contact/messages` |
 | `profile` | What only PFG knows about a learner | None yet |
 | `experiments` | Shows a feature to some people first | None yet |
@@ -47,6 +48,7 @@ Each part keeps its own tables, and one command runs every file in the right ord
 | Schema | Tables | File |
 |---|---|---|
 | `platform_auth` | `users`, `one_time_codes`, `linked_accounts`, `user_devices`, `sessions`, `security_events`, `roles`, `permissions`, `role_permissions` | `platform/auth/tables/001_auth.sql` |
+| `platform_visitors` | `visitors`, `device_profiles`, `visits`, `events`, `consent_records`, `tracking_config` | `platform/visitors/tables/001_visitors.sql` |
 | `pfg_profile` | `profiles`, `privacy_agreements` | `apps/backend/src/modules/profile/tables/001_profile.sql` |
 | `pfg_progress` | `item_progress` | `apps/backend/src/modules/progress/tables/001_progress.sql`, `002_answers.sql` |
 | `pfg_tracking` | `consents`, `visits`, `page_views`, `events` | `apps/backend/src/modules/tracking/tables/001_tracking.sql` |
@@ -71,3 +73,4 @@ Rules once people use the live site:
 | `npm run db:reset` | **Deletes everything** in your own database and starts again |
 | `npm run db:stage`, `npm run db:live` | Adds new tables on the test or live database. Asks first |
 | `npm run visits` | Shows the visit count |
+| `npm run visitors` | Shows the newest visits of `platform/visitors`, with events and the hashed IP. Your own computer only |

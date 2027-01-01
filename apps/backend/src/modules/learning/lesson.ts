@@ -24,6 +24,12 @@ export function isDone(l: Lesson, items: Item[]) {
   return questions.length > 0 && questions.every((q) => items.some((i) => i.lessonId === l.id && i.itemId === q.id))
 }
 
+/** True when this answer finishes the lesson for the first time. items: what they had done before it. */
+export function finishes(lessonId: string, itemId: string, items: Item[]) {
+  const lesson = find(lessonId)?.lesson
+  return !!lesson && !isDone(lesson, items) && isDone(lesson, [...items, { lessonId, itemId, score: null, answers: null }])
+}
+
 /**
  * Lessons open one after another (the user, 31 December 2026): each when the one before it on the road is done, with any score.
  * A lesson they have already begun stays open. Gives null when it is open, or the lesson they can do now.

@@ -5,6 +5,7 @@ import { ContactForm } from '@/components/Contact'
 import { HelpButton } from '@/components/HelpButton'
 import { MoneyCheck } from '@/components/MoneyCheck'
 import { Visit } from '@/components/Visit'
+import { Visitors } from '@/components/Visitors'
 import { SHARE, SITE } from '@/lib/share'
 import '../globals.css'
 
@@ -27,6 +28,7 @@ export default function Layout({ children }: { children: ReactNode }) {
         <HelpButton />
         <ContactForm />
         <Visit />
+        <Visitors />
       </body>
     </html>
   )

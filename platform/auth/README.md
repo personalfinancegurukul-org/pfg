@@ -80,6 +80,7 @@ It is the NestJS way of sorting files, without the NestJS framework. `sessions.s
 | `permissionsOf(userId)` | Function | Everything a person may do |
 | `makeSuperAdmin(email)` | Function | For a command on the server only |
 | `endAllSessions(user.id)` | Function | Logs a person out everywhere |
+| `onAccount((news, c) => …)` | Listener | Told after a sign-up (the email is checked), login or logout worked: `{ what, userId }`. It can't stop a login |
 | `startSession` | Inside auth only | Where every way to log in ends |
 
 ## Use it in another project

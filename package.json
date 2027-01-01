@@ -17,11 +17,12 @@
     "db:stage": "npm run db:stage -w @pfg/backend",
     "db:live": "npm run db:live -w @pfg/backend",
     "db:reset": "docker compose down -v && npm run db",
-    "build": "npm run build --prefix apps/website && concurrently -g -n webapp,auth \"npm run build -w @pfg/webapp\" \"npm run build -w @platform/auth\"",
+    "build": "npm run build --prefix apps/website && concurrently -g -n webapp,auth,visitors \"npm run build -w @pfg/webapp\" \"npm run build -w @platform/auth\" \"npm run build -w @platform/visitors\"",
     "test": "node --env-file=apps/backend/.env.example --conditions=source --test tests/*.test.ts platform/*/tests/*.test.ts && npm test --prefix apps/website",
-    "typecheck": "concurrently -g -n website,webapp,backend,auth \"npm run typecheck --prefix apps/website\" \"npm run typecheck -w @pfg/webapp\" \"npm run typecheck -w @pfg/backend\" \"npm run typecheck -w @platform/auth\"",
+    "typecheck": "concurrently -g -n website,webapp,backend,auth,visitors \"npm run typecheck --prefix apps/website\" \"npm run typecheck -w @pfg/webapp\" \"npm run typecheck -w @pfg/backend\" \"npm run typecheck -w @platform/auth\" \"npm run typecheck -w @platform/visitors\"",
     "check": "npm test && npm run build && npm run typecheck",
     "visits": "npm run -s visits -w @pfg/backend",
+    "visitors": "npm run -s visitors -w @pfg/backend",
     "make-admin": "npm run make-admin -w @pfg/backend --"
   },
   "devDependencies": {

@@ -34,6 +34,9 @@ export function placeOf(c: Context) {
   }
 }
 
+/** The city, also from Vercel. Apart from placeOf, so the login doesn't start saving it. */
+export const cityOf = (c: Context) => header(c, 'x-vercel-ip-city')
+
 /** Work that goes on after the reply, such as an email. Without this Vercel may pause the backend before it is done. */
 export const finishLater = (work: Promise<unknown>) => { if (onVercel()) waitUntil(work) }
 

@@ -1,4 +1,5 @@
 import { Hono, type Context } from 'hono'
+import type { Tell } from '../activity/account-news.ts'
 import { tooManyFrom } from '../activity/security-log.ts'
 import { visitorOf, type Visitor } from '../activity/visitor.ts'
 import type { SessionGuards } from '../sessions/sessions.guard.ts'
@@ -42,7 +43,7 @@ async function fields<F extends keyof Fields>(c: Context, ...wanted: F[]): Promi
 const wrongField = (c: Context, field: string) => c.json({ error: 'wrong-field', field }, 400)
 
 /** Sign up, log in and reset with an email and password. Another way to log in gets its own routes file beside this one. */
-export function loginRoutes(settings: Settings, sessions: Sessions, { requireUserNow }: SessionGuards) {
+export function loginRoutes(settings: Settings, sessions: Sessions, { requireUserNow }: SessionGuards, tell: Tell) {
   const passwords = createPasswords(settings, sessions)
   const routes = new Hono<{ Variables: AuthEnv['Variables'] & { visitor: Visitor } }>()
 
@@ -63,9 +64,10 @@ export function loginRoutes(settings: Settings, sessions: Sessions, { requireUse
   routes.post('/verify-email', async (c) => {
     const typed = await fields(c, 'email', 'code', 'password')
     if ('wrong' in typed) return wrongField(c, typed.wrong)
-    const token = await passwords.verifyEmail(typed, c.get('visitor'))
-    if (!token) return c.json({ error: 'code-refused' }, 400)
-    sessions.keepInBrowser(c, token, c.get('visitor'))
+    const joined = await passwords.verifyEmail(typed, c.get('visitor'))
+    if (!joined) return c.json({ error: 'code-refused' }, 400)
+    sessions.keepInBrowser(c, joined.token, c.get('visitor'))
+    tell(c, 'signed-up', joined.userId)
     return c.json({ ok: true })
   })
 
@@ -75,6 +77,7 @@ export function loginRoutes(settings: Settings, sessions: Sessions, { requireUse
     const result = 'wrong' in typed ? await passwords.refuseLogin(null, visitor, 'not-filled-in') : await passwords.logIn(typed, visitor)
     if ('error' in result) return c.json(result, result.error === 'login-refused' ? 401 : 403)
     sessions.keepInBrowser(c, result.token, visitor)
+    tell(c, 'logged-in', result.userId)
     return c.json({ ok: true })
   })
 
@@ -88,7 +91,10 @@ export function loginRoutes(settings: Settings, sessions: Sessions, { requireUse
   routes.post('/reset-password', async (c) => {
     const typed = await fields(c, 'email', 'code', 'password')
     if ('wrong' in typed) return wrongField(c, typed.wrong)
-    return (await passwords.resetPassword(typed, c.get('visitor'))) ? c.json({ ok: true }) : c.json({ error: 'code-refused' }, 400)
+    const done = await passwords.resetPassword(typed, c.get('visitor'))
+    if (!done) return c.json({ error: 'code-refused' }, 400)
+    if (done.firstCode) tell(c, 'signed-up', done.userId)
+    return c.json({ ok: true })
   })
 
   routes.patch('/me', requireUserNow, async (c) => {
