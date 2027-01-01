@@ -1,13 +1,19 @@
 # To-do list
 
-Last updated 1 January 2027. **The site is live** at https://personalfinancegurukul.com: the website, the web app (`/learn`) and the backend, with the live database. Sign-up with a real email works. Only lesson 1 of module 1.1 is open.
+Last updated 2 January 2027. **The site is live** at https://personalfinancegurukul.com: the website, the web app (`/learn`) and the backend, with the live database. Sign-up with a real email works. Only lesson 1 of module 1.1 is open.
 
 **Ask the user before starting anything on this list.**
 
 What is left to clean up in the project is in `clean-up.md`.
 
 ## Now, before we invite people
-- [ ] **Before real people sign up: the privacy page.** Hidden on 29 December 2026 (the user's choice): it still says there is no sign-up. Write new words about accounts and saved progress, get the user's yes, then put the links back in the website's footer and the app's account menu. It must also name Vercel, Supabase, Zoho and YouTube. **Urgent: sign-up has been open on the live site since 31 December 2026.** It must also say that visits are counted with a cookie, a hashed IP, the place (ipgeolocation.io) and a link to the account (`platform/visitors`), and have a way to say no.
+- [ ] **HIGHEST PRIORITY (the user, 2 January 2027): the privacy page.** Hidden on 29 December 2026 (the user's choice): it still says there is no sign-up. Write new words about accounts and saved progress, get the user's yes, then put the links back in the website's footer and the app's account menu. It must also name Vercel, Supabase, Zoho and YouTube. **Urgent: sign-up has been open on the live site since 31 December 2026.** Since visitor tracking (`platform/visitors`), these must change too:
+  - “We can’t tell who came” is no longer true: a visit is linked to the account when someone logs in.
+  - “The pages you read without logging in don’t set cookies” is no longer true: a visitor cookie stays for one year.
+  - Say that we save pages, lessons, logins, the device, the rough place and a scrambled (hashed) IP with a visit, and the real IP only for logins.
+  - Name ipgeolocation.io, which gets the IP when Vercel doesn't know the place.
+  - Add a way to say no, such as a “Don’t count my visits” switch.
+  - A lawyer confirms that we may count people without asking first.
 - [ ] **Before launch:** the welcome video stands in for every lesson video (`SAMPLE_VIDEO` in `apps/backend/src/modules/learning/lesson.ts`, 30 December 2026). A real link in a lesson's JSON replaces it by itself. Make it null for lessons still without one, and add YouTube to the privacy page, as videos now play inside our pages (`Video` in `packages/brand`; nothing loads from YouTube before a tap).
 - [ ] A finance expert checks the health check's rules of thumb (`apps/website/lib/health.ts`) (it is already live, so this is urgent).
 - [ ] **Live database, before real people:** turn off Supabase's Data API (we don't use it), and check that backups are on. The region is Mumbai (checked).
