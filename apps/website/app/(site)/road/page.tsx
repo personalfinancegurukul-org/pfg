@@ -5,6 +5,7 @@ import { Art } from '@/components/Art'
 import { CheckButton } from '@/components/MoneyCheck'
 import { Modules } from '@/components/Modules'
 import { RoadBar } from '@/components/RoadBar'
+import { ModuleStart, RoadStart } from '@/components/RoadStart'
 import { Curve, Footer, Nav, Play } from '@/components/Site'
 import { Video } from '@/components/Video'
 import { WELCOME } from '@/lib/share'
@@ -17,6 +18,9 @@ export const metadata: Metadata = {
 
 const GROUND = ['#E7FAF1', '#FFF3D6', '#BFEEDD', '#122945', '#E6EDF2', '#0B1B32']
 const NIGHT = [3, 5]
+/** Only module 1.1 has an open lesson. Add a module here when its first lesson opens, such as '1.2'. */
+const OPEN = ['1.1']
+const opened = (place: number, module?: number) => OPEN.some((id) => (module === undefined ? id.startsWith(`${place + 1}.`) : id === `${place + 1}.${module + 1}`))
 const topics = (p: (typeof road)[number]) => p.modules.reduce((n, m) => n + m.topics.length, 0)
 const STOPS = [
   { id: 'welcome', name: 'Welcome', note: '5 min video' },
@@ -87,13 +91,16 @@ export default function Road() {
             <h3>Level {i + 1}: {p.title}</h3>
             <p className="lead">{p.intro}</p>
             <p className="facts"><span className="chip">{p.outcome}</span><b>{p.modules.length} modules, {topics(p)} topics</b></p>
+            <RoadStart open={opened(i)} dark={NIGHT.includes(i)} />
             <Modules place={`place-${i + 1}`} count={p.modules.length}>
               <ol className="mc">{p.modules.map((m, j) => (
                 <li key={m.title}>
                   <details>
-                    <summary><span className="sr" aria-hidden="true">{j + 1}</span><span>{m.title}<small>{m.topics.length} topics</small></span></summary>
+                    <summary><span className="sr" aria-hidden="true">{j + 1}</span><span>{m.title}<small>{m.topics.length} topics{!opened(i, j) && <em className="coming-soon">Coming soon</em>}</small></span></summary>
                     <ol className="nx">{m.topics.map((t) => <li key={t}>{t}</li>)}</ol>
+                    {!opened(i, j) && <ModuleStart open={false} />}
                   </details>
+                  {opened(i, j) && <ModuleStart open />}
                 </li>
               ))}</ol>
             </Modules>
