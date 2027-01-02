@@ -3,7 +3,7 @@
 
 const API = '/api/v1/visitors', CHOICE = 'pfg-visitors', SENT = 'pfg-visitors-profile', PAGES = 'pfg-visitors-pages', AWAY = 30 * 60_000
 
-type Event = { event_id: string; page_id: string; name: string; occurred_at: string; path: string; properties?: Record<string, number> }
+type Event = { event_id: string; page_id: string; name: string; occurred_at: string; path: string; properties?: Record<string, number | string> }
 /** Runs it. If it fails, counting stops on this page and the page itself never notices. */
 const quietly = <A extends unknown[]>(work: (...args: A) => void) => (...args: A) => { try { work(...args) } catch { try { stop() } catch { /* nothing more to do */ } } }
 /** crypto.randomUUID is missing on plain http, such as a phone opening our own computer over Wi-Fi. */
@@ -65,7 +65,8 @@ function readVisit() {
   return {
     entry: { host: location.hostname, path: location.pathname, referrer_domain: from === location.hostname ? undefined : from },
     attribution: {
-      ...Object.fromEntries(['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'utm_id'].map((k) => [k, link.get(k) ?? undefined])),
+      ref: link.get('ref') ?? undefined,
+      ...Object.fromEntries([...link].filter(([k]) => k.startsWith('utm_')).slice(0, 20)), // the backend checks each one
       click_id: click && { type: click, value: link.get(click) },
     },
     locale: { language: navigator.language, timezone: Intl.DateTimeFormat().resolvedOptions().timeZone, local_time: localTime() },
@@ -92,7 +93,7 @@ function useConfig(x: Partial<typeof config> | null | undefined) {
 /** Waits longer after each failure: 10 seconds, 20, 40, and at most 5 minutes. */
 const failed = () => { notBefore = Date.now() + Math.min(300_000, 10_000 * 2 ** failures++) }
 
-function add(name: string, properties?: Record<string, number>) {
+function add(name: string, properties?: Record<string, number | string>) {
   if (!running || !page || !config.tracking_enabled || (config.allowed_events && !config.allowed_events.includes(name))) return
   // A retry sends the same event_id, so the database saves it once. Offline for long: the oldest go.
   waiting = [...waiting, { event_id: newId(), page_id: page.id, name, occurred_at: new Date().toISOString(), path: page.path, properties }].slice(-100)
@@ -162,6 +163,19 @@ const onGone = quietly(() => { leavePage(); void send(true) })
 const onBack = quietly((e: PageTransitionEvent) => { if (e.persisted) openPage(location.pathname) })
 const onClick = quietly((e: MouseEvent) => { if ((e.target as Element | null)?.closest?.('a[href^="/learn/sign-up"]')) add('signup_clicked') })
 
+/**
+ * A link we sent, such as /finance-check?ref=Zast67s: saves the code once, then takes it out of the address,
+ * so a refresh isn't a second click and a copied address doesn't carry someone else's code.
+ * A code needs a letter: a phone number must never be one.
+ */
+function countLink() {
+  const link = new URLSearchParams(location.search), ref = link.get('ref')
+  if (ref === null) return
+  if (/^(?=.*[A-Za-z])[\w-]{4,40}$/.test(ref)) add('link_opened', { ref })
+  link.delete('ref')
+  history.replaceState(history.state, '', location.pathname + (link.size ? `?${link}` : '') + location.hash)
+}
+
 export const start = quietly(() => {
   if (running || saidNo()) return
   running = true
@@ -173,6 +187,7 @@ export const start = quietly(() => {
   addEventListener('scroll', scrolled, { passive: true })
   tick()
   openPage(location.pathname)
+  countLink()
   void readProfile().then((p) => { profile = JSON.stringify(p); return send() }).catch(() => send())
 })
 function stop() {

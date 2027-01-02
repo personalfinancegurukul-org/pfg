@@ -37,22 +37,25 @@ export function createVisits(settings: Settings, ips: Ips) {
       return { visitId: last.visit_id as string, isNew: false }
     }
     const { country = null, region = null, city = null } = seen.place
-    const ip = ips.columns(seen.ip)
     const { rows } = await db.query(
       `insert into platform_visitors.visits (product, visitor_id, device_profile_id, user_id, entry_path, referrer_domain, utm_source, utm_medium, utm_campaign,
-         country, region, city, place_source, ip_encrypted, ip_hash, info)
-       values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15, $16) returning visit_id`,
+         country, region, city, place_source, ip, info)
+       values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15) returning visit_id`,
       [product, visitor.visitor_id, profileId ?? last?.device_profile_id ?? null, seen.userId, visit.path, visit.referrer, visit.source, visit.medium, visit.campaign,
-        country, region, city, country || region || city ? 'hosting' : null, ip.encrypted, ip.hash, JSON.stringify(visit.info)])
+        country, region, city, country || region || city ? 'hosting' : 'unidentified', settings.saveIp ? seen.ip : null, JSON.stringify(visit.info)])
     await db.query('update platform_visitors.visitors set first_touch = $2 where visitor_id = $1 and first_touch is null', [visitor.visitor_id, JSON.stringify({
       path: visit.path, referrer_domain: visit.referrer, utm_source: visit.source, utm_medium: visit.medium, utm_campaign: visit.campaign, ...visit.info.attribution,
     })])
     return { visitId: rows[0].visit_id as string, isNew: true }
   }
 
-  /** Asks the place service for what the hosting didn't know. Runs after the reply, so nobody waits for it. */
+  /** Asks the place service for what the hosting didn't know. Runs after the reply, so nobody waits for it. If it fails, the visit stays and place_source says so. */
   async function findPlace(visitId: string, ip: string) {
-    const place = await settings.lookUpPlace?.(ip)
+    let place: Place | null | undefined
+    try { place = await settings.lookUpPlace?.(ip) } catch (error) {
+      console.error('The place of a visit wasn’t found:', error instanceof Error ? error.message : 'unknown')
+      await database.query(`update platform_visitors.visits set place_source = 'error' where visit_id = $1`, [visitId])
+    }
     if (place) await database.query(
       `update platform_visitors.visits set country = $2, region = $3, city = $4, place_source = 'lookup' where visit_id = $1`, [visitId, place.country, place.region, place.city])
   }
@@ -106,11 +109,11 @@ export function createVisits(settings: Settings, ips: Ips) {
   /** The newest visits with their events, for a command or an admin page: check who may see them first. */
   async function newestVisits(most: number) {
     const { rows } = await database.query(
-      `select v.visit_id, v.visitor_id, v.user_id, v.started_at, v.last_activity_at, v.entry_path, v.referrer_domain, v.utm_source, v.country, v.region, v.city, v.place_source, v.ip_hash,
+      `select v.visit_id, v.visitor_id, v.user_id, v.started_at, v.last_activity_at, v.entry_path, v.referrer_domain, v.utm_source, v.country, v.region, v.city, v.place_source, v.ip,
          d.device_type, d.os, d.browser from platform_visitors.visits v left join platform_visitors.device_profiles d using (device_profile_id)
        where v.product = $1 order by v.started_at desc limit $2`, [product, most])
     return Promise.all(rows.map(async (visit) => ({
-      ...visit, ip: await ips.readIp(visit.visit_id),
+      ...visit,
       events: (await database.query('select name, path, occurred_at, source, properties from platform_visitors.events where visit_id = $1 order by occurred_at', [visit.visit_id])).rows,
     })))
   }

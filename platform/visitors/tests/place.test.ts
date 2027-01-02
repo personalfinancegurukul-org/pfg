@@ -36,24 +36,22 @@ test('home addresses and nonsense are never sent', async () => {
   assert.equal(calls.length, 0)
 })
 
-test('a failure is not remembered, and a used-up day stops the calls until midnight UTC', async (t) => {
-  t.mock.method(console, 'error', () => {})
+test('a failure is not remembered, and a used-up day stops the calls until midnight UTC', async () => {
   const broken = service(() => new Response('', { status: 500 }))
-  assert.deepEqual([await broken.lookUp(ip), await broken.lookUp(ip), broken.calls.length], [null, null, 2])
+  for (let i = 0; i < 2; i++) await assert.rejects(broken.lookUp(ip), /answered 500/)
+  assert.equal(broken.calls.length, 2)
   const full = service(() => new Response('', { status: 429 }))
-  await full.lookUp(ip)
-  assert.deepEqual([await full.lookUp('8.8.8.8'), full.calls.length], [null, 1])
+  await assert.rejects(full.lookUp(ip), /429/)
+  await assert.rejects(full.lookUp('8.8.8.8'), /used up/)
+  assert.equal(full.calls.length, 1)
   full.wait(13)
-  await full.lookUp(ip)
+  await assert.rejects(full.lookUp(ip))
   assert.equal(full.calls.length, 2)
 })
 
-test('the key never reaches the log', async (t) => {
-  const log = t.mock.method(console, 'error', () => {})
+test('the key is never in the error, which goes to the log', async () => {
   const lookUp = createIpgeolocation({ apiKey: 'test-key', fetch: (async (url: URL) => { throw new Error(`failed ${url}`) }) as never })
-  assert.equal(await lookUp(ip), null)
-  assert.ok(log.mock.callCount() > 0)
-  assert.doesNotMatch(JSON.stringify(log.mock.calls.map((c) => c.arguments)), /test-key/)
+  await assert.rejects(lookUp(ip), (error: Error) => /didn’t answer/.test(error.message) && !/test-key/.test(error.message + error.stack + String(error.cause)))
 })
 
 test('a new visit gets its place later, only when the hosting doesn’t know it', async (t) => {
@@ -70,4 +68,21 @@ test('a new visit gets its place later, only when the hosting doesn’t know it'
   const known = await start(t, { lookUpPlace })
   await known.collect(await known.agree())
   assert.equal(asked, 1)
+})
+
+test('when the lookup fails or doesn’t know, the visit is still saved and says why', async (t) => {
+  t.mock.method(console, 'error', () => {})
+  const nothing = { country: null, region: null, city: null }
+  const cases: [string, object, object][] = [
+    ['it fails', { placeOf: () => nothing, lookUpPlace: async () => { throw new Error('down') } }, { ...nothing, place_source: 'error' }],
+    ['it fails, but the hosting knew the country', { placeOf: () => ({ country: 'India' }), lookUpPlace: async () => { throw new Error('down') } }, { ...nothing, country: 'India', place_source: 'error' }],
+    ['it doesn’t know', { placeOf: () => nothing, lookUpPlace: async () => null }, { ...nothing, place_source: 'unidentified' }],
+    ['there is no lookup', { placeOf: () => nothing }, { ...nothing, place_source: 'unidentified' }],
+  ]
+  for (const [what, settings, saved] of cases) {
+    const { agree, collect, rows, later } = await start(t, settings)
+    assert.equal((await collect(await agree())).status, 200, what)
+    await Promise.all(later)
+    assert.deepEqual(await rows('select country, region, city, place_source from platform_visitors.visits'), [saved], what)
+  }
 })

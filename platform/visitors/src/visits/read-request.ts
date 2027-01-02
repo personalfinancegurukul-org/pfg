@@ -19,6 +19,11 @@ const siteOf = (x: unknown) => like(x, /^[a-z0-9.-]{1,100}$/i)?.toLowerCase().re
 /** Small letters, so one campaign isn't counted twice. Anything with an @ could be someone's email. */
 const tag = (x: unknown) => { const t = text(x, 100); return t && !t.includes('@') ? t.toLowerCase() : null }
 
+const KNOWN = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'utm_id']
+/** The code of a link (ref) and any other utm_ value, exactly as it was written. Simple codes only: nothing that could be an email or a phone number. At most 8, so a visit always fits its column. */
+const otherTags = (from: Loose) => Object.fromEntries(Object.entries(from)
+  .filter(([k, v]) => /^(ref|utm_[a-z0-9_]{1,26})$/.test(k) && !KNOWN.includes(k) && like(v, /^(?!\d{10,}$)[\w.-]{1,60}$/)).slice(0, 8))
+
 export type Profile = { hash: string; type: string | null; os: string | null; browser: string | null; info: Loose }
 
 export function readProfile(x: unknown, userAgent: string): Profile | null {
@@ -54,7 +59,7 @@ export function readVisit(x: unknown) {
     source: tag(from.utm_source), medium: tag(from.utm_medium), campaign: tag(from.utm_campaign),
     info: filled({
       host: siteOf(entry.host),
-      attribution: filled({ utm_term: tag(from.utm_term), utm_content: tag(from.utm_content), utm_id: tag(from.utm_id), click_id: click_id.type && click_id.value ? click_id : null }),
+      attribution: filled({ utm_term: tag(from.utm_term), utm_content: tag(from.utm_content), utm_id: tag(from.utm_id), ...otherTags(from), click_id: click_id.type && click_id.value ? click_id : null }),
       locale: filled({
         language: like(locale.language, /^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8}){0,3}$/), timezone: zoneOf(locale.timezone),
         local_time: like(locale.local_time, /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d([+-]\d\d:\d\d|Z)$/),

@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict'
 import { test, type TestContext } from 'node:test'
 
-type Sent = { events: { event_id: string; name: string }[]; visit?: { attribution: Record<string, string> } }
+type Sent = { events: { event_id: string; name: string; occurred_at: string; path: string; properties?: Record<string, unknown> }[]; visit?: { attribution: Record<string, string> } }
 let copy = 0
 
 /** A pretend browser, with the backend answering as told. Every call gets its own copy of the code. */
@@ -43,6 +43,25 @@ test('what was opened reaches the backend, in any language', async (t) => {
   assert.equal(sent[0].visit?.attribution.utm_campaign, 'हि₹')
   assert.deepEqual([...new Set(sent.flatMap((x) => x.events.map((e) => e.name)))].sort(), ['page_leave', 'page_view'])
 })
+
+test('a code in a link we sent is saved once with its time, then leaves the address', async (t) => {
+  const location = { hostname: 'app.test', pathname: '/finance-check', search: '?ref=Zast67s&utm_source=whatsapp', hash: '#sample' }
+  const addresses: string[] = []
+  const { code, sent, settle } = await open(t, good, { location, history: { state: null, replaceState: (_: unknown, __: string, to: string) => void addresses.push(to) } })
+  code.start(); await settle()
+  const clicks = sent.flatMap((x) => x.events).filter((e) => e.name === 'link_opened')
+  assert.deepEqual(clicks.map((e) => [e.path, e.properties, e.occurred_at]), [['/finance-check', { ref: 'Zast67s' }, '2027-01-02T00:00:00.000Z']])
+  assert.deepEqual(sent[0].visit?.attribution, { ref: 'Zast67s', utm_source: 'whatsapp' })
+  assert.deepEqual(addresses, ['/finance-check?utm_source=whatsapp#sample'])
+})
+
+for (const wrong of ['9876543210', '%2B919876543210', 'a@b.in', 'abc', ''])
+  test(`“${wrong}” isn't a code, so it isn't saved`, async (t) => {
+    const location = { hostname: 'app.test', pathname: '/', search: `?ref=${wrong}`, hash: '' }
+    const { code, sent, settle } = await open(t, good, { location, history: { state: null, replaceState() {} } })
+    code.start(); await settle()
+    assert.deepEqual(sent.flatMap((x) => x.events.map((e) => e.name)), ['page_view'])
+  })
 
 const answers: Record<string, () => unknown> = {
   'is offline': () => { throw new TypeError('Failed to fetch') },

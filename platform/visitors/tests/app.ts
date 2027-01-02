@@ -17,7 +17,7 @@ export async function start(t: TestContext, more: Partial<Settings> = {}) {
   for (const file of readdirSync(tables).sort()) await db.exec(readFileSync(new URL(file, tables), 'utf8'))
   const later: Promise<unknown>[] = []
   const settings: Settings = {
-    product: 'shop', origin, secret: 'only-for-tests-only-for-tests-only-for-tests', database: db as never, saveIp: 'encrypted',
+    product: 'shop', origin, secret: 'only-for-tests-only-for-tests-only-for-tests', database: db as never, saveIp: true,
     events: { page_view: { from: 'frontend', oncePerPage: true }, page_leave: { from: 'frontend', properties: ['active_seconds'], oncePerPage: true }, video_progress: { from: 'frontend', properties: ['lesson_id', 'percent'] }, signup_completed: { from: 'backend', properties: ['method'] } },
     clientIp: () => ip,
     placeOf: () => ({ country: 'India', region: 'Maharashtra', city: 'Mumbai' }),

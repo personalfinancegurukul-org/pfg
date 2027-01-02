@@ -19,7 +19,7 @@ const cookieOf = ({ origin }: Settings) => {
 const tokenOf = (c: Context, settings: Settings) => getCookie(c, cookieOf(settings).name)?.match(/^[\w-]{43}$/)?.[0] ?? null
 
 function ipOf(c: Context, settings: Settings) {
-  const ip = settings.clientIp(c)?.replace(/^::ffff:(?=\d+\.)/i, '') ?? ''
+  const ip = settings.clientIp(c)?.replace(/^::ffff:(?=\d+\.)/i, '').replace(/%.*$/, '') ?? ''
   return isIP(ip) ? ip : null
 }
 

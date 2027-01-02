@@ -10,7 +10,9 @@ What is left to clean up in the project is in `clean-up.md`.
 - [ ] **HIGHEST PRIORITY (the user, 2 January 2027): the privacy page.** Hidden on 29 December 2026 (the user's choice): it still says there is no sign-up. Write new words about accounts and saved progress, get the user's yes, then put the links back in the website's footer and the app's account menu. It must also name Vercel, Supabase, Zoho and YouTube. **Urgent: sign-up has been open on the live site since 31 December 2026.** Since visitor tracking (`platform/visitors`), these must change too:
   - “We can’t tell who came” is no longer true: a visit is linked to the account when someone logs in.
   - “The pages you read without logging in don’t set cookies” is no longer true: a visitor cookie stays for one year.
-  - Say that we save pages, lessons, logins, the device, the rough place and a scrambled (hashed) IP with a visit, and the real IP only for logins.
+  - Say that we save pages, lessons, logins, the device, the rough place and the real IP with every visit, also of people who never log in (the user's choice, 2 January 2027; before that, a scrambled one).
+  - Say that a link we send on WhatsApp can carry a code, and that we save when it was opened (`ref`, built on 2 January 2027, not live yet). Put these words live before the first message goes out.
+  - Say that the IP is kept with no end date (the user's choice, 2 January 2027).
   - Name ipgeolocation.io, which gets the IP when Vercel doesn't know the place.
   - Add a way to say no, such as a “Don’t count my visits” switch.
   - A lawyer confirms that we may count people without asking first.

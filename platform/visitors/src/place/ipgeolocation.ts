@@ -21,6 +21,7 @@ const word = (x: unknown) => (typeof x === 'string' ? x.replace(/\p{Cc}/gu, '').
 
 /**
  * Finds country, state and city with ipgeolocation.io. It looks in memory first and calls the service only for an IP it doesn't know.
+ * Null means that nobody can know the place, such as a home address. An error means that the service failed.
  * The memory belongs to one running copy of the backend and is empty after a restart. That only costs a few more calls.
  */
 export function createIpgeolocation({ apiKey, rememberHours = 24, most = 5000, fetch: call = fetch, now = Date.now }: Options) {
@@ -31,21 +32,15 @@ export function createIpgeolocation({ apiKey, rememberHours = 24, most = 5000, f
   async function ask(ip: string): Promise<Place | null> {
     const url = new URL('https://api.ipgeolocation.io/v3/ipgeo')
     url.search = new URLSearchParams({ apiKey, ip, fields: 'location.country_name,location.state_prov,location.city' }).toString()
-    try {
-      const reply = await call(url, { signal: AbortSignal.timeout(3000) })
-      // 429 means today's free calls are used up. They start again at midnight UTC.
-      if (reply.status === 429) pausedUntil = new Date(now()).setUTCHours(24, 0, 0, 0)
-      if (!reply.ok) {
-        console.error('ipgeolocation.io answered', reply.status) // never the address: it holds the key
-        return null
-      }
-      const { location } = (await reply.json()) as { location?: Record<string, unknown> }
-      const place = { country: word(location?.country_name), region: word(location?.state_prov), city: word(location?.city) }
-      return place.country ? place : null
-    } catch (error) {
-      console.error('ipgeolocation.io didn’t answer:', error instanceof Error ? error.name : 'unknown')
-      return null
-    }
+    // Only the kind of error goes on, never its words: they can hold the address, and the address holds the key.
+    const failed = (error: unknown) => { throw new Error(`ipgeolocation.io didn’t answer: ${error instanceof Error ? error.name : 'unknown'}`) }
+    const reply = await call(url, { signal: AbortSignal.timeout(3000) }).catch(failed)
+    // 429 means today's free calls are used up. They start again at midnight UTC.
+    if (reply.status === 429) pausedUntil = new Date(now()).setUTCHours(24, 0, 0, 0)
+    if (!reply.ok) throw new Error(`ipgeolocation.io answered ${reply.status}`)
+    const { location } = ((await reply.json().catch(failed)) ?? {}) as { location?: Record<string, unknown> }
+    const place = { country: word(location?.country_name), region: word(location?.state_prov), city: word(location?.city) }
+    return place.country ? place : null
   }
 
   return async function lookUpPlace(ip: string): Promise<Place | null> {
@@ -54,13 +49,14 @@ export function createIpgeolocation({ apiKey, rememberHours = 24, most = 5000, f
     const found = known.get(ip)
     if (found && found.until > now()) return found.place
     known.delete(ip)
-    if (now() < pausedUntil) return null
+    if (now() < pausedUntil) throw new Error('ipgeolocation.io: today’s free calls are used up')
     if (known.size >= most) known.delete(known.keys().next().value!) // the oldest one
     // The promise is remembered, not only the answer: two visits at the same moment share one call.
     const entry = { place: ask(ip), until: now() + rememberHours * 3_600_000 }
     known.set(ip, entry)
-    const place = await entry.place
-    if (!place && known.get(ip) === entry) known.delete(ip) // a failure isn't an answer: try again next time
-    return place
+    let place: Place | null = null
+    try { return (place = await entry.place) } finally {
+      if (!place && known.get(ip) === entry) known.delete(ip) // a failure isn't an answer: try again next time
+    }
   }
 }

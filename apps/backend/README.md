@@ -48,7 +48,7 @@ Each part keeps its own tables, and one command runs every file in the right ord
 | Schema | Tables | File |
 |---|---|---|
 | `platform_auth` | `users`, `one_time_codes`, `linked_accounts`, `user_devices`, `sessions`, `security_events`, `roles`, `permissions`, `role_permissions` | `platform/auth/tables/001_auth.sql` |
-| `platform_visitors` | `visitors`, `device_profiles`, `visits`, `events`, `consent_records`, `tracking_config` | `platform/visitors/tables/001_visitors.sql` |
+| `platform_visitors` | `visitors`, `device_profiles`, `visits`, `events`, `consent_records`, `tracking_config` | `platform/visitors/tables/001_visitors.sql`, `002_plain_ip.sql` |
 | `pfg_profile` | `profiles`, `privacy_agreements` | `apps/backend/src/modules/profile/tables/001_profile.sql` |
 | `pfg_progress` | `item_progress` | `apps/backend/src/modules/progress/tables/001_progress.sql`, `002_answers.sql` |
 | `pfg_tracking` | `consents`, `visits`, `page_views`, `events` | `apps/backend/src/modules/tracking/tables/001_tracking.sql` |
@@ -73,4 +73,25 @@ Rules once people use the live site:
 | `npm run db:reset` | **Deletes everything** in your own database and starts again |
 | `npm run db:stage`, `npm run db:live` | Adds new tables on the test or live database. Asks first |
 | `npm run visits` | Shows the visit count |
-| `npm run visitors` | Shows the newest visits of `platform/visitors`, with events and the hashed IP. Your own computer only |
+| `npm run visitors` | Shows the newest visits of `platform/visitors`, with events and the IP. Your own computer only |
+
+## Who opened a link we sent
+
+Add a random code to any page of the website, such as `/finance-check?utm_source=whatsapp&utm_campaign=jan&ref=Zast67s`. Opening it does two things:
+
+- The visit keeps `ref` and every `utm_` value: three in columns and the rest in `info`, as `platform/visitors/README.md` says.
+- The event `link_opened` saves `ref` with the time of each click, even when a visit is already open. The code then leaves the address bar.
+
+The rules for a code:
+
+- 4 to 40 letters, numbers, `-` or `_`, with at least one letter. Capital and small letters are different. Anything else isn't counted as a click.
+- **Never a phone number, name or email.** Who got which code stays in a private list outside this database.
+- Some other websites add their own `ref` to links, such as `ref=producthunt`. It shows up as a code you never sent: ignore it.
+- A forwarded link counts for the person it was first sent to. A click shows that the link was opened, not who opened it.
+
+```sql
+select e.properties->>'ref' as code, count(*) as clicks,
+       min(e.occurred_at) at time zone 'Asia/Kolkata' as first_click, max(e.occurred_at) at time zone 'Asia/Kolkata' as last_click
+from platform_visitors.events e where e.product = 'pfg' and e.name = 'link_opened'
+group by 1 order by last_click desc;
+```

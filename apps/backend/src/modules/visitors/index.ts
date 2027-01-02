@@ -22,12 +22,13 @@ export const visitors = secret
       origin: settings.origin,
       secret,
       database,
-      saveIp: 'hash', // never the real IP (the user, 2 January 2027)
+      saveIp: true, // the real IP, as it is (the user, 2 January 2027). The privacy page must say so
       consent: 'assumed', // no question (the user, 2 January 2027). A lawyer should still confirm
       // Never a money amount, typed words, a score or an answer.
       events: {
         page_view: { from: 'frontend', oncePerPage: true },
         page_leave: { from: 'frontend', properties: ['active_seconds', 'scroll_percent'], oncePerPage: true },
+        link_opened: { from: 'frontend', properties: ['ref'] }, // a link we sent, such as on WhatsApp: ?ref=Zast67s. A random code, never a phone number
         signup_clicked: { from: 'frontend', oncePerPage: true },
         signup_completed: { from: 'backend' },
         login_succeeded: { from: 'backend' },

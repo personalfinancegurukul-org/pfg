@@ -24,11 +24,11 @@ export type Settings = {
   product: string
   /** The address people see, such as https://example.com. Requests from any other site are refused. */
   origin: string
-  /** At least 32 characters, from the environment. Encrypts IPs. If it changes, saved IPs can't be read any more. */
+  /** At least 32 characters, from the environment. Scrambles the keys that stop an event from being counted twice. If it changes, old ones could be counted again. */
   secret: string
   database: Database
-  /** encrypted: can be read again. hash: only shows that two visits had the same IP. off: not saved. */
-  saveIp: 'encrypted' | 'hash' | 'off'
+  /** Saves the IP of each visit as it is. It is personal data: the privacy page must name it, and deleteIps() empties old ones. */
+  saveIp: boolean
   /**
    * ask (the normal one): nothing about a browser is saved before a yes. assumed: everyone is counted without being asked, until they say no.
    * Many countries' laws want a real yes, so ask a lawyer before using assumed on a live site. No consent record is written for it, because nobody agreed.
@@ -42,7 +42,7 @@ export type Settings = {
   clientIp(c: Context): string | undefined
   /** Roughly where the visitor is, if the hosting tells you. Never from something the browser can send. */
   placeOf?(c: Context): Partial<Place> | undefined
-  /** Asked only when placeOf leaves something empty, after the reply. This gives the IP to another company: the privacy page must name it. */
+  /** Asked only when placeOf leaves something empty, after the reply. Null: it doesn't know the place. An error: it failed. Neither ever stops the visit from being saved. This gives the IP to another company: the privacy page must name it. */
   lookUpPlace?(ip: string): Promise<Place | null>
   /** The person who is logged in, from the product's own login. Never from something the browser can send. */
   userIdOf?(c: Context): string | undefined | Promise<string | undefined>
@@ -55,7 +55,7 @@ export function checkSettings(s: Settings) {
   if (!s.product || s.product.length > 40) throw new Error('Visitors needs a short product name')
   if (!s.secret || s.secret.length < 32) throw new Error('Visitors needs a secret of at least 32 characters')
   if (!s.database || !s.clientIp) throw new Error('Visitors needs database and clientIp')
-  if (!['encrypted', 'hash', 'off'].includes(s.saveIp)) throw new Error('Visitors needs saveIp: encrypted, hash or off')
+  if (typeof s.saveIp !== 'boolean') throw new Error('Visitors needs saveIp: true or false')
   if (s.consent && !['ask', 'assumed'].includes(s.consent)) throw new Error('Visitors needs consent: ask or assumed')
   if (s.requestsPerMinute !== undefined && !(Number.isInteger(s.requestsPerMinute) && s.requestsPerMinute > 0)) throw new Error('Visitors needs requestsPerMinute above 0')
   for (const name of Object.keys(s.events ?? {})) if (!/^[a-z]+(_[a-z0-9]+)*$/.test(name) || name.length > 40) throw new Error(`Visitors needs event names such as page_view, not ${name}`)

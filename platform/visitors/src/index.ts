@@ -27,8 +27,7 @@ export function createVisitors(settings: Settings) {
     },
     forgetUser: visits.forgetUser,
     newestVisits: visits.newestVisits,
-    readIp: ips.readIp,
-    convertIps: ips.convertIps,
+    deleteIps: ips.deleteIps,
     changeConfig: configs.changeConfig,
   }
 }

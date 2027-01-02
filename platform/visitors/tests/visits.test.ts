@@ -62,6 +62,23 @@ test('the first batch saves the visit, where it came from and the device', async
   assert.equal(first_touch.utm_source, 'youtube')
 })
 
+test('the link’s code and every utm value are kept in the visit’s JSON, but never an email or a phone number', async (t) => {
+  const { agree, collect, rows } = await start(t)
+  const attribution = { utm_source: 'WhatsApp', utm_term: 'Salary', ref: 'Zast67s', utm_batch: 'jan-1', utm_phone: '919876543210', utm_mail: 'a@b.in', other: 'x', 'utm_Bad key': 'x' }
+  await collect(await agree(), { visit: { ...visit, attribution } })
+  const [v] = await rows(`select utm_source, info->'attribution' as utm from platform_visitors.visits`)
+  assert.deepEqual([v.utm_source, v.utm], ['whatsapp', { utm_term: 'salary', ref: 'Zast67s', utm_batch: 'jan-1' }])
+})
+
+test('the longest utm values still fit', async (t) => {
+  const { agree, collect, count } = await start(t)
+  const long = '₹'.repeat(200), names = ['source', 'medium', 'campaign', 'term', 'content', 'id']
+  const attribution = Object.fromEntries([...names.map((k) => [`utm_${k}`, long]), ...Array.from({ length: 14 }, (_, i) => [`utm_${'x'.repeat(24)}${i + 10}`, 'y'.repeat(60)])])
+  const entry = { host: 'a'.repeat(100), path: `/${'₹'.repeat(199)}`, referrer_domain: 'b'.repeat(100) }
+  assert.equal((await collect(await agree(), { visit: { ...visit, entry, attribution: { ...attribution, click_id: { type: 'fbclid', value: 'z'.repeat(300) } } } })).status, 200)
+  assert.equal(await count('visits'), 1)
+})
+
 test('words in any language survive the base64', async (t) => {
   const { agree, collect, rows } = await start(t)
   await collect(await agree(), { visit: { ...visit, attribution: { utm_campaign: 'दिवाली ₹ 🎉' } } })
@@ -194,19 +211,22 @@ test('live settings reach the browser and the server obeys them', async (t) => {
   await assert.rejects(visitors.changeConfig({ api_key: 'x' } as never))
 })
 
-test('the IP is encrypted, can be read by the server, and can become a hash or go', async (t) => {
+test('the IP is saved as it is, and old ones can be emptied', async (t) => {
   const { agree, collect, rows, visitors } = await start(t)
   await collect(await agree())
-  const look = async () => (await rows('select visit_id, ip_encrypted, ip_hash from platform_visitors.visits'))[0]
-  const saved = await look()
-  assert.ok(saved.ip_encrypted && !saved.ip_encrypted.includes(ip))
-  assert.equal(await visitors.readIp(saved.visit_id), ip)
-  assert.equal(await visitors.convertIps('hash', 30), 0, 'too new')
-  assert.equal(await visitors.convertIps('hash'), 1)
-  const hashed = await look()
-  assert.deepEqual([hashed.ip_encrypted, hashed.ip_hash.length, await visitors.readIp(saved.visit_id)], [null, 64, null])
-  assert.equal(await visitors.convertIps('off'), 1)
-  assert.equal((await look()).ip_hash, null)
+  const look = async () => (await rows('select ip, ip_encrypted, ip_hash from platform_visitors.visits'))[0]
+  assert.deepEqual(await look(), { ip, ip_encrypted: null, ip_hash: null })
+  assert.equal(await visitors.deleteIps(30), 0, 'too new')
+  assert.equal(await visitors.deleteIps(), 1)
+  assert.equal((await look()).ip, null)
+})
+
+test('an IPv6 address is saved, and a broken one never loses the visit', async (t) => {
+  for (const [given, saved] of [['2001:db8::7', '2001:db8::7'], ['fe80::1%en0', 'fe80::1'], ['::ffff:203.0.113.7', ip], ['hello', null], [undefined, null]] as const) {
+    const { agree, collect, rows } = await start(t, { clientIp: () => given })
+    await collect(await agree())
+    assert.deepEqual((await rows('select ip from platform_visitors.visits')).map((v) => v.ip), [saved])
+  }
 })
 
 test('the newest visits come with their events and IP', async (t) => {
@@ -216,13 +236,10 @@ test('the newest visits come with their events and IP', async (t) => {
   assert.deepEqual([v.ip, v.city, v.events.length], [ip, 'Mumbai', 1])
 })
 
-test('the settings hash and off never save the real IP', async (t) => {
-  for (const saveIp of ['hash', 'off'] as const) {
-    const { agree, collect, rows } = await start(t, { saveIp })
-    await collect(await agree())
-    const [v] = await rows('select * from platform_visitors.visits')
-    assert.deepEqual([v.ip_encrypted, v.ip_hash?.length ?? 0], [null, saveIp === 'hash' ? 64 : 0])
-  }
+test('with saveIp off, no IP is saved', async (t) => {
+  const { agree, collect, rows } = await start(t, { saveIp: false })
+  await collect(await agree())
+  assert.equal((await rows('select ip from platform_visitors.visits'))[0].ip, null)
 })
 
 test('deleting an account deletes its visits, but not someone else’s on the same browser', async (t) => {
