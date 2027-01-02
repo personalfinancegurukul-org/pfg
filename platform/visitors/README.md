@@ -97,6 +97,121 @@ from platform_visitors.visits v left join platform_visitors.device_profiles d us
 order by v.started_at desc limit 20;
 ```
 
+## What happens when a page opens
+
+In short: visitor, device, visit, event, then the city. Each row needs the one before it.
+
+```text
+BROWSER (PFG: apps/website/lib/visitors.ts)
+ 1. Reads the link and the device: ref, utm_ values, the site they came from, screen, language
+ 2. Takes ref out of the address bar
+ 3. Sends one request: POST /visitors/pulse
+
+BACKEND, checks first
+ 4. Too many requests? Our own site? A robot? Is tracking on?
+ 5. Adds what the browser didn't send: cookie, IP, the hosting's place, who is logged in
+
+DATABASE, in this order
+ 6. visitors          a known cookie: that row. If not, a new one (with consent "ask": 403)
+ 7. visits, read      is there a visit from the last 30 minutes?
+ 8. device_profiles   the same setup: reuse it. If not, a new one
+ 9. visits, write     go on with that visit, or start a new one
+10. events            page_view, and link_opened when the link had a code
+
+REPLY
+11. The browser forgets the accepted events
+
+AFTER THE REPLY, so nobody waits
+12. A new visit without a full place: look it up, then update place_source
+```
+
+- Steps 7 to 10 are saved together, or not at all.
+- **If the request fails,** the page goes on as normal. The events wait in the page and are sent again after 10 seconds, 20, 40, and at most 5 minutes. They are lost if the page is closed or refreshed before that.
+- **On leaving,** one more request sends `page_leave`, with the seconds and how far they scrolled. It goes on with the same visit.
+- **The same link again within 30 minutes** is a new `link_opened` in the same visit. A refresh is not.
+- **Sign-ups, logins and lessons** don't come this way: the backend saves them itself with `record()`.
+
+PFG's events are listed in `apps/backend/src/modules/visitors/index.ts`. How to send a link with a code, and the query that counts the clicks, are in `apps/backend/README.md`.
+
+## The tables
+
+All in the schema `platform_visitors`. `user_id` comes from the application's login, with no database link. The same picture is in `er-diagram.png`. When a table changes, change the text below in the same piece of work, or `tests/diagram.test.ts` fails. Then make the picture again from that text.
+
+```mermaid
+erDiagram
+  visitors ||--o{ visits : "comes back for"
+  device_profiles |o--o{ visits : "is used in"
+  visits |o--o{ events : "has"
+  visitors |o--o{ consent_records : "answers"
+  visitors {
+    uuid visitor_id PK "one browser, not a person"
+    text product "pfg"
+    text token_hash UK "a hash of the cookie"
+    jsonb first_touch "how they first came"
+    timestamptz first_seen_at
+    timestamptz last_seen_at
+  }
+  device_profiles {
+    uuid device_profile_id PK
+    text profile_hash UK "only to save space"
+    text device_type "phone, tablet or computer"
+    text os
+    text browser
+    jsonb info "model, screen, versions"
+    timestamptz created_at
+  }
+  visits {
+    uuid visit_id PK "ends after 30 quiet minutes"
+    text product
+    uuid visitor_id FK
+    uuid device_profile_id FK
+    text user_id "empty until they log in"
+    timestamptz started_at
+    timestamptz last_activity_at
+    text entry_path "first page"
+    text referrer_domain "the site they came from"
+    text utm_source
+    text utm_medium
+    text utm_campaign
+    text country
+    text region
+    text city
+    text place_source "hosting, lookup, error or unidentified"
+    text ip_encrypted "not used, will be removed"
+    text ip_hash "not used, will be removed"
+    jsonb info "ref, other utm values, language, window"
+    inet ip "as it is"
+  }
+  events {
+    uuid event_id PK
+    text product
+    uuid visit_id FK "empty when there is no visit"
+    uuid page_id "one opened page"
+    text name "page_view, link_opened"
+    text source "frontend or backend"
+    timestamptz occurred_at "when it happened"
+    timestamptz received_at
+    text path
+    text dedupe_key UK "stops double counting, with product"
+    jsonb properties "the ref code, seconds, scroll"
+  }
+  consent_records {
+    bigint consent_id PK
+    text product
+    uuid visitor_id FK "empty when they said no"
+    text status "granted, declined or withdrawn"
+    text policy_version
+    boolean privacy_signal
+    timestamptz recorded_at
+  }
+  tracking_config {
+    text product PK
+    integer version
+    jsonb settings "tracking on or off"
+    timestamptz updated_at
+  }
+```
+
 ## Country, state and city
 
 1. The hosting's answer (`placeOf`) is used if it has all three.

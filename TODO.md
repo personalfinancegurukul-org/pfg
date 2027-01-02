@@ -11,11 +11,13 @@ What is left to clean up in the project is in `clean-up.md`.
   - “We can’t tell who came” is no longer true: a visit is linked to the account when someone logs in.
   - “The pages you read without logging in don’t set cookies” is no longer true: a visitor cookie stays for one year.
   - Say that we save pages, lessons, logins, the device, the rough place and the real IP with every visit, also of people who never log in (the user's choice, 2 January 2027; before that, a scrambled one).
-  - Say that a link we send on WhatsApp can carry a code, and that we save when it was opened (`ref`, built on 2 January 2027, not live yet). Put these words live before the first message goes out.
+  - Say that a link we send on WhatsApp can carry a code, and that we save when it was opened (`ref`, live since 2 January 2027). Put these words live before the first WhatsApp message goes out.
   - Say that the IP is kept with no end date (the user's choice, 2 January 2027).
   - Name ipgeolocation.io, which gets the IP when Vercel doesn't know the place.
   - Add a way to say no, such as a “Don’t count my visits” switch.
   - A lawyer confirms that we may count people without asking first.
+- [ ] **Check that visits and link codes are saved on the live site** (released on 2 January 2027): run `npm run db:live` if it hasn't been run since (it adds `002_plain_ip.sql`; without it nothing is counted), then open `/finance-check?ref=Test1` from WhatsApp on a real phone and look for it with the query in `apps/backend/README.md`. If it is missing, our robot filter may be skipping WhatsApp's own browser.
+- [ ] In the release after that: remove the two old IP columns (the line is in `platform/visitors/README.md`).
 - [ ] **Before launch:** the welcome video stands in for every lesson video (`SAMPLE_VIDEO` in `apps/backend/src/modules/learning/lesson.ts`, 30 December 2026). A real link in a lesson's JSON replaces it by itself. Make it null for lessons still without one, and add YouTube to the privacy page, as videos now play inside our pages (`Video` in `packages/brand`; nothing loads from YouTube before a tap).
 - [ ] A finance expert checks the health check's rules of thumb (`apps/website/lib/health.ts`) (it is already live, so this is urgent).
 - [ ] **Live database, before real people:** turn off Supabase's Data API (we don't use it), and check that backups are on. The region is Mumbai (checked).
